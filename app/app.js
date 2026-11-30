@@ -3920,7 +3920,7 @@ function renderExam(){
         <p>Find a quiet moment and ask the Holy Spirit for light: <em>“Come, Holy Spirit, enlighten my mind to know my sins, and move my heart to true sorrow.”</em> Go through each commandment slowly and honestly, without excuses and without scrupulosity.</p>
         <p class="exam-note">A sin is mortal when it involves grave matter, is committed with full knowledge, and with deliberate consent (CCC 1857). Venial sins are also worth confessing; the sacrament gives grace to grow in holiness.</p>
       </div>
-      <div class="exam-privacy">🔒 <strong>Completely private.</strong> Your checkmarks are never saved or sent anywhere. They disappear when you reload or close this page.</div>
+      <div class="exam-privacy"><strong>Completely private.</strong> Your checkmarks are never saved or sent anywhere. They disappear when you reload or close this page.</div>
     </div>
     <div class="exam-bar"><span id="examCount"></span><button class="btn quiet" id="examClear">Clear everything</button></div>
     <div class="exam-sections"></div>
@@ -9642,7 +9642,7 @@ function toggleSpeak(button, text, lang){
   u.onend = u.onerror = () => { if(speakingButton === button) stopSpeaking(); };
   speakingButton = button;
   button.dataset.label = button.dataset.label || button.textContent;
-  button.textContent = '■ Stop';
+  button.textContent = 'Stop';
   button.setAttribute('aria-pressed', 'true');
   window.speechSynthesis.speak(u);
 }
@@ -12854,32 +12854,21 @@ function renderHub(key){
 /* =========================================================
    HOME
    ========================================================= */
-function heroRosette(){
-  // Two layers of tapered rays turning slowly in opposite directions, a ring of points turning the other way,
-  // a soft light breathing behind the cross, a double circle, the edition's cross with a fine gold edge,
-  // and a few small sparkles. Drawn without filters, so it stays crisp in the flat style.
-  const C = 110, P = (r, deg) => [C + r * Math.cos(deg * Math.PI / 180), C + r * Math.sin(deg * Math.PI / 180)].map(n => n.toFixed(2)).join(' ');
-  const ray = (deg, r1, r2, w) => `M${P(r1, deg - w)}L${P(r2, deg)}L${P(r1, deg + w)}Z`;
-  let raysA = '', raysB = '';
-  for(let i = 0; i < 24; i++){ const deg = i * 15, long = i % 2 === 0; raysA += ray(deg, 58, long ? 100 : 86, long ? 1.6 : 1.2); }
-  for(let i = 0; i < 24; i++){ raysB += ray(i * 15 + 7.5, 60, 78, 1); }
+function heroSeal(){
+  // The edition's cross in a double ring with a ring of fine points, like the device printed at the head of a missal.
+  // It stays still: nothing on the page moves on its own.
+  const C = 110;
   let dots = '';
-  for(let i = 0; i < 48; i++){ const [x, y] = P(94, i * 7.5).split(' '); dots += `<circle cx="${x}" cy="${y}" r="${i % 4 === 0 ? 1.5 : 0.8}"/>`; }
-  const spark = (x, y, r, d) => `<path class="hr-spark" style="animation-delay:${d}s" d="M${x} ${y - r}L${x + r * 0.22} ${y - r * 0.22}L${x + r} ${y}L${x + r * 0.22} ${y + r * 0.22}L${x} ${y + r}L${x - r * 0.22} ${y + r * 0.22}L${x - r} ${y}L${x - r * 0.22} ${y - r * 0.22}Z"/>`;
-  return `<svg class="hero-rosette hr" viewBox="0 0 220 220" aria-hidden="true">
-    <defs>
-      <radialGradient id="hrRay" cx="110" cy="110" r="100" gradientUnits="userSpaceOnUse"><stop offset=".5" stop-color="currentColor" stop-opacity=".85"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
-      <radialGradient id="hrGlow"><stop offset="0" stop-color="currentColor" stop-opacity=".55"/><stop offset=".55" stop-color="currentColor" stop-opacity=".18"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/></radialGradient>
-    </defs>
-    <circle cx="110" cy="110" r="106" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.35"/>
-    <g class="hr-dots" fill="currentColor" opacity="0.55">${dots}</g>
-    <path class="hr-rays-a" d="${raysA}" fill="url(#hrRay)"/>
-    <path class="hr-rays-b" d="${raysB}" fill="url(#hrRay)" opacity="0.6"/>
-    <circle class="hr-glow" cx="110" cy="110" r="64" fill="url(#hrGlow)"/>
-    <circle cx="110" cy="110" r="54" fill="none" stroke="currentColor" stroke-width="1.1" opacity="0.6"/>
-    <circle cx="110" cy="110" r="50" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.45"/>
-    <g class="hero-cross" transform="translate(68.4 68.4) scale(1.3)"><path fill-rule="evenodd" d="${crossPath()}" stroke="currentColor" stroke-width="0.9" stroke-linejoin="round" paint-order="stroke"/></g>
-    <g class="hr-sparks" fill="currentColor">${spark(46, 52, 5, 0)}${spark(178, 70, 4, 1.6)}${spark(160, 176, 5, 3.1)}${spark(58, 168, 3.5, 4.4)}</g>
+  for(let i = 0; i < 48; i++){
+    const a = i * 7.5 * Math.PI / 180, r = 88;
+    dots += `<circle cx="${(C + r * Math.cos(a)).toFixed(2)}" cy="${(C + r * Math.sin(a)).toFixed(2)}" r="${i % 4 === 0 ? 1.4 : 0.7}"/>`;
+  }
+  return `<svg class="hero-seal" viewBox="0 0 220 220" aria-hidden="true">
+    <circle cx="110" cy="110" r="104" fill="none" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+    <circle cx="110" cy="110" r="98" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>
+    <g fill="currentColor" opacity="0.6">${dots}</g>
+    <circle cx="110" cy="110" r="74" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
+    <g transform="translate(68.4 68.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
   </svg>`;
 }
 
@@ -12898,7 +12887,7 @@ function tourSteps(){
         ? 'Prayers for every day, the Jesus Prayer on a prayer rope, the Akathist and the Paraklesis, and a tracker to help you keep a rule of prayer.'
         : 'Prayers on illustrated cards, the Rosary, the Stations of the Cross, chaplets, and the Examen, with a tracker to help you pray every day.' },
     { icon:'saint', color:'var(--indigo)', title:'Read and learn',
-      text:'More than 800 saints, the Bible and the Catechism, classic books, the Mass explained part by part, and the history of the Church. Tap ☆ Save on anything to keep it in My Sanctify.' },
+      text:'More than 800 saints, the Bible and the Catechism, classic books, the Mass explained part by part, and the history of the Church. Tap Save on anything to keep it in My Sanctify.' },
     { icon:'community', color:'var(--teal)', title:'The Community',
       text:'Ask for prayers, ask questions, and write in the Community Wiki. A free account takes a few seconds, with no email address needed.' },
     { icon:'gear', color:'var(--purple)', title:'Make it yours',
@@ -13008,10 +12997,7 @@ function renderHome(){
           <button class="text-link hero-link" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
         </div>
       </div>
-      <button class="hx-icon hx-in" style="--d:2" type="button" data-open="${saint.id}" aria-label="${escapeHtml(saint.title)}">
-        <span class="hx-icon-frame saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</span>
-        <span class="hx-icon-cap">${escapeHtml(saint.title)}</span>
-      </button>
+      <div class="hx-cross hx-in" style="--d:2">${heroSeal()}</div>
     </section>
     ${releaseBannerHtml()}
 
@@ -13030,6 +13016,14 @@ function renderHome(){
 
     <div class="home-heading hx-today-head"><h3>Today</h3><button class="text-link" data-route="today">Open today →</button></div>
     <div class="dash-grid hx-dash">
+      <article class="feature-card feature-saint" data-open="${saint.id}" tabindex="0">
+        <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
+        <div>
+          <div class="daily-kicker">${feastIds.length ? 'Feast of the Day' : 'Saint of the Day'}</div>
+          <h3>${escapeHtml(saint.title)}</h3>
+          <p>${escapeHtml(excerptOf(saint.content, 170))}</p>
+        </div>
+      </article>
       <article class="feature-card feature-verse">
         <div class="daily-kicker">Verse of the Day</div>
         <blockquote>“${escapeHtml(verse.text)}”</blockquote>
@@ -13593,12 +13587,12 @@ function renderReadActions(e){
   const canNovena = e.category === 'saint' || e.category === 'prayer';
   const activeNovena = store.get('novenas', []).some(n => n.id === e.id && n.done.filter(Boolean).length < 9);
   bar.innerHTML = `
-    <button class="read-action${saved ? ' on' : ''}" data-act="save" aria-pressed="${saved}">${saved ? '★ Saved' : '☆ Save'}</button>
+    <button class="read-action${saved ? ' on' : ''}" data-act="save" aria-pressed="${saved}">${navIcon('star')}${saved ? 'Saved' : 'Save'}</button>
     <button class="read-action" data-act="copy">Copy text</button>
     <button class="read-action" data-act="share">Share</button>
     <button class="read-action" data-act="image">Share as image</button>
     <button class="read-action" data-act="discuss">Discuss</button>
-    ${canSpeak ? '<button class="read-action" data-act="listen" aria-pressed="false">🔊 Listen</button>' : ''}
+    ${canSpeak ? '<button class="read-action" data-act="listen" aria-pressed="false">Listen</button>' : ''}
     ${canNovena ? `<button class="read-action" data-act="novena"${activeNovena ? ' disabled' : ''}>${activeNovena ? 'Novena in progress' : 'Start a novena'}</button>` : ''}
     ${prayerLangsFor(e) ? `<span class="lang-toggle notranslate" translate="no" role="group" aria-label="Language">${prayerLangsFor(e).map(([code, label]) => `<button class="lang-btn" data-lang="${code}" aria-pressed="false" lang="${code}">${label}</button>`).join('')}</span>` : ''}`;
   bar.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => {
@@ -13900,7 +13894,7 @@ function renderMine(){
   entryListEl.appendChild(intSec);
 
   // Saved and recent
-  [['saved', 'Saved', 'Tap ☆ Save on any prayer, saint, book, or article to keep it here.'],
+  [['saved', 'Saved', 'Tap Save on any prayer, saint, book, or article to keep it here.'],
    ['recent', 'Recently Viewed', 'Entries you open will appear here.']].forEach(([key, title, empty]) => {
     const ids = store.get(key, []).filter(find);
     const sec = document.createElement('section');
@@ -13916,7 +13910,7 @@ function renderMine(){
     entryListEl.appendChild(sec);
   });
 
-  entryListEl.insertAdjacentHTML('beforeend', `<p class="mine-privacy">🔒 Your saved items, intentions, and novenas are stored only on this device, in this browser. Nothing is sent anywhere.</p>`);
+  entryListEl.insertAdjacentHTML('beforeend', `<p class="mine-privacy">Your saved items, intentions, and novenas are stored only on this device, in this browser. Nothing is sent anywhere.</p>`);
 }
 
 /* =========================================================
@@ -14306,7 +14300,7 @@ function readAloudSettingsHtml(){
         <div class="settings-sub">Voice</div>
         ${list.length ? `<select class="settings-select notranslate" translate="no" data-voice aria-label="Voice">
           <option value="">${escapeHtml(i18n('Automatic (the most natural voice)') || 'Automatic (the most natural voice)')}</option>
-          ${list.map(v => `<option value="${escapeHtml(v.voiceURI)}"${v.voiceURI === pick ? ' selected' : ''}>${escapeHtml(v.name + (v.localService ? '' : ' ☁'))}</option>`).join('')}
+          ${list.map(v => `<option value="${escapeHtml(v.voiceURI)}"${v.voiceURI === pick ? ' selected' : ''}>${escapeHtml(v.name + (v.localService ? '' : ' (online)'))}</option>`).join('')}
         </select>` : '<p class="forum-meta">Your device has no voice for this language yet. You can add one in your device’s speech settings.</p>'}
         <div class="settings-sub">Speed</div>
         <div class="settings-choices">${SPEECH_RATES.map(([r, label]) => `<button class="settings-choice" type="button" data-set-rate="${r}" aria-pressed="${Math.abs(rate - r) < 0.01}">${label}</button>`).join('')}</div>
@@ -14855,7 +14849,7 @@ function renderDevotionStep(o){
           </div>
           <div class="devo-foot">
             <button class="text-link" data-act="exit">${o.exitLabel}</button>
-            <span>${canSpeak ? '<button class="text-link" data-act="listen" aria-pressed="false">🔊 Read aloud</button>' : ''}<span class="devo-keys devo-listen">Tip: the ← and → keys move between prayers</span></span>
+            <span>${canSpeak ? '<button class="text-link" data-act="listen" aria-pressed="false">Read aloud</button>' : ''}<span class="devo-keys devo-listen">Tip: the ← and → keys move between prayers</span></span>
           </div>
         </div>
       </div>
@@ -16886,7 +16880,7 @@ function checkBadges(){
   if(!fresh.length) return;
   store.set('badges.earned', [...new Set([...had, ...now])]);
   const b = BADGES.find(x => x.key === fresh[fresh.length - 1]);
-  toast(`🏅 Badge earned: ${badgeName(b)}${fresh.length > 1 ? ` (and ${fresh.length - 1} more)` : ''}`);
+  toast(`Badge earned: ${badgeName(b)}${fresh.length > 1 ? ` (and ${fresh.length - 1} more)` : ''}`);
   syncBadges();
 }
 // Copy earned badges to the member's profile
