@@ -4215,3 +4215,139 @@
   .dss-card.dss-readable{border-color:color-mix(in srgb, var(--amber) 55%, var(--line));}
   .dss-tag{position:absolute; top:14px; right:14px; padding:2px 8px; border-radius:999px; border:1px solid color-mix(in srgb, var(--amber) 60%, var(--line));
     font-size:0.66rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-soft);}
+
+  /* =========================================================
+     A CALMER SANCTIFY: set like a prayer book
+     Labels are rubrics (italic, in the accent color, sentence case) instead of tracked capitals;
+     section pages are ruled indexes instead of boxed cards; one accent color; nothing moves on its own.
+     ========================================================= */
+
+  /* Rubrics */
+  .daily-kicker, .hub-eyebrow, .hub-label, .main-eyebrow, .footer-cols h4, .lx-crumbs + .hub-eyebrow{
+    text-transform:none; letter-spacing:0; font-family:'Source Serif 4', Georgia, serif; font-style:italic; font-weight:400;
+    font-size:0.92rem; line-height:1.4; color:var(--wine);
+  }
+  .hub-label{font-size:0.95rem; margin:0 0 6px; color:var(--ink-soft);}
+
+  /* One accent: no per-section colors */
+  .hub, .hub-head{--hub-color:var(--wine) !important;}
+  .bento-card, .home-community .tile-icon{--tile-color:var(--wine) !important;}
+  .feature-prayer{--accent:var(--wine) !important;}
+  nav.sidebar button.navlink[data-cat]{--cat-color:var(--ink-soft) !important;}
+  nav.sidebar button.navlink[data-cat].active{--cat-color:var(--wine) !important;}
+  .top-actions .discord-top{color:inherit;}
+
+  /* Stillness: no hover lifts, no zooming pictures, no staggered entrances (the home greeting keeps one quiet fade) */
+  .feature-card[data-open]:hover, .feature-card[data-open]:active, .bento-card:hover, .bento-card:active, .path-card:hover, .path-card:active,
+  .home-tile:hover, .home-tile:active, .bible-tile:hover, .bible-tile:active, .pf-card:hover, .fi-card:hover, .continue-chip:hover,
+  .hx-tile:hover, .hx-more-card:hover, .g-row:hover, .hub-art:hover .hub-art-frame, .hub-art:focus-visible .hub-art-frame{transform:none; translate:none; box-shadow:none;}
+  .hx-tile:hover .hx-tile-img img, .hx-tile:focus-visible .hx-tile-img img, .hx-more-card:hover .hx-more-img img, .hub-art:hover .hub-art-frame img, .g-row:hover .saint-portrait img{scale:none;}
+  .bento-card:hover .bento-cta, .path-card:hover .bento-cta{letter-spacing:0;}
+  .hx-in{animation:none;}
+  .hx-hero .hx-in{animation:calmIn .7s ease both; animation-delay:calc(var(--d, 0) * 90ms);}
+  @keyframes calmIn{from{opacity:0;} to{opacity:1;}}
+  @media (prefers-reduced-motion:reduce){ .hx-hero .hx-in{animation:none;} }
+  :root[data-motion="reduced"] .hx-hero .hx-in{animation:none;}
+
+  /* ---------- Home ---------- */
+  .hx-hero{background:none; border:0; box-shadow:none; border-radius:0; padding:clamp(18px, 3vw, 34px) 0 clamp(26px, 4vw, 44px); margin-bottom:clamp(22px, 3vw, 34px);
+    border-bottom:1px solid var(--line); grid-template-columns:minmax(0, 1fr) clamp(150px, 20vw, 230px); align-items:center;}
+  .hx-hero::before, .hx-hero::after{display:none;}
+  .hx-hero .dash-greet{font-size:clamp(2.6rem, 5.4vw, 4rem); font-weight:600; letter-spacing:-0.01em; line-height:1.02; margin:12px 0 12px;}
+  .hx-hero .dash-feast{font-size:1.12rem; max-width:46ch;}
+  .hx-hero .dash-intro{max-width:52ch;}
+  .hx-icon{display:flex; flex-direction:column; gap:10px; padding:0; border:0; background:none; color:var(--ink-soft); font:inherit; text-align:center; cursor:pointer; justify-self:end; width:100%;}
+  .hx-icon .hx-icon-frame.saint-portrait{display:block; flex:none; width:100%; max-width:none; height:auto; aspect-ratio:4 / 5; margin:0; padding:5px; border-radius:6px;
+    border:1px solid color-mix(in srgb, var(--gold) 70%, var(--line)); background:var(--parchment-light); box-shadow:none;}
+  .hx-icon .hx-icon-frame img{border-radius:3px; object-position:50% 20%;}
+  .hx-icon .hx-icon-frame.loaded::after{display:none;}
+  .hx-icon-cap{font-family:'Cormorant Garamond', Georgia, serif; font-style:italic; font-size:1.05rem; line-height:1.25;}
+  .hx-icon:hover .hx-icon-cap{color:var(--ink);}
+  .hx-icon:focus-visible{outline:none;}
+  .hx-icon:focus-visible .hx-icon-frame{outline:3px solid var(--wine); outline-offset:3px;}
+
+  .hx-head, .home-heading h3{font-size:1.5rem; font-weight:600;}
+  /* Start here: pictures with their words beneath, as in a book of hours */
+  .hx-tiles{gap:clamp(12px, 2vw, 22px);}
+  .hx-tile{display:flex; flex-direction:column; height:auto; aspect-ratio:auto; border:0; border-radius:0; overflow:visible; background:none; box-shadow:none !important; text-align:left;}
+  .hx-tile::after{display:none;}
+  .hx-tile-img{position:relative; display:block; flex:none; width:100%; height:auto; aspect-ratio:4 / 5; border-radius:10px; overflow:hidden; background:var(--parchment-dark);}
+  .hx-tile-img img{position:absolute; inset:0;}
+  .hx-tile-text{position:static; padding:12px 2px 0; color:var(--ink); gap:3px;}
+  .hx-tile-text strong{font-size:1.3rem; text-shadow:none; font-weight:600;}
+  .hx-tile-text span{color:var(--ink-soft); opacity:1;}
+  .hx-tile:hover .hx-tile-text strong, .hx-tile:focus-visible .hx-tile-text strong{color:var(--wine);}
+
+  /* Today: plain panels, no colored edges or corner marks */
+  .feature-saint::before, .feature-verse::before, .feature-prayer::before, .home-quiz::before, .path-card::before, .dash-card::before{display:none;}
+  .feature-card, .dash-card, .dash-grid .home-prayer{border-radius:12px; border:1px solid var(--line); box-shadow:none; background:var(--parchment-light);}
+  .dash-grid{grid-auto-flow:dense;}
+  .dash-grid .feature-verse{grid-column:span 2;}
+  .dash-grid .dash-upcoming{grid-column:span 2;}
+  .feature-verse blockquote{font-size:1.45rem;}
+  .feature-prayer .pc-art{opacity:.85;}
+  .dash-grid .home-prayer-stats{display:flex; gap:18px; flex-wrap:wrap;}
+  .dash-grid .home-prayer-stats > *{border:0; background:none; padding:0; min-height:0;}
+  .hx-more-card{border-radius:12px; box-shadow:none;}
+  .home-community-head .tile-icon{background:none;}
+
+  /* ---------- Section pages: a ruled index instead of boxes ---------- */
+  .hub-head{padding:clamp(14px, 3vw, 28px) 0 clamp(22px, 3vw, 32px);}
+  .hub-title{font-size:clamp(2.6rem, 6vw, 4rem); font-weight:600; letter-spacing:-0.01em; line-height:1; margin:6px 0 12px;}
+  .hub-title span{display:none;}
+  .hub-intro{font-size:1.06rem; line-height:1.6;}
+  .hub .bento{grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0 clamp(28px, 4vw, 56px); border-top:1px solid var(--line);}
+  .hub .bento-card{background:none; border:0; border-bottom:1px solid var(--line); border-radius:0; box-shadow:none; padding:20px 0 22px;}
+  .hub .bento-card.big{grid-column:1 / -1; grid-row:auto; padding:26px 0 28px;}
+  .hub .bento-card.big::after{display:none;}
+  .hub .bento-card h3{font-size:1.4rem; font-weight:600;}
+  .hub .bento-card.big h3{font-size:clamp(1.9rem, 3vw, 2.4rem);}
+  .hub .bento-card:hover h3, .hub .bento-card:focus-visible h3{color:var(--wine);}
+  .hub .bento-card:focus-visible{outline:none;}
+  .hub .bento-card:focus-visible h3{text-decoration:underline; text-underline-offset:4px;}
+  .hub .bento-top{justify-content:flex-start; gap:10px;}
+  .hub .tile-icon{width:20px; height:20px; padding:0; background:none; border:0; border-radius:0; color:var(--ink-soft);}
+  .hub .bento-foot{padding-top:10px;}
+  .hub .bento-meta{font-style:italic;}
+  .hub-verse blockquote{font-size:clamp(1.4rem, 2.6vw, 1.9rem);}
+  @media (max-width:720px){
+    .hub .bento{grid-template-columns:1fr;}
+    .hub .bento-list{columns:1;}
+  }
+
+  /* Pictures at the head of a page: a plain gilt edge, no lift */
+  .hub-art-frame{padding:5px; border-radius:6px; box-shadow:none;}
+
+  /* ---------- The footer: its columns side by side ---------- */
+  @media (min-width:900px){
+    .footer-inner{display:grid; grid-template-columns:minmax(220px, 300px) minmax(0, 1fr); gap:24px 56px;}
+    .footer-cols{grid-template-columns:repeat(auto-fill, minmax(150px, 1fr)); gap:18px 30px;}
+  }
+  .footer-cols h4{margin-bottom:6px;}
+  .footer-discord{background:none !important; color:var(--ink-soft) !important; border:1px solid var(--line); box-shadow:none;}
+  .footer-discord:hover{color:var(--ink) !important; border-color:var(--gold);}
+
+  /* Sidebar icons in one quiet color; the open section in the accent */
+  nav.sidebar .nl-icon, nav.sidebar .group-row .nl-icon{color:var(--ink-soft);}
+  nav.sidebar .active .nl-icon, nav.sidebar .group-row.active .nl-icon, nav.sidebar .nav-group.open > .group-row .nl-icon{color:var(--wine);}
+  nav.sidebar .nav-discord .nl-icon{color:var(--ink-soft);}
+  /* Each entry opens as a whole, so only the lead entry keeps its call to action */
+  .hub .bento-card:not(.big) .bento-cta{display:none;}
+  /* Verses and sayings stand on the page, between rules, not in boxes */
+  .hub-verse, .home-quote{background:none !important; border:0 !important; border-top:1px solid var(--line) !important; border-bottom:1px solid var(--line) !important;
+    border-radius:0 !important; box-shadow:none !important; padding:clamp(26px, 4vw, 40px) 0 !important;}
+  .hub-verse::before, .hub-verse::after, .home-quote::before, .home-quote::after{display:none !important;}
+
+  /* Phones: the grid in one column, and the day's icon small beneath the greeting */
+  @media (max-width:640px){
+    .dash-grid .feature-verse, .dash-grid .dash-upcoming{grid-column:auto;}
+    .hx-hero{grid-template-columns:1fr; gap:22px; padding-top:8px;}
+    .hx-icon{justify-self:start; flex-direction:row; align-items:center; gap:16px; width:auto; text-align:left;}
+    .hx-icon .hx-icon-frame.saint-portrait{width:92px;}
+    .hx-icon-cap{font-size:1.1rem;}
+  }
+
+  /* No decorative colored dots in the corners of cards */
+  .daily-card::before, .ec-card::before, .plan-choice::before, .theology-grid .theology-row::before, .path-card::before, .news-item::before,
+  .dash-rosary::before, .dash-upcoming::before, .home-hero::before, .dash-hero::before, .cal-detail::before, .hy-card::before, .dv-card::before{display:none;}
+  .hub-verse cite, .home-verse cite{text-transform:none; letter-spacing:0; font-style:italic; font-size:0.92rem;}

@@ -13008,7 +13008,10 @@ function renderHome(){
           <button class="text-link hero-link" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
         </div>
       </div>
-      <div class="hx-cross hx-in" style="--d:2">${heroRosette()}</div>
+      <button class="hx-icon hx-in" style="--d:2" type="button" data-open="${saint.id}" aria-label="${escapeHtml(saint.title)}">
+        <span class="hx-icon-frame saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</span>
+        <span class="hx-icon-cap">${escapeHtml(saint.title)}</span>
+      </button>
     </section>
     ${releaseBannerHtml()}
 
@@ -13027,14 +13030,6 @@ function renderHome(){
 
     <div class="home-heading hx-today-head"><h3>Today</h3><button class="text-link" data-route="today">Open today →</button></div>
     <div class="dash-grid hx-dash">
-      <article class="feature-card feature-saint" data-open="${saint.id}" tabindex="0">
-        <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
-        <div>
-          <div class="daily-kicker">${feastIds.length ? 'Feast of the Day' : 'Saint of the Day'}</div>
-          <h3>${escapeHtml(saint.title)}</h3>
-          <p>${escapeHtml(excerptOf(saint.content, 170))}</p>
-        </div>
-      </article>
       <article class="feature-card feature-verse">
         <div class="daily-kicker">Verse of the Day</div>
         <blockquote>“${escapeHtml(verse.text)}”</blockquote>
