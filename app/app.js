@@ -12872,16 +12872,15 @@ function renderHub(key){
    HOME
    ========================================================= */
 function heroSeal(){
-  // The cross pattée (✠) that missals and Byzantine service books print before the Gospel and at each blessing,
-  // in rubric red, inside the double rule of a frontispiece. The Eastern edition keeps its own three-bar cross.
-  const arm = 'M46.2 46Q47.4 22 35 3H65Q52.6 22 53.8 46Z';
-  const cross = riteKey() === 'eastern'
-    ? `<g transform="translate(8.4 8.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>`
-    : `<g fill="currentColor">${[0, 90, 180, 270].map(r => `<path d="${arm}" transform="rotate(${r} 50 50)"/>`).join('')}<rect x="45.6" y="45.6" width="8.8" height="8.8"/></g>`;
+  // The edition's own cross inside the gilt double rule of a frontispiece, with a small diamond at each corner,
+  // as round the picture at the front of a prayer book. It stays still.
+  const corners = [[-23, -35], [123, -35], [-23, 135], [123, 135]]
+    .map(([x, y]) => `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" transform="rotate(45 ${x} ${y})"/>`).join('');
   return `<svg class="hero-seal hero-frontis" viewBox="-30 -42 160 184" aria-hidden="true">
     <rect x="-26" y="-38" width="152" height="176" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
     <rect x="-20" y="-32" width="140" height="164" fill="none" stroke="var(--gold)" stroke-width="0.6"/>
-    <g class="hf-cross">${cross}</g>
+    <g fill="var(--gold)">${corners}</g>
+    <g transform="translate(8.4 8.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
   </svg>`;
 }
 
