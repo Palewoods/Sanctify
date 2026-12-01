@@ -4295,7 +4295,7 @@ function ringSvg(key){
         ? `<circle cx="${x}" cy="${y}" r=".9" fill="#c79a45"/>`
         : `<rect x="${x - 1.5}" y="${y - 1.5}" width="3" height="3" transform="rotate(45 ${x} ${y})" fill="#d8a948"/>`; }).join('')
       + `<circle cx="50" cy="-6" r="10.5" fill="#1b1c13" stroke="#d8a948" stroke-width="1.4"/><circle cx="50" cy="-6" r="8.4" fill="none" stroke="#c79a45" stroke-width=".5"/>`
-      + `<text x="50" y="-3.6" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="7.4" font-weight="700" letter-spacing=".4" fill="#ecc878">PAX</text>`;
+      + `<text x="50" y="-3.6" text-anchor="middle" font-family="'Alegreya', Georgia, serif" font-size="7.4" font-weight="700" letter-spacing=".4" fill="#ecc878">PAX</text>`;
   } else if(key === 'city-of-god'){
     // In the colors of Cole's "Destruction": a band of storm, smoke, and firelight turning slowly (drawn in CSS),
     // edged in bronze, with the cross above and a few embers drifting round
@@ -5132,7 +5132,7 @@ async function renderCredits(){
       <p>The Bible on the site is the Douay-Rheims, with Bishop Challoner’s notes, which is in the public domain. The Catechism of the Catholic Church is © Libreria Editrice Vaticana.</p>`)}
     ${section('saint', 'var(--gold)', 'Images and recordings', '<p>Pictures of the saints, icons, and books, and the hymn recordings, come from Wikipedia and Wikimedia Commons. Each one is credited on the site with its author and license.</p>')}
     ${section('globe', 'var(--green)', 'Languages', '<p>Sanctify is translated by hand into Spanish, Polish, French, Portuguese, Italian, German, Russian, and Ukrainian, with the common prayers in the words Catholics pray in each language.</p>')}
-    ${section('book', 'var(--purple)', 'Type', '<p>The headings are set in Cormorant Garamond and the text in Source Serif 4, both from Google Fonts under the SIL Open Font License.</p>')}
+    ${section('book', 'var(--purple)', 'Type', '<p>The site is set in Alegreya, by Juan Pablo del Peral of Huerta Tipográfica, from Google Fonts under the SIL Open Font License.</p>')}
     <p class="credits-amdg"><em>Ad maiorem Dei gloriam.</em></p>
   </div>`;
   await ensureAccount();
@@ -10792,7 +10792,20 @@ function seasonIconColor(){
     return SEASON_ICON_COLORS[name === 'white and red' ? 'red' : name.split(' ')[0]] || SEASON_ICON_COLORS.green;
   }catch(e){ return SEASON_ICON_COLORS.green; }
 }
+// The running head under the masthead, as at the top of a missal's page: the day, its celebration, and the season,
+// whose liturgical color also colors the ribbon that hangs at the left of every page
+function renderRunningHead(){
+  const el = document.getElementById('runningHead');
+  if(!el) return;
+  const d = startOfToday(), season = liturgicalSeason(d), obs = observancesFor(d).filter(o => o.type !== 'Season');
+  document.documentElement.style.setProperty('--season', season.color);
+  el.innerHTML = `<button class="rh-day" type="button" data-route="today">
+    <span class="rh-date">${escapeHtml(dayLabel(d))}</span>
+    ${obs.length ? `<span class="rh-feast">${escapeHtml(obs[0].name)}</span>` : ''}
+    <span class="rh-season"><i style="background:${season.color}" aria-hidden="true"></i>${escapeHtml(season.name)}</span></button>`;
+}
 function setSeasonFavicon(){
+  renderRunningHead();
   const css = getComputedStyle(document.documentElement);
   const v = (name, fallback) => (css.getPropertyValue(name) || '').trim() || fallback;
   const byTheme = store.get('tabIcon', 'theme') === 'theme';
@@ -13662,7 +13675,7 @@ async function drawShareCard(card, withImage = true){
   const v = (n, f) => (css.getPropertyValue(n) || '').trim() || f;
   const page = v('--parchment', '#efe6d0'), paper = v('--parchment-light', '#f6f0dc'), ink = v('--ink', '#2b2118'),
         soft = v('--ink-soft', '#6b5a48'), accent = v('--wine', '#7a2426'), gold = v('--gold', '#a6824a');
-  const serif = "'Cormorant Garamond', Georgia, serif", text = "'Source Serif 4', Georgia, serif";
+  const serif = "'Alegreya', Georgia, serif", text = "'Alegreya', Georgia, serif";
   try{ await Promise.all([document.fonts.load(`700 80px ${serif}`), document.fonts.load(`italic 500 60px ${serif}`), document.fonts.load(`400 40px ${text}`), document.fonts.load(`italic 400 36px ${text}`)]); }catch(e){}
   const c = document.createElement('canvas'); c.width = W; c.height = H;
   const g = c.getContext('2d');
@@ -14643,6 +14656,24 @@ function i18n(text){
 // Questions asked with confirm() never reach the page, so they're translated on the way out
 if(I18N){ const ask = window.confirm.bind(window); window.confirm = message => ask(i18n(String(message)) || message); }
 const I18N_SKIP = '.notranslate, [translate="no"], script, style, textarea, code, #readBody, .forum-body, .wiki-body, .member-bio, .mine-title, .intention-text';
+// Links and buttons say what they do without an arrow tacked on the end ("Open today", not "Open today →").
+// The arrows live in the English strings and their translations alike, so they come off as the page is drawn.
+const TRAILING_ARROW = /\s*→\s*$/;
+function stripArrows(root){
+  if(!root || root.nodeType !== 1) return;
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode:n => n.nodeValue.includes('→') && n.parentElement && n.parentElement.closest('button, a') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+  const hits = [];
+  let n;
+  while((n = walk.nextNode())) hits.push(n);
+  hits.forEach(t => { if(TRAILING_ARROW.test(t.nodeValue)) t.nodeValue = t.nodeValue.replace(TRAILING_ARROW, ''); });
+}
+new MutationObserver(list => list.forEach(m => m.addedNodes.forEach(node => {
+  if(node.nodeType === 1) stripArrows(node);
+  else if(node.nodeType === 3 && node.parentElement) stripArrows(node.parentElement);
+}))).observe(document.documentElement, { childList:true, subtree:true });
+document.addEventListener('DOMContentLoaded', () => stripArrows(document.body));
+stripArrows(document.body);
+
 function i18nTree(root){
   if(!I18N || !root) return;
   if(root.nodeType === 3){ const p = root.parentElement; if(p && !p.closest(I18N_SKIP)){ const v = i18n(root.nodeValue); if(v) root.nodeValue = root.nodeValue.replace(root.nodeValue.trim(), v); } return; }

@@ -1,0 +1,199 @@
+/* =====================================================================
+   SANCTIFY, SET AS A BOOK (the revamp of November 2026)
+   Loaded after style.css. The site keeps its sections, content, and all its themes (their colors come
+   from the same variables); this file gives it a new interface:
+   - a masthead with the wordmark and the sections across the top, and under it a running head with
+     the liturgical day, as at the top of a missal's page (the old left sidebar is now only a drawer);
+   - a ribbon in the season's liturgical color hanging at the left of every page, like a missal's ribbon;
+   - one book face, Alegreya, drawn from the calligrapher's pen;
+   - ruled entries instead of boxed cards, square-cornered buttons, and underlined links.
+   To go back to the old interface, remove this file's <link> from index.html (or check out the git tag
+   pre-revamp-2026-11-30).
+   ===================================================================== */
+
+:root{
+  --rv-measure:68ch;
+  --rv-page:1160px;
+  --rv-gutter:clamp(16px, 4vw, 40px);
+  --rv-radius:2px;
+  --rv-rule:1px solid var(--line);
+}
+html{font-size:106.25%;}
+body{font-family:var(--font-text); background:var(--parchment); font-variant-numeric:lining-nums proportional-nums;}
+h1, h2, h3, h4, .hub-title, .dash-greet, #sectionTitle{font-family:var(--font-display); letter-spacing:-0.005em;}
+
+/* ---------------------------------------------------------------------
+   The masthead
+   --------------------------------------------------------------------- */
+.topbar{position:sticky; top:0; height:auto; background:var(--parchment) !important; border-bottom:var(--rv-rule); box-shadow:none !important;}
+.topbar-inner{max-width:var(--rv-page); height:58px; margin:0 auto; padding:0 var(--rv-gutter); gap:clamp(10px, 2vw, 22px);}
+.topbar .brand{display:flex !important; align-items:center; gap:10px; padding:0; background:none; border:0; color:var(--ink);
+  font-family:var(--font-display); font-size:1.45rem; font-weight:600; letter-spacing:0;}
+.topbar .brand .mark{width:20px; height:20px; color:var(--wine);}
+.brand-rite{font-size:0.78rem; font-style:italic; font-weight:400; color:var(--ink-soft);}
+.topnav{gap:0; margin-left:6px;}
+.topnav-link{position:relative; padding:8px 10px; border-radius:0; background:none !important; color:var(--ink-soft); font-size:0.98rem; font-weight:400;}
+.topnav-link:hover{color:var(--ink);}
+.topnav-link.active{color:var(--ink); font-weight:600;}
+.topnav-link::after, .topnav-link.active::after{content:''; position:absolute; left:10px; right:10px; bottom:2px; height:1px; border-radius:0; background:var(--wine);
+  opacity:0; transform:none; transition:opacity .2s ease;}
+.topnav-link.active::after{opacity:1;}
+.searchbar{border-radius:var(--rv-radius); border:var(--rv-rule); background:var(--parchment-light) !important; box-shadow:none; height:38px;}
+.searchbar:focus-within{border-color:var(--ink-soft); box-shadow:none;}
+.search-kbd{border-radius:var(--rv-radius);}
+.icon-btn{border:0 !important; background:none !important; border-radius:var(--rv-radius); box-shadow:none !important; color:var(--ink-soft);}
+.icon-btn:hover{color:var(--ink);}
+.icon-btn:focus-visible{outline:2px solid var(--wine); outline-offset:2px;}
+
+/* the running head: the day, its celebration, and the season */
+.running-head{max-width:var(--rv-page); margin:0 auto; padding:0 var(--rv-gutter); border-top:var(--rv-rule);}
+.rh-day{display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 18px; width:100%; padding:7px 0 8px; border:0; background:none; cursor:pointer;
+  font:inherit; font-size:0.9rem; font-style:italic; color:var(--ink-soft); text-align:left;}
+.rh-day:hover .rh-date, .rh-day:focus-visible .rh-date{color:var(--ink); text-decoration:underline; text-underline-offset:3px;}
+.rh-day:focus-visible{outline:2px solid var(--wine); outline-offset:2px;}
+.rh-feast{color:var(--ink);}
+.rh-season{display:inline-flex; align-items:baseline; gap:7px;}
+.rh-season i{display:inline-block; width:9px; height:9px; background:var(--wine);}
+@media (max-width:600px){
+  .rh-day{font-size:0.82rem; gap:2px 12px; padding:5px 0 6px;}
+  .rh-season{display:none;}
+}
+
+/* On every screen the sections are across the top (wide) or in the drawer (narrow); there is no fixed sidebar */
+@media (min-width:1100px){
+  body{padding-left:0 !important;}
+  nav.sidebar{transform:translateX(-105%); visibility:hidden; width:min(320px, 84vw); border-right:0; box-shadow:var(--shadow);}
+  body.nav-open nav.sidebar{transform:none; visibility:visible;}
+  body.nav-open{overflow:hidden;}
+  .nav-scrim{display:block !important;}
+  .nav-scrim[hidden]{display:none !important;}
+  .menu-btn{display:flex !important;}
+  .topnav{display:flex !important;}
+  .topbar-inner{max-width:var(--rv-page); padding:0 var(--rv-gutter);}
+  .searchbar{margin:0 0 0 auto; max-width:260px; min-width:180px;}
+  .layout{max-width:var(--rv-page); padding:34px var(--rv-gutter) 84px;}
+  .site-footer .footer-inner, .site-footer > .footer-note{padding-left:var(--rv-gutter); padding-right:var(--rv-gutter);}
+}
+@media (max-width:1180px){ .topnav{display:none !important;} }
+nav.sidebar{border-radius:0 !important; background:var(--parchment-light) !important;}
+
+/* ---------------------------------------------------------------------
+   The page: a ribbon in the season's color hangs from the masthead
+   --------------------------------------------------------------------- */
+.layout{position:relative;}
+.layout::before{content:''; position:absolute; top:0; left:calc(var(--rv-gutter) - 26px); width:11px; height:96px; pointer-events:none;
+  background:var(--season, var(--wine)); clip-path:polygon(0 0, 100% 0, 100% 100%, 50% 84%, 0 100%); opacity:.92;}
+@media (max-width:760px){ .layout::before{left:3px; width:7px; height:58px;} }
+
+/* the head of each page */
+.main-head{gap:0; margin-bottom:18px; padding-bottom:16px; border-bottom:var(--rv-rule);}
+.section-icon{display:none !important;}
+#sectionTitle{font-size:clamp(2.1rem, 4.4vw, 3rem); font-weight:600; line-height:1.05; margin:4px 0 8px;}
+.main-head .desc{max-width:var(--rv-measure); font-size:1.02rem; color:var(--ink-soft);}
+.breadcrumb, .breadcrumb button{font-size:0.88rem; font-style:italic; color:var(--ink-soft);}
+.breadcrumb button:hover{color:var(--ink); text-decoration:underline;}
+
+/* ---------------------------------------------------------------------
+   Controls: square-cornered buttons, underlined links, plain filters
+   --------------------------------------------------------------------- */
+.btn, .btn.pill, .btn.quiet, .btn.primary{border-radius:var(--rv-radius) !important; box-shadow:none !important; letter-spacing:0; font-family:var(--font-text);}
+.btn{padding:9px 16px; font-weight:600;}
+.btn.pill{padding:10px 20px;}
+.btn.primary, .hero-actions .btn:first-child{background:var(--wine) !important; border:1px solid var(--wine) !important; color:var(--parchment-light) !important;}
+.btn.primary:hover, .hero-actions .btn:first-child:hover{background:var(--wine-dark) !important; border-color:var(--wine-dark) !important;}
+.btn.quiet{background:transparent !important; border:var(--rv-rule) !important; color:var(--ink) !important;}
+.btn.quiet:hover{border-color:var(--ink-soft) !important;}
+.text-link{color:var(--wine); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px;
+  text-decoration-color:color-mix(in srgb, var(--wine) 45%, transparent); font-size:inherit;}
+.text-link:hover{text-decoration-color:currentColor;}
+.patron-chip, .hub-chip, .dv-chip, .cat-chip, .filter-chip{border-radius:var(--rv-radius) !important; background:transparent !important; box-shadow:none !important;
+  border:var(--rv-rule) !important; color:var(--ink-soft);}
+.patron-chip:hover, .hub-chip:hover, .dv-chip:hover{color:var(--ink); border-color:var(--ink-soft) !important;}
+.patron-chip.active, .patron-chip[aria-pressed="true"]{color:var(--parchment-light) !important; background:var(--ink) !important; border-color:var(--ink) !important;}
+input[type="search"], input[type="text"], input[type="email"], input[type="password"], input[type="number"], input[type="date"], select, textarea{
+  border-radius:var(--rv-radius) !important; box-shadow:none !important;}
+.cal-pill, .rite-pill{border-radius:var(--rv-radius);}
+
+/* ---------------------------------------------------------------------
+   Entries: ruled, not boxed
+   Panels that sit in a page become entries between rules; real objects (prayer cards, dialogs, menus) stay as they are.
+   --------------------------------------------------------------------- */
+.feature-card, .dash-card, .dash-grid .home-prayer, .daily-card, .path-card, .dv-card, .hy-card, .res-card, .fi-card, .ec-card,
+.pf-card, .hx-more-card, .home-community, .news-item, .bible-tile, .home-tile, .mystery-card, .pillar, .plan-choice, .games-card,
+.ss-card, .g-row, .continue-chip, .upcoming-item, .release-banner, .rite-banner, .dss-card, .bk-banner, .bible-top, .discord-card, .home-quiz{
+  background:transparent !important; border:0 !important; border-top:var(--rv-rule) !important; border-radius:0 !important;
+  box-shadow:none !important; padding-left:0 !important; padding-right:0 !important;}
+.feature-card::after, .dash-card::after, .path-card::after, .dv-card::after, .g-row::after{display:none !important;}
+.g-row.is-today{background:transparent !important; border-top:2px solid var(--wine) !important;}
+.g-today{border-radius:0; left:0; top:-11px;}
+.forum-post{border-radius:0 !important; box-shadow:none !important; background:transparent !important; border:0 !important; border-top:var(--rv-rule) !important;}
+.saint-portrait, .g-row .saint-portrait.g-portrait, .hx-tile-img, .hx-more-img, .hub-art-frame, .fi-thumb{border-radius:var(--rv-radius) !important;}
+.feature-saint .saint-portrait.saint-portrait{border-radius:var(--rv-radius);}
+
+/* the reading window is a page laid on the page */
+.read-modal{border-radius:var(--rv-radius) !important; border:var(--rv-rule); box-shadow:0 24px 60px -30px rgba(0,0,0,.6) !important;}
+.read-action{border-radius:var(--rv-radius) !important; box-shadow:none !important;}
+.theme-menu, .toast, .tour-card, .hover-card, .hc-card, .rite-picker, .cmd, .popover{border-radius:var(--rv-radius) !important;}
+
+/* ---------------------------------------------------------------------
+   Home
+   --------------------------------------------------------------------- */
+.hx-hero{padding-top:6px; border-bottom:var(--rv-rule);}
+.hx-hero .dash-greet{font-size:clamp(2.6rem, 6vw, 4.2rem); font-weight:600; line-height:1;}
+.hx-hero .dash-feast{font-size:1.18rem;}
+.hx-hero .hero-date{font-style:italic;}
+.hx-head, .home-heading h3{font-size:1.6rem; font-weight:600;}
+.home-heading{border-bottom:0; margin-bottom:6px;}
+.hx-tile-img{border-radius:var(--rv-radius) !important;}
+.hx-tile-text strong{font-size:1.25rem;}
+
+/* Today: three columns of entries between rules */
+.dash-grid{gap:0 clamp(20px, 3vw, 36px); border-bottom:var(--rv-rule); padding-bottom:6px;}
+.dash-grid > *{padding-top:18px !important; padding-bottom:20px !important;}
+.feature-saint .saint-portrait.saint-portrait{border-radius:var(--rv-radius);}
+.feature-verse blockquote{font-size:1.4rem; font-style:italic;}
+.feature-prayer{text-align:left; align-items:flex-start;}
+.feature-prayer .pc-art{margin:0 0 6px;}
+.upcoming-item{border:0 !important; padding:6px 0 !important;}
+.up-date{border-radius:0 !important; background:transparent !important;}
+.home-prayer-chips button, .home-prayer-chips .chip{border-radius:var(--rv-radius) !important;}
+.hx-more-grid{gap:0 32px;}
+.hx-more-card{padding-top:14px !important; padding-bottom:14px !important;}
+.hx-more-img{border-radius:var(--rv-radius) !important;}
+
+/* ---------------------------------------------------------------------
+   The footer and the phone's tab bar
+   --------------------------------------------------------------------- */
+.site-footer{background:var(--parchment) !important; border-top:var(--rv-rule);}
+.footer-inner{max-width:var(--rv-page);}
+.site-footer > .footer-note{max-width:var(--rv-page);}
+.footer-cols h4{color:var(--ink); font-style:normal; font-weight:600; font-size:0.95rem;}
+.footer-cols button{font-size:0.92rem;}
+.footer-discord{border-radius:var(--rv-radius) !important;}
+.tabbar{background:var(--parchment) !important; border-top:var(--rv-rule); box-shadow:none !important;}
+.tab-link{border-radius:0 !important; background:none !important; color:var(--ink-soft);}
+.tab-link.active{color:var(--ink) !important; position:relative;}
+.tab-link.active::before{content:''; position:absolute; top:0; left:22%; right:22%; height:2px; background:var(--wine);}
+.tab-link.active svg{color:var(--wine);}
+
+/* The running head already gives the day, so the greeting on Home starts with the greeting */
+.hx-hero .hero-date{display:none;}
+@media (min-width:1100px){ .searchbar{min-width:220px;} }
+
+/* Corners: printed pages have none to speak of */
+:root{--r-s:2px; --r-m:2px; --r-l:3px;}
+
+/* More panels that become entries between rules */
+.today-panel, .dash-hero, .cal-detail, .daily-saint, .theology-grid .theology-row, .cx-side > *, .cx-card, .sf-intro, .sf-panel,
+.patron-panel, .settings-group, .settings-card, .mine-section, .wiki-card, .news-card{
+  border-radius:0 !important; box-shadow:none !important;}
+.today-panel, .dash-hero, .cal-detail, .theology-grid .theology-row, .cx-card{background:transparent !important; border:0 !important; border-top:var(--rv-rule) !important;}
+
+/* The masthead may run wider than the page column, and its row of sections folds into the drawer before it
+   would crowd the search and buttons (sooner in languages with longer section names) */
+.topbar-inner, .running-head{max-width:1320px;}
+.topnav-link[data-route="calendar"]{display:none;}
+.topnav-link{padding:8px 8px;}
+.topnav-link::after, .topnav-link.active::after{left:8px; right:8px;}
+.searchbar{flex:1 1 170px; min-width:140px !important; max-width:260px;}
+@media (max-width:1320px){ :root:is([lang="ru"], [lang="uk"], [lang="de"], [lang="pl"], [lang="pt"], [lang="fr"], [lang="es"], [lang="it"]) .topnav{display:none !important;} }

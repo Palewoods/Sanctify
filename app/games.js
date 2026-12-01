@@ -26,12 +26,12 @@
     const s = document.createElement('style');
     s.id = 'sgStyles';
     s.textContent = `
-      .sg{position:relative; width:100%; max-width:640px; margin:0 auto; font-family:'Source Serif 4', Georgia, serif; color:var(--ink, #2a2118);}
+      .sg{position:relative; width:100%; max-width:640px; margin:0 auto; font-family:'Alegreya', Georgia, serif; color:var(--ink, #2a2118);}
       .sg canvas{display:block; width:100%; height:auto; border:1px solid var(--line, rgba(0,0,0,.18)); border-radius:14px; background:var(--parchment-light, #f6f0dc); touch-action:manipulation; cursor:pointer; -webkit-user-select:none; user-select:none;}
       .sg-baskets canvas{touch-action:none; cursor:none;}
       .sg-help{margin:8px 0 0; font-size:.85rem; color:var(--ink-soft, #5a4d3c); text-align:center;}
       .sg-bar{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap; margin:0 0 10px; font-size:.9rem; color:var(--ink-soft, #5a4d3c); font-variant-numeric:tabular-nums;}
-      .sg-bar strong{font-family:'Cormorant Garamond', Georgia, serif; font-size:1.3rem; color:var(--ink, #2a2118);}
+      .sg-bar strong{font-family:'Alegreya', Georgia, serif; font-size:1.3rem; color:var(--ink, #2a2118);}
       .sg-grid{display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:10px; perspective:900px;}
       .sg-card{position:relative; aspect-ratio:1; padding:0; border:none; background:none; cursor:pointer; font:inherit;}
       .sg-card:focus-visible{outline:3px solid var(--wine, #7a2426); outline-offset:3px; border-radius:12px;}
@@ -44,7 +44,7 @@
       .sg-card.done .sg-front{border-color:var(--gold, #a6824a); box-shadow:inset 0 0 0 2px var(--gold, #a6824a);}
       .sg-end{margin:14px 0 0; padding:14px 16px; border-radius:12px; border:1px solid var(--line, rgba(0,0,0,.18)); background:var(--parchment-light, #f6f0dc); text-align:center;}
       .sg-end p{margin:0 0 6px;}
-      .sg-end blockquote{margin:6px 0; font-family:'Cormorant Garamond', Georgia, serif; font-style:italic; font-size:1.15rem;}
+      .sg-end blockquote{margin:6px 0; font-family:'Alegreya', Georgia, serif; font-style:italic; font-size:1.15rem;}
       .sg-end cite{display:block; font-style:normal; font-size:.8rem; color:var(--ink-soft, #5a4d3c); margin-bottom:10px;}
       .sg-btn{padding:8px 18px; border-radius:999px; border:1px solid var(--wine, #7a2426); background:var(--wine, #7a2426); color:var(--parchment-light, #f6f0dc); font:inherit; font-weight:600; cursor:pointer;}
       @media (prefers-reduced-motion:reduce){ .sg-in{transition:none;} }
@@ -82,8 +82,8 @@
     id = requestAnimationFrame(frame);
     return () => cancelAnimationFrame(id);
   }
-  const font = (size, weight = 600) => `${weight} ${size}px 'Source Serif 4', Georgia, serif`;
-  const title = size => `700 ${size}px 'Cormorant Garamond', Georgia, serif`;
+  const font = (size, weight = 600) => `${weight} ${size}px 'Alegreya', Georgia, serif`;
+  const title = size => `700 ${size}px 'Alegreya', Georgia, serif`;
 
   /* ---------- St. Christopher's Crossing ---------- */
   function christopher(el){
