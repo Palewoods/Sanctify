@@ -3433,7 +3433,7 @@ const THEMES = [
   { key:'cloister', mode:'light', name:'Cloister', desc:'Quiet stone and olive', swatch:['#f1f0eb','#4b5d38'] },
   { key:'contrast', mode:'light', name:'High Contrast', desc:'Maximum legibility', swatch:['#ffffff','#000000'] },
   { key:'dark', mode:'dark', name:'Vespers', desc:'Dark mode for evening prayer', swatch:['#211c16','#c15759'] },
-  { key:'liturgical-dark', mode:'dark', name:'Liturgical Season (Dark)', desc:'Dark, with today’s liturgical color', get swatch(){ return ['#1e1a15', SEASON_ACCENT_DARK[todaysLiturgicalColor()] || '#86bb80']; } },
+  { key:'liturgical-dark', mode:'dark', name:'Liturgical Season (Dark)', desc:'Dark, with today’s liturgical color', get swatch(){ return ['#13110e', SEASON_ACCENT_DARK[todaysLiturgicalColor()] || '#86bb80']; } },
   { key:'candlelight', mode:'dark', name:'Candlelight', desc:'A deep, warm amber glow', swatch:['#24190f','#e0894a'] },
   { key:'midnight', mode:'dark', name:'Midnight', desc:'Deep navy for night prayer', swatch:['#151d2c','#93b3ff'] },
   { key:'stained-glass', mode:'dark', name:'Stained Glass', desc:'Jewel tones on dark stone', swatch:['#1c1925','#ec5468'] },
@@ -3524,6 +3524,8 @@ const THEMES = [
   { key:'ember-light', mode:'light', name:'Abbey Bakehouse', desc:'Terracotta and fresh bread', swatch:['#fef9f4','#9f4316'] },
   { key:'tenebrae-light', mode:'light', name:'Ashes', desc:'Quiet gray and violet for days of penance', swatch:['#fbfafc','#5d4687'] },
   { key:'obsidian-light', mode:'light', name:'Alabaster', desc:'Bright white and gold, crisp and clean', swatch:['#ffffff','#806010'] },
+  { key:'missal', mode:'light', name:'Missal', desc:'India paper, black ink, and red rubrics', swatch:['#eeebe3','#b0261c'] },
+  { key:'missal-dark', mode:'dark', name:'Missal at Night', desc:'Black leather, gilt edges, and red rubrics', swatch:['#141210','#e0574a'] },
   { key:'athos-light', mode:'light', name:'Monte Cassino by Day', desc:'Olive wood and sunlit stone', swatch:['#fcfaf2','#7a5a12'] },
   { key:'lapis-light', mode:'light', name:'Lapis & Gold Leaf', desc:'Icon blue and gold on a pale ground', swatch:['#fbfcff','#24409a'] },
   { key:'gilded-light', mode:'light', name:'Gilt & Linen', desc:'Burnished gold on altar linen', swatch:['#fffcf4','#87600e'] },
@@ -3559,7 +3561,7 @@ const THEMES = [
   { key:'sanctify-wine', mode:'dark', name:'Sanctify Wine', desc:'The colors of the Sanctify emblem: white on deep wine', swatch:['#8e2b2d','#fdf6e8'] }
 ];
 const THEME_GROUPS = [
-  ['Everyday', ['athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
+  ['Everyday', ['athos', 'athos-light', 'missal', 'missal-dark', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
   ['Simple & clear', ['contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite']],
   ['The liturgical year', ['liturgical', 'liturgical-dark', 'advent-light', 'advent', 'noel-light', 'noel', 'theophany', 'theophany-dark', 'lily', 'lily-dark', 'pascha', 'pascha-dark', 'tabor-light', 'tabor', 'matins-light', 'matins', 'compline-light', 'compline', 'tenebrae-light', 'tenebrae']],
   ['Our Lord and Our Lady', ['sacred-heart-light', 'sacred-heart', 'marian', 'marian-dark', 'stella-maris-light', 'stella-maris', 'rose-window', 'rose-window-dark']],
@@ -3569,7 +3571,7 @@ const THEME_GROUPS = [
   ['Great paintings', ['cole']],
   ['The Christian East', ['byzantine-light', 'byzantine', 'iconostasis-light', 'iconostasis', 'hagia-sophia', 'hagia-sophia-dark', 'ravenna-light', 'ravenna', 'lapis-light', 'lapis', 'porphyry-light', 'porphyry', 'kyiv', 'kyiv-dark', 'vyshyvanka', 'vyshyvanka-dark']]
 ];
-const GOLD_THEMES = new Set(['desert', 'desert-dark', 'cole', 'ivory', 'manuscript', 'cathedral', 'byzantine', 'sacred-heart', 'obsidian', 'athos', 'lapis', 'gilded', 'ravenna', 'guadalupe', 'porphyry', 'sistine', 'vatican', 'kyiv', 'advent', 'tabor', 'sainte-chapelle', 'iconostasis', 'hagia-sophia', 'manuscript-dark', 'ivory-dark', 'sistine-dark', 'vatican-dark', 'kyiv-dark', 'hagia-sophia-dark', 'lourdes-night', 'fatima', 'cova-da-iria', 'tepeyac', 'rue-du-bac', 'pontmain', 'beauraing', 'rue-du-bac-dark', 'cathedral-light', 'byzantine-light', 'sacred-heart-light', 'obsidian-light', 'athos-light', 'lapis-light', 'gilded-light', 'ravenna-light', 'porphyry-light', 'advent-light', 'tabor-light', 'sainte-chapelle-light', 'iconostasis-light', 'pontmain-light', 'beauraing-light', 'laus-dark', 'walsingham-dark', 'siluva-dark', 'la-vang-dark', 'champion', 'champion-dark', 'zarvanytsia', 'zarvanytsia-dark']);
+const GOLD_THEMES = new Set(['missal', 'missal-dark', 'desert', 'desert-dark', 'cole', 'ivory', 'manuscript', 'cathedral', 'byzantine', 'sacred-heart', 'obsidian', 'athos', 'lapis', 'gilded', 'ravenna', 'guadalupe', 'porphyry', 'sistine', 'vatican', 'kyiv', 'advent', 'tabor', 'sainte-chapelle', 'iconostasis', 'hagia-sophia', 'manuscript-dark', 'ivory-dark', 'sistine-dark', 'vatican-dark', 'kyiv-dark', 'hagia-sophia-dark', 'lourdes-night', 'fatima', 'cova-da-iria', 'tepeyac', 'rue-du-bac', 'pontmain', 'beauraing', 'rue-du-bac-dark', 'cathedral-light', 'byzantine-light', 'sacred-heart-light', 'obsidian-light', 'athos-light', 'lapis-light', 'gilded-light', 'ravenna-light', 'porphyry-light', 'advent-light', 'tabor-light', 'sainte-chapelle-light', 'iconostasis-light', 'pontmain-light', 'beauraing-light', 'laus-dark', 'walsingham-dark', 'siluva-dark', 'la-vang-dark', 'champion', 'champion-dark', 'zarvanytsia', 'zarvanytsia-dark']);
 
 const themeToggleBtn = document.getElementById('themeToggle');
 const themeMenu = document.getElementById('themeMenu');
@@ -3582,7 +3584,7 @@ function currentTheme(){
 /* ---------- Your own themes ----------
    A theme of your own is a background, an accent, and a text color. Everything else (card and page shades,
    softer text, lines, the glow) is worked out from those, and light or dark follows the background. */
-const FEATURED_THEMES = ['athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
+const FEATURED_THEMES = ['athos', 'athos-light', 'missal', 'missal-dark', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
   'contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite'];   // the simple and clear themes, together at the end
 const CUSTOM_VARS = ['--parchment', '--parchment-light', '--parchment-dark', '--ink', '--ink-soft', '--wine', '--wine-dark', '--gold', '--gold-light', '--green', '--indigo', '--purple', '--teal', '--rose', '--amber', '--ink-rgb', '--line', '--shadow', '--glow-rgb', '--tint-rgb'];
 const CUSTOM_MAX = 12;
