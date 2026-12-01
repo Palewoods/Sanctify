@@ -17,6 +17,18 @@
     --gold:#a6824a; --gold-light:#c7a565; --ink-rgb:42,33,24;
     --line:rgba(42,33,24,0.18); --shadow:0 2px 14px rgba(42,33,24,0.18);
   }
+  :root[data-theme="missal"]{
+    --parchment:#eeebe3; --parchment-light:#f7f5ef; --parchment-dark:#e1dccf;
+    --ink:#191714; --ink-soft:#56514a; --wine:#b0261c; --wine-dark:#861b14;
+    --gold:#a07c32; --gold-light:#c8a75e; --ink-rgb:25,23,20;
+    --line:rgba(25,23,20,0.16); --shadow:0 2px 14px rgba(25,23,20,0.14);
+  }
+  :root[data-theme="missal-dark"]{
+    --parchment:#0c0b0a; --parchment-light:#141210; --parchment-dark:#201d1a;
+    --ink:#ece7dd; --ink-soft:#aaa294; --wine:#e0574a; --wine-dark:#ef8c82;
+    --gold:#cfa75a; --gold-light:#e2c58c; --ink-rgb:236,231,221;
+    --line:rgba(236,231,221,0.13); --shadow:0 2px 20px rgba(0,0,0,0.6);
+  }
   :root[data-theme="athos"]{
     --parchment:#090a05; --parchment-light:#10110a; --parchment-dark:#1a1b12;
     --ink:#ece5cf; --ink-soft:#a9a185; --wine:#d8a948; --wine-dark:#ecc878;
@@ -174,8 +186,8 @@
     // Themes without their own colors here fall back to Vespers (dark) or Parchment (light)
     if(['liturgical-dark','compline','cathedral','byzantine','sacred-heart','stella-maris','hermitage','ember','tenebrae','obsidian','lapis'].indexOf(t) >= 0) t = 'dark';
     if(['lily','rose-window','fresco','pascha','vyshyvanka'].indexOf(t) >= 0) t = 'light';
-    if(!t) t = 'athos';   // Monte Cassino, the default
-    if(['athos','dark','candlelight','marian','cloister','contrast','midnight','stained-glass','ivory','manuscript','mono','gray','mono-dark','graphite'].indexOf(t) < 0){
+    if(!t) t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'missal-dark' : 'missal';   // the default: Missal, or Missal at Night on a dark screen
+    if(['missal','missal-dark','athos','dark','candlelight','marian','cloister','contrast','midnight','stained-glass','ivory','manuscript','mono','gray','mono-dark','graphite'].indexOf(t) < 0){
       // Any other theme: its light or dark look, as remembered by the site, else the device's setting
       var mode = localStorage.getItem('sanctify.mode');
       t = (t === 'light' || t === 'liturgical') ? 'light'

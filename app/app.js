@@ -3455,7 +3455,7 @@ const THEMES = [
   { key:'graphite', mode:'dark', name:'Graphite', desc:'Charcoal and silver grays', swatch:['#2a2a2a','#d4d4d4'] },
   { key:'pascha', mode:'light', name:'Pascha', desc:'Paschal white and red: Christ is risen!', swatch:['#ffffff','#b3161b'] },
   { key:'vyshyvanka', mode:'light', name:'Vyshyvanka', desc:'White linen with red and black embroidery', swatch:['#fffdf8','#bf141c'] },
-  { key:'athos', mode:'dark', name:'Monte Cassino', desc:'Dark olive wood and beeswax candlelight (default)', swatch:['#10110a','#d8a948'] },
+  { key:'athos', mode:'dark', name:'Monte Cassino', desc:'Dark olive wood and beeswax candlelight', swatch:['#10110a','#d8a948'] },
   { key:'lapis', mode:'dark', name:'Lapis', desc:'Deep icon blue and burnished gold', swatch:['#111b40','#e3bd5f'] },
   { key:'gilded', mode:'dark', name:'Gilded Altar', desc:'Black walnut and burnished gold', swatch:['#1b140b','#e2b44f'] },
   { key:'ravenna', mode:'dark', name:'Ravenna', desc:'Mosaic blue-green with gold tesserae', swatch:['#0e2127','#dcb24e'] },
@@ -3524,8 +3524,8 @@ const THEMES = [
   { key:'ember-light', mode:'light', name:'Abbey Bakehouse', desc:'Terracotta and fresh bread', swatch:['#fef9f4','#9f4316'] },
   { key:'tenebrae-light', mode:'light', name:'Ashes', desc:'Quiet gray and violet for days of penance', swatch:['#fbfafc','#5d4687'] },
   { key:'obsidian-light', mode:'light', name:'Alabaster', desc:'Bright white and gold, crisp and clean', swatch:['#ffffff','#806010'] },
-  { key:'missal', mode:'light', name:'Missal', desc:'India paper, black ink, and red rubrics', swatch:['#eeebe3','#b0261c'] },
-  { key:'missal-dark', mode:'dark', name:'Missal at Night', desc:'Black leather, gilt edges, and red rubrics', swatch:['#141210','#e0574a'] },
+  { key:'missal', mode:'light', name:'Missal', desc:'India paper, black ink, and red rubrics (default)', swatch:['#eeebe3','#b0261c'] },
+  { key:'missal-dark', mode:'dark', name:'Missal at Night', desc:'Black leather, gilt edges, and red rubrics (default on a dark screen)', swatch:['#141210','#e0574a'] },
   { key:'athos-light', mode:'light', name:'Monte Cassino by Day', desc:'Olive wood and sunlit stone', swatch:['#fcfaf2','#7a5a12'] },
   { key:'lapis-light', mode:'light', name:'Lapis & Gold Leaf', desc:'Icon blue and gold on a pale ground', swatch:['#fbfcff','#24409a'] },
   { key:'gilded-light', mode:'light', name:'Gilt & Linen', desc:'Burnished gold on altar linen', swatch:['#fffcf4','#87600e'] },
@@ -3561,7 +3561,7 @@ const THEMES = [
   { key:'sanctify-wine', mode:'dark', name:'Sanctify Wine', desc:'The colors of the Sanctify emblem: white on deep wine', swatch:['#8e2b2d','#fdf6e8'] }
 ];
 const THEME_GROUPS = [
-  ['Everyday', ['athos', 'athos-light', 'missal', 'missal-dark', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
+  ['Everyday', ['missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
   ['Simple & clear', ['contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite']],
   ['The liturgical year', ['liturgical', 'liturgical-dark', 'advent-light', 'advent', 'noel-light', 'noel', 'theophany', 'theophany-dark', 'lily', 'lily-dark', 'pascha', 'pascha-dark', 'tabor-light', 'tabor', 'matins-light', 'matins', 'compline-light', 'compline', 'tenebrae-light', 'tenebrae']],
   ['Our Lord and Our Lady', ['sacred-heart-light', 'sacred-heart', 'marian', 'marian-dark', 'stella-maris-light', 'stella-maris', 'rose-window', 'rose-window-dark']],
@@ -3576,15 +3576,17 @@ const GOLD_THEMES = new Set(['missal', 'missal-dark', 'desert', 'desert-dark', '
 const themeToggleBtn = document.getElementById('themeToggle');
 const themeMenu = document.getElementById('themeMenu');
 
+// The default theme: Missal, or Missal at Night on a device set to dark
+const defaultTheme = () => window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'missal-dark' : 'missal';
 function currentTheme(){
   const t = document.documentElement.getAttribute('data-theme');
-  return THEMES.some(x => x.key === t) || (t === 'custom' && activeCustomTheme()) ? t : 'athos';
+  return THEMES.some(x => x.key === t) || (t === 'custom' && activeCustomTheme()) ? t : defaultTheme();
 }
 
 /* ---------- Your own themes ----------
    A theme of your own is a background, an accent, and a text color. Everything else (card and page shades,
    softer text, lines, the glow) is worked out from those, and light or dark follows the background. */
-const FEATURED_THEMES = ['athos', 'athos-light', 'missal', 'missal-dark', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
+const FEATURED_THEMES = ['missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
   'contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite'];   // the simple and clear themes, together at the end
 const CUSTOM_VARS = ['--parchment', '--parchment-light', '--parchment-dark', '--ink', '--ink-soft', '--wine', '--wine-dark', '--gold', '--gold-light', '--green', '--indigo', '--purple', '--teal', '--rose', '--amber', '--ink-rgb', '--line', '--shadow', '--glow-rgb', '--tint-rgb'];
 const CUSTOM_MAX = 12;
@@ -3812,7 +3814,7 @@ function openThemeMaker(existing){
   const close = restore => {
     ov.classList.remove('open');
     document.removeEventListener('keydown', onKey);
-    if(restore){ if(prev.theme === 'custom' && prev.custom) applyCustomTheme(prev.custom, false); else applyTheme(prev.theme || 'athos', false); }
+    if(restore){ if(prev.theme === 'custom' && prev.custom) applyCustomTheme(prev.custom, false); else applyTheme(prev.theme || defaultTheme(), false); }
     themeToggleBtn.focus();
   };
   const onKey = e => { if(e.key === 'Escape') close(true); };
@@ -3835,7 +3837,7 @@ function openThemeMaker(existing){
     const wasActive = prev.theme === 'custom' && prev.custom && prev.custom.id === existing.id;
     ov.classList.remove('open');
     document.removeEventListener('keydown', onKey);
-    if(wasActive) applyTheme('athos', true); else if(prev.theme === 'custom' && prev.custom) applyCustomTheme(prev.custom, false); else applyTheme(prev.theme || 'athos', false);
+    if(wasActive) applyTheme(defaultTheme(), true); else if(prev.theme === 'custom' && prev.custom) applyCustomTheme(prev.custom, false); else applyTheme(prev.theme || defaultTheme(), false);
     buildThemeMenu();
     toast('Theme deleted');
   });
@@ -12870,20 +12872,16 @@ function renderHub(key){
    HOME
    ========================================================= */
 function heroSeal(){
-  // The edition's cross in a double ring with a ring of fine points, like the device printed at the head of a missal.
-  // It stays still: nothing on the page moves on its own.
-  const C = 110;
-  let dots = '';
-  for(let i = 0; i < 48; i++){
-    const a = i * 7.5 * Math.PI / 180, r = 88;
-    dots += `<circle cx="${(C + r * Math.cos(a)).toFixed(2)}" cy="${(C + r * Math.sin(a)).toFixed(2)}" r="${i % 4 === 0 ? 1.4 : 0.7}"/>`;
-  }
-  return `<svg class="hero-seal" viewBox="0 0 220 220" aria-hidden="true">
-    <circle cx="110" cy="110" r="104" fill="none" stroke="currentColor" stroke-width="1" opacity="0.5"/>
-    <circle cx="110" cy="110" r="98" fill="none" stroke="currentColor" stroke-width="0.5" opacity="0.4"/>
-    <g fill="currentColor" opacity="0.6">${dots}</g>
-    <circle cx="110" cy="110" r="74" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4"/>
-    <g transform="translate(68.4 68.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
+  // The cross pattée (✠) that missals and Byzantine service books print before the Gospel and at each blessing,
+  // in rubric red, inside the double rule of a frontispiece. The Eastern edition keeps its own three-bar cross.
+  const arm = 'M46.2 46Q47.4 22 35 3H65Q52.6 22 53.8 46Z';
+  const cross = riteKey() === 'eastern'
+    ? `<g transform="translate(8.4 8.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>`
+    : `<g fill="currentColor">${[0, 90, 180, 270].map(r => `<path d="${arm}" transform="rotate(${r} 50 50)"/>`).join('')}<rect x="45.6" y="45.6" width="8.8" height="8.8"/></g>`;
+  return `<svg class="hero-seal hero-frontis" viewBox="-30 -42 160 184" aria-hidden="true">
+    <rect x="-26" y="-38" width="152" height="176" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
+    <rect x="-20" y="-32" width="140" height="164" fill="none" stroke="var(--gold)" stroke-width="0.6"/>
+    <g class="hf-cross">${cross}</g>
   </svg>`;
 }
 
