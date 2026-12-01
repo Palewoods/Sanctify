@@ -1,5 +1,5 @@
 /* Sanctify's stylesheet. index.html links it with a fingerprint (python tools/stamp.py) */
-  :root{--r-s:4px; --r-m:8px; --r-l:12px; --font-display:'Alegreya', Georgia, 'Times New Roman', serif; --font-text:'Alegreya', Georgia, 'Times New Roman', serif;}
+  :root{--r-s:4px; --r-m:8px; --r-l:12px; --font-display:'Cormorant Garamond', Georgia, serif; --font-text:'Source Serif 4', Georgia, serif;}
 :root{
     --parchment:#e9ddc0;
     --parchment-light:#f6f0dc;

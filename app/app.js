@@ -4295,7 +4295,7 @@ function ringSvg(key){
         ? `<circle cx="${x}" cy="${y}" r=".9" fill="#c79a45"/>`
         : `<rect x="${x - 1.5}" y="${y - 1.5}" width="3" height="3" transform="rotate(45 ${x} ${y})" fill="#d8a948"/>`; }).join('')
       + `<circle cx="50" cy="-6" r="10.5" fill="#1b1c13" stroke="#d8a948" stroke-width="1.4"/><circle cx="50" cy="-6" r="8.4" fill="none" stroke="#c79a45" stroke-width=".5"/>`
-      + `<text x="50" y="-3.6" text-anchor="middle" font-family="'Alegreya', Georgia, serif" font-size="7.4" font-weight="700" letter-spacing=".4" fill="#ecc878">PAX</text>`;
+      + `<text x="50" y="-3.6" text-anchor="middle" font-family="'Cormorant Garamond', Georgia, serif" font-size="7.4" font-weight="700" letter-spacing=".4" fill="#ecc878">PAX</text>`;
   } else if(key === 'city-of-god'){
     // In the colors of Cole's "Destruction": a band of storm, smoke, and firelight turning slowly (drawn in CSS),
     // edged in bronze, with the cross above and a few embers drifting round
@@ -5132,7 +5132,7 @@ async function renderCredits(){
       <p>The Bible on the site is the Douay-Rheims, with Bishop Challoner’s notes, which is in the public domain. The Catechism of the Catholic Church is © Libreria Editrice Vaticana.</p>`)}
     ${section('saint', 'var(--gold)', 'Images and recordings', '<p>Pictures of the saints, icons, and books, and the hymn recordings, come from Wikipedia and Wikimedia Commons. Each one is credited on the site with its author and license.</p>')}
     ${section('globe', 'var(--green)', 'Languages', '<p>Sanctify is translated by hand into Spanish, Polish, French, Portuguese, Italian, German, Russian, and Ukrainian, with the common prayers in the words Catholics pray in each language.</p>')}
-    ${section('book', 'var(--purple)', 'Type', '<p>The site is set in Alegreya, by Juan Pablo del Peral of Huerta Tipográfica, from Google Fonts under the SIL Open Font License.</p>')}
+    ${section('book', 'var(--purple)', 'Type', '<p>The headings are set in Cormorant Garamond and the text in Source Serif 4, both from Google Fonts under the SIL Open Font License.</p>')}
     <p class="credits-amdg"><em>Ad maiorem Dei gloriam.</em></p>
   </div>`;
   await ensureAccount();
@@ -13675,7 +13675,7 @@ async function drawShareCard(card, withImage = true){
   const v = (n, f) => (css.getPropertyValue(n) || '').trim() || f;
   const page = v('--parchment', '#efe6d0'), paper = v('--parchment-light', '#f6f0dc'), ink = v('--ink', '#2b2118'),
         soft = v('--ink-soft', '#6b5a48'), accent = v('--wine', '#7a2426'), gold = v('--gold', '#a6824a');
-  const serif = "'Alegreya', Georgia, serif", text = "'Alegreya', Georgia, serif";
+  const serif = "'Cormorant Garamond', Georgia, serif", text = "'Source Serif 4', Georgia, serif";
   try{ await Promise.all([document.fonts.load(`700 80px ${serif}`), document.fonts.load(`italic 500 60px ${serif}`), document.fonts.load(`400 40px ${text}`), document.fonts.load(`italic 400 36px ${text}`)]); }catch(e){}
   const c = document.createElement('canvas'); c.width = W; c.height = H;
   const g = c.getContext('2d');
