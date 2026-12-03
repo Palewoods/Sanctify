@@ -197,6 +197,6 @@ input[type="search"], input[type="text"], input[type="email"], input[type="passw
 .searchbar{flex:1 1 170px; min-width:140px !important; max-width:260px;}
 @media (max-width:1320px){ :root:is([lang="ru"], [lang="uk"], [lang="de"], [lang="pl"], [lang="pt"], [lang="fr"], [lang="es"], [lang="it"]) .topnav{display:none !important;} }
 
-/* The cross on Home: a frontispiece, its double rule in gilt, the cross in rubric red */
-.hx-cross{color:var(--wine); max-width:210px;}
-@media (max-width:760px){ .hx-cross{width:80px; max-width:80px;} }
+/* The cross on Home: in the accent color, its rays in gilt */
+.hx-cross{color:var(--wine); max-width:250px;}
+@media (max-width:760px){ .hx-cross{width:92px; max-width:92px;} }

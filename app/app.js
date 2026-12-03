@@ -12872,15 +12872,13 @@ function renderHub(key){
    HOME
    ========================================================= */
 function heroSeal(){
-  // The edition's own cross inside the gilt double rule of a frontispiece, with a small diamond at each corner,
-  // as round the picture at the front of a prayer book. It stays still.
-  const corners = [[-23, -35], [123, -35], [-23, 135], [123, 135]]
-    .map(([x, y]) => `<rect x="${x - 4}" y="${y - 4}" width="8" height="8" transform="rotate(45 ${x} ${y})"/>`).join('');
-  return `<svg class="hero-seal hero-frontis" viewBox="-30 -42 160 184" aria-hidden="true">
-    <rect x="-26" y="-38" width="152" height="176" fill="none" stroke="var(--gold)" stroke-width="1.4"/>
-    <rect x="-20" y="-32" width="140" height="164" fill="none" stroke="var(--gold)" stroke-width="0.6"/>
-    <g fill="var(--gold)">${corners}</g>
-    <g transform="translate(8.4 8.4) scale(1.3)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
+  // The edition's own cross in a glory, as engraved on the title pages of old missals: straight and wavy rays in turn,
+  // in gilt. It stays still.
+  const straight = 'M-3 -62L0 -108L3 -62Z', wavy = 'M-3.2 -62C-6.5 -69 .5 -74 -2.6 -80C-4.4 -85 -.4 -88 0 -93C3.4 -88 0 -85 1.6 -80C5 -74 -.3 -69 3.2 -62Z';
+  const rays = Array.from({ length:32 }, (_, i) => `<path d="${i % 2 ? wavy : straight}" transform="rotate(${i * 11.25})"/>`).join('');
+  return `<svg class="hero-seal" viewBox="0 0 220 220" aria-hidden="true">
+    <g fill="var(--gold)" transform="translate(110 110)">${rays}</g>
+    <g transform="translate(60.4 60.4) scale(1.55)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
   </svg>`;
 }
 
