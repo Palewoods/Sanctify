@@ -197,6 +197,7 @@ input[type="search"], input[type="text"], input[type="email"], input[type="passw
 .searchbar{flex:1 1 170px; min-width:140px !important; max-width:260px;}
 @media (max-width:1320px){ :root:is([lang="ru"], [lang="uk"], [lang="de"], [lang="pl"], [lang="pt"], [lang="fr"], [lang="es"], [lang="it"]) .topnav{display:none !important;} }
 
-/* The cross on Home: in the accent color, its rays in gilt */
+/* The cross on Home: in the accent color, between Alpha and Omega in gilt */
+.hero-ao{font:600 50px var(--font-text); fill:var(--gold);}
 .hx-cross{color:var(--wine); max-width:250px;}
 @media (max-width:760px){ .hx-cross{width:92px; max-width:92px;} }

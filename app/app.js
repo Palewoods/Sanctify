@@ -12872,13 +12872,10 @@ function renderHub(key){
    HOME
    ========================================================= */
 function heroSeal(){
-  // The edition's own cross in a glory, as engraved on the title pages of old missals: straight and wavy rays in turn,
-  // in gilt. It stays still.
-  const straight = 'M-3 -62L0 -108L3 -62Z', wavy = 'M-3.2 -62C-6.5 -69 .5 -74 -2.6 -80C-4.4 -85 -.4 -88 0 -93C3.4 -88 0 -85 1.6 -80C5 -74 -.3 -69 3.2 -62Z';
-  const rays = Array.from({ length:32 }, (_, i) => `<path d="${i % 2 ? wavy : straight}" transform="rotate(${i * 11.25})"/>`).join('');
-  return `<svg class="hero-seal" viewBox="0 0 220 220" aria-hidden="true">
-    <g fill="var(--gold)" transform="translate(110 110)">${rays}</g>
-    <g transform="translate(60.4 60.4) scale(1.55)"><path fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/></g>
+  // The edition's own cross between Alpha and Omega (Revelation 22:13), in gilt. It stays still.
+  return `<svg class="hero-seal notranslate" viewBox="16 26 188 168" aria-hidden="true">
+    <g class="hero-ao" text-anchor="middle"><text x="45" y="160">Α</text><text x="175" y="160">Ω</text></g>
+    <path transform="translate(26.8 26.8) scale(2.6)" fill="currentColor" fill-rule="evenodd" d="${crossPath()}"/>
   </svg>`;
 }
 
