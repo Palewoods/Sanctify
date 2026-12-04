@@ -101,7 +101,7 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 .gw-season i{display:inline-block; width:11px; height:11px; margin-right:7px;}
 .gw-hello h1.long{font-size:clamp(2.6rem, 4.6vw, 3.9rem);} .gw-also, .gw-caption{margin:10px 0 0; color:var(--ink-soft);}
 .gw-intro{margin:14px 0 0; max-width:50ch; color:var(--ink-soft);}
-.gw-hello .btn{margin-top:26px;}
+.gw-act{display:flex; flex-wrap:wrap; align-items:center; gap:14px 22px; margin-top:26px;}
 .gw-saint{order:-1; padding:0; border:0; background:none; color:inherit; font:inherit; text-align:left; cursor:pointer;} .gw-saint > *{display:block;}
 .gw-saint .saint-portrait{width:262px; height:344px;} .gw-saint .saint-portrait img{object-position:50% 18%;}
 .gw-caption{max-width:262px;}
@@ -192,7 +192,7 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 .read-action svg{width:16px; height:16px; margin-right:6px; vertical-align:-3px;} .read-action.on svg{fill:currentColor;}
 .br-page{padding:clamp(20px, 4vw, 46px);}
 .br-version{margin:0 0 14px; font-size:.95rem; color:var(--ink-soft);}
-.gw-tour{margin-left:18px;} .gw-verse abbr{text-decoration:none;}
+.gw-verse abbr{text-decoration:none;}
 .read-sources{margin:22px 0 0; font-size:.92rem; color:var(--ink-soft);} .read-sources a{display:block; margin-top:4px;}
 .rs-bead.current{animation:none !important;}
 .home-tile:hover, .mystery-card:hover, .res-card:hover, .fi-card:hover, .bible-tile:hover, .forum-post:hover, .pf-card:hover, .path-card:hover{translate:none; scale:none; transform:none;}
@@ -245,8 +245,8 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
   .gw-top{grid-template-columns:132px minmax(0, 1fr) 84px; gap:14px 16px; align-items:start; padding:0 0 34px;}
   .gw-hello{display:contents;} .gw-hello h1, .gw-hello h1.long{grid-column:1 / 3; grid-row:1; margin:0; font-size:2.9rem;} .gw-hello h1.long{font-size:2.1rem;} .hx-cross{grid-column:3; grid-row:1; width:auto;}
   .gw-hello > *:not(h1){grid-column:1 / -1; margin:0 !important; justify-self:start;}
-  .gw-hello > .gw-date{grid-row:2;} .gw-hello > .gw-intro{grid-column:2 / -1; grid-row:3; font-size:.98rem; line-height:1.45;}
-  .gw-saint{grid-column:1; grid-row:3;} .gw-saint .saint-portrait{width:132px; height:174px;} .gw-caption{max-width:132px; font-size:.9rem;}
+  .gw-hello > .gw-date{grid-column:2 / -1; grid-row:2; align-self:center; flex-direction:column; gap:8px;} 
+  .gw-saint{grid-column:1; grid-row:2;} .gw-saint .saint-portrait{width:132px; height:174px;} .gw-caption{max-width:132px; font-size:.9rem;}
   .gw-hang{gap:30px 16px; padding:0 0 56px;} .gw-pic{width:calc(50% - 8px);} .gw-pic .gw-frame{height:212px;}
   .gw-card, .gw-rosary{grid-column:1 / -1;} .home-community-head{flex-direction:column; align-items:flex-start;}
   .hub-head.hub-has-art{grid-template-columns:minmax(0, 1fr) 112px; gap:16px; align-items:start;} .hub-art-cap{display:none;}
