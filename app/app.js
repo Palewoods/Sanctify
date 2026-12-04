@@ -246,7 +246,7 @@ const CALENDAR_DATA = [
   { month:1, day:4, name:'St. Elizabeth Ann Seton', type:'Memorial', note:'Feast of the first native-born American saint, founder of the Sisters of Charity.' },
   { month:1, day:20, name:'St. Sebastian', type:'Memorial', note:'Roman soldier and martyr, patron of soldiers and athletes.' },
   { month:1, day:21, name:'St. Agnes', type:'Memorial', note:'Young virgin martyr of the early Roman Church.' },
-  { month:1, day:25, name:'Conversion of St. Paul', type:'Feast', note:'Commemorates Saul\u2019s transformation into Paul, apostle to the Gentiles, on the road to Damascus.' },
+  { month:1, day:25, name:'Conversion of St. Paul', type:'Feast', note:'Commemorates Saul\u2019s transformation into Paul, apostle to the Gentiles, on the road to Damascus.', saints:['s8'] },
   { month:1, day:28, name:'St. Thomas Aquinas', type:'Memorial', note:'Doctor of the Church and patron of Catholic schools and universities.' },
 
   // ---- February ----
@@ -254,7 +254,7 @@ const CALENDAR_DATA = [
   { month:2, day:3, name:'St. Blaise', type:'Memorial', note:'Bishop and martyr; throats are traditionally blessed on this day in his honor.' },
   { month:2, day:11, name:'Our Lady of Lourdes', type:'Memorial', note:'Commemorates the apparitions of Mary to St. Bernadette Soubirous in 1858. Also observed as the World Day of the Sick.' },
   { month:2, day:14, name:'St. Valentine', type:'Memorial', note:'Roman priest and martyr, long associated with the blessing of couples and betrothed love.' },
-  { month:2, day:22, name:'Chair of St. Peter', type:'Feast', note:'Celebrates the teaching authority entrusted to Peter and his successors as head of the Church.' },
+  { month:2, day:22, name:'Chair of St. Peter', type:'Feast', note:'Celebrates the teaching authority entrusted to Peter and his successors as head of the Church.', saints:['s7'] },
 
   // ---- March ----
   { month:3, day:17, name:'St. Patrick', type:'Memorial', note:'Apostle and patron of Ireland, celebrated widely wherever the Irish diaspora has settled.' },
@@ -267,7 +267,7 @@ const CALENDAR_DATA = [
   { month:4, day:29, name:'St. Catherine of Siena', type:'Feast', note:'Doctor of the Church and mystic who helped return the papacy to Rome from Avignon.' },
 
   // ---- May ----
-  { month:5, day:1, name:'St. Joseph the Worker', type:'Memorial', note:'Honors the dignity of human labor through the example of Joseph\u2019s trade as a carpenter.' },
+  { month:5, day:1, name:'St. Joseph the Worker', type:'Memorial', note:'Honors the dignity of human labor through the example of Joseph\u2019s trade as a carpenter.', saints:['s11'] },
   { month:5, day:13, name:'Our Lady of Fatima', type:'Memorial', note:'Commemorates the 1917 Marian apparitions to three shepherd children in Fatima, Portugal.' },
   { month:5, day:22, name:'St. Rita of Cascia', type:'Memorial', note:'Patron of difficult marriages and seemingly impossible situations.' },
   { month:5, day:30, name:'St. Joan of Arc', type:'Memorial', note:'French visionary and martyr, patron of France and of soldiers.' },
@@ -664,6 +664,8 @@ Object.entries(SAINT_META).forEach(([id, value]) => {
 let saintEra = 'all';
 let saintRole = 'all';
 let saintPatron = '';     // text or a quick pick such as 'physician|nurse'
+let saintName = '';
+let saintFiltersOpen = false;
 
 function saintInfo(id){ return SAINT_INFO[id] || { era:'modern', year:2000, roles:[] }; }
 function saintSortName(e){ return e.title.replace(/^(Pope\s+)?Sts?\.\s+/, ''); }
@@ -675,6 +677,7 @@ function patronMatches(e, term){
 }
 
 function renderSaintFinder(everyone){
+  if(saintName) everyone = everyone.filter(e => nameRank(e, saintName) < 2);
   const all = everyone.filter(e => patronMatches(e, saintPatron));
   const fits = e => saintRole === 'all' || saintInfo(e.id).roles.includes(saintRole);
   if(saintPatron && saintEra !== 'all' && !all.some(e => saintInfo(e.id).era === saintEra && fits(e))){
@@ -727,9 +730,27 @@ function renderSaintFinder(everyone){
         return `<button class="patron-chip sf-chip${saintPatron === f.term ? ' active' : ''}" data-term="${escapeHtml(f.term)}" aria-pressed="${saintPatron === f.term}"${n || saintPatron === f.term ? '' : ' disabled'}>${escapeHtml(f.label)}<span class="sf-n">${n}</span></button>`;
       }).join('')}</div>
     </div>`;
-  entryListEl.insertAdjacentHTML('beforeend', `<div class="sf-quiz-link"><span>Not sure where to start? Answer a few questions and get suggestions.</span><button class="btn quiet" data-route="saints/patron-finder">Find your patron saint →</button></div>`);
-  entryListEl.appendChild(panel);
-  entryListEl.appendChild(buildFeastFinder());
+  entryListEl.insertAdjacentHTML('beforeend', `<div class="sf-patron-search sf-name">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    <input id="sfName" type="search" autocomplete="off" placeholder="Find a saint by name" aria-label="Find a saint by name" value="${escapeHtml(saintName)}"></div>`);
+  if(!saintName && !saintPatron && saintRole === 'all' && saintEra === 'all'){
+    const { saint, feast } = saintOfTheDay(startOfToday());
+    const today = document.createElement('section');
+    today.className = 'sf-today';
+    today.innerHTML = `<h3>${feast ? 'Feast of the Day' : 'Saint of the Day'}</h3>`;
+    renderGallery([saint], 'saint', today);
+    entryListEl.appendChild(today);
+    fillPortraitFirst(today.querySelector('.saint-portrait'), saint);
+  }
+  const more = document.createElement('details');
+  more.className = 'sf-more';
+  more.open = saintFiltersOpen;
+  more.innerHTML = '<summary>Filter by era, patronage, or walk of life</summary>';
+  more.addEventListener('toggle', () => { saintFiltersOpen = more.open; });
+  more.appendChild(panel);
+  more.appendChild(buildFeastFinder());
+  more.insertAdjacentHTML('beforeend', `<div class="sf-quiz-link"><span>Not sure where to start? Answer a few questions and get suggestions.</span><button class="btn quiet" data-route="saints/patron-finder">Find your patron saint →</button></div>`);
+  entryListEl.appendChild(more);
 
   const pick = PATRON_FILTERS.find(f => f.term === saintPatron);
   const active = [saintEra !== 'all' && ['era', SAINT_ERAS.find(x => x.key === saintEra).name], saintRole !== 'all' && ['role', SAINT_ROLE_NAME[saintRole]],
@@ -738,6 +759,7 @@ function renderSaintFinder(everyone){
     if(which !== 'role' && which !== 'patron') saintEra = 'all';
     if(which !== 'era' && which !== 'patron') saintRole = 'all';
     if(which !== 'era' && which !== 'role') saintPatron = '';
+    if(!which) saintName = '';
     redraw();
   };
   const bar = document.createElement('div');
@@ -768,16 +790,18 @@ function renderSaintFinder(everyone){
   panel.querySelectorAll('[data-role]').forEach(b => b.addEventListener('click', () => { saintRole = saintRole === b.dataset.role ? 'all' : b.dataset.role; redraw(); }));
   panel.querySelectorAll('[data-term]').forEach(b => b.addEventListener('click', () => { saintPatron = saintPatron === b.dataset.term ? '' : b.dataset.term; redraw(); }));
   let typing = null;
-  panel.querySelector('#sfPatron').addEventListener('input', ev => {
+  const onTyping = (id, set) => entryListEl.querySelector(id).addEventListener('input', ev => {
     clearTimeout(typing);
     const value = ev.target.value;
     typing = setTimeout(() => {
-      saintPatron = value.trim();
+      set(value.trim());
       redraw();
-      const box = entryListEl.querySelector('#sfPatron');
+      const box = entryListEl.querySelector(id);
       if(box){ box.focus({ preventScroll:true }); box.setSelectionRange(box.value.length, box.value.length); }
     }, 250);
   });
+  onTyping('#sfPatron', v => { saintPatron = v; });
+  onTyping('#sfName', v => { saintName = v; });
   bar.querySelectorAll('[data-order]').forEach(b => b.addEventListener('click', () => { store.set('saintOrder', b.dataset.order); redraw(); }));
   bar.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => { store.set('view.saint', b.dataset.view); redraw(); }));
   bar.querySelectorAll('[data-drop]').forEach(b => b.addEventListener('click', () => drop(b.dataset.drop)));
@@ -828,6 +852,14 @@ function updateCounts(){
   if(calEl) calEl.textContent = CALENDAR_DATA.length;
 }
 
+const fold = s => (s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+// How well a search matches an entry's name: 0 if the name begins with it, 1 if it is in the name, 2 if not
+function nameRank(e, term){
+  const t = fold(term), names = [e.title, pageLang() !== 'en' && i18n(e.title)].filter(Boolean).map(fold);
+  if(names.some(n => n.startsWith(t) || n.replace(/^(?:pope |sts?\. |bl\. |ven\. |servant of god )+/, '').startsWith(t))) return 0;
+  return names.some(n => n.includes(t)) ? 1 : 2;
+}
+
 function currentEntries(){
   let list = library;
   if(LIBRARY_CATS.has(activeCategory) && activeCategory !== 'all'){
@@ -836,17 +868,18 @@ function currentEntries(){
   if(searchTerm.trim()){
     const t = searchTerm.trim().toLowerCase();
     if(!allTextsState) loadAllTexts().then(() => { if(searchTerm.trim()) render(); });
+    const rank = new Map(list.map(e => [e, nameRank(e, t)]));
     list = list.filter(e =>
-      (e.title||'').toLowerCase().includes(t) ||
+      rank.get(e) < 2 ||
       (e.author||'').toLowerCase().includes(t) ||
       (e.content||'').toLowerCase().includes(t) ||
       (e.intercession||'').toLowerCase().includes(t) ||
       (e.patron||'').toLowerCase().includes(t) ||
-      (pageLang() !== 'en' && ((i18n(e.title)||'').toLowerCase().includes(t) || patronText(e.patron).toLowerCase().includes(t))) ||
+      (pageLang() !== 'en' && patronText(e.patron).toLowerCase().includes(t)) ||
       (e.points||[]).some(p => p.toLowerCase().includes(t)) ||
       (e.objections||[]).some(o => (o.q + ' ' + o.a).toLowerCase().includes(t)) ||
       (e.tags||[]).some(tag => tag.toLowerCase().includes(t))
-    );
+    ).sort((a, b) => rank.get(a) - rank.get(b));
   }
   return list;
 }
@@ -1427,7 +1460,7 @@ function observancesFor(d){
     const core = saintCore(s.title).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const re = new RegExp('(^|[^a-z])' + core + '([^a-z]|$)', 'i');
     const hit = list.find(o => o.type !== 'Saint' && re.test(o.name));
-    if(hit) (hit.saints = hit.saints || []).push(s.id);
+    if(hit) hit.saints = [...(hit.saints || []), s.id];
     else list.push({ name:s.title, type:'Saint', note:excerptOf(s.content, 160), saints:[s.id] });
   });
   return list.sort((a, b) => (CAL_TYPE_RANK[a.type] ?? 9) - (CAL_TYPE_RANK[b.type] ?? 9));
@@ -3020,32 +3053,34 @@ async function wikiLookup(titles){
   return out;
 }
 
-// Resolves every picture in a handful of batched requests, trying each candidate article in turn
+// Looks up the pictures of these entries in batched requests, trying each candidate article in turn
+async function resolvePortraits(entries){
+  let pending = entries.filter(e => HAS_PICTURE.has(e.category) && !(e.id in portraitCache) && !(SAINT_ICONS[e.id] && !ICON_FAILED.has(e.id)))
+    .map(s => ({ s, cands:entryWikiCandidates(s) }));
+  for(let round = 0; pending.length; round++){
+    pending.filter(p => !p.cands[round]).forEach(p => { portraitCache[p.s.id] = null; });
+    const batch = pending.filter(p => p.cands[round]);
+    const next = [];
+    for(let i = 0; i < batch.length; i += 50){
+      const chunk = batch.slice(i, i + 50);
+      const res = await wikiLookup([...new Set(chunk.map(p => p.cands[round].title))]);
+      chunk.forEach(p => {
+        const c = p.cands[round], page = res[c.title];
+        const ok = page && !page.missing && !(page.pageprops && 'disambiguation' in page.pageprops)
+          && (c.trusted || SAINTLY_DESC.test(page.description || ''))
+          && (!c.needImage || page.thumbnail);
+        if(ok) portraitCache[p.s.id] = page.thumbnail ? { src:page.thumbnail.source, page:page.fullurl || '' } : null;
+        else next.push(p);
+      });
+    }
+    pending = next;
+  }
+}
+// Every picture on the site, in a handful of requests
 function loadAllPortraits(){
   if(portraitsPromise) return portraitsPromise;
   if(Date.now() < portraitRetryAt) return Promise.resolve();
-  portraitsPromise = (async () => {
-    let pending = library.filter(e => HAS_PICTURE.has(e.category) && !(e.id in portraitCache) && !(SAINT_ICONS[e.id] && !ICON_FAILED.has(e.id)))
-      .map(s => ({ s, cands:entryWikiCandidates(s) }));
-    for(let round = 0; pending.length; round++){
-      pending.filter(p => !p.cands[round]).forEach(p => { portraitCache[p.s.id] = null; });
-      const batch = pending.filter(p => p.cands[round]);
-      const next = [];
-      for(let i = 0; i < batch.length; i += 50){
-        const chunk = batch.slice(i, i + 50);
-        const res = await wikiLookup([...new Set(chunk.map(p => p.cands[round].title))]);
-        chunk.forEach(p => {
-          const c = p.cands[round], page = res[c.title];
-          const ok = page && !page.missing && !(page.pageprops && 'disambiguation' in page.pageprops)
-            && (c.trusted || SAINTLY_DESC.test(page.description || ''))
-            && (!c.needImage || page.thumbnail);
-          if(ok) portraitCache[p.s.id] = page.thumbnail ? { src:page.thumbnail.source, page:page.fullurl || '' } : null;
-          else next.push(p);
-        });
-      }
-      pending = next;
-    }
-  })().then(flushWaitingPortraits).catch(() => {
+  portraitsPromise = resolvePortraits(library).then(flushWaitingPortraits).catch(() => {
     portraitsPromise = null;   // offline or rate-limited: keep what we have, retry after a minute
     portraitRetryAt = Date.now() + 60000;
     setTimeout(() => { if(portraitWaiting.size) loadAllPortraits(); }, 61000);
@@ -3267,6 +3302,10 @@ function portraitPlaceholder(title){
   return `<span class="portrait-initial notranslate" translate="no">${escapeHtml(saintInitial(title))}</span>`;
 }
 
+// Looks up this one picture by itself, ahead of the hundreds of others
+function fillPortraitFirst(el, s){
+  resolvePortraits([s]).catch(() => {}).then(() => fillPortrait(el, s));
+}
 function fillPortrait(el, s){
   fetchSaintPortrait(s).then(p => {
     if(!el.isConnected) return;
@@ -10187,25 +10226,25 @@ const EAST_FIXED = [
   { month:10, day:26, name:'St. Demetrius the Great-Martyr', type:'Commemoration', note:'The beloved soldier-martyr of Thessalonica.' },
   { month:11, day:8, name:'Synaxis of the Archangel Michael and All the Bodiless Powers', type:'Feast', note:'The Church honors the archangels and all the angels of heaven.' },
   { month:11, day:12, name:'St. Josaphat, Hieromartyr', type:'Commemoration', note:'Archbishop of Polotsk and martyr for the unity of the Church.' },
-  { month:11, day:13, name:'St. John Chrysostom', type:'Commemoration', note:'Archbishop of Constantinople, whose Divine Liturgy is celebrated on most days of the year.' },
+  { month:11, day:13, name:'St. John Chrysostom', type:'Commemoration', note:'Archbishop of Constantinople, whose Divine Liturgy is celebrated on most days of the year.', saints:['s88'] },
   { month:11, day:15, name:'The Nativity Fast begins', type:'Fast', note:'Forty days of preparation for the Nativity of Christ.' },
   { month:11, day:21, name:'Entry of the Most Holy Theotokos into the Temple', type:'Great Feast', note:'The child Mary is brought to the Temple and dedicated to God.' },
   { month:11, day:30, name:'St. Andrew the First-Called Apostle', type:'Feast', note:'The first apostle called by Christ, brother of St. Peter.' },
   { month:12, day:6, name:'St. Nicholas the Wonderworker', type:'Feast', note:'Archbishop of Myra, one of the most beloved saints of the East.' },
-  { month:12, day:9, name:'Maternity of St. Anne', type:'Feast', note:'The conception of the Most Holy Theotokos by Sts. Joachim and Anne.' },
+  { month:12, day:9, name:'Maternity of St. Anne', type:'Feast', note:'The conception of the Most Holy Theotokos by Sts. Joachim and Anne.', saints:['s12'] },
   { month:12, day:25, name:'Nativity of Our Lord God and Savior Jesus Christ', type:'Great Feast', note:'The birth of Christ in the flesh. Christ is born! Glorify him!' },
   { month:12, day:26, name:'Synaxis of the Most Holy Theotokos', type:'Feast', note:'The day after the Nativity, the Church gathers to honor the Mother of God.' },
-  { month:12, day:27, name:'St. Stephen the Protomartyr', type:'Commemoration', note:'The first martyr and first deacon.' },
-  { month:1, day:1, name:'Circumcision of Our Lord, and St. Basil the Great', type:'Feast', note:'On this day the Divine Liturgy of St. Basil is celebrated.' },
+  { month:12, day:27, name:'St. Stephen the Protomartyr', type:'Commemoration', note:'The first martyr and first deacon.', saints:['s65'] },
+  { month:1, day:1, name:'Circumcision of Our Lord, and St. Basil the Great', type:'Feast', note:'On this day the Divine Liturgy of St. Basil is celebrated.', saints:['s86'] },
   { month:1, day:5, name:'Eve of Theophany', type:'Fast', note:'A day of strict fasting before the feast.' },
   { month:1, day:6, name:'Holy Theophany of Our Lord', type:'Great Feast', note:'The baptism of Christ in the Jordan and the revelation of the Holy Trinity. The waters are solemnly blessed.' },
   { month:1, day:7, name:'Synaxis of St. John the Baptist', type:'Feast', note:'The Church honors the Forerunner who baptized the Lord.' },
-  { month:1, day:30, name:'The Three Holy Hierarchs', type:'Feast', note:'Sts. Basil the Great, Gregory the Theologian, and John Chrysostom, honored together.' },
+  { month:1, day:30, name:'The Three Holy Hierarchs', type:'Feast', note:'Sts. Basil the Great, Gregory the Theologian, and John Chrysostom, honored together.', saints:['s86', 's87', 's88'] },
   { month:2, day:2, name:'Encounter of Our Lord in the Temple', type:'Great Feast', note:'The infant Christ is brought to the Temple and received by the elder Simeon.' },
   { month:3, day:25, name:'Annunciation of the Most Holy Theotokos', type:'Great Feast', note:'The Archangel Gabriel announces the Incarnation, and the Virgin says yes.' },
   { month:4, day:23, name:'St. George the Great-Martyr', type:'Commemoration', note:'The soldier-martyr, one of the most honored saints of the East.' },
-  { month:5, day:11, name:'Sts. Cyril and Methodius, Equal to the Apostles', type:'Commemoration', note:'The apostles to the Slavs.' },
-  { month:5, day:21, name:'Sts. Constantine and Helen, Equal to the Apostles', type:'Commemoration', note:'The first Christian emperor and his mother, who found the True Cross.' },
+  { month:5, day:11, name:'Sts. Cyril and Methodius, Equal to the Apostles', type:'Commemoration', note:'The apostles to the Slavs.', saints:['s100'] },
+  { month:5, day:21, name:'Sts. Constantine and Helen, Equal to the Apostles', type:'Commemoration', note:'The first Christian emperor and his mother, who found the True Cross.', saints:['s82'] },
   { month:6, day:24, name:'Nativity of the Holy Forerunner John the Baptist', type:'Feast', note:'The birth of the prophet who prepared the way of the Lord.' },
   { month:6, day:29, name:'Sts. Peter and Paul, the Chief Apostles', type:'Feast', note:'The end of the Apostles’ Fast.' },
   { month:7, day:20, name:'The Holy Prophet Elijah', type:'Commemoration', note:'The great prophet taken up into heaven in a fiery chariot.' },
@@ -10222,11 +10261,11 @@ const EAST_FIXED = [
   { month:7, day:27, name:'St. Panteleimon the Great-Martyr and Healer', type:'Commemoration', note:'Physician and martyr, one of the Unmercenary Healers.' },
   { month:1, day:12, name:'St. Tatiana of Rome', type:'Commemoration', note:'Deaconess and martyr, patron of students.' },
   { month:1, day:17, name:'St. Anthony the Great', type:'Commemoration', note:'The father of monks.' },
-  { month:1, day:25, name:'St. Gregory the Theologian', type:'Commemoration', note:'Archbishop of Constantinople, one of the Three Holy Hierarchs.' },
+  { month:1, day:25, name:'St. Gregory the Theologian', type:'Commemoration', note:'Archbishop of Constantinople, one of the Three Holy Hierarchs.', saints:['s87'] },
   { month:2, day:3, name:'Holy Righteous Simeon the God-Receiver and Anna the Prophetess', type:'Commemoration', note:'The day after the Encounter, honoring the elder who took Christ in his arms.' },
   { month:2, day:10, name:'St. Charalampus the Hieromartyr', type:'Commemoration', note:'Aged priest and martyr of Magnesia.' },
-  { month:2, day:17, name:'St. Theodore Tyro the Great-Martyr', type:'Commemoration', note:'Soldier and martyr of Amasea.' },
-  { month:3, day:9, name:'The Forty Holy Martyrs of Sebaste', type:'Commemoration', note:'Soldiers who froze to death on a lake rather than deny Christ. The Presanctified Liturgy is celebrated if it falls on a Lenten weekday.' },
+  { month:2, day:17, name:'St. Theodore Tyro the Great-Martyr', type:'Commemoration', note:'Soldier and martyr of Amasea.', saints:['s443'] },
+  { month:3, day:9, name:'The Forty Holy Martyrs of Sebaste', type:'Commemoration', note:'Soldiers who froze to death on a lake rather than deny Christ. The Presanctified Liturgy is celebrated if it falls on a Lenten weekday.', saints:['s438'] },
   { month:5, day:9, name:'The Holy Prophet Isaiah; Translation of the Relics of St. Nicholas', type:'Commemoration', note:'The prophet of the Incarnation, and the arrival of St. Nicholas’s relics in Bari in 1087.' },
   { month:6, day:12, name:'St. Onuphrius the Great', type:'Commemoration', note:'Hermit of the Egyptian desert.' },
   { month:7, day:22, name:'St. Mary Magdalene, Myrrh-bearer and Equal to the Apostles', type:'Commemoration', note:'The first witness of the Resurrection.' },
@@ -10235,7 +10274,7 @@ const EAST_FIXED = [
   { month:9, day:16, name:'St. Euphemia the All-Praised', type:'Commemoration', note:'Virgin martyr of Chalcedon.' },
   { month:10, day:7, name:'Sts. Sergius and Bacchus', type:'Commemoration', note:'Soldier martyrs of Syria.' },
   { month:11, day:11, name:'St. Menas the Great-Martyr', type:'Commemoration', note:'Soldier martyr of Egypt.' },
-  { month:11, day:24, name:'St. Catherine the Great-Martyr', type:'Commemoration', note:'Virgin and martyr of Alexandria.' },
+  { month:11, day:24, name:'St. Catherine the Great-Martyr', type:'Commemoration', note:'Virgin and martyr of Alexandria.', saints:['s165'] },
   { month:11, day:25, name:'St. Mercurius the Great-Martyr', type:'Commemoration', note:'Soldier martyr of Caesarea in Cappadocia.' },
   { month:12, day:4, name:'St. Barbara the Great-Martyr and St. John of Damascus', type:'Commemoration', note:'The virgin martyr and the great defender of the holy icons.' },
   { month:6, day:27, name:'The Blessed New Martyrs of the Ukrainian Greek Catholic Church', type:'Commemoration', note:'Martyrs of the Soviet and Nazi persecutions, beatified by Pope St. John Paul II in Lviv on June 27, 2001.' },
@@ -10245,7 +10284,7 @@ const eastMoveableCache = {};
 function easternMoveable(y){
   if(eastMoveableCache[y]) return eastMoveableCache[y];
   const P = easterDate(y);
-  const at = (n, name, type, note) => ({ date:addDays(P, n), name, type, note });
+  const at = (n, name, type, note, saints) => ({ date:addDays(P, n), name, type, note, saints });
   return eastMoveableCache[y] = [
     at(-70, 'Sunday of the Publican and the Pharisee', 'Commemoration', 'The Lenten Triodion opens with a lesson in humility.'),
     at(-63, 'Sunday of the Prodigal Son', 'Commemoration', 'The Father’s mercy awaits every sinner who returns.'),
@@ -10255,15 +10294,15 @@ function easternMoveable(y){
     at(-42, 'Sunday of Orthodoxy', 'Commemoration', 'Celebrates the restoration of the holy icons in 843.'),
     at(-35, 'Second Sunday of Great Lent', 'Commemoration', 'In many Byzantine Churches, the commemoration of St. Gregory Palamas.'),
     at(-28, 'Sunday of the Holy Cross', 'Commemoration', 'The Cross is brought out for veneration at the midpoint of the Fast.'),
-    at(-21, 'Sunday of St. John Climacus', 'Commemoration', 'Honors the author of The Ladder of Divine Ascent.'),
-    at(-14, 'Sunday of St. Mary of Egypt', 'Commemoration', 'Honors the great penitent of the desert.'),
+    at(-21, 'Sunday of St. John Climacus', 'Commemoration', 'Honors the author of The Ladder of Divine Ascent.', ['s388']),
+    at(-14, 'Sunday of St. Mary of Egypt', 'Commemoration', 'Honors the great penitent of the desert.', ['s251']),
     at(-8, 'Lazarus Saturday', 'Feast', 'Christ raises Lazarus, a sign of the coming Resurrection.'),
     at(-7, 'Entry of Our Lord into Jerusalem (Palm Sunday)', 'Great Feast', 'Christ enters Jerusalem as King, and willow or palm branches are blessed.'),
     at(-3, 'Great and Holy Thursday', 'Fast', 'The Mystical Supper and the washing of the feet.'),
     at(-2, 'Great and Holy Friday', 'Fast', 'The Passion and death of Christ. The burial shroud (plashchanytsia or epitaphios) is laid out. A day of strict fasting.'),
     at(-1, 'Great and Holy Saturday', 'Fast', 'Christ rests in the tomb and descends to free the dead.'),
     at(0, 'Holy Pascha: the Resurrection of Our Lord', 'Great Feast', 'The Feast of Feasts. Christ is risen! Indeed he is risen!'),
-    at(7, 'Thomas Sunday', 'Feast', 'The risen Christ appears to the apostle Thomas.'),
+    at(7, 'Thomas Sunday', 'Feast', 'The risen Christ appears to the apostle Thomas.', ['s68']),
     at(14, 'Sunday of the Myrrh-bearing Women', 'Commemoration', 'Honors the women who came to the tomb.'),
     at(24, 'Mid-Pentecost', 'Feast', 'The midpoint between Pascha and Pentecost.'),
     at(39, 'Ascension of Our Lord', 'Great Feast', 'Christ ascends into heaven forty days after Pascha.'),
@@ -10285,7 +10324,7 @@ function easternObservancesFor(d){
     const core = saintCore(s.title).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const re = new RegExp('(^|[^a-z])' + core + '([^a-z]|$)', 'i');
     const hit = list.find(o => o.type !== 'Saint' && re.test(o.name));
-    if(hit) (hit.saints = hit.saints || []).push(s.id);
+    if(hit) hit.saints = [...(hit.saints || []), s.id];
     else list.push({ name:s.title, type:'Saint', note:excerptOf(s.content, 160), saints:[s.id] });
   });
   return list.sort((a, b) => (CAL_TYPE_RANK[a.type] ?? 9) - (CAL_TYPE_RANK[b.type] ?? 9));
@@ -12802,7 +12841,7 @@ const HUBS = {
         { route:'saints/patron-finder', desc:'Pick your work, your needs, your name, and what you love in a saint to find friends in heaven.', meta:'Choose as many as you like', cta:'Find a patron' },
         { route:'saints/quotes', desc:'The words of the saints, from the Church Fathers to our own day, with their sources.', meta:`${QUOTES.length} quotes` },
         { route:'saints/quotes', icon:'quote', kicker:'Quote of the day', title:quote.saint, desc:`“${excerptOf(quote.text, 150)}”`, meta:quote.source || 'From the saints', cta:'More quotes' },
-        { route:'mine', title:'Pray a Novena', icon:'mine', desc:'Choose any saint as your patron and pray a nine-day novena. Sanctify keeps track of each day for you.', meta:novenas ? `${novenas} novena${novenas > 1 ? 's' : ''} in progress` : 'Stored only on this device' },
+        { route:'mine/novenas', title:'Pray a Novena', icon:'mine', desc:'Choose any saint as your patron and pray a nine-day novena. Sanctify keeps track of each day for you.', meta:novenas ? `${novenas} novena${novenas > 1 ? 's' : ''} in progress` : 'Stored only on this device' },
         { route:'calendar', title:'Feast Days', desc:isEastern() ? 'The saints of each day in the Byzantine year of feasts and fasts.' : 'Every saint’s feast on the calendar, with the saint of the day and the liturgical color.', meta:'The whole year' }
       ];
     }
@@ -12975,23 +13014,34 @@ function homePicture(route, spec, title, sub, w, h){
     <strong>${escapeHtml(title)}</strong><span>${escapeHtml(sub)}</span>
   </a>`;
 }
+// The icon for a feast that is not a saint's
+const FEAST_ICONS = [[/after (Epiphany|Pentecost)/, 'pantocrator'], [/Guadalupe/, 'guadalupe'], [/Perpetual Help/, 'perpetual'], [/Divine Mercy/, 'mercy'], [/Protection/, 'pokrov'], [/Holy Image|Holy Face/, 'edessa'], [/Annunciation/, 'ustyug'],
+  [/Assumption|Dormition/, 'dormition'], [/Transfiguration/, 'transfiguration'], [/Palm Sunday|Jerusalem/, 'entry'], [/Holy Thursday|Corpus Christi/, 'lastsupper'], [/Good Friday|Holy Friday|Passion|Precious Blood|Cross|Sacred Heart/, 'crucifixion'],
+  [/Easter|Pascha|Holy Saturday|All Souls/, 'anastasis'], [/Ascension/, 'ascension'], [/Trinity|Pentecost/, 'trinity'], [/Baptism of (the|Our) Lord|Theophany/, 'baptism'], [/Christmas|Nativity of (the|Our) Lord|Epiphany|Holy Family/, 'nativity'],
+  [/Lazarus/, 'lazarus'], [/Orthodoxy/, 'triumph'], [/Archangel|Angels/, 'michael'], [/Peter/, 'peter'], [/Baptist|Forerunner/, 'johndesert'], [/Mary|Our Lady|Theotokos|Mother of God|Virgin/, 'vladimir'], [/./, 'pantocrator']];
+
+// The day's saint: of the feast, or one chosen for the day
+function saintOfTheDay(d){
+  const ids = observancesFor(d).filter(o => o.type !== 'Season').flatMap(o => o.saints || []);
+  return { feast:!!ids.length, saint:ids.length ? library.find(x => x.id === ids[0]) : dailyPick(library.filter(e => e.category === 'saint'), 11, d) };
+}
 function renderHome(){
   entryListEl.innerHTML = '';
   const d = startOfToday();
   const season = liturgicalSeason(d);
   const obs = observancesFor(d).filter(o => o.type !== 'Season');
   const byCat = cat => library.filter(e => e.category === cat);
-  const feastIds = obs.flatMap(o => o.saints || []);
-  const saint = feastIds.length ? library.find(x => x.id === feastIds[0]) : dailyPick(byCat('saint'), 11, d);
+  const { saint } = saintOfTheDay(d);
+  const lead = obs.find(o => o.type !== 'Novena');   // the day's chief observance
+  const saintIsDay = !lead || (lead.saints || []).includes(saint.id);
+  // the Missal of 1962 gives a saint's rank in the name (“St. Romuald Abbot”)
+  const dayName = !lead || (isTraditional() && saintIsDay && lead.saints.length === 1 && lead.name.startsWith('St. ')) ? saint.title : lead.name;
+  const dayIcon = saintIsDay ? null : pageArt(FEAST_ICONS.find(([re]) => re.test(dayName))[1]);
+  const also = obs.filter(o => o !== lead && o.type !== 'Saint').map(o => escapeHtml(o.name));
   const prayer = dailyPick(byCat('prayer').filter(p => p.id !== 'p10'), 23, d);
   const verse = dailyPick(DAILY_VERSES, 37, d);
   const card = PRAYER_CARDS[prayer.id] || { art:'cross', accent:'var(--wine)' };
   const mysteries = MYSTERIES[mysterySetFor(d)];
-  const feastLine = obs.length
-    ? `Today the Church celebrates <strong>${obs.slice(0, 2).map(o => escapeHtml(o.name)).join('</strong> and <strong>')}</strong>.`
-    : `A weekday in ${escapeHtml(season.name)}.`;
-  const hour = new Date().getHours();
-  const greeting = hour < 5 ? 'Peace be with you' : hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
   const newcomer = !store.get('recent', []).length && !Object.keys(trackerLog()).length;
   if(newcomer && !store.get('release', '')) store.set('release', SANCTIFY_VERSION);   // a first visit doesn't need the What's new notice
 
@@ -13000,17 +13050,16 @@ function renderHome(){
   wrap.innerHTML = `
     <section class="gw-top">
       <div class="gw-hello">
-        <h1>${greeting}.</h1>
-        <p class="gw-feast">${feastLine}</p>
-        <p class="gw-date"><span>${dayLabel(d)}</span> <span class="gw-season"><i style="background:${season.color}"></i>${escapeHtml(season.name)}</span></p>
-        ${newcomer ? '<p class="gw-intro">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>' : ''}
+        <h1${dayName.length > 24 ? ' class="long"' : ''}>${saintIsDay ? `<a class="entry-name" href="${entryHref(saint.id)}" data-open="${saint.id}">${escapeHtml(dayName)}</a>` : escapeHtml(dayName)}</h1>
+        <p class="gw-date"><span>${dayLabel(d)}</span> <span>${lead ? (lead.type === 'Saint' ? 'Feast of the Day' : escapeHtml(lead.type)) : 'Saint of the Day'}</span> <span class="gw-season"><i style="background:${season.color}"></i>${escapeHtml(season.name)}</span></p>
+        ${newcomer || !(saintIsDay || lead.note) ? '<p class="gw-intro">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>' : `<p class="gw-intro">${escapeHtml(excerptOf(saintIsDay ? saint.content : lead.note, 170))}</p>`}
+        ${also.length ? `<p class="gw-also">Also today: ${also.join(', ')}</p>` : ''}
         <button class="btn primary" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
         ${newcomer && !store.get('tour', 0) ? '<button class="text-link gw-tour" type="button" data-tour-open>New here? Take a short tour</button>' : ''}
       </div>
-      <article class="gw-saint" data-open="${saint.id}" tabindex="0">
-        <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
-        <div class="gw-label"><h2>${escapeHtml(saint.title)}</h2><p>${feastIds.length ? 'Feast of the Day' : 'Saint of the Day'}</p></div>
-      </article>
+      ${saintIsDay
+        ? `<article class="gw-saint" data-open="${saint.id}" aria-hidden="true"><div class="saint-portrait">${portraitPlaceholder(saint.title)}</div></article>`
+        : `<button class="gw-saint" type="button"><span class="saint-portrait loaded"><img src="${escapeHtml(dayIcon.img)}" alt="" decoding="async"></span><span class="gw-caption">${escapeHtml(dayIcon.cap)}</span></button>`}
       <div class="hx-cross">${heroSeal()}</div>
     </section>
     ${releaseBannerHtml()}
@@ -13065,6 +13114,9 @@ function renderHome(){
     ${riteBannerHtml()}`;
   entryListEl.appendChild(wrap);
   wireReleaseBanner(wrap);
+  const picture = wrap.querySelector('.gw-saint .saint-portrait');
+  if(saintIsDay) fillPortraitFirst(picture, saint);
+  else picture.parentElement.addEventListener('click', () => { famousOpen = dayIcon.icon; navigate('history/icons'); });
   const tour = wrap.querySelector('[data-tour-open]');
   if(tour) tour.addEventListener('click', openTour);
 
@@ -13105,7 +13157,7 @@ function renderHome(){
 
   wrap.querySelectorAll('[data-action="surprise"]').forEach(el => el.addEventListener('click', surpriseMe));
   wrap.querySelectorAll('[data-open]').forEach(el => {
-    el.addEventListener('click', () => openReadModal(el.dataset.open));
+    openOnClick(el, el.dataset.open);
     el.addEventListener('keydown', ev => { if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); openReadModal(el.dataset.open); } });
   });
   wrap.querySelectorAll('.dash-card[data-route]').forEach(c => c.addEventListener('keydown', ev => { if(ev.target === c && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); navigate(c.dataset.route); } }));
@@ -13124,6 +13176,7 @@ const ROUTES = {
   'today':                       { cat:'daily', parent:'home' },
   'calendar':                    { cat:'calendar' },
   'mine':                        { cat:'mine', parent:'home' },
+  'mine/novenas':                { cat:'mine', parent:'mine', name:'Novenas', desc:'Nine days of prayer with a saint or a prayer, counted for you.' },
   'news':                        { cat:'news', parent:'community' },
   'moderate':                    { cat:'moderate', parent:'account' },
   'community':                   { cat:'hub-community' },
@@ -13512,6 +13565,7 @@ function openReadModal(id, fetched){
   tagsEl.innerHTML = (e.tags||[]).map(t => `<span class="tag">${escapeHtml(t)}</span>`).join('');
 
   renderReadActions(e);
+  document.getElementById(e.category === 'saint' ? 'readLinkBox' : 'readPortrait').before(document.getElementById('readActions'));
   if(prayerLangsFor(e)) applyPrayerLang(e);
   addRecent(e.id);
   setReadAddress(e);
@@ -13626,7 +13680,7 @@ function renderReadActions(e){
   const listen = bar.querySelector('[data-act="listen"]');
   if(listen) listen.addEventListener('click', () => {
     const extra = document.getElementById('readIntercession');
-    toggleSpeak(listen, e.title + '. ' + document.getElementById('readBody').innerText + (extra ? ' ' + extra.innerText.replace(/^Prayer of Intercession/, '') : ''));
+    toggleSpeak(listen, e.title + '. ' + [...document.querySelectorAll('#readBody > :not(.read-sources)')].map(x => x.innerText).join(' ') + (extra ? ' ' + extra.innerText.replace(/^Prayer of Intercession/, '') : ''));
   });
   bar.querySelector('[data-act="copy"]').addEventListener('click', async () => {
     toast(await copyText(entryPlainText(e)) ? 'Text copied' : 'Could not copy');
@@ -13808,15 +13862,18 @@ function miniRow(e, extraHtml){
 
 function renderMine(){
   entryListEl.innerHTML = '';
-  entryListEl.insertAdjacentHTML('beforeend', homePrayerHtml());
-  bindHomePrayer(entryListEl);
+  const novenasOnly = currentRoute === 'mine/novenas';
+  if(!novenasOnly){
+    entryListEl.insertAdjacentHTML('beforeend', homePrayerHtml());
+    bindHomePrayer(entryListEl);
+  }
   const find = id => library.find(x => x.id === id);
 
   // Novenas
   const novenas = store.get('novenas', []).filter(n => find(n.id));
   const novSec = document.createElement('section');
   novSec.className = 'mine-section';
-  novSec.innerHTML = `<h3 class="list-heading">Novenas</h3>`;
+  novSec.innerHTML = novenasOnly ? '' : `<h3 class="list-heading">Novenas</h3>`;
   if(!novenas.length){
     novSec.insertAdjacentHTML('beforeend', `<p class="mine-empty">A novena is nine days of prayer for a particular intention. Open any saint or prayer and choose <strong>Start a novena</strong>.</p>`);
   }
@@ -13853,7 +13910,9 @@ function renderMine(){
     });
     novSec.appendChild(box);
   });
+  novSec.insertAdjacentHTML('beforeend', '<p class="novena-start"><a class="btn primary" href="#/saints/all" data-route="saints/all">Choose a saint</a> <a class="btn quiet" href="#/pray/prayers" data-route="pray/prayers">Choose a prayer</a></p>');
   entryListEl.appendChild(novSec);
+  if(novenasOnly) return;
 
   // Prayer intentions
   const intentions = store.get('intentions', []);
