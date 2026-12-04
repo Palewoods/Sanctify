@@ -278,6 +278,9 @@ window.SANCTIFY_I18N = {
 "Time after Pentecost · green": "Okres po Zesłaniu Ducha Świętego · zielony",
 "Season after Pentecost": "Okres po Pięćdziesiątnicy",
 "Saint": "Święty",
+"Blessed": "Błogosławiony",
+"Venerable": "Czcigodny",
+"Servant of God": "Sługa Boży",
 "Read the Mass readings for this day (USCCB) ↗": "Czytania mszalne na ten dzień (USCCB, po angielsku) ↗",
 "Pray the Liturgy of the Hours (Universalis) ↗": "Módl się Liturgią Godzin (Universalis) ↗",
 "Find Mass and Confession times near you ↗": "Znajdź godziny Mszy i spowiedzi w pobliżu ↗",
@@ -440,8 +443,6 @@ window.SANCTIFY_I18N = {
 "Today’s mysteries": "Dzisiejsze tajemnice",
 "Save": "Zapisz",
 "Saved": "Zapisane",
-"Save": "Zapisz",
-"Saved": "Zapisane",
 "Share": "Udostępnij",
 "Print": "Drukuj",
 "Copy link": "Kopiuj link",
@@ -492,7 +493,6 @@ window.SANCTIFY_I18N = {
 "The Byzantine tradition: the Divine Liturgy, the Jesus Prayer, Byzantine prayers, and the Byzantine calendar.": "Tradycja bizantyjska: Boska Liturgia, Modlitwa Jezusowa, modlitwy bizantyjskie i kalendarz bizantyjski.",
 "English": "English",
 "Discuss": "Omów",
-"Listen": "Posłuchaj",
 "Novena in progress": "Nowenna w toku",
 "Saved to My Sanctify": "Zapisano w Moim Sanctify",
 "Removed from My Sanctify": "Usunięto z Mojego Sanctify",
@@ -713,7 +713,7 @@ window.SANCTIFY_I18N = {
 "For an increase of charity": "O rozpalenie miłości",
 "← Back": "← Wstecz",
 "Next →": "Dalej →",
-"Read aloud": "Czytaj na głos",
+"Read aloud": "Czytanie na głos",
 "Tip: the ← and → keys move between prayers": "Wskazówka: klawisze ← i → przechodzą między modlitwami",
 "Choose different mysteries": "Wybierz inne tajemnice",
 "Fruit of the mystery": "Owoc tajemnicy",
@@ -1286,7 +1286,6 @@ window.SANCTIFY_I18N = {
 "Share quote as image": "Udostępnij cytat jako obraz",
 "Making the image…": "Tworzenie obrazu…",
 "Image saved": "Obraz zapisany",
-"Read aloud": "Czytanie na głos",
 "The voice that reads prayers and pages when you press Listen. Sanctify picks the most natural voice your device has, or you can choose one.": "Głos, który czyta modlitwy i strony po naciśnięciu Słuchaj. Sanctify wybiera najbardziej naturalny głos twojego urządzenia albo możesz wybrać go sam.",
 "Voice": "Głos",
 "Automatic (the most natural voice)": "Automatycznie (najbardziej naturalny głos)",
@@ -4618,7 +4617,7 @@ window.SANCTIFY_I18N = {
 "A simpler menu, and a Credits page.": "Prostsze menu i strona „Twórcy”.",
 "What Sanctify keeps, where it keeps it, and the choices you have.": "Co przechowuje Sanctify, gdzie to przechowuje i jaki masz wybór.",
 "The short version": "W skrócie",
-"Sanctify is free, has no ads, and doesn’t track you. You can use all of it without an account, and it never asks for your email address, your real name, or your phone number.": "Sanctify jest darmowe, nie ma reklam i cię nie śledzi. Możesz korzystać z niego w całości bez konta i nigdy nie prosi o adres e-mail, prawdziwe imię ani numer telefonu.",
+"Sanctify is free, has no ads, and doesn’t track you. Read and pray without an account. Sign in to participate in the community. Sanctify never asks for your email address, your real name, or your phone number.": "Sanctify jest darmowe, nie ma reklam i cię nie śledzi. Czytaj i módl się bez konta. Zaloguj się, aby brać udział w życiu społeczności. Sanctify nigdy nie prosi o adres e-mail, prawdziwe imię ani numer telefonu.",
 "Kept on your device": "Przechowywane na twoim urządzeniu",
 "Your saved entries, novenas, intentions, prayer record, reading progress, badges, and settings (language, edition, theme, text size, and read-aloud voice) are kept only in this browser. They don’t leave your device unless you choose to move them.": "Zapisane wpisy, nowenny, intencje, dziennik modlitwy, postęp czytania, odznaki i ustawienia (język, wydanie, motyw, rozmiar tekstu i głos czytania) są przechowywane tylko w tej przeglądarce. Nie opuszczają urządzenia, chyba że sam zdecydujesz je przenieść.",
 "You can download a backup of them, or erase them, in Settings.": "W Ustawieniach możesz pobrać ich kopię zapasową albo je usunąć.",
@@ -9322,739 +9321,739 @@ window.SANCTIFY_I18N = {
 },
 "entries": {
 "b1": {
-"content": "Kamień milowy literatury zachodniej, Wyznania to autobiograficzna opowieść Augustyna o niespokojnej młodości, latach wśród manichejczyków i nawróceniu na chrześcijaństwo, ujęta od początku do końca…"
+"content": "Kamień milowy literatury zachodniej, Wyznania to autobiograficzna opowieść Augustyna o niespokojnej młodości, latach wśród manichejczyków i nawróceniu na chrześcijaństwo, ujęta od początku do końca jako modlitwa skierowana wprost do Boga."
 },
 "b2": {
-"content": "Podręcznik pobożności podkreślający pokorę, oderwanie od spraw światowych i wewnętrzne zjednoczenie z Chrystusem. Złożony z czterech ksiąg krótkich rozdziałów do rozważania, jest po Biblii jednym z…"
+"content": "Podręcznik pobożności podkreślający pokorę, oderwanie od spraw światowych i wewnętrzne zjednoczenie z Chrystusem."
 },
 "b3": {
-"content": "Napisane dla świeckich, a nie dla duchownych czy zakonników, dzieło to dowodzi, że pobożne życie jest możliwe w zwyczajnych świeckich okolicznościach: w małżeństwie, pracy i codzienności. Jego…"
+"content": "Napisane dla świeckich, a nie dla duchownych czy zakonników, dzieło to dowodzi, że pobożne życie jest możliwe w zwyczajnych świeckich okolicznościach: w małżeństwie, pracy i codzienności."
 },
 "b4": {
-"content": "Duchowa autobiografia św. Teresy z Lisieux, zestawiona z rękopisów pisanych na prośbę jej przełożonych karmelitańskich i wydana po jej śmierci. Przedstawia jej „małą drogę” duchowego dziecięctwa i…"
+"content": "Duchowa autobiografia św. Teresy z Lisieux, zestawiona z rękopisów pisanych na prośbę jej przełożonych karmelitańskich i wydana po jej śmierci."
 },
 "b5": {
-"content": "Niedokończona, lecz monumentalna synteza teologii katolickiej, zbudowana z serii kwestii i artykułów o Bogu, stworzeniu, moralności, Chrystusie i sakramentach, w których rozważa się zarzuty wobec…"
+"content": "Niedokończona, lecz monumentalna synteza teologii katolickiej, zbudowana z serii kwestii i artykułów o Bogu, stworzeniu, moralności, Chrystusie i sakramentach, w których rozważa się zarzuty wobec rozumnej odpowiedzi."
 },
 "b6": {
-"content": "Krótki, praktyczny przewodnik po wspólnotowym życiu mniszym, równoważący wspólną modlitwę, pracę fizyczną i milczenie pod hasłem ora et labora, „módl się i pracuj”. Jej umiar i realizm wobec ludzkiej…"
+"content": "Krótki, praktyczny przewodnik po wspólnotowym życiu mniszym, równoważący wspólną modlitwę, pracę fizyczną i milczenie pod hasłem ora et labora, „módl się i pracuj”."
 },
 "b7": {
-"content": "Dojrzałe arcydzieło Teresy o życiu modlitwy, przedstawiające duszę jako kryształową twierdzę o siedmiu „mieszkaniach”, przez które człowiek wędruje ku zjednoczeniu z Bogiem. Napisane dla współsióstr…"
+"content": "Dojrzałe arcydzieło Teresy o życiu modlitwy, przedstawiające duszę jako kryształową twierdzę o siedmiu „mieszkaniach”, przez które człowiek wędruje ku zjednoczeniu z Bogiem."
 },
 "b8": {
-"content": "Komentarz do własnego poematu mistycznego Jana, opisujący bolesne, lecz oczyszczające przejście przez duchową oschłość i ciemność w drodze do głębszego zjednoczenia z Bogiem. Wyrażenie „ciemna noc…"
+"content": "Komentarz do własnego poematu mistycznego Jana, opisujący bolesne, lecz oczyszczające przejście przez duchową oschłość i ciemność w drodze do głębszego zjednoczenia z Bogiem."
 },
 "b9": {
-"content": "Napisane po złupieniu Rzymu w 410 roku obszerne dzieło Augustyna odpowiada pogańskim krytykom, którzy obwiniali o katastrofę chrześcijaństwo, a zarazem rozwija wizję dziejów jako rozgrywania się…"
+"content": "Napisane po złupieniu Rzymu w 410 roku obszerne dzieło Augustyna odpowiada pogańskim krytykom, którzy obwiniali o katastrofę chrześcijaństwo, a zarazem rozwija wizję dziejów jako rozgrywania się dwóch miłości: państwa ziemskiego, zbudowanego na miłości własnej, i Państwa Bożego, zbudowanego na miłości Boga."
 },
 "b10": {
-"content": "Traktat zalecający całkowite oddanie się Jezusowi przez Maryję jako pewną i skuteczną drogę do świętości. Zaginiony przez ponad sto lat po śmierci autora, zanim go odnaleziono i wydano, odtąd…"
+"content": "Traktat zalecający całkowite oddanie się Jezusowi przez Maryję jako pewną i skuteczną drogę do świętości."
 },
 "b11": {
-"content": "Krótki zbiór listów i rozmów brata zakonnego karmelity, który pracował w klasztornej kuchni, opisujący, jak zachowywał nieustanną świadomość obecności Boga pośród najzwyklejszych obowiązków. Jego…"
+"content": "Krótki zbiór listów i rozmów brata zakonnego karmelity, który pracował w klasztornej kuchni, opisujący, jak zachowywał nieustanną świadomość obecności Boga pośród najzwyklejszych obowiązków."
 },
 "b12": {
-"content": "Niedokończony zbiór notatek do zamierzonej obrony wiary chrześcijańskiej, wydany po śmierci Pascala. Jego fragmenty dotyczą rozumu, wątpliwości i kondycji ludzkiej, w tym słynnego zakładu o wiarę w…"
+"content": "Niedokończony zbiór notatek do zamierzonej obrony wiary chrześcijańskiej, wydany po śmierci Pascala."
 },
 "b13": {
-"content": "Duchowy dziennik, który Faustyna prowadziła z polecenia spowiednika, zapisując w nim swoje widzenia Jezusa i Jego orędzie o Bożym Miłosierdziu. Stał się fundamentem ogólnoświatowego kultu Bożego…"
+"content": "Duchowy dziennik, który Faustyna prowadziła z polecenia spowiednika, zapisując w nim swoje widzenia Jezusa i Jego orędzie o Bożym Miłosierdziu."
 },
 "b14": {
-"content": "Dowcipna, pełna paradoksów obrona wiary chrześcijańskiej, opisująca intelektualną drogę Chestertona ku ortodoksyjnemu chrześcijaństwu jako przygodę, a nie odwrót. Jej obrazowy styl sprawił, że należy…"
+"content": "Dowcipna, pełna paradoksów obrona wiary chrześcijańskiej, opisująca intelektualną drogę Chestertona ku ortodoksyjnemu chrześcijaństwu jako przygodę, a nie odwrót."
 },
 "b15": {
-"content": "Autobiografia niespokojnego młodego intelektualisty, który nawrócił się na katolicyzm i wstąpił do surowego klasztoru trapistów, stając się jednym z najbardziej wpływowych pisarzy duchowych XX wieku.…"
+"content": "Autobiografia niespokojnego młodego intelektualisty, który nawrócił się na katolicyzm i wstąpił do surowego klasztoru trapistów, stając się jednym z najbardziej wpływowych pisarzy duchowych XX wieku."
 },
 "b16": {
-"content": "Zwana też Nauką Dwunastu Apostołów, Didache to krótki podręcznik życia chrześcijańskiego z I lub początku II wieku, odnaleziony w 1873 roku. Opisuje „dwie drogi”, życia i śmierci, i podaje wskazania…"
+"content": "Zwana też Nauką Dwunastu Apostołów, Didache to krótki podręcznik życia chrześcijańskiego z I lub początku II wieku, odnaleziony w 1873 roku."
 },
 "b17": {
-"content": "Siedem listów napisanych przez biskupa Antiochii, gdy prowadzono go do Rzymu na męczeństwo. Wzywa Kościoły do trwania w jedności wokół biskupów, ostrzega przed tymi, którzy przeczą, że Chrystus miał…"
+"content": "Siedem listów napisanych przez biskupa Antiochii, gdy prowadzono go do Rzymu na męczeństwo."
 },
 "b18": {
-"content": "Napisany, gdy Atanazy był jeszcze młodym człowiekiem, traktat ten wyjaśnia, dlaczego Słowo Boże stało się człowiekiem: aby odnowić obraz Boga w ludzkości i pokonać śmierć od wewnątrz, umierając i…"
+"content": "Napisany, gdy Atanazy był jeszcze młodym człowiekiem, traktat ten wyjaśnia, dlaczego Słowo Boże stało się człowiekiem: aby odnowić obraz Boga w ludzkości i pokonać śmierć od wewnątrz, umierając i zmartwychwstając."
 },
 "b19": {
-"content": "Napisany przez Atanazego żywot św. Antoniego z Egiptu, pustelnika, który odszedł na pustynię i walczył z pokusami modlitwą i postem. Stał się jedną z najpoczytniejszych książek starożytnego…"
+"content": "Napisany przez Atanazego żywot św. Antoniego z Egiptu, pustelnika, który odszedł na pustynię i walczył z pokusami modlitwą i postem. Stał się jedną z najpoczytniejszych książek starożytnego świata."
 },
 "b20": {
-"content": "Znany też jako Apophthegmata Patrum, zbiór ten gromadzi krótkie powiedzenia i opowieści pustelników i mnichów pustyni egipskiej, wśród nich abby Antoniego, abby Mojżesza i ammy Synkletyki.\n\nIch…"
+"content": "Znany też jako Apophthegmata Patrum, zbiór ten gromadzi krótkie powiedzenia i opowieści pustelników i mnichów pustyni egipskiej, wśród nich abby Antoniego, abby Mojżesza i ammy Synkletyki."
 },
 "b21": {
-"content": "Napisany w więzieniu, gdy Boecjusz czekał na egzekucję, ten dialog autora z Panią Filozofią stawia pytanie, jak dobry Bóg może dopuszczać cierpienie dobrych i powodzenie złych. Przeplata prozę z…"
+"content": "Napisany w więzieniu, gdy Boecjusz czekał na egzekucję, ten dialog autora z Panią Filozofią stawia pytanie, jak dobry Bóg może dopuszczać cierpienie dobrych i powodzenie złych. Przeplata prozę z poezją."
 },
 "b22": {
-"content": "Historia Bedy śledzi chrześcijaństwo w Brytanii od czasów rzymskich, przez misję św. Augustyna z Canterbury i mnichów irlandzkich, aż po jego własne czasy. Starannie cytował źródła i datował…"
+"content": "Historia Bedy śledzi chrześcijaństwo w Brytanii od czasów rzymskich, przez misję św. Augustyna z Canterbury i mnichów irlandzkich, aż po jego własne czasy."
 },
 "b23": {
-"content": "Zbiór żywotów świętych uporządkowany według świąt roku liturgicznego, zestawiony przez dominikańskiego arcybiskupa Genui. Po Biblii była to najczęściej przepisywana książka późnego…"
+"content": "Zbiór żywotów świętych uporządkowany według świąt roku liturgicznego, zestawiony przez dominikańskiego arcybiskupa Genui. Po Biblii była to najczęściej przepisywana książka późnego średniowiecza."
 },
 "b24": {
-"content": "Ukochany zbiór opowieści o św. Franciszku z Asyżu i jego pierwszych towarzyszach, w tym o kazaniu do ptaków i oswojeniu wilka z Gubbio. Pochodzi ze stulecia po śmierci Franciszka.\n\nJego prostota i…"
+"content": "Ukochany zbiór opowieści o św. Franciszku z Asyżu i jego pierwszych towarzyszach, w tym o kazaniu do ptaków i oswojeniu wilka z Gubbio. Pochodzi ze stulecia po śmierci Franciszka."
 },
 "b25": {
-"content": "Epicki poemat Dantego opowiada o wędrówce poety przez Piekło, Czyściec i Raj, najpierw pod przewodnictwem rzymskiego poety Wergiliusza, a potem Beatrycze. Po drodze spotyka świętych, grzeszników…"
+"content": "Epicki poemat Dantego opowiada o wędrówce poety przez Piekło, Czyściec i Raj, najpierw pod przewodnictwem rzymskiego poety Wergiliusza, a potem Beatrycze."
 },
 "b26": {
-"content": "Praktyczny przewodnik po modlitwie kontemplacyjnej napisany przez nieznanego angielskiego kapłana. Uczy, że Boga nie można ogarnąć myślą, ale można Go dosięgnąć miłością, kładąc wszystkie rzeczy…"
+"content": "Praktyczny przewodnik po modlitwie kontemplacyjnej napisany przez nieznanego angielskiego kapłana."
 },
 "b27": {
-"content": "Podyktowany przez Katarzynę w ekstazie Dialog jest rozmową duszy z Bogiem Ojcem. Rozwija obraz Chrystusa jako mostu między niebem a ziemią i porusza kwestie rozeznania, modlitwy, posłuszeństwa i…"
+"content": "Podyktowany przez Katarzynę w ekstazie Dialog jest rozmową duszy z Bogiem Ojcem. Rozwija obraz Chrystusa jako mostu między niebem a ziemią i porusza kwestie rozeznania, modlitwy, posłuszeństwa i odnowy Kościoła."
 },
 "b28": {
-"content": "Julianna, rekluza mieszkająca w celi przy kościele w Norwich, otrzymała w 1373 roku podczas ciężkiej choroby szesnaście widzeń. Przez dziesięciolecia je rozważała, pisząc krótką i długą wersję tej…"
+"content": "Julianna, rekluza mieszkająca w celi przy kościele w Norwich, otrzymała w 1373 roku podczas ciężkiej choroby szesnaście widzeń. Przez dziesięciolecia je rozważała, pisząc krótką i długą wersję tej księgi."
 },
 "b29": {
-"content": "To nie książka do czytania od deski do deski, lecz podręcznik do prowadzenia rekolekcji trwających około czterech tygodni: Ćwiczenia duchowe prowadzą rekolektanta przez rozważania o grzechu, życiu…"
+"content": "To nie książka do czytania od deski do deski, lecz podręcznik do prowadzenia rekolekcji trwających około czterech tygodni: Ćwiczenia duchowe prowadzą rekolektanta przez rozważania o grzechu, życiu Chrystusa, Jego męce i zmartwychwstaniu."
 },
 "b30": {
-"content": "Napisana dla mniszek jej pierwszego zreformowanego klasztoru, książka ta uczy podstaw modlitwy: wzajemnej miłości, oderwania i pokory. Druga połowa to obszerny komentarz do Ojcze nasz jako szkoły…"
+"content": "Napisana dla mniszek jej pierwszego zreformowanego klasztoru, książka ta uczy podstaw modlitwy: wzajemnej miłości, oderwania i pokory. Druga połowa to obszerny komentarz do Ojcze nasz jako szkoły modlitwy."
 },
 "b31": {
-"content": "Zwięzły podręcznik włoskiego kapłana teatyna o walce z pokusami i wzrastaniu w cnocie. Uczy nieufności wobec siebie, ufności w Bogu, właściwego używania władz duszy i wytrwałości w modlitwie.\n\nŚw.…"
+"content": "Zwięzły podręcznik włoskiego kapłana teatyna o walce z pokusami i wzrastaniu w cnocie. Uczy nieufności wobec siebie, ufności w Bogu, właściwego używania władz duszy i wytrwałości w modlitwie."
 },
 "b32": {
-"content": "Najobszerniejsze dzieło Franciszka Salezego śledzi narodziny, wzrost i doskonałość Bożej miłości w duszy. Gdy Filotea jest praktyczna i krótka, Traktat jest głęboką refleksją teologiczną nad tym, jak…"
+"content": "Najobszerniejsze dzieło Franciszka Salezego śledzi narodziny, wzrost i doskonałość Bożej miłości w duszy."
 },
 "b33": {
-"content": "Angielski kapłan Alban Butler poświęcił około trzydziestu lat na zebranie tego ogromnego zbioru żywotów świętych, uporządkowanego dzień po dniu przez cały rok i opartego na starannych…"
+"content": "Angielski kapłan Alban Butler poświęcił około trzydziestu lat na zebranie tego ogromnego zbioru żywotów świętych, uporządkowanego dzień po dniu przez cały rok i opartego na starannych badaniach."
 },
 "b34": {
-"content": "Komentarz do Salve Regina, po którym następują rozważania o świętach, boleściach i cnotach Maryi wraz z opowieściami o Jej wstawiennictwie. Alfons napisał go dla zwykłych wiernych.\n\nWznawiano go…"
+"content": "Komentarz do Salve Regina, po którym następują rozważania o świętach, boleściach i cnotach Maryi wraz z opowieściami o Jej wstawiennictwie. Alfons napisał go dla zwykłych wiernych."
 },
 "b35": {
-"content": "Zestawiona z listów i notatek XVIII-wiecznego francuskiego jezuity, kierownika duchowego, książka ta uczy, że wola Boża dosięga nas w każdej chwili i okoliczności zwyczajnego życia.\n\nJej główna myśl…"
+"content": "Zestawiona z listów i notatek XVIII-wiecznego francuskiego jezuity, kierownika duchowego, książka ta uczy, że wola Boża dosięga nas w każdej chwili i okoliczności zwyczajnego życia."
 },
 "b36": {
-"content": "Osadzona w Lombardii lat 20. XVII wieku, powieść Manzoniego opowiada o dwojgu młodych wieśniaków, Renzu i Łucji, których małżeństwu przeszkadza miejscowy tyran. Ich historia toczy się wśród głodu…"
+"content": "Osadzona w Lombardii lat 20. XVII wieku, powieść Manzoniego opowiada o dwojgu młodych wieśniaków, Renzu i Łucji, których małżeństwu przeszkadza miejscowy tyran."
 },
 "b37": {
-"content": "Powieść historyczna pierwszego arcybiskupa Westminsteru, osadzona w Rzymie w czasie prześladowania Dioklecjana. Pogańska arystokratka Fabiola spotyka wiarę chrześcijan, wśród nich św. Agnieszki…"
+"content": "Powieść historyczna pierwszego arcybiskupa Westminsteru, osadzona w Rzymie w czasie prześladowania Dioklecjana. Pogańska arystokratka Fabiola spotyka wiarę chrześcijan, wśród nich św. Agnieszki, Sebastiana i Pankracego."
 },
 "b38": {
-"content": "Napisana w odpowiedzi na atak powieściopisarza Charlesa Kingsleya, Newmanowska „obrona własnego życia” śledzi rozwój jego poglądów religijnych od ewangelikalnej młodości przez ruch oksfordzki aż po…"
+"content": "Napisana w odpowiedzi na atak powieściopisarza Charlesa Kingsleya, Newmanowska „obrona własnego życia” śledzi rozwój jego poglądów religijnych od ewangelikalnej młodości przez ruch oksfordzki aż po przyjęcie do Kościoła katolickiego w 1845 roku."
 },
 "b39": {
-"content": "Encyklika Leona XIII o kapitale i pracy, napisana w odpowiedzi na rewolucję przemysłową. Broni własności prywatnej i odrzuca socjalizm, domagając się zarazem sprawiedliwej płacy, prawa robotników do…"
+"content": "Encyklika Leona XIII o kapitale i pracy, napisana w odpowiedzi na rewolucję przemysłową."
 },
 "b40": {
-"content": "Zbiór esejów, w których Chesterton mierzy się z czołowymi myślicielami swoich czasów, w tym George’em Bernardem Shaw, H. G. Wellsem i Rudyardem Kiplingiem, dowodząc, że ich światopoglądy są…"
+"content": "Zbiór esejów, w których Chesterton mierzy się z czołowymi myślicielami swoich czasów, w tym George’em Bernardem Shaw, H. G. Wellsem i Rudyardem Kiplingiem, dowodząc, że ich światopoglądy są niepełne."
 },
 "b41": {
-"content": "Napisana przez syna anglikańskiego duchownego, który został kapłanem katolickim, ta wczesna powieść dystopijna przedstawia świecki rząd światowy i charyzmatycznego przywódcę, który zdobywa posłuch…"
+"content": "Napisana przez syna anglikańskiego duchownego, który został kapłanem katolickim, ta wczesna powieść dystopijna przedstawia świecki rząd światowy i charyzmatycznego przywódcę, który zdobywa posłuch świata, podczas gdy prześladowany Kościół kurczy się wokół papieża."
 },
 "b42": {
-"content": "Przestroga francuskiego opata trapistów: czynna posługa bez wewnętrznego życia modlitwy staje się pusta. Dowodzi on, że wszelka owocna praca apostolska musi wypływać ze zjednoczenia z…"
+"content": "Przestroga francuskiego opata trapistów: czynna posługa bez wewnętrznego życia modlitwy staje się pusta. Dowodzi on, że wszelka owocna praca apostolska musi wypływać ze zjednoczenia z Chrystusem."
 },
 "b43": {
-"content": "Rozległa opowieść Chestertona o dziejach ludzkości, napisana częściowo w odpowiedzi na H. G. Wellsa, dowodzi, że człowiek jest wyjątkowy wśród stworzeń, a Chrystus wyjątkowy wśród postaci…"
+"content": "Rozległa opowieść Chestertona o dziejach ludzkości, napisana częściowo w odpowiedzi na H. G. Wellsa, dowodzi, że człowiek jest wyjątkowy wśród stworzeń, a Chrystus wyjątkowy wśród postaci religijnych."
 },
 "b44": {
-"content": "Opowiedziana poprzez dziennik młodego, chorowitego księdza w wiejskiej parafii francuskiej, powieść ukazuje jego zmagania z wrogimi i obojętnymi parafianami oraz z własnym poczuciem porażki.\n\nKończy…"
+"content": "Opowiedziana poprzez dziennik młodego, chorowitego księdza w wiejskiej parafii francuskiej, powieść ukazuje jego zmagania z wrogimi i obojętnymi parafianami oraz z własnym poczuciem porażki."
 },
 "b45": {
-"content": "Osadzona w czasach antykatolickich prześladowań w Meksyku lat 30., powieść Greene’a śledzi bezimiennego „księdza-pijaka”, głęboko ułomnego, który nadal udziela sakramentów, uciekając przed…"
+"content": "Osadzona w czasach antykatolickich prześladowań w Meksyku lat 30., powieść Greene’a śledzi bezimiennego „księdza-pijaka”, głęboko ułomnego, który nadal udziela sakramentów, uciekając przed porucznikiem policji zdecydowanym wykorzenić religię."
 },
 "b46": {
-"content": "Charles Ryder wspomina swoje uwikłanie w losy arystokratycznej katolickiej rodziny Flyte’ów, od oksfordzkiej przyjaźni z Sebastianem Flyte’em po upadek ich wielkiej rezydencji. Waugh opisał jej temat…"
+"content": "Charles Ryder wspomina swoje uwikłanie w losy arystokratycznej katolickiej rodziny Flyte’ów, od oksfordzkiej przyjaźni z Sebastianem Flyte’em po upadek ich wielkiej rezydencji."
 },
 "b47": {
-"content": "Niemiecki filozof tomista dowodzi, że prawdziwy czas wolny to nie bezczynność, lecz otwarta, kontemplacyjna postawa wobec rzeczywistości, zakorzeniona w kulcie.\n\nBez sprawowania kultu Bożego…"
+"content": "Niemiecki filozof tomista dowodzi, że prawdziwy czas wolny to nie bezczynność, lecz otwarta, kontemplacyjna postawa wobec rzeczywistości, zakorzeniona w kulcie."
 },
 "b48": {
-"content": "Autobiografia dziennikarki i działaczki, która wraz z Peterem Maurinem założyła ruch Catholic Worker. Day opowiada o swojej radykalnej młodości, narodzinach córki, nawróceniu i życiu w dobrowolnym…"
+"content": "Autobiografia dziennikarki i działaczki, która wraz z Peterem Maurinem założyła ruch Catholic Worker."
 },
 "b49": {
-"content": "Obszerna medytacja Sheena nad życiem Jezusa podkreśla, że Chrystus, w odróżnieniu od każdego innego człowieka, przyszedł na świat po to, by umrzeć. Rozważa wydarzenia ewangeliczne z teologiczną…"
+"content": "Obszerna medytacja Sheena nad życiem Jezusa podkreśla, że Chrystus, w odróżnieniu od każdego innego człowieka, przyszedł na świat po to, by umrzeć."
 },
 "b50": {
-"content": "Pierwszy zbiór opowiadań O’Connor, osadzony na amerykańskim Południu, słynie z czarnego humoru i nagłej przemocy. Jej bohaterowie często spotykają łaskę w szokujących i niechcianych…"
+"content": "Pierwszy zbiór opowiadań O’Connor, osadzony na amerykańskim Południu, słynie z czarnego humoru i nagłej przemocy. Jej bohaterowie często spotykają łaskę w szokujących i niechcianych postaciach."
 },
 "b51": {
-"content": "Szesnaście dokumentów Vaticanum II obejmuje cztery konstytucje: o liturgii (Sacrosanctum Concilium), o Kościele (Lumen Gentium), o Bożym objawieniu (Dei Verbum) i o Kościele w świecie współczesnym…"
+"content": "Szesnaście dokumentów Vaticanum II obejmuje cztery konstytucje: o liturgii (Sacrosanctum Concilium), o Kościele (Lumen Gentium), o Bożym objawieniu (Dei Verbum) i o Kościele w świecie współczesnym (Gaudium et Spes)."
 },
 "b52": {
-"content": "Oparta na wykładach, które młody teolog wygłosił w Tybindze, książka ta omawia Skład Apostolski, by wyjaśnić, co znaczy wierzyć w sceptycznej epoce nowożytnej.\n\nPozostaje jednym z najczęściej…"
+"content": "Oparta na wykładach, które młody teolog wygłosił w Tybindze, książka ta omawia Skład Apostolski, by wyjaśnić, co znaczy wierzyć w sceptycznej epoce nowożytnej."
 },
 "b53": {
-"content": "Amerykański jezuita, który potajemnie przedostał się do Związku Radzieckiego, Ciszek spędził dwadzieścia trzy lata w sowieckich więzieniach i syberyjskich łagrach. Książka ta rozważa duchowe lekcje…"
+"content": "Amerykański jezuita, który potajemnie przedostał się do Związku Radzieckiego, Ciszek spędził dwadzieścia trzy lata w sowieckich więzieniach i syberyjskich łagrach. Książka ta rozważa duchowe lekcje tamtych lat."
 },
 "b54": {
-"content": "Cykl 129 katechez wygłoszonych podczas cotygodniowych audiencji generalnych. Jan Paweł II rozważa sens ludzkiego ciała, płciowości i małżeństwa w świetle stworzenia, upadku i odkupienia.\n\nWywarł…"
+"content": "Cykl 129 katechez wygłoszonych podczas cotygodniowych audiencji generalnych. Jan Paweł II rozważa sens ludzkiego ciała, płciowości i małżeństwa w świetle stworzenia, upadku i odkupienia."
 },
 "b55": {
-"content": "Oficjalne streszczenie wiary i praktyki katolickiej, podzielone na cztery części: wyznanie wiary, celebrację misterium chrześcijańskiego (sakramenty), życie w Chrystusie (moralność) i modlitwę…"
+"content": "Oficjalne streszczenie wiary i praktyki katolickiej, podzielone na cztery części: wyznanie wiary, celebrację misterium chrześcijańskiego (sakramenty), życie w Chrystusie (moralność) i modlitwę chrześcijańską."
 },
 "b56": {
-"content": "Encyklika o relacji między wiarą a rozumem, która na początku porównuje je do dwóch skrzydeł, na których duch ludzki wznosi się ku kontemplacji prawdy.\n\nWzywa filozofów, by odzyskali zaufanie do…"
+"content": "Encyklika o relacji między wiarą a rozumem, która na początku porównuje je do dwóch skrzydeł, na których duch ludzki wznosi się ku kontemplacji prawdy."
 },
 "b57": {
-"content": "Współczesny francuski kapłan wyjaśnia, że prawdziwa wolność nie polega na panowaniu nad okolicznościami, lecz na wierze, nadziei i miłości, które pozwalają przyjąć to, czego nie możemy zmienić, i w…"
+"content": "Współczesny francuski kapłan wyjaśnia, że prawdziwa wolność nie polega na panowaniu nad okolicznościami, lecz na wierze, nadziei i miłości, które pozwalają przyjąć to, czego nie możemy zmienić, i w pełni żyć chwilą obecną."
 },
 "b58": {
-"content": "Trzytomowe studium życia Jezusa, od opowieści o dzieciństwie przez chrzest i działalność publiczną aż po mękę i zmartwychwstanie. Benedykt napisał je jako dzieło osobiste, czerpiąc zarówno z badań…"
+"content": "Trzytomowe studium życia Jezusa, od opowieści o dzieciństwie przez chrzest i działalność publiczną aż po mękę i zmartwychwstanie."
 },
 "b59": {
-"content": "Pierwsza adhortacja apostolska papieża Franciszka wzywa do Kościoła misyjnego, wychodzącego na peryferie i naznaczonego radością Ewangelii. Porusza kwestie przepowiadania, ubogich oraz…"
+"content": "Pierwsza adhortacja apostolska papieża Franciszka wzywa do Kościoła misyjnego, wychodzącego na peryferie i naznaczonego radością Ewangelii."
 },
 "b60": {
-"content": "Encyklika „w trosce o wspólny dom”, której nazwa pochodzi z refrenu Pieśni słonecznej św. Franciszka. Łączy troskę o środowisko z troską o ubogich i krytykuje konsumpcjonizm oraz „kulturę…"
+"content": "Encyklika „w trosce o wspólny dom”, której nazwa pochodzi z refrenu Pieśni słonecznej św. Franciszka. Łączy troskę o środowisko z troską o ubogich i krytykuje konsumpcjonizm oraz „kulturę odrzucenia”."
 },
 "b61": {
-"content": "Napisany jako modlitewna medytacja Proslogion szuka jednego argumentu, który wykazałby, że Bóg istnieje. Anzelm znajduje go w pojęciu Boga jako tego, ponad co nic większego nie można pomyśleć — w…"
+"content": "Napisany jako modlitewna medytacja Proslogion szuka jednego argumentu, który wykazałby, że Bóg istnieje."
 },
 "b62": {
-"content": "Krótki traktat odpowiadający na dwa pytania: dlaczego należy kochać Boga i jak bardzo. Bernard opisuje cztery stopnie miłości, od miłowania siebie dla siebie samego do miłowania siebie wyłącznie ze…"
+"content": "Krótki traktat odpowiadający na dwa pytania: dlaczego należy kochać Boga i jak bardzo. Bernard opisuje cztery stopnie miłości, od miłowania siebie dla siebie samego do miłowania siebie wyłącznie ze względu na Boga."
 },
 "b63": {
-"content": "Napisane na górze La Verna, gdzie św. Franciszek otrzymał stygmaty, to krótkie dzieło opisuje sześć etapów, którymi dusza wznosi się do Boga: przez świat stworzony, przez własne władze i wreszcie…"
+"content": "Napisane na górze La Verna, gdzie św. Franciszek otrzymał stygmaty, to krótkie dzieło opisuje sześć etapów, którymi dusza wznosi się do Boga: przez świat stworzony, przez własne władze i wreszcie, ponad wszelkie zrozumienie, aż do miłosnego zjednoczenia."
 },
 "b64": {
-"content": "Przewodnik po życiu kontemplacyjnym autorstwa angielskiego kanonika augustiańskiego, napisany dla rekluzy. Hilton opisuje odnowę duszy od grzechu do przywróconego obrazu Bożego i przestrzega przed…"
+"content": "Przewodnik po życiu kontemplacyjnym autorstwa angielskiego kanonika augustiańskiego, napisany dla rekluzy."
 },
 "b65": {
-"content": "Błyskotliwy dialog More’a przytacza relację podróżnika o wyspiarskiej wspólnocie bez własności prywatnej, z tolerancją religijną i życiem wspólnotowym. Dał językowi angielskiemu słowo „utopia”…"
+"content": "Błyskotliwy dialog More’a przytacza relację podróżnika o wyspiarskiej wspólnocie bez własności prywatnej, z tolerancją religijną i życiem wspólnotowym."
 },
 "b66": {
-"content": "Napisany w Tower of London, gdy More oczekiwał egzekucji, ten dialog starego Węgra z bratankiem w obliczu najazdu tureckiego rozważa, jak chrześcijanin powinien stawić czoło prześladowaniu i…"
+"content": "Napisany w Tower of London, gdy More oczekiwał egzekucji, ten dialog starego Węgra z bratankiem w obliczu najazdu tureckiego rozważa, jak chrześcijanin powinien stawić czoło prześladowaniu i śmierci."
 },
 "b67": {
-"content": "Autobiografia Teresy, napisana na polecenie spowiedników, opowiada o jej letnich pierwszych latach w klasztorze, nawróceniu i łaskach mistycznych, które potem nastąpiły. W jej środku znajduje się…"
+"content": "Autobiografia Teresy, napisana na polecenie spowiedników, opowiada o jej letnich pierwszych latach w klasztorze, nawróceniu i łaskach mistycznych, które potem nastąpiły."
 },
 "b68": {
-"content": "Towarzyszka Nocy ciemnej, Droga na Górę Karmel jest wymagającym przewodnikiem po „czynnym” oczyszczeniu zmysłów i ducha przez oderwanie od wszystkiego, co nie jest Bogiem.\n\nJej szkic góry, ze słowem…"
+"content": "Towarzyszka Nocy ciemnej, Droga na Górę Karmel jest wymagającym przewodnikiem po „czynnym” oczyszczeniu zmysłów i ducha przez oderwanie od wszystkiego, co nie jest Bogiem."
 },
 "b69": {
-"content": "Pod koniec życia Ignacy podyktował współbratu jezuicie tę relację o swoim nawróceniu. Obejmuje ona jego zranienie pod Pampeluną, nawrócenie podczas rekonwalescencji, pobyt w Manresie i pielgrzymkę do…"
+"content": "Pod koniec życia Ignacy podyktował współbratu jezuicie tę relację o swoim nawróceniu. Obejmuje ona jego zranienie pod Pampeluną, nawrócenie podczas rekonwalescencji, pobyt w Manresie i pielgrzymkę do Jerozolimy."
 },
 "b70": {
-"content": "Zlecony przez Sobór Trydencki i wydany za pontyfikatu św. Piusa V, katechizm ten napisano dla proboszczów, by korzystali z niego w nauczaniu. Omawia Credo, sakramenty, Dziesięć Przykazań i Modlitwę…"
+"content": "Zlecony przez Sobór Trydencki i wydany za pontyfikatu św. Piusa V, katechizm ten napisano dla proboszczów, by korzystali z niego w nauczaniu. Omawia Credo, sakramenty, Dziesięć Przykazań i Modlitwę Pańską."
 },
 "b71": {
-"content": "Zbiór pięćdziesięciu dwóch krótkich rozdziałów, czyli „róż”, objaśniających historię, moc i sposób odmawiania różańca, wraz z opowieściami o jego owocach i praktycznymi radami, jak dobrze go…"
+"content": "Zbiór pięćdziesięciu dwóch krótkich rozdziałów, czyli „róż”, objaśniających historię, moc i sposób odmawiania różańca, wraz z opowieściami o jego owocach i praktycznymi radami, jak dobrze go odmawiać."
 },
 "b72": {
-"content": "Księga rozważań o śmierci, sądzie i wieczności. Alfons napisał ją, by poruszyć grzeszników do nawrócenia i pomóc wiernym przeżywać każdy dzień w świetle wieczności.\n\nJej prosty, naglący styl uczynił…"
+"content": "Księga rozważań o śmierci, sądzie i wieczności. Alfons napisał ją, by poruszyć grzeszników do nawrócenia i pomóc wiernym przeżywać każdy dzień w świetle wieczności."
 },
 "b73": {
-"content": "Napisany w czasie, gdy Newman rozstrzygał, czy zostać katolikiem, esej ten dowodzi, że doktryna chrześcijańska rozwija się w czasie jak żywa idea, rozwijając swoje konsekwencje bez zmiany istoty.…"
+"content": "Napisany w czasie, gdy Newman rozstrzygał, czy zostać katolikiem, esej ten dowodzi, że doktryna chrześcijańska rozwija się w czasie jak żywa idea, rozwijając swoje konsekwencje bez zmiany istoty."
 },
 "b74": {
-"content": "Wykłady, które Newman wygłosił jako pierwszy rektor Katolickiego Uniwersytetu Irlandii. Dowodzi, że uniwersytet powinien kształcić cały umysł w duchu „wykształcenia wyzwolonego”, z teologią wśród…"
+"content": "Wykłady, które Newman wygłosił jako pierwszy rektor Katolickiego Uniwersytetu Irlandii."
 },
 "b75": {
-"content": "Długi poemat dramatyczny śledzący duszę umierającego starca, Geroncjusza, od łoża śmierci przez sąd aż do czyśćca, w towarzystwie jego anioła stróża. Zawiera hymn „Praise to the Holiest in the…"
+"content": "Długi poemat dramatyczny śledzący duszę umierającego starca, Geroncjusza, od łoża śmierci przez sąd aż do czyśćca, w towarzystwie jego anioła stróża. Zawiera hymn „Praise to the Holiest in the Height”."
 },
 "b76": {
-"content": "Napisana przez poetę, który żył w nędzy i uzależnieniu od opium na ulicach Londynu, ta oda opisuje duszę uciekającą przed Bogiem, który ściga ją niestrudzenie jak ogar.\n\nTo jeden z najsłynniejszych…"
+"content": "Napisana przez poetę, który żył w nędzy i uzależnieniu od opium na ulicach Londynu, ta oda opisuje duszę uciekającą przed Bogiem, który ściga ją niestrudzenie jak ogar."
 },
 "b77": {
-"content": "Osadzona w Rzymie Nerona, ta powieść historyczna opowiada o miłości rzymskiego oficera, Marka Winicjusza, do młodej chrześcijanki Ligii, wśród wielkiego pożaru i prześladowania, które po nim…"
+"content": "Osadzona w Rzymie Nerona, ta powieść historyczna opowiada o miłości rzymskiego oficera, Marka Winicjusza, do młodej chrześcijanki Ligii, wśród wielkiego pożaru i prześladowania, które po nim nastąpiło."
 },
 "b78": {
-"content": "Pierwszy zbiór opowiadań detektywistycznych o księdzu Brownie, niepozornym, skromnym katolickim kapłanie, który rozwiązuje zagadki zbrodni dzięki głębokiemu zrozumieniu ludzkiej natury i grzechu…"
+"content": "Pierwszy zbiór opowiadań detektywistycznych o księdzu Brownie, niepozornym, skromnym katolickim kapłanie, który rozwiązuje zagadki zbrodni dzięki głębokiemu zrozumieniu ludzkiej natury i grzechu, nabytemu w konfesjonale."
 },
 "b79": {
-"content": "Krótka, wpływowa książka włosko-niemieckiego kapłana Romana Guardiniego o naturze kultu katolickiego. Guardini opisuje liturgię jako „zabawę” przed Bogiem: czynioną nie dla jakiegoś celu, lecz dla…"
+"content": "Krótka, wpływowa książka włosko-niemieckiego kapłana Romana Guardiniego o naturze kultu katolickiego."
 },
 "b80": {
-"content": "Hopkins, angielski jezuita, pisał zdumiewająco oryginalne wiersze o chwale Boga w przyrodzie, takie jak „God’s Grandeur”, „Pied Beauty” i „The Windhover”. Wydał je jego przyjaciel Robert Bridges…"
+"content": "Hopkins, angielski jezuita, pisał zdumiewająco oryginalne wiersze o chwale Boga w przyrodzie, takie jak „God’s Grandeur”, „Pied Beauty” i „The Windhover”."
 },
 "b81": {
-"content": "Trylogia śledząca życie upartej kobiety w katolickiej Norwegii XIV wieku, od dzieciństwa przez namiętne i trudne małżeństwo aż po starość i ostateczne oddanie się Bogu.\n\nUndset przeszła na katolicyzm…"
+"content": "Trylogia śledząca życie upartej kobiety w katolickiej Norwegii XIV wieku, od dzieciństwa przez namiętne i trudne małżeństwo aż po starość i ostateczne oddanie się Bogu."
 },
 "b82": {
-"content": "Żywa biografia Chestertona przedstawia Franciszka jako zakochanego i „trubadura” Boga i próbuje wytłumaczyć współczesnym czytelnikom świętego, który wydaje się zarazem uroczy i zdumiewający.\n\nJest…"
+"content": "Żywa biografia Chestertona przedstawia Franciszka jako zakochanego i „trubadura” Boga i próbuje wytłumaczyć współczesnym czytelnikom świętego, który wydaje się zarazem uroczy i zdumiewający."
 },
 "b83": {
-"content": "Cykl rozważań o osobie i życiu Jezusa Chrystusa, zaczerpniętych z kazań, które Guardini głosił przez kilka lat. Przechodzi przez Ewangelie z teologiczną głębią i czcią.\n\nStała się jedną z najbardziej…"
+"content": "Cykl rozważań o osobie i życiu Jezusa Chrystusa, zaczerpniętych z kazań, które Guardini głosił przez kilka lat. Przechodzi przez Ewangelie z teologiczną głębią i czcią."
 },
 "b84": {
-"content": "Portret św. Tomasza z Akwinu pióra Chestertona: rosłego, cichego zakonnika, którego koledzy przezywali „niemym wołem”. Przybliża życie Tomasza i jego filozofię zdrowego rozsądku i dobroci bytu…"
+"content": "Portret św. Tomasza z Akwinu pióra Chestertona: rosłego, cichego zakonnika, którego koledzy przezywali „niemym wołem”. Przybliża życie Tomasza i jego filozofię zdrowego rozsądku i dobroci bytu stworzonego."
 },
 "b85": {
-"content": "Urodzony w Australii świecki apologeta i wydawca wyjaśnia główne prawdy wiary, od Trójcy Świętej po Kościół, dowodząc, że aby widzieć rzeczywistość taką, jaka jest, trzeba widzieć ją w świetle…"
+"content": "Urodzony w Australii świecki apologeta i wydawca wyjaśnia główne prawdy wiary, od Trójcy Świętej po Kościół, dowodząc, że aby widzieć rzeczywistość taką, jaka jest, trzeba widzieć ją w świetle Boga."
 },
 "b86": {
-"content": "Epopeja Tolkiena opowiada o hobbicie Frodo Bagginsie, który wyrusza, by zniszczyć Jedyny Pierścień. Tolkien, pobożny katolik, w jednym z listów nazwał ją dziełem w gruncie rzeczy religijnym i…"
+"content": "Epopeja Tolkiena opowiada o hobbicie Frodo Bagginsie, który wyrusza, by zniszczyć Jedyny Pierścień. Tolkien, pobożny katolik, w jednym z listów nazwał ją dziełem w gruncie rzeczy religijnym i katolickim."
 },
 "b87": {
-"content": "Japoński pisarz katolicki opowiada historię XVII-wiecznego portugalskiego jezuity, który przybywa do Japonii w czasie prześladowania chrześcijan. Zmaga się on z pozornym milczeniem Boga wobec…"
+"content": "Japoński pisarz katolicki opowiada historię XVII-wiecznego portugalskiego jezuity, który przybywa do Japonii w czasie prześladowania chrześcijan. Zmaga się on z pozornym milczeniem Boga wobec cierpienia swojego ludu."
 },
 "b88": {
-"content": "Encyklika Pawła VI o życiu ludzkim potwierdza nauczanie Kościoła o małżeństwie i przekazywaniu życia, w tym sprzeciw wobec sztucznej antykoncepcji. Ostrzega przed skutkami oddzielenia płciowości od…"
+"content": "Encyklika Pawła VI o życiu ludzkim potwierdza nauczanie Kościoła o małżeństwie i przekazywaniu życia, w tym sprzeciw wobec sztucznej antykoncepcji. Ostrzega przed skutkami oddzielenia płciowości od jej sensu."
 },
 "b89": {
-"content": "Napisana jako odpowiedzi na pytania włoskiego dziennikarza Vittoria Messoriego, książka ta porusza tematy od istnienia Boga i problemu zła po inne religie i sens zbawienia.\n\nStała się międzynarodowym…"
+"content": "Napisana jako odpowiedzi na pytania włoskiego dziennikarza Vittoria Messoriego, książka ta porusza tematy od istnienia Boga i problemu zła po inne religie i sens zbawienia.\n\nStała się międzynarodowym bestsellerem."
 },
 "b90": {
 "content": "Pierwsza encyklika Benedykta XVI, „Bóg jest miłością”, rozważa relację między erosem a agape, miłością ludzką i Bożą, oraz dzieła miłosierdzia Kościoła jako istotny wyraz jego natury.\n\nSłynie z ciepła i jasności."
 },
 "b91": {
-"content": "Encyklika o nadziei chrześcijańskiej, której tytuł pochodzi z Listu do Rzymian 8,24: w nadziei zostaliśmy zbawieni. Benedykt rozważa różnicę między nadzieją płynącą z wiary a nowożytną wiarą w…"
+"content": "Encyklika o nadziei chrześcijańskiej, której tytuł pochodzi z Listu do Rzymian 8,24: w nadziei zostaliśmy zbawieni. Benedykt rozważa różnicę między nadzieją płynącą z wiary a nowożytną wiarą w postęp."
 },
 "b92": {
-"content": "Zbiór prywatnych listów Matki Teresy, wydany po jej śmierci. Ujawnił, że przez prawie pięćdziesiąt lat doświadczała ona bolesnego poczucia nieobecności Boga, nawet gdy z radością służyła najuboższym…"
+"content": "Zbiór prywatnych listów Matki Teresy, wydany po jej śmierci. Ujawnił, że przez prawie pięćdziesiąt lat doświadczała ona bolesnego poczucia nieobecności Boga, nawet gdy z radością służyła najuboższym z ubogich."
 },
 "b93": {
-"content": "Czwarta i ostatnia encyklika papieża Franciszka, o ludzkiej i Bożej miłości Serca Jezusa Chrystusa. Została opublikowana w 350. rocznicę objawień Najświętszego Serca św. Małgorzacie Marii…"
+"content": "Czwarta i ostatnia encyklika papieża Franciszka, o ludzkiej i Bożej miłości Serca Jezusa Chrystusa. Została opublikowana w 350. rocznicę objawień Najświętszego Serca św. Małgorzacie Marii Alacoque."
 },
 "b94": {
-"content": "Ireneusz, który jako chłopiec słuchał św. Polikarpa, ucznia św. Jana, napisał to dzieło w pięciu księgach, by odeprzeć sekty gnostyckie, które rościły sobie prawo do tajemnej wiedzy ukrytej przed…"
+"content": "Ireneusz, który jako chłopiec słuchał św. Polikarpa, ucznia św. Jana, napisał to dzieło w pięciu księgach, by odeprzeć sekty gnostyckie, które rościły sobie prawo do tajemnej wiedzy ukrytej przed zwykłymi chrześcijanami."
 },
 "b95": {
-"content": "Skierowana do cesarza Antonina Piusa, Apologia Justyna broni chrześcijan przed oskarżeniami o ateizm i niemoralność oraz przedstawia wiarę jako wypełnienie zarówno filozofii, jak i proroków…"
+"content": "Skierowana do cesarza Antonina Piusa, Apologia Justyna broni chrześcijan przed oskarżeniami o ateizm i niemoralność oraz przedstawia wiarę jako wypełnienie zarówno filozofii, jak i proroków hebrajskich."
 },
 "b96": {
-"content": "Gdy Kościół w Koryncie usunął swoich prezbiterów, Kościół w Rzymie napisał list, by przywrócić pokój. Tradycja przypisuje go Klemensowi, jednemu z pierwszych biskupów Rzymu.\n\nWzywa do pokory, pokuty…"
+"content": "Gdy Kościół w Koryncie usunął swoich prezbiterów, Kościół w Rzymie napisał list, by przywrócić pokój. Tradycja przypisuje go Klemensowi, jednemu z pierwszych biskupów Rzymu."
 },
 "b97": {
-"content": "Bazyli napisał ten traktat, by bronić pełnego bóstwa Ducha Świętego przed tymi, którzy przeczyli, że Duchowi należy oddawać cześć wraz z Ojcem i Synem.\n\nArgumentuje z Pisma Świętego, z chrzcielnej…"
+"content": "Bazyli napisał ten traktat, by bronić pełnego bóstwa Ducha Świętego przed tymi, którzy przeczyli, że Duchowi należy oddawać cześć wraz z Ojcem i Synem."
 },
 "b98": {
-"content": "Napisany jako dialog Jana z przyjacielem Bazylim, którego podstępem skłonił do przyjęcia święceń, sam się od nich uchylając, traktat ten wyjaśnia, dlaczego Jan czuł się niegodny tak wielkiego…"
+"content": "Napisany jako dialog Jana z przyjacielem Bazylim, którego podstępem skłonił do przyjęcia święceń, sam się od nich uchylając, traktat ten wyjaśnia, dlaczego Jan czuł się niegodny tak wielkiego urzędu."
 },
 "b99": {
-"content": "Znany także pod łacińskim tytułem De doctrina christiana, podręcznik ten uczy, jak rozumieć i objaśniać Pismo Święte. Augustyn omawia znaki i rzeczy, zasadę miłości jako klucz do interpretacji i…"
+"content": "Znany także pod łacińskim tytułem De doctrina christiana, podręcznik ten uczy, jak rozumieć i objaśniać Pismo Święte."
 },
 "b100": {
-"content": "Napisany wkrótce po wyborze Grzegorza na papieża, ten przewodnik dla biskupów i duszpasterzy wyjaśnia, kto powinien podjąć się troski o dusze, jak powinien żyć i jak nauczać różnych ludzi, od…"
+"content": "Napisany wkrótce po wyborze Grzegorza na papieża, ten przewodnik dla biskupów i duszpasterzy wyjaśnia, kto powinien podjąć się troski o dusze, jak powinien żyć i jak nauczać różnych ludzi, od bogatych i ubogich po pysznych i lękliwych."
 },
 "b101": {
-"content": "W rozmowie ze swoim diakonem Piotrem Grzegorz opowiada historie świętych mężczyzn i kobiet Italii, ich cuda i śmierć. Druga z czterech ksiąg to jedyny wczesny żywot św. Benedykta z Nursji.\n\nDialogi…"
+"content": "W rozmowie ze swoim diakonem Piotrem Grzegorz opowiada historie świętych mężczyzn i kobiet Italii, ich cuda i śmierć. Druga z czterech ksiąg to jedyny wczesny żywot św. Benedykta z Nursji."
 },
 "b102": {
-"content": "W dialogu ze swoim uczniem Bozonem Anzelm pyta, dlaczego Bóg musiał stać się człowiekiem, by zbawić świat. Jego odpowiedź, że tylko ktoś, kto jest zarazem Bogiem i człowiekiem, mógł zadośćuczynić za…"
+"content": "W dialogu ze swoim uczniem Bozonem Anzelm pyta, dlaczego Bóg musiał stać się człowiekiem, by zbawić świat."
 },
 "b103": {
-"content": "Scivias, skrót od „Poznaj drogi Pańskie”, zawiera dwadzieścia sześć widzeń Hildegardy i udzielone jej wyjaśnienia, dotyczące stworzenia, upadku, odkupienia, Kościoła i końca czasów.\n\nRękopis zdobiły…"
+"content": "Scivias, skrót od „Poznaj drogi Pańskie”, zawiera dwadzieścia sześć widzeń Hildegardy i udzielone jej wyjaśnienia, dotyczące stworzenia, upadku, odkupienia, Kościoła i końca czasów."
 },
 "b104": {
-"content": "Tomasz napisał to dzieło, według tradycji na prośbę św. Rajmunda z Penyafort, by przedstawić wiarę chrześcijańską tym, którzy nie uznają autorytetu Pisma Świętego, jak myśliciele muzułmańscy i…"
+"content": "Tomasz napisał to dzieło, według tradycji na prośbę św. Rajmunda z Penyafort, by przedstawić wiarę chrześcijańską tym, którzy nie uznają autorytetu Pisma Świętego, jak myśliciele muzułmańscy i żydowscy."
 },
 "b105": {
-"content": "Zamówiony przez zakon franciszkański żywot św. Franciszka pióra Bonawentury przez stulecia był oficjalną biografią. Śledzi nawrócenie Franciszka, jego umiłowanie ubóstwa, założenie zakonu i stygmaty…"
+"content": "Zamówiony przez zakon franciszkański żywot św. Franciszka pióra Bonawentury przez stulecia był oficjalną biografią. Śledzi nawrócenie Franciszka, jego umiłowanie ubóstwa, założenie zakonu i stygmaty na La Vernie."
 },
 "b106": {
-"content": "Katarzyna była zamężną świecką z Genui, która przez dziesięciolecia pracowała w miejskim szpitalu. Jej krótki traktat opisuje czyściec od wewnątrz, jako ogień Bożej miłości, który oczyszcza…"
+"content": "Katarzyna była zamężną świecką z Genui, która przez dziesięciolecia pracowała w miejskim szpitalu. Jej krótki traktat opisuje czyściec od wewnątrz, jako ogień Bożej miłości, który oczyszcza duszę."
 },
 "b107": {
-"content": "Ludwik z Grenady był hiszpańskim dominikaninem i jednym z wielkich pisarzy duchowych XVI wieku. Przewodnik grzeszników podaje powody, dla których powinniśmy kochać Boga i Mu służyć, oraz praktyczną…"
+"content": "Ludwik z Grenady był hiszpańskim dominikaninem i jednym z wielkich pisarzy duchowych XVI wieku."
 },
 "b108": {
-"content": "Jan zaczął ten poemat, będąc uwięzionym w maleńkiej celi w Toledo. Zainspirowany Pieśnią nad Pieśniami, opowiada o oblubienicy szukającej Umiłowanego wśród gór i łąk, aż się z Nim zjednoczy.\n\nJan…"
+"content": "Jan zaczął ten poemat, będąc uwięzionym w maleńkiej celi w Toledo. Zainspirowany Pieśnią nad Pieśniami, opowiada o oblubienicy szukającej Umiłowanego wśród gór i łąk, aż się z Nim zjednoczy."
 },
 "b109": {
-"content": "W czterech krótkich strofach i komentarzu Jan opisuje najwyższy stan zjednoczenia z Bogiem możliwy w tym życiu, w którym Duch Święty płonie w duszy jak łagodny, żywy płomień.\n\nNapisane dla świeckiej…"
+"content": "W czterech krótkich strofach i komentarzu Jan opisuje najwyższy stan zjednoczenia z Bogiem możliwy w tym życiu, w którym Duch Święty płonie w duszy jak łagodny, żywy płomień."
 },
 "b110": {
-"content": "Napisana podczas rekolekcji pod koniec życia Bellarmina, ta książeczka wspina się po piętnastu „stopniach” od świata widzialnego do jego Stwórcy, rozważając ziemię, wody, niebiosa, duszę ludzką i…"
+"content": "Napisana podczas rekolekcji pod koniec życia Bellarmina, ta książeczka wspina się po piętnastu „stopniach” od świata widzialnego do jego Stwórcy, rozważając ziemię, wody, niebiosa, duszę ludzką i aniołów."
 },
 "b111": {
-"content": "Jako młody kapłan w sabaudzkim regionie Chablais, który przeszedł na kalwinizm, Franciszek pisał ulotki wyjaśniające wiarę katolicką i wsuwał je pod drzwi, gdy ludzie nie chcieli słuchać jego…"
+"content": "Jako młody kapłan w sabaudzkim regionie Chablais, który przeszedł na kalwinizm, Franciszek pisał ulotki wyjaśniające wiarę katolicką i wsuwał je pod drzwi, gdy ludzie nie chcieli słuchać jego kazań."
 },
 "b112": {
-"content": "Ta mała książka zawiera trzydzieści jeden krótkich rozważań, po jednym na każdy dzień miesiąca, towarzyszących nawiedzeniu Jezusa w Najświętszym Sakramencie, wraz z modlitwami komunii duchowej i…"
+"content": "Ta mała książka zawiera trzydzieści jeden krótkich rozważań, po jednym na każdy dzień miesiąca, towarzyszących nawiedzeniu Jezusa w Najświętszym Sakramencie, wraz z modlitwami komunii duchowej i nawiedzeniami Matki Bożej."
 },
 "b113": {
-"content": "Alfons uważał to dzieło za swoje najbardziej pożyteczne. Zbudowane wokół hymnu św. Pawła o miłości z 1 Listu do Koryntian 13, pokazuje, jak każdą cechę miłości, od cierpliwości i życzliwości po…"
+"content": "Alfons uważał to dzieło za swoje najbardziej pożyteczne."
 },
 "b114": {
-"content": "Najbardziej filozoficzne dzieło Newmana pyta, jak zwykli ludzie mogą słusznie być pewni rzeczy, których nie potrafią ściśle udowodnić, w tym prawd religii.\n\nRozróżnia przyzwolenie pojęciowe i…"
+"content": "Najbardziej filozoficzne dzieło Newmana pyta, jak zwykli ludzie mogą słusznie być pewni rzeczy, których nie potrafią ściśle udowodnić, w tym prawd religii."
 },
 "b115": {
-"content": "Zlecony przez biskupów Stanów Zjednoczonych, Katechizm baltimorski uczył wiary pokolenia amerykańskich katolików za pomocą krótkich pytań i odpowiedzi do nauczenia się na pamięć, jak „Kto nas…"
+"content": "Zlecony przez biskupów Stanów Zjednoczonych, Katechizm baltimorski uczył wiary pokolenia amerykańskich katolików za pomocą krótkich pytań i odpowiedzi do nauczenia się na pamięć, jak „Kto nas stworzył? Bóg nas stworzył”."
 },
 "b116": {
-"content": "Encyklika Leona XIII o filozofii chrześcijańskiej wezwała do przywrócenia filozofii św. Tomasza z Akwinu w szkołach i seminariach katolickich.\n\nDowodzi, że wiara i rozum, właściwie rozumiane, nigdy…"
+"content": "Encyklika Leona XIII o filozofii chrześcijańskiej wezwała do przywrócenia filozofii św. Tomasza z Akwinu w szkołach i seminariach katolickich."
 },
 "b117": {
-"content": "Napisana czterdzieści lat po Rerum Novarum, w samym środku Wielkiego Kryzysu, encyklika ta o odnowie ładu społecznego krytykuje zarówno nieokiełznany kapitalizm, jak i komunizm.\n\nSłynie ze…"
+"content": "Napisana czterdzieści lat po Rerum Novarum, w samym środku Wielkiego Kryzysu, encyklika ta o odnowie ładu społecznego krytykuje zarówno nieokiełznany kapitalizm, jak i komunizm."
 },
 "b118": {
-"content": "Ogłoszona w środku II wojny światowej, encyklika ta naucza, że Kościół jest Mistycznym Ciałem Chrystusa, z Chrystusem jako Głową i Duchem Świętym jako duszą.\n\nWyjaśnia, jak członkowie Kościoła są…"
+"content": "Ogłoszona w środku II wojny światowej, encyklika ta naucza, że Kościół jest Mistycznym Ciałem Chrystusa, z Chrystusem jako Głową i Duchem Świętym jako duszą."
 },
 "b119": {
-"content": "W tej adhortacji apostolskiej o ewangelizacji w świecie współczesnym Paweł VI stwierdza, że Kościół istnieje po to, by ewangelizować.\n\nPodkreśla świadectwo życia, wyraźne głoszenie Jezusa i…"
+"content": "W tej adhortacji apostolskiej o ewangelizacji w świecie współczesnym Paweł VI stwierdza, że Kościół istnieje po to, by ewangelizować."
 },
 "b120": {
-"content": "Pierwsza encyklika Jana Pawła II, „Odkupiciel człowieka”, przedstawia wizję całego jego pontyfikatu: Chrystus objawia człowieka jemu samemu, a człowiek jest drogą Kościoła.\n\nBroni ludzkiej godności i…"
+"content": "Pierwsza encyklika Jana Pawła II, „Odkupiciel człowieka”, przedstawia wizję całego jego pontyfikatu: Chrystus objawia człowieka jemu samemu, a człowiek jest drogą Kościoła."
 },
 "b121": {
-"content": "W tym liście apostolskim o chrześcijańskim sensie ludzkiego cierpienia Jan Paweł II pyta, dlaczego cierpimy, i znajduje odpowiedź w Krzyżu Chrystusa, który nadaje cierpieniu wartość…"
+"content": "W tym liście apostolskim o chrześcijańskim sensie ludzkiego cierpienia Jan Paweł II pyta, dlaczego cierpimy, i znajduje odpowiedź w Krzyżu Chrystusa, który nadaje cierpieniu wartość odkupieńczą."
 },
 "b122": {
-"content": "„Blask prawdy” zaczyna się od bogatego młodzieńca, który pyta Jezusa, co dobrego ma czynić, i stąd wykłada podstawy katolickiego nauczania moralnego.\n\nUczy, że wolność spełnia się w prawdzie, że…"
+"content": "„Blask prawdy” zaczyna się od bogatego młodzieńca, który pyta Jezusa, co dobrego ma czynić, i stąd wykłada podstawy katolickiego nauczania moralnego."
 },
 "b123": {
-"content": "„Ewangelia życia” broni wartości i nienaruszalności każdego ludzkiego życia, od poczęcia do naturalnej śmierci, przed aborcją, eutanazją i rozpowszechnioną „cywilizacją śmierci”.\n\nWzywa do budowania…"
+"content": "„Ewangelia życia” broni wartości i nienaruszalności każdego ludzkiego życia, od poczęcia do naturalnej śmierci, przed aborcją, eutanazją i rozpowszechnioną „cywilizacją śmierci”."
 },
 "b124": {
-"content": "Ogłoszona po kryzysie finansowym 2008 roku, „Miłość w prawdzie” stosuje katolicką naukę społeczną do globalizacji, gospodarki, techniki i środowiska.\n\nBenedykt dowodzi, że prawdziwy rozwój musi…"
+"content": "Ogłoszona po kryzysie finansowym 2008 roku, „Miłość w prawdzie” stosuje katolicką naukę społeczną do globalizacji, gospodarki, techniki i środowiska."
 },
 "b125": {
-"content": "„Światło wiary” zaczął pisać papież Benedykt XVI, a ukończył papież Franciszek, dopełniając tryptyk z encyklikami Benedykta o miłości i nadziei.\n\nPrzedstawia wiarę jako światło oświetlające całe…"
+"content": "„Światło wiary” zaczął pisać papież Benedykt XVI, a ukończył papież Franciszek, dopełniając tryptyk z encyklikami Benedykta o miłości i nadziei."
 },
 "b126": {
-"content": "W tej adhortacji apostolskiej o powołaniu do świętości w dzisiejszym świecie Franciszek podkreśla, że świętość jest dla wszystkich, nie tylko dla duchownych i zakonników. Mówi o „świętych z…"
+"content": "W tej adhortacji apostolskiej o powołaniu do świętości w dzisiejszym świecie Franciszek podkreśla, że świętość jest dla wszystkich, nie tylko dla duchownych i zakonników."
 },
 "b127": {
-"content": "Z tytułem zaczerpniętym od św. Franciszka z Asyżu, ta encyklika o braterstwie i przyjaźni społecznej ukazała się w czasie pandemii COVID-19.\n\nOpierając się na przypowieści o miłosiernym…"
+"content": "Z tytułem zaczerpniętym od św. Franciszka z Asyżu, ta encyklika o braterstwie i przyjaźni społecznej ukazała się w czasie pandemii COVID-19.\n\nOpierając się na przypowieści o miłosiernym Samarytaninie, wzywa do miłości przekraczającej wszelkie granice i porusza kwestie migracji, polaryzacji, wojny, kary śmierci i potrzeby dialogu w życiu publicznym."
 },
 "b128": {
-"content": "Zwięzłe streszczenie Katechizmu Kościoła Katolickiego w 598 pytaniach i odpowiedziach, przygotowane pod kierunkiem kardynała Ratzingera i wydane wkrótce po tym, jak został papieżem Benedyktem…"
+"content": "Zwięzłe streszczenie Katechizmu Kościoła Katolickiego w 598 pytaniach i odpowiedziach, przygotowane pod kierunkiem kardynała Ratzingera i wydane wkrótce po tym, jak został papieżem Benedyktem XVI."
 },
 "b129": {
-"content": "Katechizm Kościoła Katolickiego dla młodych powstał z myślą o młodzieży i został zaprezentowany podczas Światowych Dni Młodzieży w Madrycie w 2011 roku, z przedmową papieża Benedykta XVI.\n\nW 527…"
+"content": "Katechizm Kościoła Katolickiego dla młodych powstał z myślą o młodzieży i został zaprezentowany podczas Światowych Dni Młodzieży w Madrycie w 2011 roku, z przedmową papieża Benedykta XVI."
 },
 "b130": {
-"content": "Dom Columba Marmion był urodzonym w Irlandii opatem benedyktyńskim w Maredsous w Belgii. Jego konferencje, zebrane w tej książce, przedstawiają życie chrześcijańskie jako uczestnictwo w życiu…"
+"content": "Dom Columba Marmion był urodzonym w Irlandii opatem benedyktyńskim w Maredsous w Belgii."
 },
 "b131": {
-"content": "Antonin-Dalmace Sertillanges, francuski dominikanin, napisał ten praktyczny przewodnik dla każdego, kto jest powołany do życia poświęconego nauce. Opierając się na św. Tomaszu z Akwinu, traktuje…"
+"content": "Antonin-Dalmace Sertillanges, francuski dominikanin, napisał ten praktyczny przewodnik dla każdego, kto jest powołany do życia poświęconego nauce."
 },
 "b132": {
-"content": "Niemiecki teolog Karl Adam napisał ten portret Kościoła katolickiego jako żywego Ciała Chrystusa, wspólnoty wiary, kultu i miłości, a nie jedynie instytucji.\n\nByła szeroko czytana w dziesięcioleciach…"
+"content": "Niemiecki teolog Karl Adam napisał ten portret Kościoła katolickiego jako żywego Ciała Chrystusa, wspólnoty wiary, kultu i miłości, a nie jedynie instytucji."
 },
 "b133": {
-"content": "Angielsko-francuski pisarz Hilaire Belloc dowodzi w tej prowokacyjnej historii, że wiara katolicka stworzyła cywilizację europejską, a Cesarstwo Rzymskie nie zostało zniszczone, lecz przeszło w…"
+"content": "Angielsko-francuski pisarz Hilaire Belloc dowodzi w tej prowokacyjnej historii, że wiara katolicka stworzyła cywilizację europejską, a Cesarstwo Rzymskie nie zostało zniszczone, lecz przeszło w Kościół."
 },
 "b134": {
-"content": "Belloc omawia pięć wielkich wyzwań dla Kościoła: arianizm, islam, albigensów, reformację i to, co nazwał „nowoczesnym atakiem” — materializm odrzucający wszelką religię.\n\nNapisana z charakterystyczną…"
+"content": "Belloc omawia pięć wielkich wyzwań dla Kościoła: arianizm, islam, albigensów, reformację i to, co nazwał „nowoczesnym atakiem” — materializm odrzucający wszelką religię."
 },
 "b135": {
-"content": "To obszerne dzieło czołowego dominikańskiego teologa w Rzymie (którego uczniem był przyszły papież Jan Paweł II) opisuje życie duchowe w trzech etapach: drogę oczyszczenia początkujących, drogę…"
+"content": "To obszerne dzieło czołowego dominikańskiego teologa w Rzymie (którego uczniem był przyszły papież Jan Paweł II) opisuje życie duchowe w trzech etapach: drogę oczyszczenia początkujących, drogę oświecenia postępujących i drogę zjednoczenia doskonałych."
 },
 "b136": {
-"content": "Francuski jezuita Henri de Lubac sięgnął do Ojców Kościoła, by pokazać, że wiara katolicka jest z samej swej natury społeczna: zbawienie nie jest wyłącznie indywidualne, lecz jest zgromadzeniem całej…"
+"content": "Francuski jezuita Henri de Lubac sięgnął do Ojców Kościoła, by pokazać, że wiara katolicka jest z samej swej natury społeczna: zbawienie nie jest wyłącznie indywidualne, lecz jest zgromadzeniem całej ludzkości w jednym Ciele Chrystusa."
 },
 "b137": {
-"content": "Niemiecki filozof Dietrich von Hildebrand, zdecydowany przeciwnik nazistów, który uciekł z Europy do Stanów Zjednoczonych, opisuje wewnętrzne postawy, które pozwalają człowiekowi zostać przemienionym…"
+"content": "Niemiecki filozof Dietrich von Hildebrand, zdecydowany przeciwnik nazistów, który uciekł z Europy do Stanów Zjednoczonych, opisuje wewnętrzne postawy, które pozwalają człowiekowi zostać przemienionym przez Chrystusa."
 },
 "b138": {
-"content": "Caryll Houselander, angielska świecka mistyczka i artystka, rozważa Najświętszą Maryję Pannę jako pustą trzcinę, przez którą płynie muzyka Boga.\n\nPokazuje, jak pustka, oczekiwanie i ukryte życie…"
+"content": "Caryll Houselander, angielska świecka mistyczka i artystka, rozważa Najświętszą Maryję Pannę jako pustą trzcinę, przez którą płynie muzyka Boga."
 },
 "b139": {
-"content": "W jednej ze swoich najpoczytniejszych książek Fulton Sheen mierzy się z niepokojem i frustracją współczesnego człowieka, zestawiając spostrzeżenia psychologii z chrześcijańskim rozumieniem grzechu…"
+"content": "W jednej ze swoich najpoczytniejszych książek Fulton Sheen mierzy się z niepokojem i frustracją współczesnego człowieka, zestawiając spostrzeżenia psychologii z chrześcijańskim rozumieniem grzechu, winy i łaski."
 },
 "b140": {
-"content": "Klasyczna książka Sheena o małżeństwie dowodzi, że do trwałego małżeństwa potrzeba trojga: męża, żony i Boga. Z charakterystycznym dowcipem rozważa różnicę między miłością a zwykłym pociągiem, sens…"
+"content": "Klasyczna książka Sheena o małżeństwie dowodzi, że do trwałego małżeństwa potrzeba trojga: męża, żony i Boga."
 },
 "b141": {
-"content": "Mnich trapista Thomas Merton dzieli się krótkimi refleksjami o modlitwie kontemplacyjnej, prawdziwym i fałszywym „ja” oraz odnajdywaniu Boga w ciszy.\n\nPoprawiona i rozszerzona wersja jego Posiewu…"
+"content": "Mnich trapista Thomas Merton dzieli się krótkimi refleksjami o modlitwie kontemplacyjnej, prawdziwym i fałszywym „ja” oraz odnajdywaniu Boga w ciszy."
 },
 "b142": {
-"content": "Napisane, gdy był młodym biskupem w Krakowie, i oparte na latach rozmów z młodymi parami, filozoficzne studium Wojtyły o miłości i płciowości opiera się na „normie personalistycznej”: osoby nigdy nie…"
+"content": "Napisane, gdy był młodym biskupem w Krakowie, i oparte na latach rozmów z młodymi parami, filozoficzne studium Wojtyły o miłości i płciowości opiera się na „normie personalistycznej”: osoby nigdy nie wolno traktować jedynie jako środka, lecz tylko kochać."
 },
 "b143": {
-"content": "W tej krótkiej, lecz wymagającej książce szwajcarski teolog Hans Urs von Balthasar dowodzi, że wiara chrześcijańska jest wiarygodna nie tyle dzięki dowodom historycznym czy argumentom filozoficznym…"
+"content": "W tej krótkiej, lecz wymagającej książce szwajcarski teolog Hans Urs von Balthasar dowodzi, że wiara chrześcijańska jest wiarygodna nie tyle dzięki dowodom historycznym czy argumentom filozoficznym, ile dzięki chwale samoudzielającej się miłości Boga objawionej w Chrystusie."
 },
 "b144": {
-"content": "Edyta Stein pisała to studium o św. Janie od Krzyża na 400. rocznicę jego urodzin, gdy w 1942 roku aresztowało ją gestapo. Zginęła w Auschwitz kilka dni później, a rękopis pozostał…"
+"content": "Edyta Stein pisała to studium o św. Janie od Krzyża na 400. rocznicę jego urodzin, gdy w 1942 roku aresztowało ją gestapo. Zginęła w Auschwitz kilka dni później, a rękopis pozostał niedokończony."
 },
 "b145": {
-"content": "Założyciel Opus Dei zebrał 999 krótkich punktów do rozważania, napisanych, by pomóc zwykłym ludziom szukać świętości w pracy i codziennym życiu.\n\nKrótkie, bezpośrednie myśli o modlitwie, charakterze…"
+"content": "Założyciel Opus Dei zebrał 999 krótkich punktów do rozważania, napisanych, by pomóc zwykłym ludziom szukać świętości w pracy i codziennym życiu."
 },
 "b146": {
-"content": "Powieść Willi Cather opowiada o francuskim biskupie misjonarzu Jeanie Marie Latourze i jego przyjacielu, ks. Josephie Vaillancie, budujących Kościół na rozległym terytorium Nowego Meksyku w XIX…"
+"content": "Powieść Willi Cather opowiada o francuskim biskupie misjonarzu Jeanie Marie Latourze i jego przyjacielu, ks. Josephie Vaillancie, budujących Kościół na rozległym terytorium Nowego Meksyku w XIX wieku."
 },
 "b147": {
-"content": "Evelyn Waugh, świeży konwertyta, napisał tę barwną biografię elżbietańskiego jezuity męczennika św. Edmunda Campiona, a dochód z niej przekazał Campion Hall w Oksfordzie.\n\nZ kunsztem powieściopisarza…"
+"content": "Evelyn Waugh, świeży konwertyta, napisał tę barwną biografię elżbietańskiego jezuity męczennika św. Edmunda Campiona, a dochód z niej przekazał Campion Hall w Oksfordzie."
 },
 "b148": {
-"content": "Osadzoną w Londynie w czasie Blitzu i po nim powieść Greene’a opowiada pisarz, którego kochanka, Sarah, nagle zrywa ich romans. Szukając przyczyny, odkrywa, że złożyła ona obietnicę Bogu, w którego…"
+"content": "Osadzoną w Londynie w czasie Blitzu i po nim powieść Greene’a opowiada pisarz, którego kochanka, Sarah, nagle zrywa ich romans."
 },
 "b149": {
-"content": "Binx Bolling, makler z Nowego Orleanu, który zatraca się w filmach, wyrusza na „poszukiwanie” sensu w tygodniu przed Mardi Gras.\n\nWalker Percy, konwertyta i lekarz, który został powieściopisarzem, z…"
+"content": "Binx Bolling, makler z Nowego Orleanu, który zatraca się w filmach, wyrusza na „poszukiwanie” sensu w tygodniu przed Mardi Gras."
 },
 "b150": {
-"content": "Pierwsza powieść Flannery O’Connor opowiada o Hazelu Motesie, młodym weteranie, który zakłada „Kościół bez Chrystusa”, by uciec przed Jezusem, który go prześladuje.\n\nMroczna, komiczna i brutalna…"
+"content": "Pierwsza powieść Flannery O’Connor opowiada o Hazelu Motesie, młodym weteranie, który zakłada „Kościół bez Chrystusa”, by uciec przed Jezusem, który go prześladuje."
 },
 "b151": {
-"content": "Ojciec Eliasz Schäfer, ocalały z Zagłady, który został karmelitą, zostaje wysłany przez papieża z tajną misją, by stawić czoło charyzmatycznemu przywódcy politycznemu, który może być…"
+"content": "Ojciec Eliasz Schäfer, ocalały z Zagłady, który został karmelitą, zostaje wysłany przez papieża z tajną misją, by stawić czoło charyzmatycznemu przywódcy politycznemu, który może być Antychrystem."
 },
 "b152": {
-"content": "Napisane w hołdzie dla książki Romana Guardiniego o tym samym tytule, studium kardynała Ratzingera zgłębia sens kultu chrześcijańskiego: jego korzenie w Starym Testamencie, ukierunkowanie ku Bogu…"
+"content": "Napisane w hołdzie dla książki Romana Guardiniego o tym samym tytule, studium kardynała Ratzingera zgłębia sens kultu chrześcijańskiego: jego korzenie w Starym Testamencie, ukierunkowanie ku Bogu oraz miejsce świętego czasu i przestrzeni, sztuki, muzyki i gestów."
 },
 "b153": {
-"content": "Dwaj filozofowie z Boston College przedstawiają jasne, zwięzłe argumenty za istnieniem Boga, bóstwem Chrystusa, zmartwychwstaniem, życiem po śmierci i wiarygodnością Pisma Świętego oraz odpowiadają…"
+"content": "Dwaj filozofowie z Boston College przedstawiają jasne, zwięzłe argumenty za istnieniem Boga, bóstwem Chrystusa, zmartwychwstaniem, życiem po śmierci i wiarygodnością Pisma Świętego oraz odpowiadają na częste zarzuty, jak problem zła."
 },
 "b154": {
-"content": "Scott Hahn, były pastor prezbiteriański, który został katolikiem, pokazuje, jak Apokalipsa opisuje niebiańską liturgię, którą każda Msza uobecnia na ziemi.\n\nOmawiając kolejne części Mszy, łączy je z…"
+"content": "Scott Hahn, były pastor prezbiteriański, który został katolikiem, pokazuje, jak Apokalipsa opisuje niebiańską liturgię, którą każda Msza uobecnia na ziemi."
 },
 "b155": {
-"content": "Scott i Kimberly Hahn opowiadają, w naprzemiennych rozdziałach, o swojej drodze od protestantyzmu ewangelikalnego do Kościoła katolickiego, w tym o napięciu, jakie ich przekonania wywołały w…"
+"content": "Scott i Kimberly Hahn opowiadają, w naprzemiennych rozdziałach, o swojej drodze od protestantyzmu ewangelikalnego do Kościoła katolickiego, w tym o napięciu, jakie ich przekonania wywołały w małżeństwie, gdy Scott nawrócił się lata przed Kimberly."
 },
 "b156": {
-"content": "Biblista Brant Pitre bada żydowskie nadzieje na nową Paschę, nową mannę i chleby pokładne w Świątyni i pokazuje, jak Jezus wypełnił je podczas Ostatniej Wieczerzy.\n\nKsiążka przekonująco uzasadnia…"
+"content": "Biblista Brant Pitre bada żydowskie nadzieje na nową Paschę, nową mannę i chleby pokładne w Świątyni i pokazuje, jak Jezus wypełnił je podczas Ostatniej Wieczerzy."
 },
 "b157": {
-"content": "Ta mała, ukochana książka wyjaśnia, dlaczego pokój serca jest niezbędny w życiu duchowym i jak go tracimy przez lęk, skrupuły i chęć kontrolowania wszystkiego.\n\nO. Philippe daje proste rady o ufności…"
+"content": "Ta mała, ukochana książka wyjaśnia, dlaczego pokój serca jest niezbędny w życiu duchowym i jak go tracimy przez lęk, skrupuły i chęć kontrolowania wszystkiego."
 },
 "b158": {
-"content": "Te samodzielne rekolekcje przygotowują czytelników do zawierzenia Maryi w ciągu trzydziestu trzech dni, w oparciu o nauczanie czterech wielkich świętych maryjnych: św. Ludwika de Montfort, św.…"
+"content": "Te samodzielne rekolekcje przygotowują czytelników do zawierzenia Maryi w ciągu trzydziestu trzech dni, w oparciu o nauczanie czterech wielkich świętych maryjnych: św. Ludwika de Montfort, św. Maksymiliana Kolbego, św. Teresy z Kalkuty i św. Jana Pawła II.\n\nKrótkie codzienne czytania uczyniły je popularnymi w parafiach i małych grupach."
 },
 "b159": {
-"content": "W tym obszernym wywiadzie kardynał Robert Sarah z Gwinei rozważa potrzebę ciszy w świecie uzależnionym od hałasu. Dowodzi, że Bóg mówi w ciszy i że możemy Go usłyszeć tylko wtedy, gdy nauczymy się…"
+"content": "W tym obszernym wywiadzie kardynał Robert Sarah z Gwinei rozważa potrzebę ciszy w świecie uzależnionym od hałasu. Dowodzi, że Bóg mówi w ciszy i że możemy Go usłyszeć tylko wtedy, gdy nauczymy się milczeć."
 },
 "b160": {
-"content": "O. Walter Ciszek, amerykański jezuita, potajemnie przedostał się do Związku Radzieckiego w 1940 roku i spędził dwadzieścia trzy lata w więzieniach, na Łubiance i w łagrach na Syberii, zanim został…"
+"content": "O. Walter Ciszek, amerykański jezuita, potajemnie przedostał się do Związku Radzieckiego w 1940 roku i spędził dwadzieścia trzy lata w więzieniach, na Łubiance i w łagrach na Syberii, zanim został uwolniony w ramach wymiany więźniów."
 },
 "b161": {
-"content": "Pobożny katolik ze szkockich Highlands i zapalczywy ateista umawiają się na pojedynek o religię, ale policja, prasa i cały nowoczesny świat bez przerwy im przeszkadzają.\n\nUciekając przez Anglię, dwaj…"
+"content": "Pobożny katolik ze szkockich Highlands i zapalczywy ateista umawiają się na pojedynek o religię, ale policja, prasa i cały nowoczesny świat bez przerwy im przeszkadzają."
 },
 "b162": {
-"content": "Napisana kilka lat po przyjęciu autora do Kościoła w 1922 roku, krótka książka Chestertona opisuje etapy, przez które przechodzi człowiek zbliżający się do wiary katolickiej: najpierw traktuje ją…"
+"content": "Napisana kilka lat po przyjęciu autora do Kościoła w 1922 roku, krótka książka Chestertona opisuje etapy, przez które przechodzi człowiek zbliżający się do wiary katolickiej: najpierw traktuje ją protekcjonalnie, potem ją odkrywa, wreszcie przed nią ucieka, zanim się podda."
 },
 "b163": {
-"content": "Ronald Knox, duchowny anglikański, który został kapłanem katolickim, z jasnością i dowcipem wyjaśnia, dlaczego wierzy w to, czego naucza Kościół katolicki, od istnienia Boga po autorytet…"
+"content": "Ronald Knox, duchowny anglikański, który został kapłanem katolickim, z jasnością i dowcipem wyjaśnia, dlaczego wierzy w to, czego naucza Kościół katolicki, od istnienia Boga po autorytet Kościoła."
 },
 "b164": {
-"content": "Włosko-niemiecki kapłan Romano Guardini analizuje, jak epoka nowożytna, ufna w naturę, autonomiczną jednostkę i kulturę, ustępuje czemuś nowemu: epoce społeczeństwa masowego i ogromnej potęgi…"
+"content": "Włosko-niemiecki kapłan Romano Guardini analizuje, jak epoka nowożytna, ufna w naturę, autonomiczną jednostkę i kulturę, ustępuje czemuś nowemu: epoce społeczeństwa masowego i ogromnej potęgi technicznej bez odpowiedniego wzrostu sumienia."
 },
 "b165": {
-"content": "Józefa Menéndez była hiszpańską siostrą koadiutorką ze Zgromadzenia Najświętszego Serca, która zmarła w wieku trzydziestu trzech lat w 1923 roku. Przełożone spisywały orędzia, które według niej…"
+"content": "Józefa Menéndez była hiszpańską siostrą koadiutorką ze Zgromadzenia Najświętszego Serca, która zmarła w wieku trzydziestu trzech lat w 1923 roku."
 },
 "b166": {
-"content": "Listy Teresy do sióstr, kuzynek i dwóch kapłanów misjonarzy, których przyjęła za duchowych braci, ukazują małą drogę w działaniu, jej własnymi słowami i bez redakcji, jakiej poddano…"
+"content": "Listy Teresy do sióstr, kuzynek i dwóch kapłanów misjonarzy, których przyjęła za duchowych braci, ukazują małą drogę w działaniu, jej własnymi słowami i bez redakcji, jakiej poddano autobiografię."
 },
 "b167": {
-"content": "Jedna z najczęściej czytanych ksiąg pierwotnego Kościoła, Pasterz, zawiera widzenia, które Hermas, były niewolnik w Rzymie, otrzymał od niewiasty uosabiającej Kościół i od anioła w postaci…"
+"content": "Jedna z najczęściej czytanych ksiąg pierwotnego Kościoła, Pasterz, zawiera widzenia, które Hermas, były niewolnik w Rzymie, otrzymał od niewiasty uosabiającej Kościół i od anioła w postaci pasterza."
 },
 "b168": {
-"content": "Krótki, elegancki list nieznanego chrześcijanina do dociekliwego poganina imieniem Diognet, wyjaśniający, dlaczego chrześcijanie odrzucają bożki i ofiary żydowskie i dlaczego się wzajemnie…"
+"content": "Krótki, elegancki list nieznanego chrześcijanina do dociekliwego poganina imieniem Diognet, wyjaśniający, dlaczego chrześcijanie odrzucają bożki i ofiary żydowskie i dlaczego się wzajemnie miłują."
 },
 "b169": {
-"content": "List Kościoła w Smyrnie opisujący pojmanie i śmierć jego sędziwego biskupa, św. Polikarpa, ucznia apostoła Jana. Nakłaniany, by złorzeczył Chrystusowi, odpowiedział, że służy Mu od osiemdziesięciu…"
+"content": "List Kościoła w Smyrnie opisujący pojmanie i śmierć jego sędziwego biskupa, św. Polikarpa, ucznia apostoła Jana."
 },
 "b170": {
-"content": "Polikarp napisał do Kościoła w Filippi, który prosił go o listy św. Ignacego Antiocheńskiego. Zachęca adresatów do wiary, sprawiedliwości i cierpliwości oraz przestrzega przed chciwością i fałszywą…"
+"content": "Polikarp napisał do Kościoła w Filippi, który prosił go o listy św. Ignacego Antiocheńskiego. Zachęca adresatów do wiary, sprawiedliwości i cierpliwości oraz przestrzega przed chciwością i fałszywą nauką."
 },
 "b171": {
-"content": "Justyn opowiada o swoim nawróceniu od filozofii do Chrystusa i o długiej dyspucie z żydowskim nauczycielem imieniem Tryfon w Efezie.\n\nNa podstawie Starego Testamentu dowodzi, że Jezus jest Mesjaszem…"
+"content": "Justyn opowiada o swoim nawróceniu od filozofii do Chrystusa i o długiej dyspucie z żydowskim nauczycielem imieniem Tryfon w Efezie."
 },
 "b172": {
-"content": "Trzy księgi skierowane przez biskupa Antiochii do przyjaciela poganina, wyjaśniające wiarę chrześcijańską w jednego Stwórcę i broniące Pisma Świętego przed pogańskimi mitami.\n\nTeofil jest pierwszym…"
+"content": "Trzy księgi skierowane przez biskupa Antiochii do przyjaciela poganina, wyjaśniające wiarę chrześcijańską w jednego Stwórcę i broniące Pisma Świętego przed pogańskimi mitami."
 },
 "b173": {
-"content": "Znaczną część tej relacji napisała sama Perpetua, młoda szlachcianka i karmiąca matka z Kartaginy, w więzieniu, oczekując na męczeństwo wraz ze swoją niewolnicą Felicytą i innymi…"
+"content": "Znaczną część tej relacji napisała sama Perpetua, młoda szlachcianka i karmiąca matka z Kartaginy, w więzieniu, oczekując na męczeństwo wraz ze swoją niewolnicą Felicytą i innymi katechumenami."
 },
 "b174": {
-"content": "Klemens, kierownik szkoły katechetycznej w Aleksandrii, przedstawia Chrystusa jako Boskiego Nauczyciela, który wychowuje swoje dzieci do życia w cnocie.\n\nDzieło daje szczegółowe i często zaskakujące…"
+"content": "Klemens, kierownik szkoły katechetycznej w Aleksandrii, przedstawia Chrystusa jako Boskiego Nauczyciela, który wychowuje swoje dzieci do życia w cnocie."
 },
 "b175": {
-"content": "Kazanie o bogatym młodzieńcu z 10. rozdziału Ewangelii Marka. Klemens dowodzi, że bogactwo samo w sobie nie jest potępione; liczy się oderwanie serca i hojne używanie bogactw dla innych.\n\nKończy się…"
+"content": "Kazanie o bogatym młodzieńcu z 10. rozdziału Ewangelii Marka. Klemens dowodzi, że bogactwo samo w sobie nie jest potępione; liczy się oderwanie serca i hojne używanie bogactw dla innych."
 },
 "b176": {
-"content": "Pierwsza próba systematycznej teologii chrześcijańskiej, obejmująca Boga, Trójcę, stworzenie, istoty rozumne, wolną wolę i interpretację Pisma Świętego.\n\nOrygenes był genialnym i pobożnym…"
+"content": "Pierwsza próba systematycznej teologii chrześcijańskiej, obejmująca Boga, Trójcę, stworzenie, istoty rozumne, wolną wolę i interpretację Pisma Świętego."
 },
 "b177": {
-"content": "Odpowiedź punkt po punkcie na Prawdziwe słowo, atak na chrześcijaństwo pogańskiego filozofa Celsusa.\n\nOrygenes odpowiada na zarzuty, że chrześcijanie są ciemni i łatwowierni, broni cudów i…"
+"content": "Odpowiedź punkt po punkcie na Prawdziwe słowo, atak na chrześcijaństwo pogańskiego filozofa Celsusa."
 },
 "b178": {
-"content": "Napisany w czasie schizmy w Rzymie i Kartaginie po prześladowaniu Decjusza, traktat ten podkreśla, że jest jeden Kościół, zbudowany na Piotrze, i że nikt nie może się od niego odłączyć, nie…"
+"content": "Napisany w czasie schizmy w Rzymie i Kartaginie po prześladowaniu Decjusza, traktat ten podkreśla, że jest jeden Kościół, zbudowany na Piotrze, i że nikt nie może się od niego odłączyć, nie opuszczając Chrystusa."
 },
 "b179": {
-"content": "Piękny komentarz do Ojcze nasz, zdanie po zdaniu, napisany dla chrześcijan Kartaginy.\n\nCyprian wyjaśnia, że modlimy się w liczbie mnogiej, bo jesteśmy jednym ludem, a „chleb powszedni” oznacza…"
+"content": "Piękny komentarz do Ojcze nasz, zdanie po zdaniu, napisany dla chrześcijan Kartaginy."
 },
 "b180": {
-"content": "Afrykański pisarz Tertulian dowodzi, że heretycy nie mają nawet prawa korzystać z Pisma Świętego, bo należy ono do Kościoła, który otrzymał je od apostołów.\n\nPrawdziwą wiarę można znaleźć w…"
+"content": "Afrykański pisarz Tertulian dowodzi, że heretycy nie mają nawet prawa korzystać z Pisma Świętego, bo należy ono do Kościoła, który otrzymał je od apostołów."
 },
 "b181": {
-"content": "Najstarszy zachowany traktat o którymkolwiek z sakramentów. Tertulian wyjaśnia, dlaczego do chrztu wybrano wodę, opisuje obrzęd z namaszczeniem i nałożeniem rąk oraz odpowiada tym, którzy twierdzili…"
+"content": "Najstarszy zachowany traktat o którymkolwiek z sakramentów."
 },
 "b182": {
-"content": "Wdzięczny łaciński dialog osadzony na plaży w Ostii, w którym chrześcijanin Oktawiusz odpowiada swemu przyjacielowi poganinowi Cecyliuszowi, który przesłał pocałunek posągowi Serapisa.\n\nOktawiusz…"
+"content": "Wdzięczny łaciński dialog osadzony na plaży w Ostii, w którym chrześcijanin Oktawiusz odpowiada swemu przyjacielowi poganinowi Cecyliuszowi, który przesłał pocałunek posągowi Serapisa."
 },
 "b183": {
-"content": "Laktancjusz, słynny nauczyciel retoryki, napisał to pierwsze łacińskie streszczenie wiary chrześcijańskiej w czasie Wielkiego Prześladowania, by pokazać wykształconym poganom, że chrześcijaństwo jest…"
+"content": "Laktancjusz, słynny nauczyciel retoryki, napisał to pierwsze łacińskie streszczenie wiary chrześcijańskiej w czasie Wielkiego Prześladowania, by pokazać wykształconym poganom, że chrześcijaństwo jest prawdziwą mądrością i prawdziwą religią."
 },
 "b184": {
-"content": "Pierwsza historia Kościoła, od apostołów do zwycięstwa Konstantyna. Euzebiusz wylicza biskupów wielkich Kościołów, opisuje męczenników i cytuje wiele dawnych pism, które inaczej by zaginęły.\n\nNiemal…"
+"content": "Pierwsza historia Kościoła, od apostołów do zwycięstwa Konstantyna. Euzebiusz wylicza biskupów wielkich Kościołów, opisuje męczenników i cytuje wiele dawnych pism, które inaczej by zaginęły."
 },
 "b185": {
-"content": "Wielka obrona przez Atanazego nauki Soboru Nicejskiego, że Syn jest „współistotny” Ojcu.\n\nOdpowiada kolejno na ulubione teksty dowodowe arian i pokazuje, że gdyby Syn był stworzeniem, nie mógłby…"
+"content": "Wielka obrona przez Atanazego nauki Soboru Nicejskiego, że Syn jest „współistotny” Ojcu."
 },
 "b186": {
-"content": "Prolog i dwadzieścia trzy katechezy wygłoszone w kościele Grobu Świętego dla przygotowujących się do chrztu w Wielkanoc i dla nowo ochrzczonych.\n\nPierwsze osiemnaście objaśnia jerozolimskie Credo.…"
+"content": "Prolog i dwadzieścia trzy katechezy wygłoszone w kościele Grobu Świętego dla przygotowujących się do chrztu w Wielkanoc i dla nowo ochrzczonych.\n\nPierwsze osiemnaście objaśnia jerozolimskie Credo."
 },
 "b187": {
-"content": "Pięć kazań wygłoszonych w Konstantynopolu, które przyniosły Grzegorzowi tytuł „Teologa”. Broni bóstwa Syna i Ducha Świętego i wyjaśnia, jak Bóg może być jeden i w trzech Osobach.\n\nMiały…"
+"content": "Pięć kazań wygłoszonych w Konstantynopolu, które przyniosły Grzegorzowi tytuł „Teologa”. Broni bóstwa Syna i Ducha Świętego i wyjaśnia, jak Bóg może być jeden i w trzech Osobach."
 },
 "b188": {
-"content": "Dziewięć wielkopostnych homilii o sześciu dniach stworzenia z Księgi Rodzaju, wygłoszonych przez Bazylego do ludu pracującego Cezarei.\n\nBazyli zachwyca się pięknem i ładem przyrody, od ryb i ptaków…"
+"content": "Dziewięć wielkopostnych homilii o sześciu dniach stworzenia z Księgi Rodzaju, wygłoszonych przez Bazylego do ludu pracującego Cezarei."
 },
 "b189": {
-"content": "Podręcznik dla nauczycieli wiary, wyjaśniający Trójcę, Wcielenie, chrzest i Eucharystię oraz odpowiadający na zarzuty pogan i Żydów.\n\nGrzegorz wyjaśnia, dlaczego Bóg stał się człowiekiem i jak Ciało…"
+"content": "Podręcznik dla nauczycieli wiary, wyjaśniający Trójcę, Wcielenie, chrzest i Eucharystię oraz odpowiadający na zarzuty pogan i Żydów."
 },
 "b190": {
-"content": "Napisany jako uzupełnienie Heksaemeronu jego brata Bazylego, traktat ten rozważa stworzenie człowieka na obraz Boży.\n\nGrzegorz zgłębia godność osoby ludzkiej jako „królewskiego” stworzenia…"
+"content": "Napisany jako uzupełnienie Heksaemeronu jego brata Bazylego, traktat ten rozważa stworzenie człowieka na obraz Boży."
 },
 "b191": {
-"content": "Grzegorz opowiada o rozmowie ze swoją umierającą siostrą, św. Makryną, którą nazywa „Nauczycielką”. Opłakując brata Bazylego, pyta ją o śmierć, duszę i zmartwychwstanie ciała.\n\nTo chrześcijańska…"
+"content": "Grzegorz opowiada o rozmowie ze swoją umierającą siostrą, św. Makryną, którą nazywa „Nauczycielką”. Opłakując brata Bazylego, pyta ją o śmierć, duszę i zmartwychwstanie ciała."
 },
 "b192": {
-"content": "Grzegorz najpierw opowiada na nowo historię Mojżesza, a następnie odczytuje ją jako alegorię drogi duszy do Boga: od światła płonącego krzewu przez obłok aż do ciemności góry Synaj, gdzie Boga…"
+"content": "Grzegorz najpierw opowiada na nowo historię Mojżesza, a następnie odczytuje ją jako alegorię drogi duszy do Boga: od światła płonącego krzewu przez obłok aż do ciemności góry Synaj, gdzie Boga znajduje się ponad wszelkimi pojęciami."
 },
 "b193": {
-"content": "Ambroży wyjaśnia nowo ochrzczonym sens obrzędów, które właśnie przyjęli w Wigilię Paschalną: otwarcia uszu, chrztu, namaszczenia i Eucharystii.\n\nJasno naucza, że słowa Chrystusa przemieniają chleb i…"
+"content": "Ambroży wyjaśnia nowo ochrzczonym sens obrzędów, które właśnie przyjęli w Wigilię Paschalną: otwarcia uszu, chrztu, namaszczenia i Eucharystii."
 },
 "b194": {
-"content": "Wzorowane na traktacie Cycerona O powinnościach, dzieło to napisano dla kapłanów Mediolanu, lecz stało się pierwszym chrześcijańskim podręcznikiem etyki.\n\nAmbroży omawia roztropność, sprawiedliwość…"
+"content": "Wzorowane na traktacie Cycerona O powinnościach, dzieło to napisano dla kapłanów Mediolanu, lecz stało się pierwszym chrześcijańskim podręcznikiem etyki."
 },
 "b195": {
-"content": "Ambroży napisał to dzieło dla swojej siostry Marceliny, która otrzymała welon dziewicy konsekrowanej z rąk papieża Liberiusza.\n\nWychwala dziewictwo konsekrowane i stawia jako jego wzór Maryję Pannę…"
+"content": "Ambroży napisał to dzieło dla swojej siostry Marceliny, która otrzymała welon dziewicy konsekrowanej z rąk papieża Liberiusza."
 },
 "b196": {
-"content": "Napisane, gdy Hilary przebywał na wygnaniu w Azji Mniejszej za sprzeciw wobec arianizmu, było pierwszym wielkim łacińskim dziełem o Trójcy Świętej.\n\nHilary broni prawdziwego bóstwa Syna i kończy…"
+"content": "Napisane, gdy Hilary przebywał na wygnaniu w Azji Mniejszej za sprzeciw wobec arianizmu, było pierwszym wielkim łacińskim dziełem o Trójcy Świętej."
 },
 "b197": {
-"content": "Efrem, „Harfa Ducha”, napisał te syryjskie hymny na święto Narodzenia Chrystusa. Zachwycają się paradoksem Wcielenia: Stwórca karmiony piersią matki, Przedwieczny jako małe dziecko.\n\nW hymnach często…"
+"content": "Efrem, „Harfa Ducha”, napisał te syryjskie hymny na święto Narodzenia Chrystusa. Zachwycają się paradoksem Wcielenia: Stwórca karmiony piersią matki, Przedwieczny jako małe dziecko."
 },
 "b198": {
-"content": "Dwadzieścia trzy krótkie traktaty napisane po syryjsku przez mnicha-biskupa z Imperium Perskiego, spoza świata rzymskiego.\n\nAfrahat pisze o wierze, miłości, poście, modlitwie, pokorze i „synach…"
+"content": "Dwadzieścia trzy krótkie traktaty napisane po syryjsku przez mnicha-biskupa z Imperium Perskiego, spoza świata rzymskiego."
 },
 "b199": {
-"content": "Dziewięćdziesiąt kazań wygłoszonych w Antiochii, należących do największych komentarzy do Ewangelii Mateusza z czasów pierwotnego Kościoła.\n\nChryzostom, „złotousty”, swobodnie przechodzi od…"
+"content": "Dziewięćdziesiąt kazań wygłoszonych w Antiochii, należących do największych komentarzy do Ewangelii Mateusza z czasów pierwotnego Kościoła."
 },
 "b200": {
-"content": "Gdy w Antiochii wybuchły zamieszki i lud obalił posągi cesarza i jego rodziny, całe miasto obawiało się strasznej kary.\n\nW niespokojnych tygodniach Wielkiego Postu, które nastąpiły, młody kapłan Jan…"
+"content": "Gdy w Antiochii wybuchły zamieszki i lud obalił posągi cesarza i jego rodziny, całe miasto obawiało się strasznej kary."
 },
 "b201": {
-"content": "Odpowiedź Hieronima Helwidiuszowi, który twierdził, że Maryja miała po Jezusie inne dzieci.\n\nHieronim wykazuje z Pisma Świętego, że „pierworodny” nie oznacza późniejszych dzieci, a „bracia Pańscy”…"
+"content": "Odpowiedź Hieronima Helwidiuszowi, który twierdził, że Maryja miała po Jezusie inne dzieci."
 },
 "b202": {
-"content": "Krótka i urocza opowieść Hieronima o św. Pawle z Teb, który uciekł przed prześladowaniem Decjusza i żył samotnie na egipskiej pustyni przez około dziewięćdziesiąt lat.\n\nOpowiada o odwiedzinach św.…"
+"content": "Krótka i urocza opowieść Hieronima o św. Pawle z Teb, który uciekł przed prześladowaniem Decjusza i żył samotnie na egipskiej pustyni przez około dziewięćdziesiąt lat."
 },
 "b203": {
-"content": "Ponad sto listów wielkiego tłumacza Biblii, pisanych do przyjaciół, papieży, mnichów i szlachetnych Rzymianek, które prowadził w studiowaniu Pisma Świętego.\n\nObejmują zarówno kierownictwo duchowe i…"
+"content": "Ponad sto listów wielkiego tłumacza Biblii, pisanych do przyjaciół, papieży, mnichów i szlachetnych Rzymianek, które prowadził w studiowaniu Pisma Świętego."
 },
 "b204": {
-"content": "Piętnaście ksiąg, w których Augustyn najpierw przedstawia na podstawie Pisma wiarę Kościoła w Trójcę, a potem szuka jej zrozumienia.\n\nZnajduje obrazy Trójcy w duszy ludzkiej — w pamięci, rozumie i…"
+"content": "Piętnaście ksiąg, w których Augustyn najpierw przedstawia na podstawie Pisma wiarę Kościoła w Trójcę, a potem szuka jej zrozumienia."
 },
 "b205": {
-"content": "„Podręcznik” o wierze, nadziei i miłości, napisany na prośbę świeckiego imieniem Wawrzyniec.\n\nIdąc za Credo w sprawie wiary i za Ojcze nasz w sprawie nadziei, Augustyn daje zwięzłe streszczenie…"
+"content": "„Podręcznik” o wierze, nadziei i miłości, napisany na prośbę świeckiego imieniem Wawrzyniec."
 },
 "b206": {
-"content": "Sto dwadzieścia cztery kazania o Ewangelii Jana, wygłoszone do prostego ludu Hippony.\n\nAugustyn rozważa Chrystusa, Słowo, które stało się ciałem, sakramenty wypływające z Jego boku i miłość, która…"
+"content": "Sto dwadzieścia cztery kazania o Ewangelii Jana, wygłoszone do prostego ludu Hippony."
 },
 "b207": {
-"content": "Dziesięć kazań z tygodnia wielkanocnego o Pierwszym Liście Jana, liście miłości.\n\nAugustyn naucza, że miłość jest znakiem prawdziwego chrześcijanina i Kościoła oraz że miłość Boga i bliźniego jest…"
+"content": "Dziesięć kazań z tygodnia wielkanocnego o Pierwszym Liście Jana, liście miłości."
 },
 "b208": {
-"content": "Komentarz Augustyna do wszystkich stu pięćdziesięciu psalmów, w dużej części kazania wygłoszone do jego ludu.\n\nSłyszy w psalmach głos „całego Chrystusa”, głowy i ciała: czasem modli się sam Chrystus…"
+"content": "Komentarz Augustyna do wszystkich stu pięćdziesięciu psalmów, w dużej części kazania wygłoszone do jego ludu."
 },
 "b209": {
-"content": "Napisany wkrótce po tym, jak Augustyn został kapłanem, komentarz ten przedstawia Kazanie na Górze jako doskonały wzór życia chrześcijańskiego.\n\nŁączy Błogosławieństwa z siedmioma darami Ducha…"
+"content": "Napisany wkrótce po tym, jak Augustyn został kapłanem, komentarz ten przedstawia Kazanie na Górze jako doskonały wzór życia chrześcijańskiego."
 },
 "b210": {
-"content": "Napisane w Cassiciacum na krótko przed chrztem, Solilokwia są dialogiem Augustyna z jego własnym Rozumem o tym, jak poznać Boga i duszę.\n\nZaczynają się długą i poruszającą modlitwą i ukazują…"
+"content": "Napisane w Cassiciacum na krótko przed chrztem, Solilokwia są dialogiem Augustyna z jego własnym Rozumem o tym, jak poznać Boga i duszę."
 },
 "b211": {
-"content": "Św. Paulin z Noli zapytał Augustyna, czy zmarłym pomaga pochówek w pobliżu grobu męczennika.\n\nAugustyn odpowiada, że miejsce pochówku ma mniejsze znaczenie niż modlitwy, Msze i jałmużny ofiarowane za…"
+"content": "Św. Paulin z Noli zapytał Augustyna, czy zmarłym pomaga pochówek w pobliżu grobu męczennika."
 },
 "b212": {
-"content": "Kasjan jako młody mnich przemierzył pustynie Egiptu, a później spisał dwadzieścia cztery rozmowy z wielkimi opatami, których tam spotkał, o modlitwie, rozeznaniu, czystości, przyjaźni i…"
+"content": "Kasjan jako młody mnich przemierzył pustynie Egiptu, a później spisał dwadzieścia cztery rozmowy z wielkimi opatami, których tam spotkał, o modlitwie, rozeznaniu, czystości, przyjaźni i doskonałości."
 },
 "b213": {
-"content": "Napisane dla mnichów w Galii, Instytucje opisują strój, modlitwę i codzienne życie mnichów egipskich.\n\nDruga połowa omawia osiem głównych wad, od obżarstwa po pychę, i środki zaradcze. Lista ta stała…"
+"content": "Napisane dla mnichów w Galii, Instytucje opisują strój, modlitwę i codzienne życie mnichów egipskich.\n\nDruga połowa omawia osiem głównych wad, od obżarstwa po pychę, i środki zaradcze."
 },
 "b214": {
-"content": "Krótki przewodnik, jak odróżnić prawdziwą naukę katolicką od herezji. Wincenty uczy, że trzeba trzymać się tego, w co wierzono wszędzie, zawsze i przez wszystkich.\n\nWyjaśnia też, że doktryna…"
+"content": "Krótki przewodnik, jak odróżnić prawdziwą naukę katolicką od herezji. Wincenty uczy, że trzeba trzymać się tego, w co wierzono wszędzie, zawsze i przez wszystkich."
 },
 "b215": {
-"content": "Dziewięćdziesiąt sześć kazań wygłoszonych przez papieża Leona w Rzymie na święta i okresy roku liturgicznego: Boże Narodzenie, Objawienie Pańskie, Wielki Post, Mękę, Wielkanoc, Zesłanie Ducha…"
+"content": "Dziewięćdziesiąt sześć kazań wygłoszonych przez papieża Leona w Rzymie na święta i okresy roku liturgicznego: Boże Narodzenie, Objawienie Pańskie, Wielki Post, Mękę, Wielkanoc, Zesłanie Ducha Świętego i uroczystość świętych Piotra i Pawła."
 },
 "b216": {
-"content": "List papieża Leona do Flawiana, patriarchy Konstantynopola, wyjaśniający, że Chrystus jest jedną osobą w dwóch naturach, Boskiej i ludzkiej, z których każda działa we wspólnocie z drugą.\n\nGdy…"
+"content": "List papieża Leona do Flawiana, patriarchy Konstantynopola, wyjaśniający, że Chrystus jest jedną osobą w dwóch naturach, Boskiej i ludzkiej, z których każda działa we wspólnocie z drugą."
 },
 "b217": {
-"content": "Biografia św. Marcina z Tours napisana przez przyjaciela, który znał go osobiście, jeszcze za życia Marcina.\n\nOpowiada, jak żołnierz Marcin podzielił się płaszczem z żebrakiem, został mnichem i…"
+"content": "Biografia św. Marcina z Tours napisana przez przyjaciela, który znał go osobiście, jeszcze za życia Marcina."
 },
 "b218": {
-"content": "Ogromny komentarz do Księgi Hioba, rozpoczęty jako konferencje dla mnichów w Konstantynopolu, gdy Grzegorz był tam papieskim legatem.\n\nGrzegorz czyta Hioba w sensie historycznym, alegorycznym i…"
+"content": "Ogromny komentarz do Księgi Hioba, rozpoczęty jako konferencje dla mnichów w Konstantynopolu, gdy Grzegorz był tam papieskim legatem."
 },
 "b219": {
-"content": "Izydor zebrał wiedzę świata starożytnego w dwudziestu księgach, objaśniając pochodzenie słów i rzeczy: gramatykę, medycynę, prawo, teologię, zwierzęta, kamienie, miasta, okręty i wiele…"
+"content": "Izydor zebrał wiedzę świata starożytnego w dwudziestu księgach, objaśniając pochodzenie słów i rzeczy: gramatykę, medycynę, prawo, teologię, zwierzęta, kamienie, miasta, okręty i wiele więcej."
 },
 "b220": {
-"content": "Napisana przez opata góry Synaj, Drabina opisuje życie duchowe w trzydziestu stopniach, od wyrzeczenia się świata przez posłuszeństwo, pokutę, pamięć o śmierci i pokorę aż po cnoty wiary, nadziei i…"
+"content": "Napisana przez opata góry Synaj, Drabina opisuje życie duchowe w trzydziestu stopniach, od wyrzeczenia się świata przez posłuszeństwo, pokutę, pamięć o śmierci i pokorę aż po cnoty wiary, nadziei i miłości."
 },
 "b221": {
-"content": "Cztery grupy po sto krótkich sentencji o miłości Boga i bliźniego, napisane dla mnicha imieniem Elpidiusz.\n\nMaksym uczy, że miłość rodzi się z oderwania i że kto kocha Boga, nie może nie kochać…"
+"content": "Cztery grupy po sto krótkich sentencji o miłości Boga i bliźniego, napisane dla mnicha imieniem Elpidiusz.\n\nMaksym uczy, że miłość rodzi się z oderwania i że kto kocha Boga, nie może nie kochać każdego człowieka."
 },
 "b222": {
-"content": "Trzecia część Źródła poznania Jana Damasceńskiego, jest streszczeniem nauki Ojców greckich o Bogu, stworzeniu, Chrystusie, sakramentach, Maryi, świętych i ikonach.\n\nByła standardowym podręcznikiem…"
+"content": "Trzecia część Źródła poznania Jana Damasceńskiego, jest streszczeniem nauki Ojców greckich o Bogu, stworzeniu, Chrystusie, sakramentach, Maryi, świętych i ikonach."
 },
 "b223": {
-"content": "Trzy traktaty napisane w obronie świętych ikon, gdy cesarz bizantyjski zaczął je niszczyć.\n\nJan dowodzi, że niewidzialnego Boga nie można przedstawić, lecz skoro Bóg stał się widzialny w ciele…"
+"content": "Trzy traktaty napisane w obronie świętych ikon, gdy cesarz bizantyjski zaczął je niszczyć."
 },
 "b224": {
-"content": "Palladiusz spędził lata wśród mnichów Egiptu i Palestyny, a później napisał te portrety mężczyzn i kobiet, których tam poznał, dedykując je Lausosowi, urzędnikowi dworu cesarskiego.\n\nObejmuje wiele…"
+"content": "Palladiusz spędził lata wśród mnichów Egiptu i Palestyny, a później napisał te portrety mężczyzn i kobiet, których tam poznał, dedykując je Lausosowi, urzędnikowi dworu cesarskiego."
 },
 "b225": {
-"content": "Zbiór setek krótkich opowieści i powiedzeń zebranych przez mnicha Jana Moschosa podczas podróży po klasztorach Palestyny, Egiptu, Syrii i Synaju.\n\nDaje żywy obraz życia monastycznego w przededniu…"
+"content": "Zbiór setek krótkich opowieści i powiedzeń zebranych przez mnicha Jana Moschosa podczas podróży po klasztorach Palestyny, Egiptu, Syrii i Synaju."
 },
 "b226": {
-"content": "Dziewięćdziesiąt pięć modlitw, każda zatytułowana „Rozmowa z Bogiem z głębi serca”, napisanych przez ormiańskiego mnicha Grzegorza z Nareku pod koniec życia.\n\nPoeta wyznaje w nich swój grzech i błaga…"
+"content": "Dziewięćdziesiąt pięć modlitw, każda zatytułowana „Rozmowa z Bogiem z głębi serca”, napisanych przez ormiańskiego mnicha Grzegorza z Nareku pod koniec życia."
 },
 "b227": {
-"content": "Filokalia znaczy „umiłowanie piękna”. Ta antologia gromadzi pisma wschodnich mistrzów duchowych od IV do XV wieku o czujności, czystości serca i modlitwie serca.\n\nJest wielkim podręcznikiem modlitwy…"
+"content": "Filokalia znaczy „umiłowanie piękna”. Ta antologia gromadzi pisma wschodnich mistrzów duchowych od IV do XV wieku o czujności, czystości serca i modlitwie serca."
 },
 "b228": {
-"content": "Wędrowny rosyjski pielgrzym słyszy w cerkwi polecenie św. Pawła, by „nieustannie się modlić”, i wyrusza, by się tego nauczyć. Ojciec duchowny uczy go modlitwy Jezusowej i daje mu Filokalię.\n\nJego…"
+"content": "Wędrowny rosyjski pielgrzym słyszy w cerkwi polecenie św. Pawła, by „nieustannie się modlić”, i wyrusza, by się tego nauczyć. Ojciec duchowny uczy go modlitwy Jezusowej i daje mu Filokalię."
 },
 "b229": {
-"content": "Wczesnochrześcijański list, tradycyjnie, choć niepewnie, przypisywany św. Barnabie, który odczytuje Stary Testament jako zapowiedź Chrystusa.\n\nKończy się nauką o „dwóch drogach”, drodze światła i…"
+"content": "Wczesnochrześcijański list, tradycyjnie, choć niepewnie, przypisywany św. Barnabie, który odczytuje Stary Testament jako zapowiedź Chrystusa."
 },
 "b230": {
-"content": "Starożytna liturgia eucharystyczna Kościoła jerozolimskiego, tradycyjnie przypisywana św. Jakubowi, pierwszemu biskupowi miasta.\n\nW niektórych Kościołach wschodnich sprawuje się ją jeszcze w…"
+"content": "Starożytna liturgia eucharystyczna Kościoła jerozolimskiego, tradycyjnie przypisywana św. Jakubowi, pierwszemu biskupowi miasta."
 },
 "b231": {
-"content": "Liturgia eucharystyczna sprawowana przez większość dni w roku w Kościołach bizantyjskich, katolickich i prawosławnych, nazwana od imienia wielkiego arcybiskupa Konstantynopola.\n\nJej modlitwy, ektenie…"
+"content": "Liturgia eucharystyczna sprawowana przez większość dni w roku w Kościołach bizantyjskich, katolickich i prawosławnych, nazwana od imienia wielkiego arcybiskupa Konstantynopola."
 },
 "b232": {
-"content": "Ukochana opowieść chrześcijańska, w której indyjski królewicz Jozafat, trzymany przez ojca z dala od wszelkiej wiedzy o cierpieniu, zostaje nawrócony przez pustelnika Barlaama za pomocą serii…"
+"content": "Ukochana opowieść chrześcijańska, w której indyjski królewicz Jozafat, trzymany przez ojca z dala od wszelkiej wiedzy o cierpieniu, zostaje nawrócony przez pustelnika Barlaama za pomocą serii przypowieści."
 },
 "b233": {
-"content": "Trzy traktaty napisane przeciw ikonoklastom, którzy niszczyli ikony w Cesarstwie Bizantyjskim. Św. Jan wyjaśnia, dlaczego chrześcijanie mogą czcić obrazy: ponieważ niewidzialny Bóg stał się widzialny…"
+"content": "Trzy traktaty napisane przeciw ikonoklastom, którzy niszczyli ikony w Cesarstwie Bizantyjskim."
 },
 "b234": {
 "content": "Krótki pobożny żywot św. Kolumby (Colmcille), irlandzkiego opata, który założył klasztor na Ionie i zaniósł Ewangelię Piktom w Szkocji, oparty na dawnych relacjach o jego proroctwach, cudach i widzeniach."
 },
 "b235": {
-"content": "Listy wielkiego biskupa Mediolanu, pisane do cesarzy, biskupów i przyjaciół. Obejmują jego stanowczą postawę wobec cesarza Teodozjusza po masakrze w Tesalonice, obronę bazylik Kościoła przed ariańską…"
+"content": "Listy wielkiego biskupa Mediolanu, pisane do cesarzy, biskupów i przyjaciół."
 },
 "b236": {
 "content": "Wybór kazań i listów „złotoustego” arcybiskupa Konstantynopola, poprzedzony szkicem jego życia i wygnania. Przekład angielski: Mary H. Allies (1889)."
 },
 "b237": {
-"content": "Dzieła wielkiego nauczyciela szkoły katechetycznej w Aleksandrii: Zachęta do Greków, wzywająca pogan do Chrystusa, prawdziwego Słowa; Wychowawca, przewodnik po chrześcijańskim postępowaniu; oraz…"
+"content": "Dzieła wielkiego nauczyciela szkoły katechetycznej w Aleksandrii: Zachęta do Greków, wzywająca pogan do Chrystusa, prawdziwego Słowa; Wychowawca, przewodnik po chrześcijańskim postępowaniu; oraz Kobierce, czyli Rozmaitości, o wierze i prawdziwym poznaniu."
 },
 "b238": {
 "content": "Żywot napisany przez św. Bernarda o jego przyjacielu, św. Malachiaszu, arcybiskupie Armagh, który zreformował Kościół w Irlandii i zmarł w ramionach Bernarda w Clairvaux w 1148 roku. Przekład angielski z przypisami: H. J. Lawlor (1920)."
 },
 "b239": {
-"content": "Krótki traktat o oderwaniu, skupieniu i spoczynku umysłu w samym Bogu. Długo drukowano go pod imieniem św. Alberta Wielkiego, choć badacze sądzą dziś, że powstał później, prawdopodobnie spod pióra…"
+"content": "Krótki traktat o oderwaniu, skupieniu i spoczynku umysłu w samym Bogu."
 },
 "b240": {
-"content": "Kwestie Sumy teologicznej o religii, pobożności, modlitwie oraz życiu czynnym i kontemplacyjnym, zebrane w jednej księdze. Św. Tomasz wyjaśnia, czym jest modlitwa, dlaczego się modlimy, skoro Bóg zna…"
+"content": "Kwestie Sumy teologicznej o religii, pobożności, modlitwie oraz życiu czynnym i kontemplacyjnym, zebrane w jednej księdze."
 },
 "b241": {
-"content": "Listy dyktowane przez św. Katarzynę do papieży, władców, żołnierzy, więźniów i jej duchowej rodziny, płonące miłością do Chrystusa i Kościoła, w których nakłania papieża Grzegorza XI do powrotu z…"
+"content": "Listy dyktowane przez św. Katarzynę do papieży, władców, żołnierzy, więźniów i jej duchowej rodziny, płonące miłością do Chrystusa i Kościoła, w których nakłania papieża Grzegorza XI do powrotu z Awinionu do Rzymu."
 },
 "b242": {
-"content": "Wyzwanie jezuity męczennika rzucone protestanckim uczonym Anglii, wydrukowane w tajnej drukarni i pozostawione na ławkach kościoła uniwersyteckiego w Oksfordzie w dniu uroczystości akademickiej w…"
+"content": "Wyzwanie jezuity męczennika rzucone protestanckim uczonym Anglii, wydrukowane w tajnej drukarni i pozostawione na ławkach kościoła uniwersyteckiego w Oksfordzie w dniu uroczystości akademickiej w 1581 roku."
 },
 "b243": {
-"content": "Prosty i życzliwy wykład wiary katolickiej, napisany dla amerykańskich protestantów przez arcybiskupa Baltimore. Omawia Kościół, papiestwo, świętych, sakramenty i czyściec, i stał się jedną z…"
+"content": "Prosty i życzliwy wykład wiary katolickiej, napisany dla amerykańskich protestantów przez arcybiskupa Baltimore."
 },
 "b244": {
 "content": "Krótkie rozważania o pozornych sprzecznościach Kościoła, który jest zarazem ludzki i Boski, bogaty i ubogi, w pokoju i na wojnie, ukazujące, jak paradoksy samego Chrystusa przeżywane są w Jego Ciele."
 },
 "b245": {
-"content": "Powieść historyczna o prześladowaniach elżbietańskich w Derbyshire, gdzie młodzi Robin Audrey i Marjorie Manners rezygnują z nadziei na małżeństwo, aby Robin mógł zostać kapłanem w kraju, w którym za…"
+"content": "Powieść historyczna o prześladowaniach elżbietańskich w Derbyshire, gdzie młodzi Robin Audrey i Marjorie Manners rezygnują z nadziei na małżeństwo, aby Robin mógł zostać kapłanem w kraju, w którym za odprawienie Mszy grozi śmierć."
 },
 "b246": {
 "content": "Powieść o kasacie klasztorów za Henryka VIII, śledząca losy dwóch braci, jednego w służbie Thomasa Cromwella, drugiego mnicha z Lewes, ze św. Tomaszem More’em wśród postaci."
@@ -10093,7 +10092,7 @@ window.SANCTIFY_I18N = {
 "content": "Rozważania o życiu i tajemnicach Najświętszej Maryi Panny, od Niepokalanego Poczęcia po Wniebowzięcie, do modlitwy przez cały rok."
 },
 "b258": {
-"content": "Żywa opowieść o Męce Chrystusa, oparta na widzeniach bł. Anny Katarzyny Emmerich, spisanych przez poetę Clemensa Brentana. Karmiła pobożność wielu czytelników, choć badacze zauważają, że Brentano…"
+"content": "Żywa opowieść o Męce Chrystusa, oparta na widzeniach bł. Anny Katarzyny Emmerich, spisanych przez poetę Clemensa Brentana."
 },
 "b259": {
 "content": "Historia objawień Matki Bożej św. Katarzynie Labouré w Paryżu w 1830 roku i rozpowszechnienia Cudownego Medalika, spisana przez kapłana wincentyna, który był jej spowiednikiem."
@@ -10123,22 +10122,22 @@ window.SANCTIFY_I18N = {
 "content": "Klasyczny katolicki modlitewnik z końca XVIII i XIX wieku, z codziennymi modlitwami, nabożeństwami na Mszę i do sakramentów, litaniami i modlitwami na święta roku."
 },
 "b268": {
-"content": "Siedem krótkich traktatów pobożnych wydrukowanych po raz pierwszy przez Henry’ego Pepwella w 1521 roku, zawierających fragmenty św. Katarzyny ze Sieny, Waltera Hiltona, autora Obłoku niewiedzy i…"
+"content": "Siedem krótkich traktatów pobożnych wydrukowanych po raz pierwszy przez Henry’ego Pepwella w 1521 roku, zawierających fragmenty św. Katarzyny ze Sieny, Waltera Hiltona, autora Obłoku niewiedzy i Margery Kempe."
 },
 "b269": {
 "content": "Drugi zbiór opowiadań o Chestertonowskim księdzu-detektywie, który rozwiązuje zagadki zbrodni dzięki znajomości ludzkiej natury i grzechu, nabytej przez lata w konfesjonale."
 },
 "b270": {
-"content": "Niemiecki jezuita Joseph Deharbe napisał jeden z najpowszechniej używanych katechizmów XIX wieku, nauczany przez pokolenia w Niemczech i wśród niemieckojęzycznych katolików w Ameryce.\n\nTo pełniejsze…"
+"content": "Niemiecki jezuita Joseph Deharbe napisał jeden z najpowszechniej używanych katechizmów XIX wieku, nauczany przez pokolenia w Niemczech i wśród niemieckojęzycznych katolików w Ameryce."
 },
 "b271": {
-"content": "Najkrótszy z katechizmów baltimorskich, przygotowany dla dzieci przystępujących do Pierwszej Komunii. W 33 krótkich lekcjach z pytaniami i odpowiedziami omawia Boga i stworzenie, grzech i odkupienie…"
+"content": "Najkrótszy z katechizmów baltimorskich, przygotowany dla dzieci przystępujących do Pierwszej Komunii."
 },
 "b272": {
-"content": "Zaawansowany katechizm baltimorski, napisany jako dwuletni kurs dla uczniów po bierzmowaniu. Zawiera pytania z nr 2 i dodaje wiele innych, które je objaśniają, definiując pojęcia i podając…"
+"content": "Zaawansowany katechizm baltimorski, napisany jako dwuletni kurs dla uczniów po bierzmowaniu. Zawiera pytania z nr 2 i dodaje wiele innych, które je objaśniają, definiując pojęcia i podając uzasadnienie każdej nauki."
 },
 "b273": {
-"content": "Napisane dla katechetów i starszych uczniów, często nazywane Katechizmem baltimorskim nr 4. Przechodzi przez katechizm pytanie po pytaniu, objaśniając każdą odpowiedź prostymi słowami i przykładami z…"
+"content": "Napisane dla katechetów i starszych uczniów, często nazywane Katechizmem baltimorskim nr 4. Przechodzi przez katechizm pytanie po pytaniu, objaśniając każdą odpowiedź prostymi słowami i przykładami z codziennego życia."
 },
 "bib1": {
 "content": "Opowiada o początkach świata, upadku ludzkości i przymierzu Boga z patriarchami Abrahamem, Izaakiem i Jakubem, a kończy się osiedleniem rodziny Józefa w Egipcie."
@@ -10360,976 +10359,976 @@ window.SANCTIFY_I18N = {
 "content": "Apokaliptyczne wizje kosmicznej walki i ostatecznego zwycięstwa Boga, dające nadzieję i wytrwałość prześladowanemu Kościołowi."
 },
 "h1": {
-"content": "Zwołany przez cesarza Konstantyna, Pierwszy Sobór Nicejski był pierwszym soborem powszechnym Kościoła. Zebrał się przede wszystkim z powodu sporu ariańskiego, który podważał Bóstwo Chrystusa, i…"
+"content": "Zwołany przez cesarza Konstantyna, Pierwszy Sobór Nicejski był pierwszym soborem powszechnym Kościoła."
 },
 "h2": {
-"content": "Święty Benedykt z Nursji założył klasztor na Monte Cassino i napisał Regułę życia mniszego, równoważącą modlitwę, pracę fizyczną i życie wspólne pod hasłem ora et labora, „módl się i pracuj”. Jej…"
+"content": "Święty Benedykt z Nursji założył klasztor na Monte Cassino i napisał Regułę życia mniszego, równoważącą modlitwę, pracę fizyczną i życie wspólne pod hasłem ora et labora, „módl się i pracuj”."
 },
 "h3": {
-"content": "Narastające od dawna napięcia między łacińskojęzycznym Kościołem skupionym wokół Rzymu a greckojęzycznym Kościołem skupionym wokół Konstantynopola doszły do szczytu w 1054 roku, gdy legat papieża…"
+"content": "Narastające od dawna napięcia między łacińskojęzycznym Kościołem skupionym wokół Rzymu a greckojęzycznym Kościołem skupionym wokół Konstantynopola doszły do szczytu w 1054 roku, gdy legat papieża Leona IX i patriarcha Michał Cerulariusz wzajemnie się ekskomunikowali."
 },
 "h4": {
-"content": "Zwołany w odpowiedzi na reformację protestancką, Sobór Trydencki obradował z przerwami przez osiemnaście lat, by wyjaśnić naukę katolicką i zreformować dyscyplinę kościelną. Potwierdził siedem…"
+"content": "Zwołany w odpowiedzi na reformację protestancką, Sobór Trydencki obradował z przerwami przez osiemnaście lat, by wyjaśnić naukę katolicką i zreformować dyscyplinę kościelną."
 },
 "h5": {
-"content": "Zwołany przez papieża Jana XXIII i zakończony za Pawła VI, Sobór Watykański II miał odnowić relację Kościoła ze współczesnym światem. Wydał szesnaście dokumentów dotyczących liturgii, natury…"
+"content": "Zwołany przez papieża Jana XXIII i zakończony za Pawła VI, Sobór Watykański II miał odnowić relację Kościoła ze współczesnym światem."
 },
 "h6": {
-"content": "Pięćdziesiąt dni po Zmartwychwstaniu Duch Święty zstąpił na apostołów zgromadzonych z Maryją w Jerozolimie. Według Dziejów Apostolskich (rozdział 2) Piotr przemawiał do tłumów pielgrzymów z całego…"
+"content": "Pięćdziesiąt dni po Zmartwychwstaniu Duch Święty zstąpił na apostołów zgromadzonych z Maryją w Jerozolimie."
 },
 "h7": {
-"content": "Gdy do Kościoła zaczęli wchodzić poganie, powstał spór, czy muszą przyjąć obrzezanie i zachowywać całe Prawo Mojżeszowe. Paweł i Barnaba udali się do Jerozolimy, gdzie apostołowie i starsi zebrali…"
+"content": "Gdy do Kościoła zaczęli wchodzić poganie, powstał spór, czy muszą przyjąć obrzezanie i zachowywać całe Prawo Mojżeszowe."
 },
 "h8": {
-"content": "Przez mniej więcej dziesięć lat Paweł przemierzył tysiące kilometrów po Azji Mniejszej, Macedonii i Grecji, zakładając wspólnoty w takich miastach jak Filippi, Tesalonika, Korynt i Efez.\n\nJego listy…"
+"content": "Przez mniej więcej dziesięć lat Paweł przemierzył tysiące kilometrów po Azji Mniejszej, Macedonii i Grecji, zakładając wspólnoty w takich miastach jak Filippi, Tesalonika, Korynt i Efez."
 },
 "h9": {
-"content": "Po wielkim pożarze, który w 64 roku spustoszył Rzym, cesarz Neron obwinił chrześcijan i rozpoczął pierwsze cesarskie prześladowanie. Historyk Tacyt opisuje chrześcijan rozszarpywanych przez psy…"
+"content": "Po wielkim pożarze, który w 64 roku spustoszył Rzym, cesarz Neron obwinił chrześcijan i rozpoczął pierwsze cesarskie prześladowanie."
 },
 "h10": {
-"content": "Podczas powstania żydowskiego przeciw Rzymowi legiony Tytusa oblegały Jerozolimę i w 70 roku zburzyły Drugą Świątynię, wypełniając proroctwo Jezusa, że nie zostanie kamień na kamieniu.\n\nWydarzenie to…"
+"content": "Podczas powstania żydowskiego przeciw Rzymowi legiony Tytusa oblegały Jerozolimę i w 70 roku zburzyły Drugą Świątynię, wypełniając proroctwo Jezusa, że nie zostanie kamień na kamieniu."
 },
 "h11": {
-"content": "Dwadzieścia siedem ksiąg Nowego Testamentu powstało mniej więcej między rokiem 50 a 100. Najpierw powstały listy Pawła, potem Ewangelie Marka, Mateusza i Łukasza, a na końcu Ewangelia Jana i…"
+"content": "Dwadzieścia siedem ksiąg Nowego Testamentu powstało mniej więcej między rokiem 50 a 100. Najpierw powstały listy Pawła, potem Ewangelie Marka, Mateusza i Łukasza, a na końcu Ewangelia Jana i Apokalipsa."
 },
 "h12": {
-"content": "Przez dwa i pół wieku chrześcijaństwo było w Cesarstwie Rzymskim religią zakazaną. Początkowo prześladowania były sporadyczne i lokalne, lecz za Decjusza (250) i Waleriana (257–258) objęły całe…"
+"content": "Przez dwa i pół wieku chrześcijaństwo było w Cesarstwie Rzymskim religią zakazaną."
 },
 "h13": {
-"content": "Około 270 roku św. Antoni z Egiptu rozdał swój majątek i odszedł na pustynię. Poszły za nim tysiące, żyjąc jako pustelnicy lub we wspólnotach zorganizowanych przez św. Pachomiusza.\n\nPowiedzenia tych…"
+"content": "Około 270 roku św. Antoni z Egiptu rozdał swój majątek i odszedł na pustynię. Poszły za nim tysiące, żyjąc jako pustelnicy lub we wspólnotach zorganizowanych przez św. Pachomiusza."
 },
 "h14": {
-"content": "Po zwycięstwie przy Moście Mulwijskim w 312 roku, które przypisał Bogu chrześcijan, cesarz Konstantyn uzgodnił z współcesarzem Licyniuszem przyznanie tolerancji religijnej w całym…"
+"content": "Po zwycięstwie przy Moście Mulwijskim w 312 roku, które przypisał Bogu chrześcijan, cesarz Konstantyn uzgodnił z współcesarzem Licyniuszem przyznanie tolerancji religijnej w całym cesarstwie."
 },
 "h15": {
-"content": "Drugi sobór powszechny, zwołany przez cesarza Teodozjusza I, potwierdził wiarę nicejską po dziesięcioleciach sporów ariańskich. Opierając się na teologii Ojców kapadockich, ogłosił pełne Bóstwo Ducha…"
+"content": "Drugi sobór powszechny, zwołany przez cesarza Teodozjusza I, potwierdził wiarę nicejską po dziesięcioleciach sporów ariańskich. Opierając się na teologii Ojców kapadockich, ogłosił pełne Bóstwo Ducha Świętego."
 },
 "h16": {
-"content": "Na polecenie papieża Damazego I św. Hieronim zaczął w 382 roku poprawiać łacińskie Ewangelie, a następnie przez lata w Betlejem tłumaczył Stary Testament wprost z hebrajskiego.\n\nJego Wulgata była…"
+"content": "Na polecenie papieża Damazego I św. Hieronim zaczął w 382 roku poprawiać łacińskie Ewangelie, a następnie przez lata w Betlejem tłumaczył Stary Testament wprost z hebrajskiego."
 },
 "h17": {
-"content": "Sobór Efeski (431) odrzucił naukę Nestoriusza i potwierdził, że Maryja jest Theotokos, „Bogurodzicą”, ponieważ Dziecię, które zrodziła, jest prawdziwie Bogiem.\n\nSobór Chalcedoński (451), kierując się…"
+"content": "Sobór Efeski (431) odrzucił naukę Nestoriusza i potwierdził, że Maryja jest Theotokos, „Bogurodzicą”, ponieważ Dziecię, które zrodziła, jest prawdziwie Bogiem."
 },
 "h18": {
-"content": "W V wieku ludy germańskie osiedliły się w całym Cesarstwie Zachodnim. Rzym został złupiony przez Wizygotów w 410 roku, co skłoniło Augustyna do napisania Państwa Bożego, a ponownie przez Wandalów w…"
+"content": "W V wieku ludy germańskie osiedliły się w całym Cesarstwie Zachodnim. Rzym został złupiony przez Wizygotów w 410 roku, co skłoniło Augustyna do napisania Państwa Bożego, a ponownie przez Wandalów w 455 roku."
 },
 "h19": {
-"content": "Chlodwig, król Franków, został ochrzczony przez św. Remigiusza w Reims, prawdopodobnie około 496 roku, za namową swej chrześcijańskiej żony, św. Klotyldy. W przeciwieństwie do większości władców…"
+"content": "Chlodwig, król Franków, został ochrzczony przez św. Remigiusza w Reims, prawdopodobnie około 496 roku, za namową swej chrześcijańskiej żony, św. Klotyldy."
 },
 "h20": {
-"content": "Wybrany na papieża w 590 roku, w czasie zarazy i najazdów, Grzegorz zreorganizował dobroczynność i administrację Kościoła. W 597 roku wysłał św. Augustyna z Canterbury z grupą mnichów do…"
+"content": "Wybrany na papieża w 590 roku, w czasie zarazy i najazdów, Grzegorz zreorganizował dobroczynność i administrację Kościoła. W 597 roku wysłał św. Augustyna z Canterbury z grupą mnichów do Anglosasów."
 },
 "h21": {
-"content": "W ciągu stulecia po śmierci Mahometa w 632 roku armie arabskie podbiły Ziemię Świętą, Syrię, Egipt, Afrykę Północną i większą część Hiszpanii, ziemie należące do najstarszych ośrodków…"
+"content": "W ciągu stulecia po śmierci Mahometa w 632 roku armie arabskie podbiły Ziemię Świętą, Syrię, Egipt, Afrykę Północną i większą część Hiszpanii, ziemie należące do najstarszych ośrodków chrześcijaństwa."
 },
 "h22": {
-"content": "W 726 roku cesarz bizantyjski Leon III rozpoczął kampanię przeciw obrazom religijnym, które niektórzy uważali za bałwochwalstwo. Niszczono ikony i prześladowano ich obrońców.\n\nSobór Nicejski II…"
+"content": "W 726 roku cesarz bizantyjski Leon III rozpoczął kampanię przeciw obrazom religijnym, które niektórzy uważali za bałwochwalstwo. Niszczono ikony i prześladowano ich obrońców."
 },
 "h23": {
-"content": "W dzień Bożego Narodzenia 800 roku papież Leon III koronował w Bazylice św. Piotra Karola Wielkiego, króla Franków, na cesarza. Powstało w ten sposób zachodnie cesarstwo sprzymierzone z…"
+"content": "W dzień Bożego Narodzenia 800 roku papież Leon III koronował w Bazylice św. Piotra Karola Wielkiego, króla Franków, na cesarza. Powstało w ten sposób zachodnie cesarstwo sprzymierzone z papiestwem."
 },
 "h24": {
-"content": "Książę Wilhelm Akwitański założył w 910 roku benedyktyńskie opactwo Cluny w Burgundii, oddając je bezpośrednio pod opiekę papieża, poza władzą miejscowych panów i biskupów.\n\nCluny stało się ośrodkiem…"
+"content": "Książę Wilhelm Akwitański założył w 910 roku benedyktyńskie opactwo Cluny w Burgundii, oddając je bezpośrednio pod opiekę papieża, poza władzą miejscowych panów i biskupów."
 },
 "h25": {
-"content": "Książę kijowski Włodzimierz przyjął chrzest w 988 roku i nakazał masowy chrzest swego ludu w Dnieprze. Według kroniki jego posłowie do konstantynopolitańskiej Hagia Sophia opowiadali, że nie…"
+"content": "Książę kijowski Włodzimierz przyjął chrzest w 988 roku i nakazał masowy chrzest swego ludu w Dnieprze."
 },
 "h26": {
-"content": "Papież Grzegorz VII dążył do uwolnienia Kościoła spod władzy świeckich, zwalczania kupczenia urzędami kościelnymi i egzekwowania celibatu duchownych. Jego stanowisko, że tylko Kościół może mianować…"
+"content": "Papież Grzegorz VII dążył do uwolnienia Kościoła spod władzy świeckich, zwalczania kupczenia urzędami kościelnymi i egzekwowania celibatu duchownych."
 },
 "h27": {
-"content": "W 1095 roku papież Urban II wezwał rycerzy Zachodu do pomocy Cesarstwu Bizantyjskiemu i do odzyskania Jerozolimy. Pierwsza wyprawa krzyżowa zdobyła miasto w 1099 roku, dokonując strasznych rzezi.…"
+"content": "W 1095 roku papież Urban II wezwał rycerzy Zachodu do pomocy Cesarstwu Bizantyjskiemu i do odzyskania Jerozolimy. Pierwsza wyprawa krzyżowa zdobyła miasto w 1099 roku, dokonując strasznych rzezi."
 },
 "h28": {
-"content": "Ze szkół katedralnych wyrosły pierwsze uniwersytety w Bolonii, Paryżu i Oksfordzie. Uczeni tacy jak Anzelm, Piotr Lombard, Albert Wielki, Tomasz z Akwinu i Bonawentura posługiwali się logiką i…"
+"content": "Ze szkół katedralnych wyrosły pierwsze uniwersytety w Bolonii, Paryżu i Oksfordzie."
 },
 "h29": {
-"content": "Wspólnota św. Franciszka z Asyżu została zatwierdzona w 1209 roku, a Zakon Kaznodziejski św. Dominika w 1216 roku. W przeciwieństwie do mnichów związanych z jednym klasztorem bracia ci żyli w…"
+"content": "Wspólnota św. Franciszka z Asyżu została zatwierdzona w 1209 roku, a Zakon Kaznodziejski św. Dominika w 1216 roku."
 },
 "h30": {
-"content": "Zwołany przez papieża Innocentego III, Sobór Laterański IV był największym soborem średniowiecza. Zdefiniował rzeczywistą obecność, posługując się słowem „przeistoczenie”…"
+"content": "Zwołany przez papieża Innocentego III, Sobór Laterański IV był największym soborem średniowiecza. Zdefiniował rzeczywistą obecność, posługując się słowem „przeistoczenie” (transsubstancjacja)."
 },
 "h31": {
-"content": "Wśród przemocy we Włoszech i nacisków korony francuskiej papież Klemens V osiadł w 1309 roku w Awinionie. Siedmiu papieży, wszyscy Francuzi, rządziło stamtąd przez blisko siedemdziesiąt lat.\n\nKrytycy…"
+"content": "Wśród przemocy we Włoszech i nacisków korony francuskiej papież Klemens V osiadł w 1309 roku w Awinionie. Siedmiu papieży, wszyscy Francuzi, rządziło stamtąd przez blisko siedemdziesiąt lat."
 },
 "h32": {
-"content": "Po śmierci Grzegorza XI sporna elekcja wyłoniła dwóch rywalizujących papieży, jednego w Rzymie, drugiego w Awinionie. Próba rozwiązania kryzysu w Pizie w 1409 roku dała trzeciego pretendenta.\n\nSobór…"
+"content": "Po śmierci Grzegorza XI sporna elekcja wyłoniła dwóch rywalizujących papieży, jednego w Rzymie, drugiego w Awinionie. Próba rozwiązania kryzysu w Pizie w 1409 roku dała trzeciego pretendenta."
 },
 "h33": {
-"content": "Gdy Cesarstwu Bizantyjskiemu zagrażali Turcy osmańscy, biskupi greccy i łacińscy spotkali się w Ferrarze i Florencji i w 1439 roku podpisali dekret o zjednoczeniu. Później zawarto porozumienia z…"
+"content": "Gdy Cesarstwu Bizantyjskiemu zagrażali Turcy osmańscy, biskupi greccy i łacińscy spotkali się w Ferrarze i Florencji i w 1439 roku podpisali dekret o zjednoczeniu."
 },
 "h34": {
-"content": "Po wyprawie Kolumba w 1492 roku misjonarze hiszpańscy i portugalscy zanieśli wiarę do Ameryki. Zakonnicy tacy jak Bartolomé de las Casas piętnowali brutalne traktowanie ludów tubylczych, a w 1537…"
+"content": "Po wyprawie Kolumba w 1492 roku misjonarze hiszpańscy i portugalscy zanieśli wiarę do Ameryki."
 },
 "h35": {
-"content": "31 października 1517 roku augustianin Marcin Luter ogłosił 95 tez krytykujących handel odpustami. Spór przerodził się w zerwanie z Rzymem w sprawach władzy, usprawiedliwienia i sakramentów.\n\nW ciągu…"
+"content": "31 października 1517 roku augustianin Marcin Luter ogłosił 95 tez krytykujących handel odpustami. Spór przerodził się w zerwanie z Rzymem w sprawach władzy, usprawiedliwienia i sakramentów."
 },
 "h36": {
-"content": "Gdy papież Klemens VII odmówił unieważnienia małżeństwa Henryka VIII z Katarzyną Aragońską, parlament uchwalił w 1534 roku Akt supremacji, czyniący króla głową Kościoła w Anglii. Tomasz More i Jan…"
+"content": "Gdy papież Klemens VII odmówił unieważnienia małżeństwa Henryka VIII z Katarzyną Aragońską, parlament uchwalił w 1534 roku Akt supremacji, czyniący króla głową Kościoła w Anglii."
 },
 "h37": {
-"content": "Papież Paweł III zatwierdził w 1540 roku Towarzystwo Jezusowe św. Ignacego Loyoli. Jezuici zakładali szkoły i uniwersytety w całej Europie i wysyłali misjonarzy, jak św. Franciszek Ksawery do Indii i…"
+"content": "Papież Paweł III zatwierdził w 1540 roku Towarzystwo Jezusowe św. Ignacego Loyoli."
 },
 "h38": {
-"content": "7 października 1571 roku flota Ligi Świętej, zorganizowanej przez papieża Piusa V, pokonała flotę osmańską u wybrzeży Grecji, powstrzymując osmańską ekspansję morską na Morzu Śródziemnym.\n\nPius V…"
+"content": "7 października 1571 roku flota Ligi Świętej, zorganizowanej przez papieża Piusa V, pokonała flotę osmańską u wybrzeży Grecji, powstrzymując osmańską ekspansję morską na Morzu Śródziemnym."
 },
 "h39": {
-"content": "Rewolucja skonfiskowała majątek Kościoła, rozwiązała zakony i w 1790 roku zażądała od księży przysięgi na wierność państwu. Tysiące kapłanów, zakonników i świeckich, którzy odmówili, zostało…"
+"content": "Rewolucja skonfiskowała majątek Kościoła, rozwiązała zakony i w 1790 roku zażądała od księży przysięgi na wierność państwu."
 },
 "h40": {
-"content": "8 grudnia 1854 roku papież Pius IX uroczyście ogłosił, że Maryja Dziewica została zachowana od grzechu pierworodnego od pierwszej chwili swego poczęcia.\n\nCztery lata później w Lourdes Maryja ukazała…"
+"content": "8 grudnia 1854 roku papież Pius IX uroczyście ogłosił, że Maryja Dziewica została zachowana od grzechu pierworodnego od pierwszej chwili swego poczęcia."
 },
 "h41": {
-"content": "Papież Pius IX zwołał w 1869 roku dwudziesty sobór powszechny. Jego konstytucja Dei Filius nauczała o harmonii wiary i rozumu, a Pastor Aeternus zdefiniowała prymat papieża i jego nieomylność, gdy…"
+"content": "Papież Pius IX zwołał w 1869 roku dwudziesty sobór powszechny."
 },
 "h42": {
-"content": "W odpowiedzi na nędzę rewolucji przemysłowej papież Leon XIII wydał encyklikę Rerum Novarum „o kwestii robotniczej”. Bronił własności prywatnej i odrzucał socjalizm, ale domagał się też sprawiedliwej…"
+"content": "W odpowiedzi na nędzę rewolucji przemysłowej papież Leon XIII wydał encyklikę Rerum Novarum „o kwestii robotniczej”."
 },
 "h43": {
-"content": "Od maja do października 1917 roku Maryja Dziewica ukazała się sześć razy trojgu pastuszkom, Łucji dos Santos i jej kuzynom Franciszkowi i Hiacyncie Marto, w Fatimie w Portugalii. Prosiła o codzienne…"
+"content": "Od maja do października 1917 roku Maryja Dziewica ukazała się sześć razy trojgu pastuszkom, Łucji dos Santos i jej kuzynom Franciszkowi i Hiacyncie Marto, w Fatimie w Portugalii."
 },
 "h44": {
-"content": "Od 1870 roku papieże uważali się za więźniów Watykanu. W 1929 roku Stolica Apostolska i Włochy podpisały traktaty laterańskie, uznające Państwo Watykańskie za niezależne, suwerenne państwo.\n\nTo…"
+"content": "Od 1870 roku papieże uważali się za więźniów Watykanu. W 1929 roku Stolica Apostolska i Włochy podpisały traktaty laterańskie, uznające Państwo Watykańskie za niezależne, suwerenne państwo."
 },
 "h45": {
-"content": "Encyklika Piusa XI Mit brennender Sorge (1937), przemycona do Niemiec i odczytana z ambon, potępiła ideologię nazistowską. W czasie wojny Kościół ukrywał wielu Żydów w klasztorach i w samym…"
+"content": "Encyklika Piusa XI Mit brennender Sorge (1937), przemycona do Niemiec i odczytana z ambon, potępiła ideologię nazistowską. W czasie wojny Kościół ukrywał wielu Żydów w klasztorach i w samym Watykanie."
 },
 "h46": {
-"content": "1 listopada 1950 roku papież Pius XII uroczyście ogłosił, że Maryja Dziewica po zakończeniu ziemskiego życia została wzięta z duszą i ciałem do chwały niebieskiej.\n\nBył to ostatni dotąd akt…"
+"content": "1 listopada 1950 roku papież Pius XII uroczyście ogłosił, że Maryja Dziewica po zakończeniu ziemskiego życia została wzięta z duszą i ciałem do chwały niebieskiej.\n\nBył to ostatni dotąd akt papieskiej nieomylności."
 },
 "h47": {
-"content": "Karol Wojtyła z Krakowa został wybrany w 1978 roku jako pierwszy od 455 lat papież spoza Włoch. Jego pierwsza wizyta w komunistycznej Polsce w 1979 roku natchnęła ruch Solidarności, który przyczynił…"
+"content": "Karol Wojtyła z Krakowa został wybrany w 1978 roku jako pierwszy od 455 lat papież spoza Włoch."
 },
 "h48": {
-"content": "O Katechizm poprosił Synod Biskupów w 1985 roku; przygotowany pod kierunkiem kardynała Josepha Ratzingera, został ogłoszony przez Jana Pawła II w 1992 roku, a jego ostateczne wydanie łacińskie…"
+"content": "O Katechizm poprosił Synod Biskupów w 1985 roku; przygotowany pod kierunkiem kardynała Josepha Ratzingera, został ogłoszony przez Jana Pawła II w 1992 roku, a jego ostateczne wydanie łacińskie ukazało się w 1997 roku."
 },
 "h49": {
-"content": "Kardynał Joseph Ratzinger został wybrany na papieża jako Benedykt XVI w 2005 roku. W 2013 roku jako pierwszy papież od blisko 600 lat zrezygnował z urzędu. Jego następca, Jorge Mario Bergoglio z…"
+"content": "Kardynał Joseph Ratzinger został wybrany na papieża jako Benedykt XVI w 2005 roku. W 2013 roku jako pierwszy papież od blisko 600 lat zrezygnował z urzędu."
 },
 "h50": {
-"content": "Według dawnej tradycji hiszpańskiej Maryja Dziewica ukazała się św. Jakubowi Większemu, gdy był zniechęcony powolnymi postępami swego przepowiadania w Hiszpanii. Miała stać na jaspisowej kolumnie nad…"
+"content": "Według dawnej tradycji hiszpańskiej Maryja Dziewica ukazała się św. Jakubowi Większemu, gdy był zniechęcony powolnymi postępami swego przepowiadania w Hiszpanii."
 },
 "h51": {
-"content": "Według tradycji saska szlachcianka Richeldis de Faverches miała w 1061 roku w Walsingham w hrabstwie Norfolk widzenie Maryi Dziewicy. Pokazano jej dom w Nazarecie, w którym dokonało się Zwiastowanie…"
+"content": "Według tradycji saska szlachcianka Richeldis de Faverches miała w 1061 roku w Walsingham w hrabstwie Norfolk widzenie Maryi Dziewicy."
 },
 "h52": {
-"content": "Tradycja karmelitańska głosi, że w 1251 roku Maryja Dziewica ukazała się w Cambridge w Anglii św. Szymonowi Stockowi, przeorowi generalnemu karmelitów. Miała mu dać brązowy szkaplerz jako znak swojej…"
+"content": "Tradycja karmelitańska głosi, że w 1251 roku Maryja Dziewica ukazała się w Cambridge w Anglii św. Szymonowi Stockowi, przeorowi generalnemu karmelitów. Miała mu dać brązowy szkaplerz jako znak swojej opieki."
 },
 "h53": {
-"content": "W grudniu 1531 roku Maryja Dziewica ukazała się cztery razy nawróconemu Indianinowi, św. Juanowi Diego, na wzgórzu Tepeyac pod miastem Meksyk. Mówiła do niego w jego ojczystym języku nahuatl i…"
+"content": "W grudniu 1531 roku Maryja Dziewica ukazała się cztery razy nawróconemu Indianinowi, św. Juanowi Diego, na wzgórzu Tepeyac pod miastem Meksyk. Mówiła do niego w jego ojczystym języku nahuatl i prosiła o kościół."
 },
 "h54": {
-"content": "W Alpach francuskich Maryja Dziewica ukazywała się Benoîte Rencurel, ubogiej i niewykształconej pasterce, począwszy od 1664 roku i, według jej relacji, przez ponad pięćdziesiąt lat. Maryja prosiła ją…"
+"content": "W Alpach francuskich Maryja Dziewica ukazywała się Benoîte Rencurel, ubogiej i niewykształconej pasterce, począwszy od 1664 roku i, według jej relacji, przez ponad pięćdziesiąt lat."
 },
 "h55": {
-"content": "W 1830 roku św. Katarzyna Labouré, nowicjuszka Sióstr Miłosierdzia, kilkakrotnie widziała Maryję Dziewicę w kaplicy swojego klasztoru przy Rue du Bac w Paryżu. Maryja ukazała jej wzór medalika z…"
+"content": "W 1830 roku św. Katarzyna Labouré, nowicjuszka Sióstr Miłosierdzia, kilkakrotnie widziała Maryję Dziewicę w kaplicy swojego klasztoru przy Rue du Bac w Paryżu."
 },
 "h56": {
-"content": "19 września 1846 roku dwoje młodych pastuszków, Maximin Giraud i Mélanie Calvat, zobaczyło wysoko w Alpach francuskich płaczącą kobietę siedzącą na kamieniu. Mówiła o swoim smutku z powodu…"
+"content": "19 września 1846 roku dwoje młodych pastuszków, Maximin Giraud i Mélanie Calvat, zobaczyło wysoko w Alpach francuskich płaczącą kobietę siedzącą na kamieniu."
 },
 "h57": {
-"content": "Między 11 lutego a 16 lipca 1858 roku czternastoletnia św. Bernadeta Soubirous osiemnaście razy widziała młodą Panią w grocie Massabielle koło Lourdes. Pani prosiła o modlitwę i pokutę i kazała…"
+"content": "Między 11 lutego a 16 lipca 1858 roku czternastoletnia św. Bernadeta Soubirous osiemnaście razy widziała młodą Panią w grocie Massabielle koło Lourdes."
 },
 "h58": {
-"content": "W październiku 1859 roku młoda belgijska imigrantka, Adele Brise, ujrzała w pobliżu Green Bay w stanie Wisconsin Panią w bieli. Pani poleciła jej modlić się za grzeszników oraz gromadzić dzieci w tej…"
+"content": "W październiku 1859 roku młoda belgijska imigrantka, Adele Brise, ujrzała w pobliżu Green Bay w stanie Wisconsin Panią w bieli."
 },
 "h59": {
-"content": "Wieczorem 17 stycznia 1871 roku, w czasie wojny francusko-pruskiej, gdy wojska pruskie zbliżały się do wioski Pontmain, kilkoro dzieci ujrzało Maryję Dziewicę na nocnym niebie. Była ubrana na…"
+"content": "Wieczorem 17 stycznia 1871 roku, w czasie wojny francusko-pruskiej, gdy wojska pruskie zbliżały się do wioski Pontmain, kilkoro dzieci ujrzało Maryję Dziewicę na nocnym niebie."
 },
 "h60": {
-"content": "Deszczowym wieczorem 21 sierpnia 1879 roku piętnastu mieszkańców Knock w hrabstwie Mayo ujrzało ciche objawienie przy szczytowej ścianie kościoła parafialnego. Ukazywało ono Maryję Dziewicę, św.…"
+"content": "Deszczowym wieczorem 21 sierpnia 1879 roku piętnastu mieszkańców Knock w hrabstwie Mayo ujrzało ciche objawienie przy szczytowej ścianie kościoła parafialnego."
 },
 "h61": {
-"content": "Między listopadem 1932 a styczniem 1933 roku pięcioro dzieci z Beauraing w Belgii opowiadało o 33 ukazaniach się Maryi Dziewicy w pobliżu ogrodu szkoły klasztornej. Ukazała im złote serce i pytała…"
+"content": "Między listopadem 1932 a styczniem 1933 roku pięcioro dzieci z Beauraing w Belgii opowiadało o 33 ukazaniach się Maryi Dziewicy w pobliżu ogrodu szkoły klasztornej."
 },
 "h62": {
-"content": "Kilka tygodni po Beauraing jedenastoletnia Mariette Beco osiem razy widziała Panią w bieli w pobliżu domu rodzinnego w Banneux w Belgii. Pani nazwała siebie „Dziewicą Ubogich”, zaprowadziła Mariette…"
+"content": "Kilka tygodni po Beauraing jedenastoletnia Mariette Beco osiem razy widziała Panią w bieli w pobliżu domu rodzinnego w Banneux w Belgii."
 },
 "h63": {
-"content": "W 1973 roku s. Agnieszka Katsuko Sasagawa, głucha zakonnica z Akity w Japonii, przekazywała orędzia Maryi Dziewicy wzywające do modlitwy, pokuty i wynagrodzenia, wraz z różańcem. Drewniana figura…"
+"content": "W 1973 roku s. Agnieszka Katsuko Sasagawa, głucha zakonnica z Akity w Japonii, przekazywała orędzia Maryi Dziewicy wzywające do modlitwy, pokuty i wynagrodzenia, wraz z różańcem."
 },
 "h64": {
-"content": "Od listopada 1981 roku kilka uczennic szkoły żeńskiej w Kibeho w Rwandzie opowiadało o objawieniach Maryi Dziewicy, która nazwała siebie „Matką Słowa”. Wzywała do nawrócenia, modlitwy i Różańca…"
+"content": "Od listopada 1981 roku kilka uczennic szkoły żeńskiej w Kibeho w Rwandzie opowiadało o objawieniach Maryi Dziewicy, która nazwała siebie „Matką Słowa”. Wzywała do nawrócenia, modlitwy i Różańca Siedmiu Boleści."
 },
 "h65": {
-"content": "Od czerwca 1981 roku kilkoro widzących z wioski Medziugorie w Bośni i Hercegowinie mówi o nieustających orędziach Maryi Dziewicy pod tytułem „Królowej Pokoju”. Odwiedziły ją miliony pielgrzymów, a…"
+"content": "Od czerwca 1981 roku kilkoro widzących z wioski Medziugorie w Bośni i Hercegowinie mówi o nieustających orędziach Maryi Dziewicy pod tytułem „Królowej Pokoju”."
 },
 "h66": {
-"content": "Doniesienia o objawieniach bada najpierw miejscowy biskup. Ocenia się ich zgodność z nauką wiary, charakter widzących, trwałe owoce duchowe i ewentualne uzdrowienia. Wytyczne z 1978 roku zastąpiły w…"
+"content": "Doniesienia o objawieniach bada najpierw miejscowy biskup. Ocenia się ich zgodność z nauką wiary, charakter widzących, trwałe owoce duchowe i ewentualne uzdrowienia."
 },
 "h67": {
-"content": "Porwany w dzieciństwie przez najeźdźców i zniewolony w Irlandii, Patryk uciekł do Brytanii, a później powrócił jako biskup, według tradycji w 432 roku. Głosił Ewangelię na całej wyspie i wyświęcał…"
+"content": "Porwany w dzieciństwie przez najeźdźców i zniewolony w Irlandii, Patryk uciekł do Brytanii, a później powrócił jako biskup, według tradycji w 432 roku. Głosił Ewangelię na całej wyspie i wyświęcał duchownych."
 },
 "h68": {
-"content": "Odkrycia teleskopowe Galileusza potwierdzały pogląd Kopernika, że Ziemia krąży wokół Słońca. Po latach sporów inkwizycja rzymska potępiła go w 1633 roku za obronę heliocentryzmu jako rzeczy…"
+"content": "Odkrycia teleskopowe Galileusza potwierdzały pogląd Kopernika, że Ziemia krąży wokół Słońca."
 },
 "h69": {
-"content": "Pod naciskiem katolickich monarchii Portugalii, Francji i Hiszpanii, które już wcześniej wypędziły jezuitów ze swoich terytoriów, papież Klemens XIV rozwiązał w 1773 roku Towarzystwo Jezusowe.…"
+"content": "Pod naciskiem katolickich monarchii Portugalii, Francji i Hiszpanii, które już wcześniej wypędziły jezuitów ze swoich terytoriów, papież Klemens XIV rozwiązał w 1773 roku Towarzystwo Jezusowe."
 },
 "h70": {
-"content": "Grupa duchownych anglikańskich z Oksfordu, w tym John Henry Newman, John Keble i Edward Pusey, dążyła do odzyskania katolickiego dziedzictwa Kościoła Anglii: sukcesji apostolskiej, sakramentów i…"
+"content": "Grupa duchownych anglikańskich z Oksfordu, w tym John Henry Newman, John Keble i Edward Pusey, dążyła do odzyskania katolickiego dziedzictwa Kościoła Anglii: sukcesji apostolskiej, sakramentów i Ojców Kościoła."
 },
 "h71": {
-"content": "Po zakazaniu chrześcijaństwa w Japonii na początku XVII wieku tysiące wierzących przez ponad dwa stulecia potajemnie zachowywały wiarę, bez kapłanów. Chrzciły dzieci, modliły się w ukrytych formach i…"
+"content": "Po zakazaniu chrześcijaństwa w Japonii na początku XVII wieku tysiące wierzących przez ponad dwa stulecia potajemnie zachowywały wiarę, bez kapłanów."
 },
 "h72": {
-"content": "Gdy rząd Meksyku zaczął surowo egzekwować prawa antyklerykalne, wydalił zagranicznych księży, zamknął kościoły i zakazał publicznego kultu. W odpowiedzi katolicy chwycili za broń z okrzykiem „¡Viva…"
+"content": "Gdy rząd Meksyku zaczął surowo egzekwować prawa antyklerykalne, wydalił zagranicznych księży, zamknął kościoły i zakazał publicznego kultu."
 },
 "h73": {
-"content": "Po latach poszukiwań w filozofii i sekcie manichejskiej wybitny nauczyciel Augustyn siedział płacząc w ogrodzie w Mediolanie, gdy usłyszał głos dziecka powtarzający: „Weź i czytaj”. Otworzył List…"
+"content": "Po latach poszukiwań w filozofii i sekcie manichejskiej wybitny nauczyciel Augustyn siedział płacząc w ogrodzie w Mediolanie, gdy usłyszał głos dziecka powtarzający: „Weź i czytaj”."
 },
 "h74": {
-"content": "Synody regionalne w Afryce Północnej, w Hipponie w 393 roku i w Kartaginie w 397 roku, sporządziły listę ksiąg Pisma zgodną z dzisiejszą Biblią katolicką, łącznie z deuterokanonicznymi księgami…"
+"content": "Synody regionalne w Afryce Północnej, w Hipponie w 393 roku i w Kartaginie w 397 roku, sporządziły listę ksiąg Pisma zgodną z dzisiejszą Biblią katolicką, łącznie z deuterokanonicznymi księgami Starego Testamentu."
 },
 "h75": {
-"content": "Synod w Orange II w południowej Galii zamknął długi spór o „semipelagianizm”, czyli pogląd, że pierwszy krok ku Bogu pochodzi wyłącznie z ludzkiego wysiłku. Opierając się na nauce św. Augustyna…"
+"content": "Synod w Orange II w południowej Galii zamknął długi spór o „semipelagianizm”, czyli pogląd, że pierwszy krok ku Bogu pochodzi wyłącznie z ludzkiego wysiłku."
 },
 "h76": {
-"content": "Zagrożony przez Longobardów papież Stefan II przekroczył Alpy, by prosić o pomoc Pepina Krótkiego, króla Franków. Pepin pokonał Longobardów i przekazał papieżowi zdobyte ziemie w środkowej…"
+"content": "Zagrożony przez Longobardów papież Stefan II przekroczył Alpy, by prosić o pomoc Pepina Krótkiego, króla Franków. Pepin pokonał Longobardów i przekazał papieżowi zdobyte ziemie w środkowej Italii."
 },
 "h77": {
-"content": "Pragnąc ściślejszego zachowywania Reguły św. Benedykta, św. Robert z Molesme, św. Alberyk i św. Stefan Harding założyli nowy klasztor w Cîteaux w Burgundii. Cystersi wybrali prostotę, pracę fizyczną…"
+"content": "Pragnąc ściślejszego zachowywania Reguły św. Benedykta, św. Robert z Molesme, św. Alberyk i św. Stefan Harding założyli nowy klasztor w Cîteaux w Burgundii. Cystersi wybrali prostotę, pracę fizyczną i samotność."
 },
 "h78": {
-"content": "29 grudnia 1170 roku czterech rycerzy króla Henryka II zamordowało arcybiskupa Tomasza Becketa w katedrze w Canterbury po długim sporze o wolność Kościoła od władzy królewskiej.\n\nZabójstwo…"
+"content": "29 grudnia 1170 roku czterech rycerzy króla Henryka II zamordowało arcybiskupa Tomasza Becketa w katedrze w Canterbury po długim sporze o wolność Kościoła od władzy królewskiej.\n\nZabójstwo wstrząsnęło chrześcijaństwem."
 },
 "h79": {
-"content": "Na Boże Narodzenie 1223 roku św. Franciszek z Asyżu zapragnął zobaczyć na własne oczy ubóstwo, w jakim narodził się Chrystus. W grocie w Greccio przygotował żłóbek z sianem, wołem i osłem, i tam…"
+"content": "Na Boże Narodzenie 1223 roku św. Franciszek z Asyżu zapragnął zobaczyć na własne oczy ubóstwo, w jakim narodził się Chrystus."
 },
 "h80": {
-"content": "Zainspirowany widzeniami św. Julianny z Liège, która pragnęła święta ku czci Eucharystii, papież Urban IV ustanowił w 1264 roku dla całego Kościoła uroczystość Najświętszego Ciała i Krwi…"
+"content": "Zainspirowany widzeniami św. Julianny z Liège, która pragnęła święta ku czci Eucharystii, papież Urban IV ustanowił w 1264 roku dla całego Kościoła uroczystość Najświętszego Ciała i Krwi Chrystusa."
 },
 "h81": {
-"content": "Papież Bonifacy VIII ogłosił pierwszy Jubileusz, czyli Rok Święty, w 1300 roku, udzielając specjalnego odpustu pielgrzymom nawiedzającym bazyliki św. Piotra i św. Pawła w Rzymie. Przybyły ogromne…"
+"content": "Papież Bonifacy VIII ogłosił pierwszy Jubileusz, czyli Rok Święty, w 1300 roku, udzielając specjalnego odpustu pielgrzymom nawiedzającym bazyliki św. Piotra i św. Pawła w Rzymie. Przybyły ogromne tłumy z całej Europy."
 },
 "h82": {
-"content": "Dżuma przetoczyła się przez Europę i w ciągu kilku lat zabiła być może od jednej trzeciej do połowy ludności. Wielu kapłanów, zakonników i zakonnic zmarło, opiekując się chorymi i grzebiąc…"
+"content": "Dżuma przetoczyła się przez Europę i w ciągu kilku lat zabiła być może od jednej trzeciej do połowy ludności. Wielu kapłanów, zakonników i zakonnic zmarło, opiekując się chorymi i grzebiąc zmarłych."
 },
 "h83": {
-"content": "Młoda wiejska dziewczyna, która mówiła, że kierują nią głosy św. Michała, św. Katarzyny i św. Małgorzaty, Joanna poprowadziła wojska francuskie do przerwania oblężenia Orleanu w 1429 roku i doczekała…"
+"content": "Młoda wiejska dziewczyna, która mówiła, że kierują nią głosy św. Michała, św. Katarzyny i św. Małgorzaty, Joanna poprowadziła wojska francuskie do przerwania oblężenia Orleanu w 1429 roku i doczekała koronacji Karola VII w Reims."
 },
 "h84": {
-"content": "29 maja 1453 roku, po długim oblężeniu, sułtan osmański Mehmed II zdobył Konstantynopol, kończąc ponad tysiącletnie Cesarstwo Bizantyjskie. Wielką świątynię Hagia Sophia zamieniono w meczet.\n\nUpadek…"
+"content": "29 maja 1453 roku, po długim oblężeniu, sułtan osmański Mehmed II zdobył Konstantynopol, kończąc ponad tysiącletnie Cesarstwo Bizantyjskie. Wielką świątynię Hagia Sophia zamieniono w meczet."
 },
 "h85": {
-"content": "Drukarnia Jana Gutenberga w Moguncji wydała pierwszą dużą książkę drukowaną ruchomą czcionką w Europie: dwutomową łacińską Biblię Wulgatę. Wykonano około 180 egzemplarzy, z których około 49…"
+"content": "Drukarnia Jana Gutenberga w Moguncji wydała pierwszą dużą książkę drukowaną ruchomą czcionką w Europie: dwutomową łacińską Biblię Wulgatę."
 },
 "h86": {
-"content": "Jeden z pierwszych jezuitów, św. Franciszek Ksawery, przybył do Goa w Indiach w 1542 roku. Przez następne dziesięć lat głosił Ewangelię w Indiach, na Półwyspie Malajskim i na Molukach, a w 1549 roku…"
+"content": "Jeden z pierwszych jezuitów, św. Franciszek Ksawery, przybył do Goa w Indiach w 1542 roku."
 },
 "h87": {
-"content": "Wykonując postanowienie Soboru Trydenckiego, papież św. Pius V wydał w 1570 roku bullą Quo Primum poprawiony Mszał Rzymski. Ujednolicił on sprawowanie Mszy w większej części Kościoła łacińskiego.\n\nTa…"
+"content": "Wykonując postanowienie Soboru Trydenckiego, papież św. Pius V wydał w 1570 roku bullą Quo Primum poprawiony Mszał Rzymski. Ujednolicił on sprawowanie Mszy w większej części Kościoła łacińskiego."
 },
 "h88": {
-"content": "Kalendarz juliański przesunął się o dziesięć dni względem pór roku, co wpływało na datę Wielkanocy. Papież Grzegorz XIII, opierając się na pracach Aloisiusa Liliusa i astronoma jezuity Krzysztofa…"
+"content": "Kalendarz juliański przesunął się o dziesięć dni względem pór roku, co wpływało na datę Wielkanocy."
 },
 "h89": {
-"content": "Włoski jezuita Matteo Ricci przybył do Makau w 1582 roku i spędził w Chinach blisko trzy dziesięciolecia. Opanował język chiński, nosił strój uczonego, dzielił się europejską matematyką i astronomią…"
+"content": "Włoski jezuita Matteo Ricci przybył do Makau w 1582 roku i spędził w Chinach blisko trzy dziesięciolecia."
 },
 "h90": {
-"content": "Od 1609 roku misjonarze jezuiccy organizowali lud Guarani w samorządne osady misyjne, czyli „redukcje”, na terenach dzisiejszego Paragwaju, Argentyny i Brazylii. Osady chroniły Guarani przed łowcami…"
+"content": "Od 1609 roku misjonarze jezuiccy organizowali lud Guarani w samorządne osady misyjne, czyli „redukcje”, na terenach dzisiejszego Paragwaju, Argentyny i Brazylii."
 },
 "h91": {
-"content": "Papież Grzegorz XV założył Świętą Kongregację Rozkrzewiania Wiary (Propaganda Fide), by koordynować misje Kościoła na całym świecie. Kształciła ona rodzime duchowieństwo, wysyłała misjonarzy i…"
+"content": "Papież Grzegorz XV założył Świętą Kongregację Rozkrzewiania Wiary (Propaganda Fide), by koordynować misje Kościoła na całym świecie."
 },
 "h92": {
-"content": "Po zjednoczeniu Niemiec kanclerz Otto von Bismarck rozpoczął „walkę o kulturę” przeciw Kościołowi katolickiemu. Ustawy wypędziły jezuitów, poddały seminaria i duchowieństwo kontroli państwa, a…"
+"content": "Po zjednoczeniu Niemiec kanclerz Otto von Bismarck rozpoczął „walkę o kulturę” przeciw Kościołowi katolickiemu."
 },
 "h93": {
-"content": "W czasie hiszpańskiej wojny domowej tysiące katolików zostało zabitych z nienawiści do wiary. Wśród nich było 13 biskupów, ponad 4000 księży diecezjalnych, ponad 2000 zakonników i blisko 300…"
+"content": "W czasie hiszpańskiej wojny domowej tysiące katolików zostało zabitych z nienawiści do wiary."
 },
 "h94": {
-"content": "W styczniu 1964 roku papież św. Paweł VI i patriarcha ekumeniczny Atenagoras spotkali się w Jerozolimie; było to pierwsze od ponad pięciu stuleci spotkanie papieża z patriarchą Konstantynopola. 7…"
+"content": "W styczniu 1964 roku papież św. Paweł VI i patriarcha ekumeniczny Atenagoras spotkali się w Jerozolimie; było to pierwsze od ponad pięciu stuleci spotkanie papieża z patriarchą Konstantynopola."
 },
 "h95": {
-"content": "Papież św. Jan Paweł II zaprosił młodych do Rzymu na Niedzielę Palmową w Roku Świętym 1984 i w Międzynarodowym Roku Młodzieży 1985. Pierwszy Światowy Dzień Młodzieży obchodzono w diecezjach w 1986…"
+"content": "Papież św. Jan Paweł II zaprosił młodych do Rzymu na Niedzielę Palmową w Roku Świętym 1984 i w Międzynarodowym Roku Młodzieży 1985."
 },
 "h96": {
-"content": "Papież św. Jan Paweł II otworzył Drzwi Święte Bazyliki św. Piotra w Wigilię Bożego Narodzenia 1999 roku, rozpoczynając Wielki Jubileusz dwóch tysięcy lat od narodzin Chrystusa. Do Rzymu przybyły…"
+"content": "Papież św. Jan Paweł II otworzył Drzwi Święte Bazyliki św. Piotra w Wigilię Bożego Narodzenia 1999 roku, rozpoczynając Wielki Jubileusz dwóch tysięcy lat od narodzin Chrystusa. Do Rzymu przybyły miliony pielgrzymów."
 },
 "h97": {
-"content": "W Niedzielę Miłosierdzia Bożego, 27 kwietnia 2014 roku, papież Franciszek kanonizował na placu św. Piotra dwóch swoich poprzedników, papieża św. Jana XXIII i papieża św. Jana Pawła II. Obecny był…"
+"content": "W Niedzielę Miłosierdzia Bożego, 27 kwietnia 2014 roku, papież Franciszek kanonizował na placu św. Piotra dwóch swoich poprzedników, papieża św. Jana XXIII i papieża św. Jana Pawła II. Obecny był papież senior Benedykt XVI, tak że w jednej uroczystości uczestniczyło czterech papieży."
 },
 "h98": {
-"content": "15 kwietnia 2019 roku, w Wielki Poniedziałek, wybuchł pożar w dachu katedry Notre-Dame w Paryżu. Iglica runęła na oczach modlących się tłumów, lecz strażacy ocalili konstrukcję katedry, a relikwię…"
+"content": "15 kwietnia 2019 roku, w Wielki Poniedziałek, wybuchł pożar w dachu katedry Notre-Dame w Paryżu."
 },
 "h99": {
-"content": "Papież Franciszek otworzył w październiku 2021 roku światowy Synod Biskupów pod hasłem „Ku Kościołowi synodalnemu: komunia, uczestnictwo i misja”. Rozpoczął się on od konsultacji w parafiach i…"
+"content": "Papież Franciszek otworzył w październiku 2021 roku światowy Synod Biskupów pod hasłem „Ku Kościołowi synodalnemu: komunia, uczestnictwo i misja”."
 },
 "h100": {
-"content": "Papież Franciszek otworzył Drzwi Święte Bazyliki św. Piotra w Wigilię Bożego Narodzenia 2024 roku, rozpoczynając rok jubileuszowy pod hasłem „Pielgrzymi nadziei”. Do Rzymu przybyły miliony…"
+"content": "Papież Franciszek otworzył Drzwi Święte Bazyliki św. Piotra w Wigilię Bożego Narodzenia 2024 roku, rozpoczynając rok jubileuszowy pod hasłem „Pielgrzymi nadziei”. Do Rzymu przybyły miliony pielgrzymów."
 },
 "h101": {
-"content": "Po klęsce Bizancjum pod Manzikertem w 1071 roku Turcy seldżuccy opanowali większą część Azji Mniejszej, a cesarz Aleksy I Komnen zwrócił się o pomoc do Zachodu. W listopadzie 1095 roku na synodzie w…"
+"content": "Po klęsce Bizancjum pod Manzikertem w 1071 roku Turcy seldżuccy opanowali większą część Azji Mniejszej, a cesarz Aleksy I Komnen zwrócił się o pomoc do Zachodu."
 },
 "h102": {
-"content": "Wyprawy krzyżowe zrodziły nową formę życia zakonnego: rycerzy składających śluby ubóstwa, czystości i posłuszeństwa. Joannici wyrośli ze szpitala dla pielgrzymów w Jerozolimie i zostali zatwierdzeni…"
+"content": "Wyprawy krzyżowe zrodziły nową formę życia zakonnego: rycerzy składających śluby ubóstwa, czystości i posłuszeństwa."
 },
 "h103": {
-"content": "Gdy w 1144 roku upadło krzyżowe hrabstwo Edessy, papież Eugeniusz III ogłosił nową wyprawę, a św. Bernard z Clairvaux głosił ją z niezwykłą mocą we Francji i w Niemczech. Król Francji Ludwik VII i…"
+"content": "Gdy w 1144 roku upadło krzyżowe hrabstwo Edessy, papież Eugeniusz III ogłosił nową wyprawę, a św. Bernard z Clairvaux głosił ją z niezwykłą mocą we Francji i w Niemczech."
 },
 "h104": {
-"content": "W 1187 roku muzułmański sułtan Saladyn rozbił armię Królestwa Jerozolimskiego pod Rogami Hattinu i w październiku zdobył Święte Miasto. Zachód odpowiedział trzecią wyprawą krzyżową, prowadzoną przez…"
+"content": "W 1187 roku muzułmański sułtan Saladyn rozbił armię Królestwa Jerozolimskiego pod Rogami Hattinu i w październiku zdobył Święte Miasto."
 },
 "h105": {
-"content": "Czwarta wyprawa krzyżowa nigdy nie dotarła do Ziemi Świętej. Głęboko zadłużeni u Wenecji krzyżowcy najpierw zaatakowali katolickie miasto Zarę i zostali ekskomunikowani przez papieża Innocentego III.…"
+"content": "Czwarta wyprawa krzyżowa nigdy nie dotarła do Ziemi Świętej. Głęboko zadłużeni u Wenecji krzyżowcy najpierw zaatakowali katolickie miasto Zarę i zostali ekskomunikowani przez papieża Innocentego III."
 },
 "h106": {
-"content": "W południowej Francji katarzy nauczali, że świat materialny jest zły, i odrzucali sakramenty oraz Kościół. Św. Dominik głosił wśród nich Ewangelię w ubóstwie, lecz po zabójstwie legata papieskiego w…"
+"content": "W południowej Francji katarzy nauczali, że świat materialny jest zły, i odrzucali sakramenty oraz Kościół."
 },
 "h107": {
-"content": "W czasie piątej wyprawy krzyżowej, gdy armia krzyżowców oblegała Damiettę w Egipcie, św. Franciszek z Asyżu przeszedł z bratem Iluminatem przez linię frontu, by głosić Ewangelię sułtanowi…"
+"content": "W czasie piątej wyprawy krzyżowej, gdy armia krzyżowców oblegała Damiettę w Egipcie, św. Franciszek z Asyżu przeszedł z bratem Iluminatem przez linię frontu, by głosić Ewangelię sułtanowi al-Kamilowi."
 },
 "h108": {
-"content": "Cesarz Fryderyk II ślubował udział w krucjacie, ale zwlekał tak długo, że papież Grzegorz IX go ekskomunikował. Wyruszył mimo to, wciąż ekskomunikowany, i zamiast walczyć, prowadził rokowania z…"
+"content": "Cesarz Fryderyk II ślubował udział w krucjacie, ale zwlekał tak długo, że papież Grzegorz IX go ekskomunikował. Wyruszył mimo to, wciąż ekskomunikowany, i zamiast walczyć, prowadził rokowania z sułtanem al-Kamilem."
 },
 "h109": {
-"content": "Król Francji Ludwik IX, człowiek głębokiej osobistej świętości, poprowadził w 1248 roku siódmą wyprawę krzyżową do Egiptu. Po początkowym sukcesie pod Damiettą jego armia została pokonana pod…"
+"content": "Król Francji Ludwik IX, człowiek głębokiej osobistej świętości, poprowadził w 1248 roku siódmą wyprawę krzyżową do Egiptu."
 },
 "h110": {
-"content": "Po blisko dwóch stuleciach ostatnia wielka twierdza krzyżowców, Akka, padła w maju 1291 roku po sześciotygodniowym oblężeniu przez mameluckiego sułtana al-Aszrafa Chalila. Templariusze i joannici…"
+"content": "Po blisko dwóch stuleciach ostatnia wielka twierdza krzyżowców, Akka, padła w maju 1291 roku po sześciotygodniowym oblężeniu przez mameluckiego sułtana al-Aszrafa Chalila."
 },
 "h111": {
-"content": "Przez blisko osiem stuleci po muzułmańskim podboju w 711 roku chrześcijańskie królestwa północnej Hiszpanii powoli posuwały się na południe. Papieże nadali tej walce status krucjaty, a uczestniczyły…"
+"content": "Przez blisko osiem stuleci po muzułmańskim podboju w 711 roku chrześcijańskie królestwa północnej Hiszpanii powoli posuwały się na południe."
 },
 "h112": {
-"content": "W piątek 13 października 1307 roku król Francji Filip IV, który był winien templariuszom duże sumy, kazał aresztować wszystkich templariuszy we Francji pod zarzutem herezji i bluźnierstwa. Wielu…"
+"content": "W piątek 13 października 1307 roku król Francji Filip IV, który był winien templariuszom duże sumy, kazał aresztować wszystkich templariuszy we Francji pod zarzutem herezji i bluźnierstwa."
 },
 "h113": {
-"content": "W XIII wieku papieże zezwalali na krucjaty przeciw pogańskim ludom nadbałtyckim. Zakon krzyżacki podbił Prusy, a wraz z zakonem kawalerów mieczowych (inflanckim) znaczną część dzisiejszej Łotwy i…"
+"content": "W XIII wieku papieże zezwalali na krucjaty przeciw pogańskim ludom nadbałtyckim."
 },
 "h114": {
-"content": "W 1565 roku sułtan osmański Sulejman Wspaniały wysłał potężną flotę i armię przeciw Malcie, bronionej przez joannitów pod wodzą wielkiego mistrza Jeana de la Valette. Przez blisko cztery miesiące…"
+"content": "W 1565 roku sułtan osmański Sulejman Wspaniały wysłał potężną flotę i armię przeciw Malcie, bronionej przez joannitów pod wodzą wielkiego mistrza Jeana de la Valette."
 },
 "h115": {
-"content": "W 1683 roku ogromna armia osmańska obległa Wiedeń, stolicę Świętego Cesarstwa Rzymskiego. Papież bł. Innocenty XI niestrudzenie jednoczył chrześcijańskich władców, a król Polski Jan III Sobieski…"
+"content": "W 1683 roku ogromna armia osmańska obległa Wiedeń, stolicę Świętego Cesarstwa Rzymskiego. Papież bł. Innocenty XI niestrudzenie jednoczył chrześcijańskich władców, a król Polski Jan III Sobieski poprowadził odsiecz."
 },
 "h116": {
-"content": "W pierwszą niedzielę Wielkiego Postu Wielkiego Jubileuszu 2000 roku papież św. Jan Paweł II przewodniczył w Bazylice św. Piotra uroczystej liturgii, w której prosił Boga o przebaczenie grzechów…"
+"content": "W pierwszą niedzielę Wielkiego Postu Wielkiego Jubileuszu 2000 roku papież św. Jan Paweł II przewodniczył w Bazylice św. Piotra uroczystej liturgii, w której prosił Boga o przebaczenie grzechów popełnionych przez członków Kościoła na przestrzeni wieków."
 },
 "h117": {
-"content": "W VII-wiecznej Northumbrii chrześcijanie wykształceni przez mnichów irlandzkich i ci uformowani w tradycji rzymskiej obchodzili Wielkanoc w różnych terminach, tak że król i królowa świętowali ją…"
+"content": "W VII-wiecznej Northumbrii chrześcijanie wykształceni przez mnichów irlandzkich i ci uformowani w tradycji rzymskiej obchodzili Wielkanoc w różnych terminach, tak że król i królowa świętowali ją czasem w różnych tygodniach."
 },
 "h118": {
-"content": "Sto lat po śmierci Mahometa armie Umajjadów podbiły Afrykę Północną i Hiszpanię i przekroczyły Pireneje, wkraczając do Galii. W październiku 732 roku frankijski wódz Karol Młot pokonał je między…"
+"content": "Sto lat po śmierci Mahometa armie Umajjadów podbiły Afrykę Północną i Hiszpanię i przekroczyły Pireneje, wkraczając do Galii. W październiku 732 roku frankijski wódz Karol Młot pokonał je między Tours a Poitiers."
 },
 "h119": {
-"content": "W 966 roku książę Mieszko I, władca Polan, przyjął chrzest, wprowadzając swój lud do chrześcijańskiego Zachodu. Drogę przygotowało jego małżeństwo z chrześcijańską księżniczką Dobrawą z…"
+"content": "W 966 roku książę Mieszko I, władca Polan, przyjął chrzest, wprowadzając swój lud do chrześcijańskiego Zachodu. Drogę przygotowało jego małżeństwo z chrześcijańską księżniczką Dobrawą z Czech."
 },
 "h120": {
-"content": "W 1595 roku większość prawosławnych biskupów metropolii kijowskiej w Rzeczypospolitej Obojga Narodów wysłała przedstawicieli do Rzymu i weszła w pełną komunię z papieżem, zachowując liturgię…"
+"content": "W 1595 roku większość prawosławnych biskupów metropolii kijowskiej w Rzeczypospolitej Obojga Narodów wysłała przedstawicieli do Rzymu i weszła w pełną komunię z papieżem, zachowując liturgię bizantyjską, kalendarz i żonate duchowieństwo."
 },
 "h121": {
-"content": "24 kwietnia 1646 roku sześćdziesięciu trzech prawosławnych kapłanów z regionu Karpat zebrało się w kaplicy zamkowej w Użhorodzie i wyznało swoją wiarę w komunii z papieżem rzymskim, zachowując…"
+"content": "24 kwietnia 1646 roku sześćdziesięciu trzech prawosławnych kapłanów z regionu Karpat zebrało się w kaplicy zamkowej w Użhorodzie i wyznało swoją wiarę w komunii z papieżem rzymskim, zachowując obrządek i zwyczaje bizantyjskie."
 },
 "h122": {
-"content": "Papież Juliusz II zlecił Michałowi Aniołowi, który uważał się za rzeźbiarza, namalowanie sklepienia Kaplicy Sykstyńskiej. Pracując przez cztery lata na rusztowaniach, namalował ponad trzysta postaci…"
+"content": "Papież Juliusz II zlecił Michałowi Aniołowi, który uważał się za rzeźbiarza, namalowanie sklepienia Kaplicy Sykstyńskiej."
 },
 "h123": {
-"content": "W czasie terroru rewolucji francuskiej szesnaście karmelitanek bosych z Compiègne odmówiło porzucenia życia zakonnego. Skazano je jako „fanatyczki” i zgilotynowano w Paryżu 17 lipca 1794 roku.\n\nSzły…"
+"content": "W czasie terroru rewolucji francuskiej szesnaście karmelitanek bosych z Compiègne odmówiło porzucenia życia zakonnego. Skazano je jako „fanatyczki” i zgilotynowano w Paryżu 17 lipca 1794 roku."
 },
 "h124": {
-"content": "Papież Pius VII zawarł konkordat z Napoleonem w 1801 roku, a nawet uczestniczył w jego koronacji w 1804 roku. Gdy jednak odmówił przyłączenia się do napoleońskiej blokady Wielkiej Brytanii, wojska…"
+"content": "Papież Pius VII zawarł konkordat z Napoleonem w 1801 roku, a nawet uczestniczył w jego koronacji w 1804 roku."
 },
 "h125": {
-"content": "20 września 1870 roku wojska włoskie przebiły się przez mury Rzymu przy Porta Pia, a Państwo Kościelne, istniejące ponad tysiąc lat, przestało istnieć. Papież bł. Pius IX nie pogodził się z tą stratą…"
+"content": "20 września 1870 roku wojska włoskie przebiły się przez mury Rzymu przy Porta Pia, a Państwo Kościelne, istniejące ponad tysiąc lat, przestało istnieć."
 },
 "h126": {
-"content": "Przez wieki prawa Kościoła były rozproszone w wielu zbiorach. Papież św. Pius X rozpoczął prace nad zebraniem ich w jeden kodeks, a papież Benedykt XV ogłosił pierwszy Kodeks Prawa Kanonicznego w…"
+"content": "Przez wieki prawa Kościoła były rozproszone w wielu zbiorach. Papież św. Pius X rozpoczął prace nad zebraniem ich w jeden kodeks, a papież Benedykt XV ogłosił pierwszy Kodeks Prawa Kanonicznego w 1917 roku."
 },
 "s1": {
-"content": "Syn bogatego kupca sukienniczego z Asyżu, Franciszek po szeregu nawróceń porzucił wygodne życie, przyjął radykalne ubóstwo i założył zakon franciszkański. Głosił Ewangelię ubogim, odbudowywał…"
+"content": "Syn bogatego kupca sukienniczego z Asyżu, Franciszek po szeregu nawróceń porzucił wygodne życie, przyjął radykalne ubóstwo i założył zakon franciszkański."
 },
 "s2": {
-"content": "Francuska karmelitanka, która zmarła na gruźlicę w wieku dwudziestu czterech lat, Teresa znana jest ze swojej „małej drogi”: przekonania, że świętość leży nie w wielkich czynach, lecz w małych aktach…"
+"content": "Francuska karmelitanka, która zmarła na gruźlicę w wieku dwudziestu czterech lat, Teresa znana jest ze swojej „małej drogi”: przekonania, że świętość leży nie w wielkich czynach, lecz w małych aktach miłości spełnianych z wielką wiernością."
 },
 "s3": {
-"content": "Urodzony w Afryce Północnej, Augustyn spędził młodość na pogoni za światowymi ambicjami i filozofią manichejską, zanim w 386 roku przeżył dramatyczne nawrócenie na chrześcijaństwo, opisane w…"
+"content": "Urodzony w Afryce Północnej, Augustyn spędził młodość na pogoni za światowymi ambicjami i filozofią manichejską, zanim w 386 roku przeżył dramatyczne nawrócenie na chrześcijaństwo, opisane w Wyznaniach."
 },
 "s4": {
-"content": "Włoski dominikanin i jeden z największych filozofów i teologów średniowiecza, Tomasz z Akwinu dążył do pogodzenia wiary z odkrytą na nowo filozofią Arystotelesa. Jego arcydzieło, Summa teologiczna…"
+"content": "Włoski dominikanin i jeden z największych filozofów i teologów średniowiecza, Tomasz z Akwinu dążył do pogodzenia wiary z odkrytą na nowo filozofią Arystotelesa."
 },
 "s5": {
-"content": "Hiszpańska karmelitanka i mistyczka, Teresa zreformowała swój zakon, przywracając mu surowszą regułę kontemplacyjną, i wraz ze św. Janem od Krzyża założyła karmelitów bosych. Jej pisma o modlitwie i…"
+"content": "Hiszpańska karmelitanka i mistyczka, Teresa zreformowała swój zakon, przywracając mu surowszą regułę kontemplacyjną, i wraz ze św. Janem od Krzyża założyła karmelitów bosych."
 },
 "s6": {
-"content": "Wiejska dziewczyna z Domrémy, Joanna wierzyła, że w widzeniach otrzymała polecenie, by wesprzeć Karola VII i poprowadzić wojska francuskie w czasie wojny stuletniej. W 1429 roku poprowadziła armię do…"
+"content": "Wiejska dziewczyna z Domrémy, Joanna wierzyła, że w widzeniach otrzymała polecenie, by wesprzeć Karola VII i poprowadzić wojska francuskie w czasie wojny stuletniej."
 },
 "s7": {
-"content": "Rybak z Galilei, powołany przez Chrystusa, by być „skałą”, na której zostanie zbudowany Kościół, Piotr był przywódcą dwunastu apostołów i według tradycji pierwszym biskupem Rzymu. Choć trzykrotnie…"
+"content": "Rybak z Galilei, powołany przez Chrystusa, by być „skałą”, na której zostanie zbudowany Kościół, Piotr był przywódcą dwunastu apostołów i według tradycji pierwszym biskupem Rzymu."
 },
 "s8": {
-"content": "Niegdyś gorliwy prześladowca chrześcijan, znany jako Szaweł, Paweł został przemieniony przez spotkanie ze zmartwychwstałym Chrystusem w drodze do Damaszku. Stał się największym misjonarzem Kościoła…"
+"content": "Niegdyś gorliwy prześladowca chrześcijan, znany jako Szaweł, Paweł został przemieniony przez spotkanie ze zmartwychwstałym Chrystusem w drodze do Damaszku."
 },
 "s9": {
-"content": "Nazywany we własnej Ewangelii „uczniem, którego Jezus miłował”, Jan był jednym z pierwszych powołanych apostołów i był obecny przy Przemienieniu i Ukrzyżowaniu, gdzie Chrystus powierzył mu swoją…"
+"content": "Nazywany we własnej Ewangelii „uczniem, którego Jezus miłował”, Jan był jednym z pierwszych powołanych apostołów i był obecny przy Przemienieniu i Ukrzyżowaniu, gdzie Chrystus powierzył mu swoją Matkę, Maryję."
 },
 "s10": {
-"content": "Uwolniona przez Chrystusa od ciężkiego utrapienia, Maria Magdalena stała się jedną z Jego najwierniejszych uczennic i była obecna przy ukrzyżowaniu, gdy wielu innych uciekło. Była pierwszym świadkiem…"
+"content": "Uwolniona przez Chrystusa od ciężkiego utrapienia, Maria Magdalena stała się jedną z Jego najwierniejszych uczennic i była obecna przy ukrzyżowaniu, gdy wielu innych uciekło."
 },
 "s11": {
-"content": "Mąż Maryi i przybrany ojciec Jezusa, Józef pojawia się w Piśmie Świętym tylko poprzez swoje czyny: słucha poleceń anioła we śnie, chroni Świętą Rodzinę w ucieczce do Egiptu i uczy Jezusa…"
+"content": "Mąż Maryi i przybrany ojciec Jezusa, Józef pojawia się w Piśmie Świętym tylko poprzez swoje czyny: słucha poleceń anioła we śnie, chroni Świętą Rodzinę w ucieczce do Egiptu i uczy Jezusa ciesielskiego rzemiosła."
 },
 "s12": {
-"content": "Choć Pismo Święte jej nie wymienia, św. Anna od czasów pierwotnego Kościoła jest czczona, zgodnie z tradycją, jako matka Najświętszej Maryi Panny i babka Jezusa. Kult jej rozpowszechnił się szeroko w…"
+"content": "Choć Pismo Święte jej nie wymienia, św. Anna od czasów pierwotnego Kościoła jest czczona, zgodnie z tradycją, jako matka Najświętszej Maryi Panny i babka Jezusa."
 },
 "s13": {
-"content": "Urodzony w Nursji w Italii, Benedykt jako młody człowiek wycofał się ze społeczeństwa, by żyć jako pustelnik, zanim założył klasztor na Monte Cassino i napisał słynną Regułę, która równoważyła…"
+"content": "Urodzony w Nursji w Italii, Benedykt jako młody człowiek wycofał się ze społeczeństwa, by żyć jako pustelnik, zanim założył klasztor na Monte Cassino i napisał słynną Regułę, która równoważyła modlitwę, pracę fizyczną i życie wspólnotowe pod hasłem ora et labora."
 },
 "s14": {
-"content": "Pojmany jako nastolatek w rzymskiej Brytanii i zniewolony w Irlandii, Patryk uciekł po sześciu latach, lecz później powrócił jako biskup misjonarz, poczuwszy powołanie w widzeniu. Przypisuje mu się…"
+"content": "Pojmany jako nastolatek w rzymskiej Brytanii i zniewolony w Irlandii, Patryk uciekł po sześciu latach, lecz później powrócił jako biskup misjonarz, poczuwszy powołanie w widzeniu."
 },
 "s15": {
-"content": "Urodzony w Portugalii brat franciszkanin, słynący z kaznodziejstwa i głębokiej znajomości Pisma Świętego, Antoni został ogłoszony Doktorem Kościoła ze względu na jasność i moc swoich kazań. Większość…"
+"content": "Urodzony w Portugalii brat franciszkanin, słynący z kaznodziejstwa i głębokiej znajomości Pisma Świętego, Antoni został ogłoszony Doktorem Kościoła ze względu na jasność i moc swoich kazań."
 },
 "s16": {
-"content": "Jeden z dwunastu apostołów, Juda Tadeusz jest tradycyjnie uważany za autora listu w Nowym Testamencie noszącego jego imię; mówi się, że głosił Ewangelię w Mezopotamii i Persji, zanim poniósł tam…"
+"content": "Jeden z dwunastu apostołów, Juda Tadeusz jest tradycyjnie uważany za autora listu w Nowym Testamencie noszącego jego imię; mówi się, że głosił Ewangelię w Mezopotamii i Persji, zanim poniósł tam męczeństwo."
 },
 "s17": {
-"content": "Biskup w Azji Mniejszej na początku IV wieku, Mikołaj zasłynął z sekretnej hojności, zwłaszcza z tego, że zapewnił posag trzem ubogim siostrom, wrzucając nocą złoto przez ich okno, by nie popadły w…"
+"content": "Biskup w Azji Mniejszej na początku IV wieku, Mikołaj zasłynął z sekretnej hojności, zwłaszcza z tego, że zapewnił posag trzem ubogim siostrom, wrzucając nocą złoto przez ich okno, by nie popadły w nędzę."
 },
 "s18": {
-"content": "Żołnierz armii rzymskiej, Jerzy poniósł męczeństwo za cesarza Dioklecjana, ponieważ odmówił wyrzeczenia się wiary chrześcijańskiej; według przekazów długo znosił tortury z niezłomną odwagą, zanim…"
+"content": "Żołnierz armii rzymskiej, Jerzy poniósł męczeństwo za cesarza Dioklecjana, ponieważ odmówił wyrzeczenia się wiary chrześcijańskiej; według przekazów długo znosił tortury z niezłomną odwagą, zanim został stracony."
 },
 "s19": {
-"content": "Kapitan rzymskiej gwardii cesarskiej, Sebastian, okazał się potajemnym chrześcijaninem i według tradycji skazano go na rozstrzelanie z łuków i zostawiono, sądząc, że nie żyje. Przeżył, wrócił do…"
+"content": "Kapitan rzymskiej gwardii cesarskiej, Sebastian, okazał się potajemnym chrześcijaninem i według tradycji skazano go na rozstrzelanie z łuków i zostawiono, sądząc, że nie żyje."
 },
 "s20": {
-"content": "Matka św. Augustyna, Monika, przez dziesięciolecia modliła się o nawrócenie syna w latach, gdy błądził w światowych ambicjach i nieprawowiernych przekonaniach. Jej cierpliwość i łzy, jak zapisał sam…"
+"content": "Matka św. Augustyna, Monika, przez dziesięciolecia modliła się o nawrócenie syna w latach, gdy błądził w światowych ambicjach i nieprawowiernych przekonaniach."
 },
 "s21": {
-"content": "Wybitny i słynnie porywczy uczony, Hieronim poświęcił znaczną część życia przekładowi Biblii z hebrajskiego i greckiego na łacinę, tworząc Wulgatę, która przez ponad tysiąc lat pozostawała…"
+"content": "Wybitny i słynnie porywczy uczony, Hieronim poświęcił znaczną część życia przekładowi Biblii z hebrajskiego i greckiego na łacinę, tworząc Wulgatę, która przez ponad tysiąc lat pozostawała standardowym tekstem biblijnym Kościoła."
 },
 "s22": {
-"content": "Rzymski namiestnik, nieoczekiwanie obwołany przez lud biskupem Mediolanu, gdy był jeszcze nieochrzczonym katechumenem, Ambroży stał się jednym z najbardziej wpływowych duchownych swojej epoki…"
+"content": "Rzymski namiestnik, nieoczekiwanie obwołany przez lud biskupem Mediolanu, gdy był jeszcze nieochrzczonym katechumenem, Ambroży stał się jednym z najbardziej wpływowych duchownych swojej epoki: pouczał Augustyna i słynnie przeciwstawiał się cesarzom w sprawach władzy Kościoła."
 },
 "s23": {
-"content": "Hiszpański żołnierz ranny w bitwie, Ignacy przeżył głębokie nawrócenie podczas długiej rekonwalescencji, a później założył Towarzystwo Jezusowe (jezuitów), by służyć Kościołowi przez edukację, misje…"
+"content": "Hiszpański żołnierz ranny w bitwie, Ignacy przeżył głębokie nawrócenie podczas długiej rekonwalescencji, a później założył Towarzystwo Jezusowe (jezuitów), by służyć Kościołowi przez edukację, misje i kierownictwo duchowe."
 },
 "s24": {
-"content": "Bliski towarzysz św. Ignacego Loyoli i jeden z pierwszych jezuitów, Franciszek Ksawery stał się jednym z najdalej docierających misjonarzy chrześcijańskich w dziejach: przemierzył Indie, Azję…"
+"content": "Bliski towarzysz św. Ignacego Loyoli i jeden z pierwszych jezuitów, Franciszek Ksawery stał się jednym z najdalej docierających misjonarzy chrześcijańskich w dziejach: przemierzył Indie, Azję Południowo-Wschodnią i Japonię, głosząc Ewangelię i według przekazów chrzcząc dziesiątki tysięcy nawróconych."
 },
 "s25": {
-"content": "Znany jako Proboszcz z Ars od małej francuskiej parafii, w której posługiwał ponad czterdzieści lat, Jan Vianney miał duże trudności z nauką w seminarium, a jednak stał się jednym z najbardziej…"
+"content": "Znany jako Proboszcz z Ars od małej francuskiej parafii, w której posługiwał ponad czterdzieści lat, Jan Vianney miał duże trudności z nauką w seminarium, a jednak stał się jednym z najbardziej poszukiwanych spowiedników w dziejach: podobno spowiadał nawet szesnaście godzin dziennie, a pielgrzymi przybywali do niego z całej Europy."
 },
 "s26": {
-"content": "Włoski kapucyn, który przez około pięćdziesiąt lat nosił widoczne rany stygmatów Chrystusa, Ojciec Pio stał się jedną z najbardziej poszukiwanych postaci duchowych XX wieku, przyciągając ogromne…"
+"content": "Włoski kapucyn, który przez około pięćdziesiąt lat nosił widoczne rany stygmatów Chrystusa, Ojciec Pio stał się jedną z najbardziej poszukiwanych postaci duchowych XX wieku, przyciągając ogromne tłumy do swojego klasztoru w San Giovanni Rotondo."
 },
 "s27": {
-"content": "Polski franciszkanin więziony w Auschwitz, Kolbe zgłosił się, by umrzeć w miejsce współwięźnia, męża i ojca, wyznaczonego na śmierć głodową za ucieczkę innego więźnia. W ostatnich dniach prowadził…"
+"content": "Polski franciszkanin więziony w Auschwitz, Kolbe zgłosił się, by umrzeć w miejsce współwięźnia, męża i ojca, wyznaczonego na śmierć głodową za ucieczkę innego więźnia."
 },
 "s28": {
-"content": "Polska zakonnica skromnego pochodzenia i niewielkiego wykształcenia, Faustyna opisywała widzenia Jezusa, który prosił ją o szerzenie kultu Jego Miłosierdzia. Jej Dzienniczek, spisywany na polecenie…"
+"content": "Polska zakonnica skromnego pochodzenia i niewielkiego wykształcenia, Faustyna opisywała widzenia Jezusa, który prosił ją o szerzenie kultu Jego Miłosierdzia."
 },
 "s29": {
-"content": "Urodzony w Polsce jako Karol Wojtyła, przetrwał okupację niemiecką i rządy komunistów, zanim w 1978 roku został wybrany papieżem, pierwszym niebędącym Włochem od ponad czterech stuleci. Jego niemal…"
+"content": "Urodzony w Polsce jako Karol Wojtyła, przetrwał okupację niemiecką i rządy komunistów, zanim w 1978 roku został wybrany papieżem, pierwszym niebędącym Włochem od ponad czterech stuleci."
 },
 "s30": {
-"content": "Urodzona jako Anjezë Gonxhe Bojaxhiu na terenie dzisiejszej Macedonii Północnej, Matka Teresa przez prawie dwadzieścia lat uczyła, zanim poczuła powołanie, by służyć „najuboższym z ubogich” na…"
+"content": "Urodzona jako Anjezë Gonxhe Bojaxhiu na terenie dzisiejszej Macedonii Północnej, Matka Teresa przez prawie dwadzieścia lat uczyła, zanim poczuła powołanie, by służyć „najuboższym z ubogich” na ulicach Kalkuty."
 },
 "s31": {
-"content": "Wydana młodo za mąż za brutalnego i niewiernego męża, Rita znosiła osiemnaście lat małżeństwa aż do jego śmierci, a potem straciła także obu synów. Wstąpiła wówczas do klasztoru augustianek, gdzie…"
+"content": "Wydana młodo za mąż za brutalnego i niewiernego męża, Rita znosiła osiemnaście lat małżeństwa aż do jego śmierci, a potem straciła także obu synów."
 },
 "s32": {
-"content": "Bernadetta, uboga i chorowita czternastolatka z Lourdes we Francji, opowiadała o osiemnastu objawieniach „pięknej Pani”, która nazwała siebie Niepokalanym Poczęciem i wskazała źródło, które zasłynęło…"
+"content": "Bernadetta, uboga i chorowita czternastolatka z Lourdes we Francji, opowiadała o osiemnastu objawieniach „pięknej Pani”, która nazwała siebie Niepokalanym Poczęciem i wskazała źródło, które zasłynęło z uzdrowień."
 },
 "s33": {
-"content": "Włoska świecka i tercjarka dominikańska, Katarzyna od młodości przeżywała głębokie mistyczne zjednoczenie z Chrystusem i stała się wpływowym głosem w sprawach Kościoła; najbardziej znana jest z…"
+"content": "Włoska świecka i tercjarka dominikańska, Katarzyna od młodości przeżywała głębokie mistyczne zjednoczenie z Chrystusem i stała się wpływowym głosem w sprawach Kościoła; najbardziej znana jest z przekonania papieża Grzegorza XI do powrotu z Awinionu do Rzymu."
 },
 "s34": {
-"content": "Zamożna wdowa z Kościoła episkopalnego, matka pięciorga dzieci, Elizabeth Ann Seton przeszła na katolicyzm po zetknięciu się z wiarą we Włoszech, co kosztowało ją utratę dużej części pozycji…"
+"content": "Zamożna wdowa z Kościoła episkopalnego, matka pięciorga dzieci, Elizabeth Ann Seton przeszła na katolicyzm po zetknięciu się z wiarą we Włoszech, co kosztowało ją utratę dużej części pozycji społecznej i wsparcia rodziny."
 },
 "s35": {
-"content": "Hiszpański kapłan zaniepokojony szerzeniem się herezji w południowej Francji, Dominik założył Zakon Kaznodziejski, dominikanów, oddany rzetelnym studiom i publicznemu głoszeniu w obronie nauki…"
+"content": "Hiszpański kapłan zaniepokojony szerzeniem się herezji w południowej Francji, Dominik założył Zakon Kaznodziejski, dominikanów, oddany rzetelnym studiom i publicznemu głoszeniu w obronie nauki katolickiej."
 },
 "s36": {
-"content": "Francuski kapłan, który przed święceniami sam doświadczył niewoli, Wincenty a Paulo poświęcił życie organizowaniu systematycznej opieki nad ubogimi, chorymi i porzuconymi dziećmi, zakładając…"
+"content": "Francuski kapłan, który przed święceniami sam doświadczył niewoli, Wincenty a Paulo poświęcił życie organizowaniu systematycznej opieki nad ubogimi, chorymi i porzuconymi dziećmi, zakładając Zgromadzenie Misji, a wraz ze św. Ludwiką de Marillac Szarytki."
 },
 "s37": {
-"content": "Urodzona w Limie w Peru jako Isabel Flores de Oliva, Róża wiodła życie intensywnej pokuty i modlitwy, utrzymując rodzinę z haftu i ogrodnictwa, i opierała się naciskom, by wyszła za mąż, pragnąc…"
+"content": "Urodzona w Limie w Peru jako Isabel Flores de Oliva, Róża wiodła życie intensywnej pokuty i modlitwy, utrzymując rodzinę z haftu i ogrodnictwa, i opierała się naciskom, by wyszła za mąż, pragnąc poświęcić życie Chrystusowi."
 },
 "s38": {
-"content": "Urodzony w Limie jako syn hiszpańskiego szlachcica i wyzwolonej czarnej kobiety, Marcin doświadczał dyskryminacji z powodu mieszanego pochodzenia, a jednak został przyjęty do zakonu dominikanów…"
+"content": "Urodzony w Limie jako syn hiszpańskiego szlachcica i wyzwolonej czarnej kobiety, Marcin doświadczał dyskryminacji z powodu mieszanego pochodzenia, a jednak został przyjęty do zakonu dominikanów, gdzie jako brat zakonny opiekował się chorymi, ubogimi, a nawet zwierzętami."
 },
 "s39": {
-"content": "Urodzona z ojca Mohawka i matki chrześcijanki z plemienia Algonkinów na terenie dzisiejszego stanu Nowy Jork, Kateri jako dziecko przeżyła ospę, która zostawiła ją częściowo niewidomą i z bliznami.…"
+"content": "Urodzona z ojca Mohawka i matki chrześcijanki z plemienia Algonkinów na terenie dzisiejszego stanu Nowy Jork, Kateri jako dziecko przeżyła ospę, która zostawiła ją częściowo niewidomą i z bliznami."
 },
 "s40": {
-"content": "Nazwany w Piśmie Świętym „jednym z pierwszych książąt” i wielkim obrońcą, który walczy z siłami zła, Michał pojawia się w Księdze Daniela, w Liście Judy i w Apokalipsie, gdzie prowadzi zastępy…"
+"content": "Nazwany w Piśmie Świętym „jednym z pierwszych książąt” i wielkim obrońcą, który walczy z siłami zła, Michał pojawia się w Księdze Daniela, w Liście Judy i w Apokalipsie, gdzie prowadzi zastępy niebieskie przeciw smokowi."
 },
 "s41": {
-"content": "Młoda chrześcijanka z Syrakuz na Sycylii, Łucja poświęciła swoje dziewictwo Bogu i przeznaczyła posag na pomoc ubogim, odrzucając zaaranżowane małżeństwo. Wydana jako chrześcijanka w czasie…"
+"content": "Młoda chrześcijanka z Syrakuz na Sycylii, Łucja poświęciła swoje dziewictwo Bogu i przeznaczyła posag na pomoc ubogim, odrzucając zaaranżowane małżeństwo."
 },
 "s42": {
-"content": "Dwunasto- lub trzynastoletnia dziewczyna ze szlacheckiej rodziny rzymskiej, Agnieszka poniosła męczeństwo w czasie prześladowania Dioklecjana, odmówiwszy małżeństwa, by pozostać poświęconą…"
+"content": "Dwunasto- lub trzynastoletnia dziewczyna ze szlacheckiej rodziny rzymskiej, Agnieszka poniosła męczeństwo w czasie prześladowania Dioklecjana, odmówiwszy małżeństwa, by pozostać poświęconą Chrystusowi."
 },
 "s43": {
-"content": "Młoda rzymska szlachcianka, Cecylia jest czczona przez tradycję jako dziewica męczennica, która nawróciła na chrześcijaństwo męża i szwagra, zanim wszyscy troje zostali straceni za wiarę. Późniejsza…"
+"content": "Młoda rzymska szlachcianka, Cecylia jest czczona przez tradycję jako dziewica męczennica, która nawróciła na chrześcijaństwo męża i szwagra, zanim wszyscy troje zostali straceni za wiarę."
 },
 "s44": {
-"content": "Niewiele wiadomo pewnie o życiu Krzysztofa poza dawną tradycją o jego męczeństwie, lecz ukochana średniowieczna legenda opowiada o olbrzymie, który przenosił podróżnych przez niebezpieczną rzekę i…"
+"content": "Niewiele wiadomo pewnie o życiu Krzysztofa poza dawną tradycją o jego męczeństwie, lecz ukochana średniowieczna legenda opowiada o olbrzymie, który przenosił podróżnych przez niebezpieczną rzekę i pewnego dnia nieświadomie przeniósł Dzieciątko Jezus, które stało się niewiarygodnie ciężkie od ciężaru świata."
 },
 "s45": {
-"content": "Rzymski kapłan (a być może biskup) umęczony za cesarza Klaudiusza II, Walenty — o jego życiu niewiele wiadomo pewnie poza śmiercią za wiarę. Późniejsza średniowieczna legenda wiązała go z potajemnym…"
+"content": "Rzymski kapłan (a być może biskup) umęczony za cesarza Klaudiusza II, Walenty — o jego życiu niewiele wiadomo pewnie poza śmiercią za wiarę."
 },
 "s46": {
-"content": "Lekarz, który został biskupem Sebasty w Armenii, Błażej poniósł męczeństwo za cesarza Licyniusza, gdy odkryto go ukrywającego się w jaskini podczas prześladowania. Tradycja mówi, że będąc w niewoli…"
+"content": "Lekarz, który został biskupem Sebasty w Armenii, Błażej poniósł męczeństwo za cesarza Licyniusza, gdy odkryto go ukrywającego się w jaskini podczas prześladowania."
 },
 "s47": {
-"content": "Według tradycji Barbara była młodą kobietą zamkniętą przez ojca poganina w wieży, by odciąć ją od zalotników i świata, lecz potajemnie przyjęła chrześcijaństwo i kazała dodać w wieży trzecie okno na…"
+"content": "Według tradycji Barbara była młodą kobietą zamkniętą przez ojca poganina w wieży, by odciąć ją od zalotników i świata, lecz potajemnie przyjęła chrześcijaństwo i kazała dodać w wieży trzecie okno na cześć Trójcy Świętej."
 },
 "s48": {
-"content": "Często nazywany ojcem monastycyzmu, Antoni jako młody człowiek w Egipcie sprzedał swój majątek i odszedł na pustynię, by żyć w samotnej modlitwie i ascezie, znosząc według tradycji gwałtowne pokusy…"
+"content": "Często nazywany ojcem monastycyzmu, Antoni jako młody człowiek w Egipcie sprzedał swój majątek i odszedł na pustynię, by żyć w samotnej modlitwie i ascezie, znosząc według tradycji gwałtowne pokusy duchowe i demoniczne."
 },
 "s49": {
-"content": "Włoska pediatra, żona i matka, Joanna w czwartej ciąży dowiedziała się o guzie macicy i odmówiła leczenia, które zakończyłoby życie jej nienarodzonego dziecka, wybierając zamiast tego operację…"
+"content": "Włoska pediatra, żona i matka, Joanna w czwartej ciąży dowiedziała się o guzie macicy i odmówiła leczenia, które zakończyłoby życie jej nienarodzonego dziecka, wybierając zamiast tego operację zagrażającą jej własnemu życiu."
 },
 "s50": {
-"content": "Wątły i słabo wykształcony brat zakonny ze Zgromadzenia Świętego Krzyża w Montrealu, brat André przez dziesięciolecia pełnił funkcję furtiana, kierując chorych i strapionych do modlitwy do św.…"
+"content": "Wątły i słabo wykształcony brat zakonny ze Zgromadzenia Świętego Krzyża w Montrealu, brat André przez dziesięciolecia pełnił funkcję furtiana, kierując chorych i strapionych do modlitwy do św. Józefa, którego głęboko czcił."
 },
 "s51": {
-"content": "Belgijski kapłan ze Zgromadzenia Najświętszych Serc, Damian zgłosił się do posługi w kolonii trędowatych zesłanych na wyspę Molokai na Hawajach, gdzie chorzy pozostawali prawie bez opieki medycznej i…"
+"content": "Belgijski kapłan ze Zgromadzenia Najświętszych Serc, Damian zgłosił się do posługi w kolonii trędowatych zesłanych na wyspę Molokai na Hawajach, gdzie chorzy pozostawali prawie bez opieki medycznej i duchowej."
 },
 "s52": {
-"content": "Urodzona w Sudanie, Bakhita została jako dziecko porwana i sprzedana w niewolę; przez lata znosiła okrutne traktowanie, zanim pewna włoska rodzina przywiozła ją do Europy, gdzie poznała wiarę…"
+"content": "Urodzona w Sudanie, Bakhita została jako dziecko porwana i sprzedana w niewolę; przez lata znosiła okrutne traktowanie, zanim pewna włoska rodzina przywiozła ją do Europy, gdzie poznała wiarę katolicką, a w końcu, na mocy prawa włoskiego, wolność."
 },
 "s53": {
-"content": "Włoska zakonnica, założycielka Misjonarek Najświętszego Serca, Cabrini została wysłana przez papieża Leona XIII do posługi wśród włoskich emigrantów w Stanach Zjednoczonych, zamiast spełnić swoje…"
+"content": "Włoska zakonnica, założycielka Misjonarek Najświętszego Serca, Cabrini została wysłana przez papieża Leona XIII do posługi wśród włoskich emigrantów w Stanach Zjednoczonych, zamiast spełnić swoje pierwotne pragnienie misji w Chinach."
 },
 "s54": {
-"content": "Włoski kapłan, który wyrósł w biedzie, Jan Bosko poświęcił życie opiece i wychowaniu ubogich i zagrożonych chłopców w uprzemysłowionym Turynie, tworząc „system prewencyjny” wychowania oparty na…"
+"content": "Włoski kapłan, który wyrósł w biedzie, Jan Bosko poświęcił życie opiece i wychowaniu ubogich i zagrożonych chłopców w uprzemysłowionym Turynie, tworząc „system prewencyjny” wychowania oparty na rozumie, religii i życzliwości zamiast na karze."
 },
 "s55": {
-"content": "Szwedzka szlachcianka, żona i matka ośmiorga dzieci, Brygida po śmierci męża doznawała widzeń Męki Chrystusa i założyła zakon brygidek, mniszek i mnichów. Znaczną część późniejszego życia spędziła w…"
+"content": "Szwedzka szlachcianka, żona i matka ośmiorga dzieci, Brygida po śmierci męża doznawała widzeń Męki Chrystusa i założyła zakon brygidek, mniszek i mnichów."
 },
 "s56": {
-"content": "Niemiecka ksieni benedyktyńska, Hildegarda była także teolożką, kompozytorką, przyrodniczką i korespondentką papieży i cesarzy — niezwykle szeroka wiedza jak na średniowieczną kobietę, w dużej mierze…"
+"content": "Niemiecka ksieni benedyktyńska, Hildegarda była także teolożką, kompozytorką, przyrodniczką i korespondentką papieży i cesarzy — niezwykle szeroka wiedza jak na średniowieczną kobietę, w dużej mierze samouczkę w swoim klasztorze."
 },
 "s57": {
-"content": "Nazywany „apostołem Rzymu” i słynący z humoru i serdeczności, Filip Neri przez dziesięciolecia przyprowadzał zagubionych młodych Rzymian z powrotem do wiary przez przyjaźń, nieformalne spotkania…"
+"content": "Nazywany „apostołem Rzymu” i słynący z humoru i serdeczności, Filip Neri przez dziesięciolecia przyprowadzał zagubionych młodych Rzymian z powrotem do wiary przez przyjaźń, nieformalne spotkania modlitewne i uczynki miłosierdzia, a nie przez surowe kazania."
 },
 "s58": {
-"content": "Bratanek papieża Piusa IV, mianowany kardynałem i arcybiskupem Mediolanu jeszcze przed trzydziestką, Karol Boromeusz stał się jednym z najskuteczniejszych realizatorów reform Soboru Trydenckiego…"
+"content": "Bratanek papieża Piusa IV, mianowany kardynałem i arcybiskupem Mediolanu jeszcze przed trzydziestką, Karol Boromeusz stał się jednym z najskuteczniejszych realizatorów reform Soboru Trydenckiego: zakładał seminaria, osobiście wizytował parafie i z wielkim narażeniem życia opiekował się chorymi podczas ciężkiej zarazy w Mediolanie."
 },
 "s59": {
-"content": "Hiszpański jezuita, który przez cztery dekady posługiwał w portowym mieście Kartagena w dzisiejszej Kolumbii, Piotr Klawer wychodził na spotkanie zniewolonych Afrykanów przybywających tysiącami po…"
+"content": "Hiszpański jezuita, który przez cztery dekady posługiwał w portowym mieście Kartagena w dzisiejszej Kolumbii, Piotr Klawer wychodził na spotkanie zniewolonych Afrykanów przybywających tysiącami po straszliwych warunkach statków niewolniczych, dając im jedzenie, opiekę medyczną i naukę wiary, i słynnie nazwał siebie „niewolnikiem niewolników na zawsze”."
 },
 "s60": {
-"content": "Włoski adwokat, który porzucił świetną karierę prawniczą dla kapłaństwa, Alfons założył zgromadzenie redemptorystów, by głosić misje wśród wiejskiej biedoty, i pisał obszernie o teologii moralnej…"
+"content": "Włoski adwokat, który porzucił świetną karierę prawniczą dla kapłaństwa, Alfons założył zgromadzenie redemptorystów, by głosić misje wśród wiejskiej biedoty, i pisał obszernie o teologii moralnej, szukając wyważonej drogi między nadmierną surowością a pobłażliwością w konfesjonale."
 },
 "s61": {
-"content": "Hiszpański rolnik, który całe życie uprawiał pola pod Madrytem, Izydor słynął z tego, że wstawał wcześnie, by przed pracą być na Mszy, oraz z hojności wobec ubogich, nawet kosztem skromnych zapasów…"
+"content": "Hiszpański rolnik, który całe życie uprawiał pola pod Madrytem, Izydor słynął z tego, że wstawał wcześnie, by przed pracą być na Mszy, oraz z hojności wobec ubogich, nawet kosztem skromnych zapasów własnej rodziny."
 },
 "s62": {
-"content": "Włoska świecka, która przez prawie pięćdziesiąt lat pracowała jako służąca w tym samym domu w Lukce, Zyta słynęła z pokory, hojności wobec ubogich ze swoich skromnych zarobków i cichej, nieustannej…"
+"content": "Włoska świecka, która przez prawie pięćdziesiąt lat pracowała jako służąca w tym samym domu w Lukce, Zyta słynęła z pokory, hojności wobec ubogich ze swoich skromnych zarobków i cichej, nieustannej modlitwy pośród wymagającej codziennej pracy."
 },
 "s63": {
-"content": "Syn Zachariasza i Elżbiety, krewny Jezusa, Jan głosił nawrócenie na Pustyni Judzkiej i chrzcił tłumy w Jordanie. Wskazał na Jezusa jako Baranka Bożego, który gładzi grzech świata, i ochrzcił Go na…"
+"content": "Syn Zachariasza i Elżbiety, krewny Jezusa, Jan głosił nawrócenie na Pustyni Judzkiej i chrzcił tłumy w Jordanie."
 },
 "s64": {
-"content": "Według starożytnej tradycji zachowanej w Protoewangelii Jakuba z II wieku, Joachim był mężem św. Anny i ojcem Najświętszej Maryi Panny. Małżonkowie mieli długo pozostawać bezdzietni, aż narodziny…"
+"content": "Według starożytnej tradycji zachowanej w Protoewangelii Jakuba z II wieku, Joachim był mężem św. Anny i ojcem Najświętszej Maryi Panny."
 },
 "s65": {
-"content": "Jeden z siedmiu diakonów wybranych przez apostołów do posługi wspólnocie jerozolimskiej, Szczepan był pełen łaski i mocy i odważnie głosił Ewangelię. Oskarżony o bluźnierstwo przed Sanhedrynem…"
+"content": "Jeden z siedmiu diakonów wybranych przez apostołów do posługi wspólnocie jerozolimskiej, Szczepan był pełen łaski i mocy i odważnie głosił Ewangelię."
 },
 "s66": {
-"content": "Rybak z Betsaidy i brat Szymona Piotra, Andrzej był najpierw uczniem Jana Chrzciciela. Należał do pierwszych powołanych przez Jezusa i przyprowadził do Pana swojego brata. Chrześcijanie wschodni…"
+"content": "Rybak z Betsaidy i brat Szymona Piotra, Andrzej był najpierw uczniem Jana Chrzciciela. Należał do pierwszych powołanych przez Jezusa i przyprowadził do Pana swojego brata."
 },
 "s67": {
-"content": "Syn Zebedeusza i brat apostoła Jana, Jakub był jednym z trzech uczniów najbliższych Jezusowi, obecnym przy Przemienieniu i w Ogrodzie Oliwnym. Jezus nazwał obu braci „synami gromu”.\n\nZostał ścięty…"
+"content": "Syn Zebedeusza i brat apostoła Jana, Jakub był jednym z trzech uczniów najbliższych Jezusowi, obecnym przy Przemienieniu i w Ogrodzie Oliwnym. Jezus nazwał obu braci „synami gromu”."
 },
 "s68": {
-"content": "Pamiętany jako „niewierny Tomasz”, bo nie chciał uwierzyć w Zmartwychwstanie, dopóki nie dotknie ran Chrystusa, Tomasz złożył zarazem jedno z najjaśniejszych wyznań wiary w Ewangeliach, gdy ujrzał…"
+"content": "Pamiętany jako „niewierny Tomasz”, bo nie chciał uwierzyć w Zmartwychwstanie, dopóki nie dotknie ran Chrystusa, Tomasz złożył zarazem jedno z najjaśniejszych wyznań wiary w Ewangeliach, gdy ujrzał zmartwychwstałego Pana: „Pan mój i Bóg mój!”."
 },
 "s69": {
-"content": "Bartłomieja zwykle utożsamia się z Natanaelem, którego Jezus pochwalił jako prawdziwego Izraelitę bez podstępu, gdy Filip przyprowadził go do Pana. Niewiele więcej Pismo o nim mówi.\n\nTradycja głosi…"
+"content": "Bartłomieja zwykle utożsamia się z Natanaelem, którego Jezus pochwalił jako prawdziwego Izraelitę bez podstępu, gdy Filip przyprowadził go do Pana. Niewiele więcej Pismo o nim mówi."
 },
 "s70": {
-"content": "Celnik w Kafarnaum, zawód pogardzany przez rodaków, Mateusz natychmiast porzucił komorę celną, gdy Jezus powiedział „Pójdź za Mną”, a potem wydał ucztę dla Jezusa z innymi celnikami i…"
+"content": "Celnik w Kafarnaum, zawód pogardzany przez rodaków, Mateusz natychmiast porzucił komorę celną, gdy Jezus powiedział „Pójdź za Mną”, a potem wydał ucztę dla Jezusa z innymi celnikami i grzesznikami."
 },
 "s71": {
-"content": "Marek, zwany też Janem Markiem, towarzyszył Pawłowi i Barnabie w pierwszej podróży misyjnej, a później był bliskim towarzyszem Piotra w Rzymie. Dawna tradycja głosi, że jego Ewangelia, najkrótsza i…"
+"content": "Marek, zwany też Janem Markiem, towarzyszył Pawłowi i Barnabie w pierwszej podróży misyjnej, a później był bliskim towarzyszem Piotra w Rzymie."
 },
 "s72": {
-"content": "Lekarz poganin i towarzysz św. Pawła, Łukasz napisał zarówno Ewangelię noszącą jego imię, jak i Dzieje Apostolskie. Jego Ewangelia zachowuje wiele ukochanych fragmentów nieobecnych gdzie indziej, w…"
+"content": "Lekarz poganin i towarzysz św. Pawła, Łukasz napisał zarówno Ewangelię noszącą jego imię, jak i Dzieje Apostolskie."
 },
 "s73": {
-"content": "Lewita z Cypru, Barnaba sprzedał pole i oddał pieniądze apostołom, którzy nazwali go Barnabą, „synem pocieszenia”. Poręczył za nawróconego Szawła, gdy chrześcijanie w Jerozolimie się go…"
+"content": "Lewita z Cypru, Barnaba sprzedał pole i oddał pieniądze apostołom, którzy nazwali go Barnabą, „synem pocieszenia”. Poręczył za nawróconego Szawła, gdy chrześcijanie w Jerozolimie się go bali."
 },
 "s74": {
-"content": "Trzeci biskup Antiochii, Ignacy, został aresztowany i zawieziony do Rzymu, by rzucić go dzikim zwierzętom w Koloseum. W drodze napisał siedem listów do wspólnot chrześcijańskich, należących do…"
+"content": "Trzeci biskup Antiochii, Ignacy, został aresztowany i zawieziony do Rzymu, by rzucić go dzikim zwierzętom w Koloseum."
 },
 "s75": {
-"content": "Biskup Smyrny i uczeń św. Jana Apostoła, Polikarp był żywym ogniwem między apostołami a późniejszymi pokoleniami. Św. Ireneusz wspominał, jak słyszał go opowiadającego o rozmowach z Janem.\n\nMając…"
+"content": "Biskup Smyrny i uczeń św. Jana Apostoła, Polikarp był żywym ogniwem między apostołami a późniejszymi pokoleniami. Św. Ireneusz wspominał, jak słyszał go opowiadającego o rozmowach z Janem."
 },
 "s76": {
-"content": "Filozof z Samarii, który szukał w stoicyzmie, u Arystotelesa i Platona, zanim znalazł w chrześcijaństwie to, co nazwał „jedyną pewną i pożyteczną filozofią”. Otworzył szkołę w Rzymie i pisał apologie…"
+"content": "Filozof z Samarii, który szukał w stoicyzmie, u Arystotelesa i Platona, zanim znalazł w chrześcijaństwie to, co nazwał „jedyną pewną i pożyteczną filozofią”."
 },
 "s77": {
-"content": "Urodzony w Azji Mniejszej, Ireneusz jako młody człowiek słuchał kazań św. Polikarpa, a później został biskupem Lyonu w Galii. Jego wielkie dzieło Przeciw herezjom odpierało sekty gnostyckie…"
+"content": "Urodzony w Azji Mniejszej, Ireneusz jako młody człowiek słuchał kazań św. Polikarpa, a później został biskupem Lyonu w Galii."
 },
 "s78": {
-"content": "Perpetua, młoda szlachcianka karmiąca synka, i Felicyta, niewolnica, która urodziła dziecko w więzieniu na kilka dni przed śmiercią, były katechumenkami aresztowanymi w Kartaginie za cesarza…"
+"content": "Perpetua, młoda szlachcianka karmiąca synka, i Felicyta, niewolnica, która urodziła dziecko w więzieniu na kilka dni przed śmiercią, były katechumenkami aresztowanymi w Kartaginie za cesarza Septymiusza Sewera."
 },
 "s79": {
-"content": "Młoda Sycylijka szlachetnego rodu, poświęcona Bogu, Agata odrzuciła zaloty rzymskiego urzędnika w czasie prześladowania Decjusza. Była torturowana, między innymi przez obcięcie piersi, i zmarła w…"
+"content": "Młoda Sycylijka szlachetnego rodu, poświęcona Bogu, Agata odrzuciła zaloty rzymskiego urzędnika w czasie prześladowania Decjusza. Była torturowana, między innymi przez obcięcie piersi, i zmarła w więzieniu w Katanii."
 },
 "s80": {
-"content": "Jeden z siedmiu diakonów Rzymu, Wawrzyniec odpowiadał za skarbiec Kościoła i jego troskę o ubogich. Gdy prefekt zażądał bogactw Kościoła, Wawrzyniec zgromadził ubogich, chorych i wdowy i przedstawił…"
+"content": "Jeden z siedmiu diakonów Rzymu, Wawrzyniec odpowiadał za skarbiec Kościoła i jego troskę o ubogich."
 },
 "s81": {
-"content": "Zamożny prawnik i nauczyciel retoryki, który nawrócił się w wieku dojrzałym, Cyprian wkrótce potem został biskupem Kartaginy. Prowadził swój Kościół przez prześladowanie Decjusza i niszczycielską…"
+"content": "Zamożny prawnik i nauczyciel retoryki, który nawrócił się w wieku dojrzałym, Cyprian wkrótce potem został biskupem Kartaginy."
 },
 "s82": {
-"content": "Matka cesarza Konstantyna, Helena została chrześcijanką w późniejszym wieku. Mając blisko osiemdziesiąt lat, odbyła pielgrzymkę do Ziemi Świętej, gdzie założyła kościoły w Betlejem i na Górze…"
+"content": "Matka cesarza Konstantyna, Helena została chrześcijanką w późniejszym wieku. Mając blisko osiemdziesiąt lat, odbyła pielgrzymkę do Ziemi Świętej, gdzie założyła kościoły w Betlejem i na Górze Oliwnej."
 },
 "s83": {
-"content": "Jako młody diakon Atanazy uczestniczył w Soborze Nicejskim, a jako biskup Aleksandrii przez resztę życia bronił jego nauki, że Chrystus jest prawdziwym Bogiem. Pięciokrotnie skazywany na wygnanie…"
+"content": "Jako młody diakon Atanazy uczestniczył w Soborze Nicejskim, a jako biskup Aleksandrii przez resztę życia bronił jego nauki, że Chrystus jest prawdziwym Bogiem."
 },
 "s84": {
-"content": "Diakon z Nisibis w Mezopotamii, Efrem napisał setki hymnów i poematów uczących wiary, co przyniosło mu tytuł „Harfy Ducha Świętego”. Do śpiewania swoich hymnów używał chórów kobiecych, które…"
+"content": "Diakon z Nisibis w Mezopotamii, Efrem napisał setki hymnów i poematów uczących wiary, co przyniosło mu tytuł „Harfy Ducha Świętego”."
 },
 "s85": {
-"content": "Rzymski żołnierz z Panonii, Marcin spotkał u bram Amiens zamarzającego żebraka, przeciął mieczem swój wojskowy płaszcz na pół i oddał mu połowę. Tej nocy we śnie ujrzał Chrystusa okrytego połową…"
+"content": "Rzymski żołnierz z Panonii, Marcin spotkał u bram Amiens zamarzającego żebraka, przeciął mieczem swój wojskowy płaszcz na pół i oddał mu połowę. Tej nocy we śnie ujrzał Chrystusa okrytego połową płaszcza."
 },
 "s86": {
-"content": "Jeden z trzech Ojców Kapadockich, Bazyli był biskupem Cezarei i głównym obrońcą wiary nicejskiej, zwłaszcza bóstwa Ducha Świętego. Jego Reguła ukształtowała monastycyzm wschodni, a on sam założył…"
+"content": "Jeden z trzech Ojców Kapadockich, Bazyli był biskupem Cezarei i głównym obrońcą wiary nicejskiej, zwłaszcza bóstwa Ducha Świętego."
 },
 "s87": {
-"content": "Nazywany na Wschodzie „Teologiem”, Grzegorz był poetą i kaznodzieją, który kochał samotność, lecz raz po raz był wciągany w kierowanie Kościołem. Jako biskup Konstantynopola wygłosił pięć Mów…"
+"content": "Nazywany na Wschodzie „Teologiem”, Grzegorz był poetą i kaznodzieją, który kochał samotność, lecz raz po raz był wciągany w kierowanie Kościołem."
 },
 "s88": {
-"content": "Kaznodzieja tak utalentowany, że później nazwano go Chryzostomem, „złotoustym”, Jan był kapłanem w Antiochii, zanim został arcybiskupem Konstantynopola. Jego homilie o Piśmie Świętym pozostają…"
+"content": "Kaznodzieja tak utalentowany, że później nazwano go Chryzostomem, „złotoustym”, Jan był kapłanem w Antiochii, zanim został arcybiskupem Konstantynopola."
 },
 "s89": {
-"content": "Patriarcha Aleksandrii, Cyryl przewodził obronie jedności osoby Chrystusa przeciw Nestoriuszowi, który przeczył, że Maryję można słusznie nazywać Theotokos, „Bożą Rodzicielką”. Przewodniczył Soborowi…"
+"content": "Patriarcha Aleksandrii, Cyryl przewodził obronie jedności osoby Chrystusa przeciw Nestoriuszowi, który przeczył, że Maryję można słusznie nazywać Theotokos, „Bożą Rodzicielką”."
 },
 "s90": {
-"content": "Papież w latach 440–461, Leon był jednym z najważniejszych papieży starożytności. Jego Tomus, list wykładający naukę o dwóch naturach Chrystusa w jednej osobie, przyjęto na Soborze Chalcedońskim…"
+"content": "Papież w latach 440–461, Leon był jednym z najważniejszych papieży starożytności."
 },
 "s91": {
-"content": "Poświęcona Bogu już jako dziewczynka, Genowefa wiodła w Paryżu życie modlitwy i postu. Gdy w 451 roku zbliżało się wojsko Attyli, wezwała lud, by się modlił zamiast uciekać, i miasto zostało…"
+"content": "Poświęcona Bogu już jako dziewczynka, Genowefa wiodła w Paryżu życie modlitwy i postu. Gdy w 451 roku zbliżało się wojsko Attyli, wezwała lud, by się modlił zamiast uciekać, i miasto zostało ocalone."
 },
 "s92": {
-"content": "Jedna z trojga patronów Irlandii obok Patryka i Kolumby, Brygida założyła w Kildare klasztor podwójny, który stał się wielkim ośrodkiem nauki i sztuki. Niezliczone opowieści sławią jej bezgraniczną…"
+"content": "Jedna z trojga patronów Irlandii obok Patryka i Kolumby, Brygida założyła w Kildare klasztor podwójny, który stał się wielkim ośrodkiem nauki i sztuki. Niezliczone opowieści sławią jej bezgraniczną hojność wobec ubogich."
 },
 "s93": {
-"content": "Siostra bliźniaczka św. Benedykta, Scholastyka prowadziła wspólnotę kobiet konsekrowanych w pobliżu Monte Cassino. Św. Grzegorz Wielki opowiada, że podczas ich ostatniego spotkania poprosiła…"
+"content": "Siostra bliźniaczka św. Benedykta, Scholastyka prowadziła wspólnotę kobiet konsekrowanych w pobliżu Monte Cassino."
 },
 "s94": {
-"content": "Irlandzki mnich z królewskiego rodu, Kolumba (Colmcille) zakładał klasztory w całej Irlandii, zanim około 563 roku wyruszył do Szkocji, być może w ramach pokuty za spór, który zakończył się bitwą.…"
+"content": "Irlandzki mnich z królewskiego rodu, Kolumba (Colmcille) zakładał klasztory w całej Irlandii, zanim około 563 roku wyruszył do Szkocji, być może w ramach pokuty za spór, który zakończył się bitwą."
 },
 "s95": {
-"content": "Rzymski prefekt, który został mnichem, Grzegorz został wybrany papieżem w 590 roku wśród zarazy i wojny. Organizował pomoc dla głodujących, negocjował z Longobardami, a w 597 roku wysłał św.…"
+"content": "Rzymski prefekt, który został mnichem, Grzegorz został wybrany papieżem w 590 roku wśród zarazy i wojny."
 },
 "s96": {
-"content": "Arcybiskup Sewilli przez ponad trzydzieści lat, Izydor zabiegał o nawrócenie Wizygotów z arianizmu i o umocnienie Kościoła w Hiszpanii. Jego Etymologie, encyklopedia wiedzy jego czasów, należały do…"
+"content": "Arcybiskup Sewilli przez ponad trzydzieści lat, Izydor zabiegał o nawrócenie Wizygotów z arianizmu i o umocnienie Kościoła w Hiszpanii."
 },
 "s97": {
-"content": "Według tradycji Dymfna była córką pogańskiego króla Irlandii i matki chrześcijanki. Po śmierci matki jej ojciec, oszalały z żalu, chciał ją poślubić, a ona uciekła do Geel w dzisiejszej Belgii, gdzie…"
+"content": "Według tradycji Dymfna była córką pogańskiego króla Irlandii i matki chrześcijanki. Po śmierci matki jej ojciec, oszalały z żalu, chciał ją poślubić, a ona uciekła do Geel w dzisiejszej Belgii, gdzie ją odnalazł i zabił."
 },
 "s98": {
-"content": "Oddany do klasztoru Wearmouth-Jarrow w wieku siedmiu lat, Beda spędził tam całe życie na nauce, nauczaniu i pisaniu. Jego Historia kościelna narodu angielskiego przyniosła mu tytuł „ojca historii…"
+"content": "Oddany do klasztoru Wearmouth-Jarrow w wieku siedmiu lat, Beda spędził tam całe życie na nauce, nauczaniu i pisaniu. Jego Historia kościelna narodu angielskiego przyniosła mu tytuł „ojca historii Anglii”."
 },
 "s99": {
-"content": "Angielski mnich benedyktyn imieniem Wynfryd, Bonifacy został wysłany przez papieża do ewangelizacji ludów germańskich. Według słynnej opowieści ściął święty dąb Thora w Geismarze, a gdy nic złego mu…"
+"content": "Angielski mnich benedyktyn imieniem Wynfryd, Bonifacy został wysłany przez papieża do ewangelizacji ludów germańskich."
 },
 "s100": {
-"content": "Bracia z Tesaloniki, Cyryl i Metody zostali wysłani w 863 roku do ewangelizacji ludów słowiańskich Moraw. Stworzyli alfabet dla języka słowiańskiego, przełożyli Pismo Święte i liturgię i odprawiali…"
+"content": "Bracia z Tesaloniki, Cyryl i Metody zostali wysłani w 863 roku do ewangelizacji ludów słowiańskich Moraw. Stworzyli alfabet dla języka słowiańskiego, przełożyli Pismo Święte i liturgię i odprawiali Mszę w języku ludu."
 },
 "s101": {
-"content": "Książę Czech, Wacław był wychowany w wierze chrześcijańskiej przez swoją babkę, św. Ludmiłę. Rządził sprawiedliwie i słynął z miłosierdzia wobec ubogich, wdów i więźniów.\n\nZostał zamordowany przez…"
+"content": "Książę Czech, Wacław był wychowany w wierze chrześcijańskiej przez swoją babkę, św. Ludmiłę. Rządził sprawiedliwie i słynął z miłosierdzia wobec ubogich, wdów i więźniów."
 },
 "s102": {
-"content": "Słynny nauczyciel szkoły katedralnej w Reims, Brunon porzucił karierę i w 1084 roku z sześcioma towarzyszami wycofał się w góry w pobliżu Grenoble. Tam założył Wielką Kartuzję i zakon kartuzów, który…"
+"content": "Słynny nauczyciel szkoły katedralnej w Reims, Brunon porzucił karierę i w 1084 roku z sześcioma towarzyszami wycofał się w góry w pobliżu Grenoble."
 },
 "s103": {
-"content": "Angielska księżniczka wychowana na wygnaniu na Węgrzech, Małgorzata poślubiła króla Szkocji Malcolma III. Wychowała ośmioro dzieci, zreformowała praktykę Kościoła w Szkocji, zakładała kościoły i…"
+"content": "Angielska księżniczka wychowana na wygnaniu na Węgrzech, Małgorzata poślubiła króla Szkocji Malcolma III."
 },
 "s104": {
-"content": "Włoch, który został opatem Bec w Normandii, a następnie arcybiskupem Canterbury, Anzelm nazywany jest „ojcem scholastyki”. Opisywał teologię jako „wiarę szukającą zrozumienia”.\n\nJego Proslogion…"
+"content": "Włoch, który został opatem Bec w Normandii, a następnie arcybiskupem Canterbury, Anzelm nazywany jest „ojcem scholastyki”. Opisywał teologię jako „wiarę szukającą zrozumienia”."
 },
 "s105": {
-"content": "Światowy duchowny na dworze cesarskim, Norbert nawrócił się, gdy podczas burzy zrzucił go koń. Został wędrownym kaznodzieją i w 1120 roku założył Kanoników Regularnych z Prémontré (norbertanów)…"
+"content": "Światowy duchowny na dworze cesarskim, Norbert nawrócił się, gdy podczas burzy zrzucił go koń."
 },
 "s106": {
-"content": "Bernard wstąpił do nowego klasztoru w Cîteaux z około trzydziestoma krewnymi i przyjaciółmi, a w wieku 25 lat został wysłany, by założyć Clairvaux. Stał się najbardziej wpływowym duchownym swojej…"
+"content": "Bernard wstąpił do nowego klasztoru w Cîteaux z około trzydziestoma krewnymi i przyjaciółmi, a w wieku 25 lat został wysłany, by założyć Clairvaux."
 },
 "s107": {
-"content": "Kanclerz Anglii i bliski przyjaciel króla Henryka II, Tomasz został w 1162 roku arcybiskupem Canterbury. Ku niezadowoleniu króla stał się nieugiętym obrońcą praw Kościoła i żył surowo.\n\nPo latach…"
+"content": "Kanclerz Anglii i bliski przyjaciel króla Henryka II, Tomasz został w 1162 roku arcybiskupem Canterbury. Ku niezadowoleniu króla stał się nieugiętym obrońcą praw Kościoła i żył surowo."
 },
 "s108": {
-"content": "Zainspirowana kazaniami św. Franciszka, Klara w wieku osiemnastu lat opuściła swoją szlachecką rodzinę, by przyjąć ubóstwo. Założyła Zakon Ubogich Pań, dziś klarysek, przy San Damiano i kierowała nim…"
+"content": "Zainspirowana kazaniami św. Franciszka, Klara w wieku osiemnastu lat opuściła swoją szlachecką rodzinę, by przyjąć ubóstwo."
 },
 "s109": {
-"content": "Węgierska księżniczka, żona Ludwika Turyńskiego, Elżbieta wykorzystywała swoją pozycję, by służyć ubogim, rozdając chleb i budując szpital. Słynna legenda mówi, że chleb, który potajemnie niosła…"
+"content": "Węgierska księżniczka, żona Ludwika Turyńskiego, Elżbieta wykorzystywała swoją pozycję, by służyć ubogim, rozdając chleb i budując szpital."
 },
 "s110": {
-"content": "Król Francji od 1226 roku, Ludwik słynął ze sprawiedliwości, osobistej pobożności i troski o ubogich, często karmiąc żebraków przy własnym stole. Zbudował Sainte-Chapelle w Paryżu, by przechowywać w…"
+"content": "Król Francji od 1226 roku, Ludwik słynął ze sprawiedliwości, osobistej pobożności i troski o ubogich, często karmiąc żebraków przy własnym stole."
 },
 "s111": {
-"content": "Teolog Uniwersytetu Paryskiego obok swego przyjaciela Tomasza z Akwinu, Bonawentura został w 1257 roku wybrany ministrem generalnym franciszkanów i prowadził zakon przez trudny okres. Jego Droga…"
+"content": "Teolog Uniwersytetu Paryskiego obok swego przyjaciela Tomasza z Akwinu, Bonawentura został w 1257 roku wybrany ministrem generalnym franciszkanów i prowadził zakon przez trudny okres."
 },
 "s112": {
-"content": "Niemiecki dominikanin, Albert pisał niemal o każdej dziedzinie wiedzy: teologii, filozofii, botanice, zoologii, astronomii i chemii. Należał do pierwszych średniowiecznych uczonych, którzy opanowali…"
+"content": "Niemiecki dominikanin, Albert pisał niemal o każdej dziedzinie wiedzy: teologii, filozofii, botanice, zoologii, astronomii i chemii."
 },
 "s113": {
-"content": "Jako młody człowiek w Forlì Peregryn uderzył św. Filipa Benizi podczas politycznych zamieszek, a potem żałował i wstąpił do zakonu serwitów. Słynął z tego, że w ramach pokuty stał, kiedy tylko…"
+"content": "Jako młody człowiek w Forlì Peregryn uderzył św. Filipa Benizi podczas politycznych zamieszek, a potem żałował i wstąpił do zakonu serwitów. Słynął z tego, że w ramach pokuty stał, kiedy tylko mógł."
 },
 "s114": {
-"content": "Rzymska szlachcianka, która pragnęła zostać zakonnicą, lecz wyszła za mąż w wieku trzynastu lat, Franciszka przez czterdzieści lat służyła Bogu jako żona i matka. Pielęgnowała chorych w czasie zarazy…"
+"content": "Rzymska szlachcianka, która pragnęła zostać zakonnicą, lecz wyszła za mąż w wieku trzynastu lat, Franciszka przez czterdzieści lat służyła Bogu jako żona i matka."
 },
 "s115": {
-"content": "Nawrócony rdzenny Meksykanin, Juan Diego Cuauhtlatoatzin ujrzał Maryję Pannę na wzgórzu Tepeyac w grudniu 1531 roku. Poprosiła go, by zbudowano tam kościół, a gdy biskup zażądał znaku, w środku zimy…"
+"content": "Nawrócony rdzenny Meksykanin, Juan Diego Cuauhtlatoatzin ujrzał Maryję Pannę na wzgórzu Tepeyac w grudniu 1531 roku. Poprosiła go, by zbudowano tam kościół, a gdy biskup zażądał znaku, w środku zimy zakwitły róże."
 },
 "s116": {
-"content": "Prawnik, humanista i autor Utopii, Tomasz More doszedł do godności lorda kanclerza Anglii. Był też oddanym mężem i ojcem, który dał córkom wykształcenie równe męskiemu.\n\nGdy odmówił złożenia…"
+"content": "Prawnik, humanista i autor Utopii, Tomasz More doszedł do godności lorda kanclerza Anglii. Był też oddanym mężem i ojcem, który dał córkom wykształcenie równe męskiemu."
 },
 "s117": {
-"content": "Biskup Rochester i kanclerz Uniwersytetu Cambridge, Jan Fisher był wybitnym uczonym i kaznodzieją. Sprzeciwił się próbie unieważnienia przez Henryka VIII małżeństwa z Katarzyną Aragońską i odmówił…"
+"content": "Biskup Rochester i kanclerz Uniwersytetu Cambridge, Jan Fisher był wybitnym uczonym i kaznodzieją."
 },
 "s118": {
-"content": "Hiszpański karmelita, Jan przyłączył się do św. Teresy z Ávili w reformie zakonu karmelitańskiego. Przeciwnicy reformy uwięzili go na dziewięć miesięcy w maleńkiej celi w Toledo, gdzie stworzył jedne…"
+"content": "Hiszpański karmelita, Jan przyłączył się do św. Teresy z Ávili w reformie zakonu karmelitańskiego."
 },
 "s119": {
-"content": "Włoski jezuita i kardynał, Robert Bellarmin był czołowym teologiem katolickim kontrreformacji, znanym z jasnej i życzliwej polemiki. Pisał katechizmy używane przez stulecia.\n\nŻył skromnie, oddawał…"
+"content": "Włoski jezuita i kardynał, Robert Bellarmin był czołowym teologiem katolickim kontrreformacji, znanym z jasnej i życzliwej polemiki. Pisał katechizmy używane przez stulecia."
 },
 "s120": {
-"content": "Najemny żołnierz i nałogowy hazardzista, Kamil nawrócił się w wieku 25 lat i, cierpiąc na nieuleczalną ranę nogi, zaczął opiekować się chorymi w rzymskim szpitalu. Wstrząśnięty zaniedbaniem chorych…"
+"content": "Najemny żołnierz i nałogowy hazardzista, Kamil nawrócił się w wieku 25 lat i, cierpiąc na nieuleczalną ranę nogi, zaczął opiekować się chorymi w rzymskim szpitalu."
 },
 "s121": {
-"content": "Najstarszy syn włoskiego markiza, Alojzy zrzekł się dziedzictwa, by wstąpić do jezuitów, przezwyciężając gwałtowny sprzeciw ojca. Słynął z czystości i żarliwej modlitwy.\n\nGdy w 1591 roku w Rzymie…"
+"content": "Najstarszy syn włoskiego markiza, Alojzy zrzekł się dziedzictwa, by wstąpić do jezuitów, przezwyciężając gwałtowny sprzeciw ojca. Słynął z czystości i żarliwej modlitwy."
 },
 "s122": {
-"content": "Prawnik, który został kapłanem, Franciszek Salezy przywrócił wierze katolickiej tysiące ludzi w kalwińskim regionie Chablais, między innymi wsuwając ulotki pod drzwi. Jako biskup Genewy słynął z…"
+"content": "Prawnik, który został kapłanem, Franciszek Salezy przywrócił wierze katolickiej tysiące ludzi w kalwińskim regionie Chablais, między innymi wsuwając ulotki pod drzwi. Jako biskup Genewy słynął z łagodności."
 },
 "s123": {
-"content": "Francuska baronowa, owdowiała w wieku 28 lat z czworgiem dzieci, Joanna oddała się pod kierownictwo duchowe św. Franciszka Salezego. Razem założyli w 1610 roku Zakon Nawiedzenia Najświętszej Maryi…"
+"content": "Francuska baronowa, owdowiała w wieku 28 lat z czworgiem dzieci, Joanna oddała się pod kierownictwo duchowe św. Franciszka Salezego."
 },
 "s124": {
-"content": "Paweł Miki, japoński jezuita i utalentowany kaznodzieja, był jednym z 26 katolików ukrzyżowanych na wzgórzu w Nagasaki w 1597 roku na rozkaz władcy Toyotomiego Hideyoshiego. W grupie byli kapłani…"
+"content": "Paweł Miki, japoński jezuita i utalentowany kaznodzieja, był jednym z 26 katolików ukrzyżowanych na wzgórzu w Nagasaki w 1597 roku na rozkaz władcy Toyotomiego Hideyoshiego."
 },
 "s125": {
-"content": "Filipiński mąż i ojciec chińskiego pochodzenia, Lorenzo pracował jako kaligraf w Manili. Fałszywie oskarżony o przestępstwo, uciekł na statku wiozącym misjonarzy dominikanów do Japonii, gdzie…"
+"content": "Filipiński mąż i ojciec chińskiego pochodzenia, Lorenzo pracował jako kaligraf w Manili."
 },
 "s126": {
-"content": "Uważany w młodości za nierozgarniętego i niezdarnego, Józef był odprawiany przez kilka zakonów, zanim przyjęli go franciszkanie. Z trudem zdał egzaminy przed święceniami, odpowiadając akurat na…"
+"content": "Uważany w młodości za nierozgarniętego i niezdarnego, Józef był odprawiany przez kilka zakonów, zanim przyjęli go franciszkanie."
 },
 "s127": {
-"content": "Męczennicy Ameryki Północnej to sześciu francuskich jezuitów i dwóch świeckich pomocników zabitych podczas pracy wśród Huronów i Irokezów na terenach dzisiejszej Kanady i stanu Nowy Jork. Izaak…"
+"content": "Męczennicy Ameryki Północnej to sześciu francuskich jezuitów i dwóch świeckich pomocników zabitych podczas pracy wśród Huronów i Irokezów na terenach dzisiejszej Kanady i stanu Nowy Jork."
 },
 "s128": {
-"content": "Wizytka z Paray-le-Monial we Francji, Małgorzata Maria w latach 1673–1675 doznała szeregu widzeń Chrystusa. Ukazał jej swoje Serce, płonące miłością do ludzi, i prosił o święto Najświętszego Serca…"
+"content": "Wizytka z Paray-le-Monial we Francji, Małgorzata Maria w latach 1673–1675 doznała szeregu widzeń Chrystusa."
 },
 "s129": {
-"content": "Francuski kapłan, który głosił misje w całej zachodniej Francji, Ludwik Maria Grignion de Montfort słynął z ubóstwa, płomiennego kaznodziejstwa i miłości do różańca. Założył Towarzystwo Maryi i Córki…"
+"content": "Francuski kapłan, który głosił misje w całej zachodniej Francji, Ludwik Maria Grignion de Montfort słynął z ubóstwa, płomiennego kaznodziejstwa i miłości do różańca. Założył Towarzystwo Maryi i Córki Mądrości."
 },
 "s130": {
-"content": "Syn ubogiego krawca z południowych Włoch, Gerard został odrzucony przez kapucynów z powodu słabego zdrowia, zanim został bratem zakonnym u redemptorystów. Pracował jako krawiec, zakrystian i furtian…"
+"content": "Syn ubogiego krawca z południowych Włoch, Gerard został odrzucony przez kapucynów z powodu słabego zdrowia, zanim został bratem zakonnym u redemptorystów."
 },
 "s131": {
-"content": "Franciszkański profesor z Majorki, Junípero Serra porzucił karierę akademicką, by służyć na misjach w Nowej Hiszpanii. Mimo przewlekle chorej nogi przeszedł pieszo tysiące kilometrów i założył…"
+"content": "Franciszkański profesor z Majorki, Junípero Serra porzucił karierę akademicką, by służyć na misjach w Nowej Hiszpanii."
 },
 "s132": {
-"content": "Odrzucony przez kilka klasztorów, Benedykt Józef Labre poczuł powołanie do życia pielgrzyma. Przez lata wędrował do sanktuariów w całej Europie, żyjąc jak żebrak i często dzieląc się otrzymaną…"
+"content": "Odrzucony przez kilka klasztorów, Benedykt Józef Labre poczuł powołanie do życia pielgrzyma. Przez lata wędrował do sanktuariów w całej Europie, żyjąc jak żebrak i często dzieląc się otrzymaną jałmużną."
 },
 "s133": {
-"content": "Urodzony w Czechach, Jan Neumann przybył do Nowego Jorku w 1836 roku i tam przyjął święcenia. Wstąpił do redemptorystów i posługiwał niemieckim emigrantom, zanim w 1852 roku został biskupem…"
+"content": "Urodzony w Czechach, Jan Neumann przybył do Nowego Jorku w 1836 roku i tam przyjął święcenia. Wstąpił do redemptorystów i posługiwał niemieckim emigrantom, zanim w 1852 roku został biskupem Filadelfii."
 },
 "s134": {
-"content": "Córka rolnika, która wstąpiła do szarytek, Katarzyna w 1830 roku doznała widzeń Maryi Panny w ich kaplicy przy Rue du Bac w Paryżu. Maryja poprosiła ją o wybicie medalika ze słowami: „O Maryjo bez…"
+"content": "Córka rolnika, która wstąpiła do szarytek, Katarzyna w 1830 roku doznała widzeń Maryi Panny w ich kaplicy przy Rue du Bac w Paryżu."
 },
 "s135": {
-"content": "Katolicyzm koreański narodził się w latach 80. XVIII wieku wśród świeckich uczonych czytających książki chrześcijańskie, bez misjonarzy. Andrzej Kim Taegon, syn nawróconych, studiował w Makau i w…"
+"content": "Katolicyzm koreański narodził się w latach 80. XVIII wieku wśród świeckich uczonych czytających książki chrześcijańskie, bez misjonarzy."
 },
 "s136": {
-"content": "Karol Lwanga był przełożonym królewskich paziów na dworze króla Mwangi II w Bugandzie (w dzisiejszej Ugandzie). Gdy król zwrócił się przeciw chrześcijanom, Karol potajemnie ochrzcił kilku młodych…"
+"content": "Karol Lwanga był przełożonym królewskich paziów na dworze króla Mwangi II w Bugandzie (w dzisiejszej Ugandzie)."
 },
 "s137": {
-"content": "Anglikański duchowny i uczony z Oksfordu, Newman był jednym z przywódców ruchu oksfordzkiego, zanim studium pierwotnego Kościoła doprowadziło go w 1845 roku do katolicyzmu. Założył Oratorium w Anglii…"
+"content": "Anglikański duchowny i uczony z Oksfordu, Newman był jednym z przywódców ruchu oksfordzkiego, zanim studium pierwotnego Kościoła doprowadziło go w 1845 roku do katolicyzmu."
 },
 "s138": {
-"content": "Ludwik, zegarmistrz, i Zelia, koronczarka, pobrali się w Alençon w 1858 roku. Mieli dziewięcioro dzieci, z których czworo zmarło w dzieciństwie. Wszystkie pięć córek, które przeżyły, zostało…"
+"content": "Ludwik, zegarmistrz, i Zelia, koronczarka, pobrali się w Alençon w 1858 roku. Mieli dziewięcioro dzieci, z których czworo zmarło w dzieciństwie."
 },
 "s139": {
-"content": "Maronicki mnich z Libanu, Szarbel przeżył ostatnie 23 lata jako pustelnik, oddany modlitwie, postowi i sprawowaniu Boskiej Liturgii.\n\nPo jego śmierci mówiono o świetle wokół jego grobu, a ciało…"
+"content": "Maronicki mnich z Libanu, Szarbel przeżył ostatnie 23 lata jako pustelnik, oddany modlitwie, postowi i sprawowaniu Boskiej Liturgii.\n\nPo jego śmierci mówiono o świetle wokół jego grobu, a ciało znaleziono nienaruszone."
 },
 "s140": {
-"content": "Urodzona w Niemczech franciszkanka z Syracuse w stanie Nowy Jork, Marianne Cope pomogła założyć dwa szpitale, zanim w 1883 roku odpowiedziała na wezwanie do posługi trędowatym na…"
+"content": "Urodzona w Niemczech franciszkanka z Syracuse w stanie Nowy Jork, Marianne Cope pomogła założyć dwa szpitale, zanim w 1883 roku odpowiedziała na wezwanie do posługi trędowatym na Hawajach."
 },
 "s141": {
-"content": "Syn ubogiego listonosza, Giuseppe Sarto był proboszczem, biskupem Mantui i patriarchą Wenecji, zanim w 1903 roku został wybrany papieżem. Jego zawołaniem było „odnowić wszystko w…"
+"content": "Syn ubogiego listonosza, Giuseppe Sarto był proboszczem, biskupem Mantui i patriarchą Wenecji, zanim w 1903 roku został wybrany papieżem. Jego zawołaniem było „odnowić wszystko w Chrystusie”."
 },
 "s142": {
-"content": "Dziedziczka bankowej fortuny z Filadelfii, Katharine Drexel poprosiła papieża Leona XIII o wysłanie misjonarzy do rdzennych Amerykanów. Papież zasugerował, by sama została misjonarką.\n\nW 1891 roku…"
+"content": "Dziedziczka bankowej fortuny z Filadelfii, Katharine Drexel poprosiła papieża Leona XIII o wysłanie misjonarzy do rdzennych Amerykanów. Papież zasugerował, by sama została misjonarką."
 },
 "s143": {
-"content": "Córka ubogich robotników rolnych spod Rzymu, Maria Goretti miała jedenaście lat, gdy sąsiad, Alessandro Serenelli, próbował ją zgwałcić. Broniła się, a on zadał jej czternaście ciosów nożem. Zanim…"
+"content": "Córka ubogich robotników rolnych spod Rzymu, Maria Goretti miała jedenaście lat, gdy sąsiad, Alessandro Serenelli, próbował ją zgwałcić. Broniła się, a on zadał jej czternaście ciosów nożem."
 },
 "s144": {
-"content": "Włoska sierota o słabym zdrowiu, której nie pozwolono wstąpić do zakonu, Gemma prowadziła w Lukce ukryte życie modlitwy. Mówi się, że otrzymała stygmaty i często doznawała ekstaz.\n\nOfiarowywała swoje…"
+"content": "Włoska sierota o słabym zdrowiu, której nie pozwolono wstąpić do zakonu, Gemma prowadziła w Lukce ukryte życie modlitwy. Mówi się, że otrzymała stygmaty i często doznawała ekstaz."
 },
 "s145": {
-"content": "Mary MacKillop współzałożyła w 1866 roku Siostry Świętego Józefa od Najświętszego Serca, by kształcić ubogie dzieci na australijskiej prowincji. Jej siostry docierały wszędzie, gdzie mieszkały…"
+"content": "Mary MacKillop współzałożyła w 1866 roku Siostry Świętego Józefa od Najświętszego Serca, by kształcić ubogie dzieci na australijskiej prowincji. Jej siostry docierały wszędzie, gdzie mieszkały rodziny, także na odludzia."
 },
 "s146": {
-"content": "Lekarz, badacz i profesor w Neapolu, Giuseppe Moscati leczył ubogich za darmo i często wkładał pieniądze do recept tych, których nie było stać na leki. Codziennie uczestniczył we Mszy i traktował…"
+"content": "Lekarz, badacz i profesor w Neapolu, Giuseppe Moscati leczył ubogich za darmo i często wkładał pieniądze do recept tych, których nie było stać na leki."
 },
 "s147": {
-"content": "Rodzeństwo z Aljustrel w Portugalii, Franciszek i Hiacynta wraz z kuzynką Łucją sześć razy widzieli Maryję Pannę w Fatimie w 1917 roku. Prosiła ich o odmawianie różańca i pokutę za…"
+"content": "Rodzeństwo z Aljustrel w Portugalii, Franciszek i Hiacynta wraz z kuzynką Łucją sześć razy widzieli Maryję Pannę w Fatimie w 1917 roku. Prosiła ich o odmawianie różańca i pokutę za grzeszników."
 },
 "s148": {
-"content": "Urodzona w żydowskiej rodzinie we Wrocławiu, Edyta Stein była filozofką i uczennicą Edmunda Husserla. Po przeczytaniu w jedną noc autobiografii św. Teresy z Ávili przeszła na katolicyzm w 1922 roku…"
+"content": "Urodzona w żydowskiej rodzinie we Wrocławiu, Edyta Stein była filozofką i uczennicą Edmunda Husserla."
 },
 "s149": {
-"content": "Syn zamożnego właściciela turyńskiej gazety, Pier Giorgio kochał wspinaczkę górską, żarty i przyjaciół, a swoje kieszonkowe po cichu wydawał na ubogich. Działał w Akcji Katolickiej i Stowarzyszeniu…"
+"content": "Syn zamożnego właściciela turyńskiej gazety, Pier Giorgio kochał wspinaczkę górską, żarty i przyjaciół, a swoje kieszonkowe po cichu wydawał na ubogich."
 },
 "s150": {
-"content": "Angelo Roncalli był jednym z trzynaściorga dzieci chłopskiej rodziny spod Bergamo. Jako papieski dyplomata w Bułgarii, Turcji i Francji pomagał Żydom ratować się przed Zagładą.\n\nWybrany na papieża w…"
+"content": "Angelo Roncalli był jednym z trzynaściorga dzieci chłopskiej rodziny spod Bergamo. Jako papieski dyplomata w Bułgarii, Turcji i Francji pomagał Żydom ratować się przed Zagładą."
 },
 "s151": {
-"content": "Hiszpański kapłan, Josemaría Escrivá założył w 1928 roku Opus Dei, by szerzyć przesłanie, że zwykła praca i codzienne życie mogą być drogą do świętości.\n\nW czasie hiszpańskiej wojny domowej ukrywał…"
+"content": "Hiszpański kapłan, Josemaría Escrivá założył w 1928 roku Opus Dei, by szerzyć przesłanie, że zwykła praca i codzienne życie mogą być drogą do świętości."
 },
 "s152": {
-"content": "Giovanni Battista Montini pracował w watykańskim Sekretariacie Stanu i był arcybiskupem Mediolanu, zanim w 1963 roku został wybrany papieżem. Doprowadził Sobór Watykański II do końca i wprowadzał…"
+"content": "Giovanni Battista Montini pracował w watykańskim Sekretariacie Stanu i był arcybiskupem Mediolanu, zanim w 1963 roku został wybrany papieżem. Doprowadził Sobór Watykański II do końca i wprowadzał jego reformy."
 },
 "s153": {
-"content": "Początkowo postrzegany jako ostrożny konserwatysta, Óscar Romero został w 1977 roku arcybiskupem San Salvador. Zabójstwo jego przyjaciela, jezuity Rutilia Grandego, przemieniło go i zaczął publicznie…"
+"content": "Początkowo postrzegany jako ostrożny konserwatysta, Óscar Romero został w 1977 roku arcybiskupem San Salvador."
 },
 "s154": {
-"content": "Urodzony w Londynie włoski nastolatek, Carlo Acutis kochał gry wideo, piłkę nożną i komputery i sam nauczył się programować. Codziennie uczestniczył we Mszy, a Eucharystię nazywał „moją autostradą do…"
+"content": "Urodzony w Londynie włoski nastolatek, Carlo Acutis kochał gry wideo, piłkę nożną i komputery i sam nauczył się programować. Codziennie uczestniczył we Mszy, a Eucharystię nazywał „moją autostradą do nieba”."
 },
 "s155": {
-"content": "Gabriel, którego imię znaczy „moc Boża”, występuje w Piśmie Świętym jako posłaniec Boga. Wyjaśniał widzenia prorokowi Danielowi, zwiastował Zachariaszowi narodziny Jana Chrzciciela i oznajmił Maryi…"
+"content": "Gabriel, którego imię znaczy „moc Boża”, występuje w Piśmie Świętym jako posłaniec Boga."
 },
 "s156": {
-"content": "Rafał, którego imię znaczy „Bóg uzdrawia”, występuje w Księdze Tobiasza, gdzie prowadzi młodego Tobiasza w podróży, pomaga mu znaleźć żonę i uzdrawia ślepotę jego ojca. Dopiero na końcu wyjawia, że…"
+"content": "Rafał, którego imię znaczy „Bóg uzdrawia”, występuje w Księdze Tobiasza, gdzie prowadzi młodego Tobiasza w podróży, pomaga mu znaleźć żonę i uzdrawia ślepotę jego ojca."
 },
 "s157": {
-"content": "Po śmierci Judasza jedenastu apostołów modliło się i rzucało losy, by wybrać następcę spośród tych, którzy towarzyszyli Jezusowi od chrztu aż do Wniebowstąpienia. Los padł na Macieja, którego…"
+"content": "Po śmierci Judasza jedenastu apostołów modliło się i rzucało losy, by wybrać następcę spośród tych, którzy towarzyszyli Jezusowi od chrztu aż do Wniebowstąpienia."
 },
 "s158": {
-"content": "Filip z Betsaidy był wśród pierwszych powołanych przez Jezusa i od razu przyprowadził do Niego swego przyjaciela Natanaela, mówiąc: „Chodź i zobacz”. Przy rozmnożeniu chleba i podczas Ostatniej…"
+"content": "Filip z Betsaidy był wśród pierwszych powołanych przez Jezusa i od razu przyprowadził do Niego swego przyjaciela Natanaela, mówiąc: „Chodź i zobacz”."
 },
 "s159": {
-"content": "Jakub, syn Alfeusza, był jednym z Dwunastu. Tradycja długo utożsamiała go z „Jakubem, bratem Pańskim”, który przewodził Kościołowi w Jerozolimie, przemawiał na Soborze Jerozolimskim i jest czczony…"
+"content": "Jakub, syn Alfeusza, był jednym z Dwunastu."
 },
 "s160": {
-"content": "Szymon jest wymieniany na każdej liście Dwunastu, nazywany „Gorliwym” być może z powodu gorliwości o Prawo albo dawnych związków z ruchem opierającym się rzymskiemu panowaniu. Ewangelie nie podają o…"
+"content": "Szymon jest wymieniany na każdej liście Dwunastu, nazywany „Gorliwym” być może z powodu gorliwości o Prawo albo dawnych związków z ruchem opierającym się rzymskiemu panowaniu. Ewangelie nie podają o nim nic więcej."
 },
 "s161": {
-"content": "Tymoteusz, syn ojca Greka i matki Żydówki, poznał wiarę od matki Eunike i babki Lois. Stał się najbliższym towarzyszem św. Pawła, podróżował z nim na misje i powierzano mu trudne zadania w Koryncie i…"
+"content": "Tymoteusz, syn ojca Greka i matki Żydówki, poznał wiarę od matki Eunike i babki Lois. Stał się najbliższym towarzyszem św. Pawła, podróżował z nim na misje i powierzano mu trudne zadania w Koryncie i Tesalonice."
 },
 "s162": {
-"content": "Marta z Betanii, siostra Marii i Łazarza, przyjmowała Jezusa w swoim domu jako drogiego przyjaciela. Gdy skarżyła się, że siostra zostawiła ją samą przy usługiwaniu, Jezus łagodnie przypomniał jej o…"
+"content": "Marta z Betanii, siostra Marii i Łazarza, przyjmowała Jezusa w swoim domu jako drogiego przyjaciela."
 },
 "s163": {
-"content": "Klemens był jednym z pierwszych biskupów Rzymu, którego św. Ireneusz uważał za trzeciego następcę św. Piotra. Około roku 96 napisał list do Kościoła w Koryncie, wzywając do zakończenia buntu przeciw…"
+"content": "Klemens był jednym z pierwszych biskupów Rzymu, którego św. Ireneusz uważał za trzeciego następcę św. Piotra. Około roku 96 napisał list do Kościoła w Koryncie, wzywając do zakończenia buntu przeciw prezbiterom."
 },
 "s164": {
-"content": "Według tradycji Kosma i Damian byli braćmi bliźniakami z Arabii, którzy leczyli w Syrii, nigdy nie pobierając opłat od chorych, i swoją hojnością pozyskali wielu dla Chrystusa. Na Wschodzie nazywano…"
+"content": "Według tradycji Kosma i Damian byli braćmi bliźniakami z Arabii, którzy leczyli w Syrii, nigdy nie pobierając opłat od chorych, i swoją hojnością pozyskali wielu dla Chrystusa. Na Wschodzie nazywano ich „bezsrebrnikami”."
 },
 "s165": {
-"content": "Według tradycji Katarzyna była błyskotliwą młodą szlachcianką z Aleksandrii, która zganiła cesarza za prześladowanie chrześcijan. Wezwał on pięćdziesięciu filozofów, by z nią dyskutowali, a ona…"
+"content": "Według tradycji Katarzyna była błyskotliwą młodą szlachcianką z Aleksandrii, która zganiła cesarza za prześladowanie chrześcijan."
 },
 "s166": {
-"content": "Pankracy był sierotą z Frygii, który przybył do Rzymu z wujem i tam przyjął chrzest. Gdy zaczęło się prześladowanie Dioklecjana, odmówił złożenia ofiary bogom i został ścięty w wieku około czternastu…"
+"content": "Pankracy był sierotą z Frygii, który przybył do Rzymu z wujem i tam przyjął chrzest. Gdy zaczęło się prześladowanie Dioklecjana, odmówił złożenia ofiary bogom i został ścięty w wieku około czternastu lat."
 },
 "s167": {
-"content": "Florian był oficerem armii rzymskiej w prowincji Noricum, na terenie dzisiejszej Austrii. Gdy w czasie prześladowania Dioklecjana kazano mu wyłapywać chrześcijan, wyznał zamiast tego własną…"
+"content": "Florian był oficerem armii rzymskiej w prowincji Noricum, na terenie dzisiejszej Austrii. Gdy w czasie prześladowania Dioklecjana kazano mu wyłapywać chrześcijan, wyznał zamiast tego własną wiarę."
 },
 "s168": {
-"content": "Według tradycji Maurycy był egipskim chrześcijaninem dowodzącym Legionem Tebańskim, oddziałem rzymskim zwerbowanym w Górnym Egipcie. Stacjonujący w Alpach legion odmówił zabijania niewinnych…"
+"content": "Według tradycji Maurycy był egipskim chrześcijaninem dowodzącym Legionem Tebańskim, oddziałem rzymskim zwerbowanym w Górnym Egipcie."
 },
 "s169": {
-"content": "Januariusz (San Gennaro) był biskupem Benewentu w południowych Włoszech. W czasie prześladowania Dioklecjana odwiedzał uwięzionych chrześcijan, sam został aresztowany i ścięty w pobliżu…"
+"content": "Januariusz (San Gennaro) był biskupem Benewentu w południowych Włoszech. W czasie prześladowania Dioklecjana odwiedzał uwięzionych chrześcijan, sam został aresztowany i ścięty w pobliżu Pozzuoli."
 },
 "s170": {
-"content": "Apolonia była sędziwą dziewicą konsekrowaną z Aleksandrii, zabitą podczas rozruchów przeciw chrześcijanom w 249 roku. Jej historię opowiada w liście miejscowy biskup, św. Dionizy, cytowany przez…"
+"content": "Apolonia była sędziwą dziewicą konsekrowaną z Aleksandrii, zabitą podczas rozruchów przeciw chrześcijanom w 249 roku. Jej historię opowiada w liście miejscowy biskup, św. Dionizy, cytowany przez historyka Euzebiusza."
 },
 "s171": {
-"content": "Dionizy został wysłany z Rzymu, by ewangelizować Galię, i został pierwszym biskupem Paryża. Jego kazania pozyskały tylu nawróconych, że aresztowano go wraz z dwoma towarzyszami, Rustykiem i…"
+"content": "Dionizy został wysłany z Rzymu, by ewangelizować Galię, i został pierwszym biskupem Paryża."
 },
 "s172": {
-"content": "Hilary był żonatym pogańskim uczonym, który doszedł do chrześcijaństwa przez lekturę Pisma Świętego, a później został wybrany biskupem Poitiers w Galii. Stał się czołowym zachodnim obrońcą bóstwa…"
+"content": "Hilary był żonatym pogańskim uczonym, który doszedł do chrześcijaństwa przez lekturę Pisma Świętego, a później został wybrany biskupem Poitiers w Galii."
 },
 "s173": {
-"content": "Cyryl był biskupem Jerozolimy w czasie zaciekłych sporów ariańskich i trzykrotnie skazywano go na wygnanie. Najbardziej znany jest z Katechez, wygłaszanych do przygotowujących się do chrztu w…"
+"content": "Cyryl był biskupem Jerozolimy w czasie zaciekłych sporów ariańskich i trzykrotnie skazywano go na wygnanie. Najbardziej znany jest z Katechez, wygłaszanych do przygotowujących się do chrztu w Wielkanoc."
 },
 "s174": {
-"content": "Młodszy brat św. Bazylego Wielkiego i św. Makryny, Grzegorz był żonatym nauczycielem retoryki, zanim został biskupem Nyssy. Był jednym z trzech „Ojców Kapadockich”, którzy ukształtowali język…"
+"content": "Młodszy brat św. Bazylego Wielkiego i św. Makryny, Grzegorz był żonatym nauczycielem retoryki, zanim został biskupem Nyssy."
 },
 "s175": {
-"content": "Makryna była najstarszym z dziesięciorga dzieci niezwykłej rodziny świętych, do której należeli św. Bazyli Wielki i św. Grzegorz z Nyssy. Po śmierci narzeczonego przemieniła rodzinny majątek we…"
+"content": "Makryna była najstarszym z dziesięciorga dzieci niezwykłej rodziny świętych, do której należeli św. Bazyli Wielki i św. Grzegorz z Nyssy."
 },
 "s176": {
-"content": "Mojżesz był etiopskim niewolnikiem w Egipcie, który został brutalnym przywódcą bandy rozbójników. Ukrywając się przed prawem wśród mnichów na pustyni Sketis, został poruszony ich pokojem i pokorą i…"
+"content": "Mojżesz był etiopskim niewolnikiem w Egipcie, który został brutalnym przywódcą bandy rozbójników."
 },
 "s177": {
-"content": "Paula była zamożną rzymską szlachcianką i matką pięciorga dzieci. Po śmierci męża poświęciła się modlitwie i studiowaniu Pisma pod kierunkiem św. Hieronima, ucząc się hebrajskiego tak dobrze, że…"
+"content": "Paula była zamożną rzymską szlachcianką i matką pięciorga dzieci."
 },
 "s178": {
-"content": "Piotr był arcybiskupem Rawenny, wówczas stolicy Cesarstwa Zachodniorzymskiego. Jego kazania, krótkie, serdeczne i pełne obrazów, przyniosły mu przydomek „Chryzolog”, czyli „złote słowo”.\n\nZachowało…"
+"content": "Piotr był arcybiskupem Rawenny, wówczas stolicy Cesarstwa Zachodniorzymskiego. Jego kazania, krótkie, serdeczne i pełne obrazów, przyniosły mu przydomek „Chryzolog”, czyli „złote słowo”."
 },
 "s179": {
-"content": "Dewi Sant, patron Walii, założył klasztor w Mynyw (dziś St Davids), gdzie jego mnisi wiedli surowe życie pracy fizycznej, pijąc tylko wodę i spędzając długie godziny na modlitwie.\n\nWiele podróżował…"
+"content": "Dewi Sant, patron Walii, założył klasztor w Mynyw (dziś St Davids), gdzie jego mnisi wiedli surowe życie pracy fizycznej, pijąc tylko wodę i spędzając długie godziny na modlitwie."
 },
 "s180": {
-"content": "Augustyn był przeorem klasztoru w Rzymie, gdy papież św. Grzegorz Wielki posłał go z około czterdziestoma mnichami, by zanieśli Ewangelię Anglosasom. Wylądowali w Kencie w 597 roku, gdzie królowa…"
+"content": "Augustyn był przeorem klasztoru w Rzymie, gdy papież św. Grzegorz Wielki posłał go z około czterdziestoma mnichami, by zanieśli Ewangelię Anglosasom."
 },
 "s181": {
-"content": "Kolumban był irlandzkim mnichem, który w wieku około czterdziestu pięciu lat opuścił ojczyznę, by zostać „pielgrzymem dla Chrystusa” na kontynencie. Założył klasztory w Annegray, Luxeuil i Bobbio…"
+"content": "Kolumban był irlandzkim mnichem, który w wieku około czterdziestu pięciu lat opuścił ojczyznę, by zostać „pielgrzymem dla Chrystusa” na kontynencie."
 },
 "s182": {
-"content": "Hilda była księżniczką z Northumbrii ochrzczoną w wieku trzynastu lat. Później została ksienią podwójnego klasztoru w Whitby, gdzie mnisi i mniszki żyli obok siebie i gdzie wykształciło się pięciu…"
+"content": "Hilda była księżniczką z Northumbrii ochrzczoną w wieku trzynastu lat. Później została ksienią podwójnego klasztoru w Whitby, gdzie mnisi i mniszki żyli obok siebie i gdzie wykształciło się pięciu przyszłych biskupów."
 },
 "s183": {
-"content": "Kutbert był pasterzem, który ujrzał widzenie aniołów i wstąpił do klasztoru w Melrose. Stał się niestrudzonym misjonarzem odległych wiosek Northumbrii, a potem przeorem Lindisfarne.\n\nTęsknił za…"
+"content": "Kutbert był pasterzem, który ujrzał widzenie aniołów i wstąpił do klasztoru w Melrose. Stał się niestrudzonym misjonarzem odległych wiosek Northumbrii, a potem przeorem Lindisfarne."
 },
 "s184": {
-"content": "Jan urodził się w Damaszku pod panowaniem muzułmańskim i był wysokim urzędnikiem na dworze kalifa, zanim został mnichem w klasztorze Mar Saba pod Jerozolimą.\n\nGdy cesarz bizantyjski nakazał…"
+"content": "Jan urodził się w Damaszku pod panowaniem muzułmańskim i był wysokim urzędnikiem na dworze kalifa, zanim został mnichem w klasztorze Mar Saba pod Jerozolimą."
 },
 "s185": {
-"content": "Stefan był pierwszym królem Węgier, koronowanym w roku 1000 koroną przysłaną przez papieża. Pracował nad nawróceniem swojego ludu, zakładał diecezje i klasztory i z narodu koczowniczych plemion…"
+"content": "Stefan był pierwszym królem Węgier, koronowanym w roku 1000 koroną przysłaną przez papieża."
 },
 "s186": {
-"content": "Edward był ostatnim królem z dynastii Wessex. Po latach wygnania w Normandii rządził Anglią przez dwadzieścia cztery lata, w czasie których utrzymywał królestwo w znacznej mierze w pokoju i słynął z…"
+"content": "Edward był ostatnim królem z dynastii Wessex."
 },
 "s187": {
-"content": "Osierocony i źle traktowany w dzieciństwie, Piotr został uratowany przez starszego brata, który zadbał o jego wykształcenie. Został słynnym nauczycielem, a potem porzucił wszystko, by zostać mnichem…"
+"content": "Osierocony i źle traktowany w dzieciństwie, Piotr został uratowany przez starszego brata, który zadbał o jego wykształcenie."
 },
 "s188": {
-"content": "Jadwiga była bawarską szlachcianką wydaną w wieku dwunastu lat za księcia śląskiego Henryka, z którym miała siedmioro dzieci. Razem zakładali szpitale i klasztory, w tym klasztor cysterek w…"
+"content": "Jadwiga była bawarską szlachcianką wydaną w wieku dwunastu lat za księcia śląskiego Henryka, z którym miała siedmioro dzieci. Razem zakładali szpitale i klasztory, w tym klasztor cysterek w Trzebnicy."
 },
 "s189": {
-"content": "Ferdynand zjednoczył królestwa Kastylii i Leónu i był znany jako sprawiedliwy władca, który troszczył się o lud i niechętnie obciążał go podatkami. Oddany mąż i ojciec trzynaściorga dzieci, był też…"
+"content": "Ferdynand zjednoczył królestwa Kastylii i Leónu i był znany jako sprawiedliwy władca, który troszczył się o lud i niechętnie obciążał go podatkami."
 },
 "s190": {
-"content": "Rajmund był katalońskim kapłanem i wybitnym znawcą prawa, który w wieku dojrzałym wstąpił do dominikanów. Na prośbę papieża zestawił Dekretały, oficjalny zbiór prawa kościelnego używany przez prawie…"
+"content": "Rajmund był katalońskim kapłanem i wybitnym znawcą prawa, który w wieku dojrzałym wstąpił do dominikanów. Na prośbę papieża zestawił Dekretały, oficjalny zbiór prawa kościelnego używany przez prawie siedem stuleci."
 },
 "s191": {
-"content": "Gertruda została oddana do klasztoru w Helfcie w Saksonii w wieku pięciu lat i wyrosła na utalentowaną uczoną. W wieku dwudziestu pięciu lat przeżyła głębokie nawrócenie, porzucając wiedzę świecką…"
+"content": "Gertruda została oddana do klasztoru w Helfcie w Saksonii w wieku pięciu lat i wyrosła na utalentowaną uczoną."
 },
 "s192": {
-"content": "Wincenty był hiszpańskim dominikaninem i jednym z najsłynniejszych kaznodziejów średniowiecza. Przez dwadzieścia lat przemierzał Hiszpanię, Francję, Szwajcarię i Włochy, często głosząc pod gołym…"
+"content": "Wincenty był hiszpańskim dominikaninem i jednym z najsłynniejszych kaznodziejów średniowiecza."
 },
 "s193": {
-"content": "Jako młody człowiek Bernardyn opiekował się ofiarami zarazy w Sienie. Został franciszkaninem i największym kaznodzieją XV-wiecznych Włoch, przyciągając ogromne tłumy, które godzinami wypełniały…"
+"content": "Jako młody człowiek Bernardyn opiekował się ofiarami zarazy w Sienie. Został franciszkaninem i największym kaznodzieją XV-wiecznych Włoch, przyciągając ogromne tłumy, które godzinami wypełniały miejskie place."
 },
 "s194": {
-"content": "Jan był prawnikiem i gubernatorem Perugii, który po uwięzieniu w czasie wojny nawrócił się i wstąpił do franciszkanów pod kierunkiem św. Bernardyna ze Sieny. Stał się słynnym kaznodzieją i papieskim…"
+"content": "Jan był prawnikiem i gubernatorem Perugii, który po uwięzieniu w czasie wojny nawrócił się i wstąpił do franciszkanów pod kierunkiem św. Bernardyna ze Sieny."
 },
 "s195": {
-"content": "Kazimierz był królewiczem polskim i litewskim, synem króla Kazimierza IV. W wieku trzynastu lat wysłano go, by objął tron Węgier, lecz wkrótce się wycofał, odmawiając prowadzenia wojny, którą uważał…"
+"content": "Kazimierz był królewiczem polskim i litewskim, synem króla Kazimierza IV. W wieku trzynastu lat wysłano go, by objął tron Węgier, lecz wkrótce się wycofał, odmawiając prowadzenia wojny, którą uważał za niesprawiedliwą."
 },
 "s196": {
-"content": "Mikołaj był szwajcarskim rolnikiem, żołnierzem, sędzią i ojcem dziesięciorga dzieci. W wieku pięćdziesięciu lat, za zgodą żony Doroty, opuścił dom, by żyć jako pustelnik w pobliskim wąwozie, gdzie…"
+"content": "Mikołaj był szwajcarskim rolnikiem, żołnierzem, sędzią i ojcem dziesięciorga dzieci."
 },
 "s197": {
-"content": "Osierocona w dzieciństwie w północnych Włoszech, Aniela została tercjarką franciszkańską. Widząc, jak wiele dziewcząt dorasta bez żadnego pouczenia w wierze, zgromadziła kobiety, by uczyły je w ich…"
+"content": "Osierocona w dzieciństwie w północnych Włoszech, Aniela została tercjarką franciszkańską. Widząc, jak wiele dziewcząt dorasta bez żadnego pouczenia w wierze, zgromadziła kobiety, by uczyły je w ich własnych domach."
 },
 "s198": {
-"content": "Jan był portugalskim pasterzem, żołnierzem i księgarzem, który przeżył gwałtowne nawrócenie po wysłuchaniu kazania św. Jana z Ávili w Grenadzie. Jego publiczna pokuta była tak skrajna, że zamknięto…"
+"content": "Jan był portugalskim pasterzem, żołnierzem i księgarzem, który przeżył gwałtowne nawrócenie po wysłuchaniu kazania św. Jana z Ávili w Grenadzie."
 },
 "t1": {
 "content": "Katolicy wierzą w jednego Boga, Stwórcę wszystkiego, który jest nieskończenie dobry, wszechwiedzący, wszechmogący i wieczny. Bóg nie jest jednym z bytów, lecz samym Bytem; objawił Mojżeszowi swoje imię: „Jestem, który jestem”.\n\nKościół naucza, że Boga można poznać z pewnością naturalnym światłem rozumu ludzkiego na podstawie stworzonego świata, jeszcze przed objawieniem. Objawienie ukazuje nam następnie, kim Bóg jest sam w sobie: Ojcem, który nas kocha i pragnie, abyśmy uczestniczyli w Jego życiu."

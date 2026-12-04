@@ -38,6 +38,7 @@ h1, h2, h3, h4{letter-spacing:0;}
 .search-kbd{display:none !important;}
 .icon-btn{border:0 !important; background:none !important; box-shadow:none !important; color:var(--ink);}
 .icon-btn:hover{color:var(--gold);}
+.rite-toggle{width:auto; gap:7px; padding:0 4px; font:400 1rem var(--font-text);}
 .discord-top{color:inherit !important;}
 @media (min-width:1100px){
   body{padding-left:0 !important;}
@@ -105,7 +106,7 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 .gw-label{width:158px; margin:0 0 -18px 12px; padding:13px 15px 14px;}
 .gw-label h2{margin:0 0 4px; font-size:1.3rem; line-height:1.1;}
 .gw-label p{margin:0; font-size:.9rem; line-height:1.35; color:var(--ink-soft);}
-.gw-saint:hover h2, .gw-card:hover h3, .gw-pic:hover strong{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px;}
+.gw-saint:hover h2, .gw-card:hover h3, .gw-pic:hover strong, .entry-row:hover .entry-name{text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:4px;}
 .hx-cross{color:var(--wine);}
 :root[data-theme="gallery"] .hx-cross{color:var(--ink);}
 .hero-seal{display:block; width:100%; height:auto;}
@@ -191,6 +192,9 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 .read-action, .theme-menu, .toast{border-radius:0 !important; box-shadow:none;}
 .read-action svg{width:16px; height:16px; margin-right:6px; vertical-align:-3px;} .read-action.on svg{fill:currentColor;}
 .br-page{padding:clamp(20px, 4vw, 46px);}
+.br-version{margin:0 0 14px; font-size:.95rem; color:var(--ink-soft);}
+.gw-tour{margin-left:18px;} .gw-verse abbr{text-decoration:none;}
+.read-sources{margin:22px 0 0; font-size:.92rem; color:var(--ink-soft);} .read-sources a{display:block; margin-top:4px;}
 .rs-bead.current{animation:none !important;}
 .home-tile:hover, .mystery-card:hover, .res-card:hover, .fi-card:hover, .bible-tile:hover, .forum-post:hover, .pf-card:hover, .path-card:hover{translate:none; scale:none; transform:none;}
 
@@ -220,11 +224,11 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 }
 @media (max-width:640px){
   .topbar-inner{height:60px;} .layout{padding-top:6px;}
-  .gw-top{grid-template-columns:minmax(0, 1fr) 92px; gap:20px 14px; align-items:start; padding:10px 0 36px;}
+  .gw-top{grid-template-columns:minmax(0, 1fr) 92px; gap:16px 14px; align-items:start; padding:0 0 24px;}
   .gw-hello{display:contents;} .gw-hello h1{grid-column:1; grid-row:1; font-size:3rem; margin:0;} .hx-cross{width:auto;}
-  .gw-hello > *:not(h1){grid-column:1 / -1; margin:0; justify-self:start;} .gw-date{margin-top:-14px !important;}
+  .gw-hello > *:not(h1){grid-column:1 / -1; margin:0 !important; justify-self:start;} .gw-hello > .gw-date{margin-top:-10px !important;}
   .gw-saint .saint-portrait{width:104px; height:134px;} .gw-label{flex:1; width:auto; margin-bottom:0;}
-  .gw-hang{gap:30px 16px; padding-bottom:56px;} .gw-pic{width:calc(50% - 8px);} .gw-pic .gw-frame{height:212px; margin:0 0 12px;}
+  .gw-hang{gap:30px 16px; padding:0 0 56px;} .gw-pic{width:calc(50% - 8px);} .gw-pic .gw-frame{height:212px; margin:10px 0 0; order:1;} .gw-pic > span:last-child{order:2; margin-top:10px;}
   .gw-card, .gw-rosary{grid-column:1 / -1;} .home-community-head{flex-direction:column; align-items:flex-start;}
   .hub-head.hub-has-art{grid-template-columns:minmax(0, 1fr) 112px; gap:16px; align-items:start;} .hub-art-cap{display:none;}
 }

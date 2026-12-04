@@ -2,6 +2,12 @@
    DATA
    ========================================================= */
 const CAT_LABEL = { prayer:'Prayer', saint:'Saint', history:'History', book:'Book', bible:'Bible', theology:'Theology' };
+// What an entry is called on its badge: a saint by their own title
+const SAINT_TITLES = [['Bl.', 'Blessed'], ['Ven.', 'Venerable'], ['Servant of God', 'Servant of God']];
+function entryLabel(e){
+  const own = e.category === 'saint' && SAINT_TITLES.find(([start]) => e.title.startsWith(start));
+  return own ? own[1] : CAT_LABEL[e.category] || e.category;
+}
 const CAT_DESC = {
   settings:'Your language, how Sanctify looks, the edition you use, and the data kept on this device.',
   all: 'Every prayer, saint, book, event, and teaching in Sanctify, in one list.',
@@ -384,10 +390,24 @@ const entryListEl = document.getElementById('entryList');
 const sectionTitleEl = document.getElementById('sectionTitle');
 const sectionDescEl = document.getElementById('sectionDesc');
 
+// The first sentences of a text, as many as fit in len and always at least one, so a preview never stops mid-thought.
+// tools/previews.py follows the same rules.
+const SENTENCE_END = /(?:(\p{L}{3,})|\d{3,}|[)”’"»])[.!?]+[”’"»)]*(?=\s+[“‘"«„(¿¡]?[\p{Lu}\d]|$)/gu;
+const NOT_SENTENCE_END = new Set(['Ven', 'Sts', 'Mrs', 'Sta', 'Sto', 'Msgr', 'vol', 'bzw', 'ggf']);
 function excerptOf(text, len){
   if(!text) return '';
   const flat = text.replace(/\s+/g,' ').trim();
-  return flat.length > len ? flat.slice(0, len).trim() + '…' : flat;
+  if(flat.length <= len) return flat;
+  const ends = [...flat.matchAll(SENTENCE_END)].filter(m => !NOT_SENTENCE_END.has(m[1])).map(m => m.index + m[0].length);
+  return flat.slice(0, ends.filter(n => n <= len).pop() || ends[0] || flat.length);
+}
+
+// A prayer's opening words: its first sentence, or a long one up to a pause
+function openingWords(text){
+  const first = excerptOf(text, 90);
+  if(first.length <= 90) return first;
+  const cut = first.slice(0, 90), pause = Math.max(...[',', ';', ':'].map(c => cut.lastIndexOf(c)));
+  return cut.slice(0, pause > 20 ? pause : cut.lastIndexOf(' ')) + '…';
 }
 
 function buildTodayPanel(){
@@ -641,7 +661,7 @@ Object.entries(SAINT_META).forEach(([id, value]) => {
   const [era, year, ...roles] = value.split(' ');
   SAINT_INFO[id] = { era, year:year === '' ? null : Number(year), roles };
 });
-let saintEra = null;   // the age chosen last (remembered), the Apostolic Age the first time, or 'all'
+let saintEra = 'all';
 let saintRole = 'all';
 let saintPatron = '';     // text or a quick pick such as 'physician|nurse'
 
@@ -656,7 +676,6 @@ function patronMatches(e, term){
 
 function renderSaintFinder(everyone){
   const all = everyone.filter(e => patronMatches(e, saintPatron));
-  if(saintEra !== 'all' && !SAINT_ERAS.some(x => x.key === saintEra)) saintEra = store.get('saintEra', SAINT_ERAS[0].key);
   const fits = e => saintRole === 'all' || saintInfo(e.id).roles.includes(saintRole);
   if(saintPatron && saintEra !== 'all' && !all.some(e => saintInfo(e.id).era === saintEra && fits(e))){
     const best = SAINT_ERAS.map(x => [x.key, all.filter(e => saintInfo(e.id).era === x.key && fits(e)).length]).sort((a, b) => b[1] - a[1])[0];
@@ -712,14 +731,19 @@ function renderSaintFinder(everyone){
   entryListEl.appendChild(panel);
   entryListEl.appendChild(buildFeastFinder());
 
-  const filtered = saintRole !== 'all' || !!saintPatron;
   const pick = PATRON_FILTERS.find(f => f.term === saintPatron);
-  const describe = [saintEra !== 'all' ? SAINT_ERAS.find(x => x.key === saintEra).name : '', saintRole !== 'all' ? SAINT_ROLE_NAME[saintRole] : '',
-    saintPatron ? 'Patron of ' + (pick ? pick.label.toLowerCase() : '“' + saintPatron + '”') : ''].filter(Boolean);
+  const active = [saintEra !== 'all' && ['era', SAINT_ERAS.find(x => x.key === saintEra).name], saintRole !== 'all' && ['role', SAINT_ROLE_NAME[saintRole]],
+    saintPatron && ['patron', 'Patron of ' + (pick ? pick.label.toLowerCase() : '“' + saintPatron + '”')]].filter(Boolean);
+  const drop = which => {
+    if(which !== 'role' && which !== 'patron') saintEra = 'all';
+    if(which !== 'era' && which !== 'patron') saintRole = 'all';
+    if(which !== 'era' && which !== 'role') saintPatron = '';
+    redraw();
+  };
   const bar = document.createElement('div');
   bar.className = 'view-toolbar sf-toolbar';
   bar.innerHTML = `
-    <span class="view-count"><strong>${plural(shown.length, 'saint', 'saints')}</strong>${describe.length ? ' · ' + describe.map(escapeHtml).join(' · ') : ''}${filtered ? '<button class="text-link sf-clear" data-act="clear">Clear filters</button>' : ''}</span>
+    <span class="view-count"><strong>${plural(shown.length, 'saint', 'saints')}</strong></span><span class="sf-active">${active.map(([key, name]) => `<button class="patron-chip active" data-drop="${key}"><span>${escapeHtml(name)}</span><span aria-hidden="true">×</span><span class="sr-only">Remove</span></button>`).join('')}${active.length > 1 ? '<button class="text-link sf-clear" data-act="clear">Clear filters</button>' : ''}</span>
     <div class="sf-toggles">
       <div class="cal-viewtoggle" role="group" aria-label="Order">
         <button data-order="timeline" class="${order === 'timeline' ? 'active' : ''}" aria-pressed="${order === 'timeline'}">Timeline</button>
@@ -740,7 +764,7 @@ function renderSaintFinder(everyone){
     const strip = entryListEl.querySelector('.sf-eras');
     if(strip) strip.scrollLeft = left;
   };
-  panel.querySelectorAll('[data-era]').forEach(b => b.addEventListener('click', () => { saintEra = b.dataset.era; store.set('saintEra', saintEra); redraw(); }));
+  panel.querySelectorAll('[data-era]').forEach(b => b.addEventListener('click', () => { saintEra = b.dataset.era; redraw(); }));
   panel.querySelectorAll('[data-role]').forEach(b => b.addEventListener('click', () => { saintRole = saintRole === b.dataset.role ? 'all' : b.dataset.role; redraw(); }));
   panel.querySelectorAll('[data-term]').forEach(b => b.addEventListener('click', () => { saintPatron = saintPatron === b.dataset.term ? '' : b.dataset.term; redraw(); }));
   let typing = null;
@@ -756,12 +780,13 @@ function renderSaintFinder(everyone){
   });
   bar.querySelectorAll('[data-order]').forEach(b => b.addEventListener('click', () => { store.set('saintOrder', b.dataset.order); redraw(); }));
   bar.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => { store.set('view.saint', b.dataset.view); redraw(); }));
+  bar.querySelectorAll('[data-drop]').forEach(b => b.addEventListener('click', () => drop(b.dataset.drop)));
   const clear = bar.querySelector('[data-act="clear"]');
-  if(clear) clear.addEventListener('click', () => { saintRole = 'all'; saintPatron = ''; redraw(); });
+  if(clear) clear.addEventListener('click', () => drop());
 
   if(!shown.length){
     entryListEl.insertAdjacentHTML('beforeend', '<div class="empty-state">No saints match these filters.<br><button class="btn" data-act="clear-empty">Clear filters</button></div>');
-    entryListEl.querySelector('[data-act="clear-empty"]').addEventListener('click', () => { saintRole = 'all'; saintPatron = ''; redraw(); });
+    entryListEl.querySelector('[data-act="clear-empty"]').addEventListener('click', () => drop());
     return;
   }
   const draw = (list, container) => view === 'grid' ? renderGallery(list, 'saint', container) : renderRows(list, container);
@@ -951,6 +976,15 @@ function searchPagesEl(term){
 
 const ROW_COLORS = { prayer:'var(--wine)', saint:'var(--gold)', history:'var(--green)', book:'var(--indigo)', bible:'var(--teal)', theology:'var(--purple)' };
 
+const entryHref = id => '#read=' + encodeURIComponent(id);
+function openOnClick(el, id){
+  el.addEventListener('click', ev => {
+    if(ev.ctrlKey || ev.metaKey || ev.shiftKey) return;   // a new tab or window
+    ev.preventDefault();
+    openReadModal(id);
+  });
+}
+
 function renderRows(entries, container){
   const target = container || entryListEl;
   entries.forEach(entry => {
@@ -961,8 +995,8 @@ function renderRows(entries, container){
     if(card) row.style.setProperty('--accent', card.accent);
     row.innerHTML = `
       <div class="row-top">
-        <h3>${card ? `<span class="row-art">${cardArt(card.art)}</span>` : ''}${escapeHtml(entry.title)}</h3>
-        <span class="cat-badge">${CAT_LABEL[entry.category] || entry.category}</span>
+        <h3>${card ? `<span class="row-art">${cardArt(card.art)}</span>` : ''}<a class="entry-name" href="${entryHref(entry.id)}">${escapeHtml(entry.title)}</a></h3>
+        <span class="cat-badge">${entryLabel(entry)}</span>
       </div>
       ${entry.author ? `<div class="byline">${escapeHtml(entry.author)}</div>` : ''}
       ${entry.patron ? `<div class="row-patron">${escapeHtml(patronOf(entry.patron))}</div>` : ''}
@@ -981,10 +1015,7 @@ function renderRows(entries, container){
       row.append(portrait, main);
       observePortrait(portrait);
     }
-    row.tabIndex = 0;
-    row.setAttribute('role', 'button');
-    row.addEventListener('click', () => openReadModal(entry.id));
-    row.addEventListener('keydown', ev => { if(ev.key === 'Enter' || ev.key === ' '){ ev.preventDefault(); openReadModal(entry.id); } });
+    openOnClick(row, entry.id);
     target.appendChild(row);
   });
 }
@@ -1081,22 +1112,19 @@ function renderGallery(entries, cat, container){
       card.classList.add('g-saint', 'g-row', 'hx-in');
       if(isFeastToday(saintFeast(e))) card.classList.add('is-today');
       card.style.setProperty('--d', Math.min(grid.children.length, 12));
-      card.tabIndex = 0;
-      card.setAttribute('aria-label', e.title);
       card.innerHTML = `
         <span class="saint-portrait g-portrait" data-sid="${e.id}">${portraitPlaceholder(e.title)}</span>
         ${card.classList.contains('is-today') ? '<span class="g-today">Feast today</span>' : ''}
         <span class="g-info">
-          <span class="g-title">${escapeHtml(e.title)}</span>
+          <a class="g-title" href="${entryHref(e.id)}">${escapeHtml(e.title)}</a>
           <span class="g-facts">${dates ? `<span>${escapeHtml(dates)}</span>` : ''}${feast ? `<span class="g-feast">${navIcon('calendar')}Feast day ${escapeHtml(feast[1] + ' ' + feast[2])}</span>` : ''}</span>
           <span class="g-intro">${escapeHtml(excerptOf(e.content || '', 170))}</span>
           ${e.patron ? `<span class="g-patron"><b>Patron of</b> ${escapeHtml(patronOf(e.patron).replace(/^Patron (saint )?of\s+/i, ''))}</span>` : ''}
           ${works.length ? `<span class="g-works"><b>On Sanctify</b>${works.slice(0, 3).map(w => `<button class="g-work" type="button" data-work="${w.id}">${escapeHtml(w.title)}</button>`).join('')}${works.length > 3 ? `<span class="g-more">+${works.length - 3}</span>` : ''}</span>` : ''}
         </span>`;
       card.querySelectorAll('[data-work]').forEach(w => w.addEventListener('click', ev => { ev.stopPropagation(); openReadModal(w.dataset.work); }));
-      card.addEventListener('keydown', ev => { if(ev.target === card && (ev.key === 'Enter' || ev.key === ' ')){ ev.preventDefault(); openReadModal(e.id); } });
     }
-    card.addEventListener('click', () => openReadModal(e.id));
+    openOnClick(card, e.id);
     grid.appendChild(card);
     observePortrait(card.querySelector('.saint-portrait'));
   });
@@ -1189,7 +1217,7 @@ function bibleMap(){
   sec.innerHTML = `
     <div class="bm-head"><h3>The whole Bible at a glance</h3><span class="view-count">${done ? `${done.toLocaleString()} of ${total.toLocaleString()} chapters read` : `${total.toLocaleString()} chapters in ${BIBLE_BOOKS.length} books`}</span></div>
     ${row('Old Testament', ot)}${row('New Testament', nt)}
-    <div class="bm-read" aria-live="polite"><span class="bm-hint">Point at a book to see it${done ? ', and how much of it you have read' : ''}.</span></div>
+    <div class="bm-read" aria-live="polite"><span class="bm-hint">Each bar is a book. ${matchMedia('(hover:hover)').matches ? 'Point at one to see its name, and click to open it. On a keyboard, press Tab to move between books and Enter to open one.' : 'Tap one to see its name, then tap Open. You can also slide a finger along the bars.'}</span></div>
     <div class="sx-legend bm-legend">${names.map(([label, name]) => `<span><i style="background:${BIBLE_PART_COLORS[label]}"></i>${escapeHtml(name)}</span>`).join('')}</div>`;
   const out = sec.querySelector('.bm-read');
   let picked = null;
@@ -1207,7 +1235,7 @@ function bibleMap(){
     bar.addEventListener('pointerenter', ev => { if(ev.pointerType === 'mouse') show(bar); });
     bar.addEventListener('focus', () => show(bar));
     // a mouse opens the book at once; a finger first shows it, and the Open button (or a second tap) opens it
-    bar.addEventListener('click', () => { if(bar === picked && (bar.dataset.tapped || matchMedia('(hover:hover)').matches)) navigate('library/bible/' + bar.dataset.slug); else { show(bar); bar.dataset.tapped = 1; } });
+    bar.addEventListener('click', ev => { if(!ev.detail || bar === picked && (bar.dataset.tapped || matchMedia('(hover:hover)').matches)) navigate('library/bible/' + bar.dataset.slug); else { show(bar); bar.dataset.tapped = 1; } });
   });
   sec.querySelectorAll('.bm-bars').forEach(strip => {
     strip.addEventListener('pointermove', ev => {
@@ -1920,7 +1948,7 @@ function buildPrayerCards(list){
         <span class="pc-art">${cardArt(c.art)}</span>
         <span class="pc-title">${escapeHtml(e.title)}</span>
         <span class="pc-rule"><svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="${crossPath()}"/></svg></span>
-        <span class="pc-line">${escapeHtml(excerptOf(e.content, 90))}</span>
+        <span class="pc-line">${escapeHtml(openingWords(e.content))}</span>
       </span>`;
     card.addEventListener('click', () => openReadModal(id));
     grid.appendChild(card);
@@ -2210,7 +2238,7 @@ function renderTheology(){
       row.style.setProperty('--accent', 'var(--purple)');
       row.innerHTML = `
         <div class="row-top">
-          <h3><span class="row-art">${cardArt(e.art)}</span>${escapeHtml(e.title)}</h3>
+          <h3><span class="row-art">${cardArt(e.art)}</span><a class="entry-name" href="${entryHref(e.id)}">${escapeHtml(e.title)}</a></h3>
           <span class="cat-badge">${g.key === 'belief' ? 'Belief' : g.key === 'fathers' ? 'Church Fathers' : g.key === 'simple' ? 'Simple Words' : 'Apologetics'}</span>
         </div>
         <div class="excerpt">${escapeHtml(excerptOf(e.content, 200))}</div>
@@ -2219,7 +2247,7 @@ function renderTheology(){
           <span>CCC ${escapeHtml(e.ccc)}</span>
           ${(e.objections || []).length ? `<span>${e.objections.length} common ${e.objections.length === 1 ? 'objection' : 'objections'} answered</span>` : ''}
         </div>`;
-      row.addEventListener('click', () => openReadModal(e.id));
+      openOnClick(row, e.id);
       grid.appendChild(row);
     });
     entryListEl.appendChild(section);
@@ -4731,7 +4759,7 @@ function openLinkPicker(textarea){
         ...pages.filter(p => hit(p.label)).slice(0, 6),
         ...wikiHits.map(w => ({ token:w.title, label:w.title, kind:'Wiki page', icon:'wiki' })),
         ...library.filter(e => hit(e.title)).sort((a, b) => a.title.toLowerCase().indexOf(q) - b.title.toLowerCase().indexOf(q)).slice(0, 14)
-          .map(e => ({ token:e.id, label:e.title, kind:CAT_LABEL[e.category] || 'Entry', icon:(SECTIONS[e.category] || {}).icon || 'all' }))
+          .map(e => ({ token:e.id, label:e.title, kind:entryLabel(e) || 'Entry', icon:(SECTIONS[e.category] || {}).icon || 'all' }))
       ];
     }
     results.innerHTML = items.length ? items.map((it, i) => `<button type="button" class="lp-item" role="listitem" data-i="${i}">${navIcon(it.icon)}<span><strong>${escapeHtml(it.label)}</strong><small>${escapeHtml(it.kind)}</small></span></button>`).join('')
@@ -5079,7 +5107,7 @@ function policyPage(sections){
 }
 function renderPrivacy(){
   policyPage([
-    ['heart', 'var(--wine)', 'The short version', `<p>Sanctify is free, has no ads, and doesn’t track you. You can use all of it without an account, and it never asks for your email address, your real name, or your phone number.</p>`],
+    ['heart', 'var(--wine)', 'The short version', `<p>Sanctify is free, has no ads, and doesn’t track you. Read and pray without an account. Sign in to participate in the community. Sanctify never asks for your email address, your real name, or your phone number.</p>`],
     ['home', 'var(--gold)', 'Kept on your device', `<p>Your saved entries, novenas, intentions, prayer record, reading progress, badges, and settings (language, edition, theme, text size, and read-aloud voice) are kept only in this browser. They don’t leave your device unless you choose to move them.</p>
       <p>You can download a backup of them, or erase them, in Settings.</p>
       <div class="forum-form-actions"><button class="btn quiet" data-route="settings">Open Settings</button></div>`],
@@ -5966,7 +5994,7 @@ async function renderMemberProfile(){
             <ol class="wiki-changes">${data.wiki.recent.map(c => wikiChangeHtml({ ...c, user:null })).join('')}</ol>`
             : `<div class="forum-empty">No wiki edits yet.${self ? ' <button class="text-link" data-route="wiki">Visit the Community Wiki</button>' : ''}</div>`}</section>
           ${saved.length ? `<section class="dprof-panel profile-saved" role="tabpanel" id="ppanel-saved" aria-labelledby="ptab-saved" data-ppanel="saved">${saved.map(e => `
-            <button class="profile-saved-item" data-open="${e.id}"><span class="cat-badge">${escapeHtml(CAT_LABEL[e.category] || e.category)}</span><strong>${escapeHtml(e.title)}</strong></button>`).join('')}</section>` : ''}
+            <button class="profile-saved-item" data-open="${e.id}"><span class="cat-badge">${escapeHtml(entryLabel(e))}</span><strong>${escapeHtml(e.title)}</strong></button>`).join('')}</section>` : ''}
         </div>
       </article>
     </div>`;
@@ -9103,6 +9131,7 @@ function renderBibleReader(){
         </div>
       </div>
       <article class="br-page">
+        <p class="br-version">Douay-Rheims Bible</p>
         <p class="br-summary"></p>
         <div class="br-text" aria-live="polite"><p class="br-loading">Opening ${escapeHtml(bibleChapterName(book, n))}…</p></div>
       </article>
@@ -10771,7 +10800,7 @@ function applyRite(){
   const name = editionName(riteKey());
   const btn = document.getElementById('riteToggle');
   if(btn){
-    btn.innerHTML = `<svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="${crossPath()}"/></svg>`;
+    btn.innerHTML = `<svg viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="${crossPath()}"/></svg><span>Edition</span>`;
     btn.title = `Edition: ${name}. Choose an edition`;
     btn.setAttribute('aria-label', btn.title);
   }
@@ -12638,7 +12667,6 @@ function setNavOpen(open){
 document.getElementById('menuBtn').addEventListener('click', () => setNavOpen(!document.body.classList.contains('nav-open')));
 document.getElementById('navScrim').addEventListener('click', () => setNavOpen(false));
 document.addEventListener('keydown', e => { if(e.key === 'Escape' && document.body.classList.contains('nav-open')) setNavOpen(false); });
-document.getElementById('brandHome').addEventListener('click', () => goToSection('home'));
 
 // The menu's sections fold open: the one you are in opens by itself, and any you open stay open
 const SIDE_GROUPS = { home:['home', 'var(--wine)'], saints:['saint', 'var(--rose)'], pray:['prayer', 'var(--wine)'], history:['history', 'var(--gold)'], library:['book', 'var(--indigo)'], learn:['theology', 'var(--purple)'] };
@@ -12676,7 +12704,7 @@ function setSideGroupOpen(g, open){
   g.classList.toggle('open', open);
   const t = g.querySelector('.group-toggle');
   if(t) t.setAttribute('aria-expanded', String(open));
-  g.querySelectorAll('.group-body button.navlink').forEach(b => { b.tabIndex = open ? 0 : -1; });
+  g.querySelectorAll('.group-body .navlink').forEach(b => { b.tabIndex = open ? 0 : -1; });
 }
 function syncSideGroups(top){
   const saved = store.get('side.open', {});
@@ -12942,10 +12970,10 @@ document.addEventListener('keydown', ev => {
 
 // A large picture tile on Home: one of the great icons, with what it opens written over it
 function homePicture(route, spec, title, sub, w, h){
-  return `<button class="gw-pic" data-route="${route}" style="--w:${w}px; --h:${h}px">
+  return `<a class="gw-pic" href="#/${route}" data-route="${route}" style="--w:${w}px; --h:${h}px">
     <span class="gw-frame"><img src="${escapeHtml(pageArt(spec).img)}" alt="" decoding="async"></span>
     <strong>${escapeHtml(title)}</strong><span>${escapeHtml(sub)}</span>
-  </button>`;
+  </a>`;
 }
 function renderHome(){
   entryListEl.innerHTML = '';
@@ -12965,7 +12993,7 @@ function renderHome(){
   const hour = new Date().getHours();
   const greeting = hour < 5 ? 'Peace be with you' : hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening';
   const newcomer = !store.get('recent', []).length && !Object.keys(trackerLog()).length;
-  if(newcomer && !store.get('tour', 0) && !store.get('release', '')) setTimeout(() => { if(currentRoute === 'home') openTour(); }, 700);
+  if(newcomer && !store.get('release', '')) store.set('release', SANCTIFY_VERSION);   // a first visit doesn't need the What's new notice
 
   const wrap = document.createElement('div');
   wrap.className = 'home';
@@ -12977,6 +13005,7 @@ function renderHome(){
         <p class="gw-date"><span>${dayLabel(d)}</span> <span class="gw-season"><i style="background:${season.color}"></i>${escapeHtml(season.name)}</span></p>
         ${newcomer ? '<p class="gw-intro">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>' : ''}
         <button class="btn primary" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
+        ${newcomer && !store.get('tour', 0) ? '<button class="text-link gw-tour" type="button" data-tour-open>New here? Take a short tour</button>' : ''}
       </div>
       <article class="gw-saint" data-open="${saint.id}" tabindex="0">
         <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
@@ -13001,7 +13030,7 @@ function renderHome(){
     <section class="gw-today" aria-label="Today">
       <div class="gw-verse">
         <blockquote>“${escapeHtml(verse.text)}”</blockquote>
-        <cite>${escapeHtml(verse.ref)}</cite>
+        <cite>${escapeHtml(verse.ref)} <abbr class="notranslate" translate="no" title="Revised Standard Version, Catholic Edition">RSV-CE</abbr></cite>
         <button class="text-link verse-image" type="button" data-verse-image data-text="${escapeHtml(verse.text)}" data-ref="${escapeHtml(verse.ref)}">Share as image</button>
       </div>
       <article class="gw-card" data-open="${prayer.id}" tabindex="0">
@@ -13036,6 +13065,8 @@ function renderHome(){
     ${riteBannerHtml()}`;
   entryListEl.appendChild(wrap);
   wireReleaseBanner(wrap);
+  const tour = wrap.querySelector('[data-tour-open]');
+  if(tour) tour.addEventListener('click', openTour);
 
   // Continue where you left off
   const cont = wrap.querySelector('#homeContinue');
@@ -13049,7 +13080,7 @@ function renderHome(){
         ${lastBibleBook ? `<button class="continue-chip" data-route="library/bible/${lastBible.slug}/${lastBible.chapter}"><span class="daily-kicker">The Bible</span>${escapeHtml(bibleChapterName(lastBibleBook, lastBible.chapter))}</button>` : ''}
         ${lastBookE ? `<button class="continue-chip" data-route="library/books/${lastBook.slug}/${lastBook.section}"><span class="daily-kicker">Reading</span>${escapeHtml(lastBookE.title)}</button>` : ''}
         ${novenas.slice(0, 2).map(n => { const e = library.find(x => x.id === n.id); return `<button class="continue-chip novena-chip" data-route="mine"><span class="daily-kicker">Novena · Day ${novenaDayNumber(n)} of 9</span>${escapeHtml(e.title)}</button>`; }).join('')}
-        ${recent.map(e => `<button class="continue-chip" data-open="${e.id}"><span class="daily-kicker">${escapeHtml(CAT_LABEL[e.category] || e.category)}</span>${escapeHtml(e.title)}</button>`).join('')}
+        ${recent.map(e => `<button class="continue-chip" data-open="${e.id}"><span class="daily-kicker">${escapeHtml(entryLabel(e))}</span>${escapeHtml(e.title)}</button>`).join('')}
       </div>`;
   } else {
     cont.remove();
@@ -13280,7 +13311,23 @@ function navigate(route){
 }
 
 const inPageAnchor = () => { const a = location.hash.slice(1); return !!a && !a.startsWith('/') && !/^read=/.test(a) && !!document.getElementById(a); };
-window.addEventListener('popstate', () => { if(!/^#read=/.test(location.hash) && !inPageAnchor()) applyRoute(routeFromHash()); });
+const READ_HASH = /^#read=/;
+let readPageTitle = '';
+function setReadAddress(e){
+  const hash = entryHref(e.id);
+  if(!readOverlay.classList.contains('open')) readPageTitle = document.title;
+  document.title = e.title + ' — Sanctify';
+  if(location.hash === hash) return;
+  if(READ_HASH.test(location.hash)) history.replaceState(history.state, '', hash);   // from one entry to another
+  else history.pushState({ read:1 }, '', hash);
+}
+window.addEventListener('popstate', () => {
+  if(READ_HASH.test(location.hash) || inPageAnchor()) return;
+  const wasReading = readOverlay.classList.contains('open');
+  readOverlay.classList.remove('open');
+  if(routeFromHash() !== currentPath) applyRoute(routeFromHash());
+  else if(wasReading) document.title = readPageTitle;
+});
 window.addEventListener('hashchange', () => {
   if(/^#read=/.test(location.hash)){ const id = decodeURIComponent(location.hash.slice(6)); if(library.some(e => e.id === id)) openReadModal(id); return; }
   if(inPageAnchor()) return;
@@ -13297,6 +13344,7 @@ document.querySelector('.skip-link').addEventListener('click', ev => {
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-route]');
   if(!el || (el.closest('.theme-menu') && !el.classList.contains('settings-menu-btn'))) return;
+  if(el.href && (e.ctrlKey || e.metaKey || e.shiftKey)) return;   // a link opened in a new tab or window
   e.preventDefault();
   readOverlay.classList.remove('open');
   navigate(el.dataset.route);
@@ -13313,6 +13361,12 @@ document.getElementById('searchClear').addEventListener('click', () => {
    READING MODAL
    ========================================================= */
 const readOverlay = document.getElementById('readOverlay');
+new MutationObserver(() => {
+  if(readOverlay.classList.contains('open') || !READ_HASH.test(location.hash)) return;
+  document.title = readPageTitle;
+  if(history.state && history.state.read) history.back();
+  else history.replaceState(null, '', currentPath === 'home' ? location.pathname + location.search : '#/' + currentPath);
+}).observe(readOverlay, { attributes:true, attributeFilter:['class'] });
 let currentReadId = null;
 
 // The column beside a saint's life: their feast, era, and walk of life; their prayer and their own words;
@@ -13357,7 +13411,7 @@ function openReadModal(id, fetched){
   if(e._t && !fetched){ withFullText(e).then(() => openReadModal(id, true)); return; }
   if(e.category === 'saint') markRead('read.saints', id);
   currentReadId = id;
-  document.getElementById('readCat').textContent = CAT_LABEL[e.category] || e.category;
+  document.getElementById('readCat').textContent = entryLabel(e);
   document.getElementById('readTitle').classList.remove('notranslate');
   document.getElementById('readTitle').textContent = e.title;
   document.getElementById('readByline').textContent = e.author || '';
@@ -13432,10 +13486,11 @@ function openReadModal(id, fetched){
   if(e.category === 'saint') bodyEl.insertAdjacentElement('afterend', saintSide(e));
   modalEl.style.setProperty('--accent', card ? card.accent : 'var(--wine)');
   document.getElementById('readArt').innerHTML = card ? cardArt(card.art) : '';
-  document.getElementById('readCat').textContent = card ? 'Prayer Card' : (CAT_LABEL[e.category] || e.category);
+  document.getElementById('readCat').textContent = card ? 'Prayer Card' : entryLabel(e);
 
   const linkBox = document.getElementById('readLinkBox');
   linkBox.innerHTML = e.link ? `<a href="${escapeHtml(e.link)}" target="_blank" rel="noopener">View source / full text ↗</a>` : '';
+  if(e.sources) bodyEl.insertAdjacentHTML('beforeend', `<p class="read-sources"><strong>Sources</strong> ${e.sources.map(([name, url]) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(name)}</a>`).join(' ')}</p>`);
   if(e.category === 'book' && BOOK_TEXTS[e.id]){
     linkBox.innerHTML = `<button class="btn" data-route="library/books/${BOOK_TEXTS[e.id][0]}">Read it here</button>` + (e.link ? ` <a href="${escapeHtml(e.link)}" target="_blank" rel="noopener">Source ↗</a>` : '');
     linkBox.querySelector('button').addEventListener('click', () => readOverlay.classList.remove('open'));
@@ -13459,6 +13514,7 @@ function openReadModal(id, fetched){
   renderReadActions(e);
   if(prayerLangsFor(e)) applyPrayerLang(e);
   addRecent(e.id);
+  setReadAddress(e);
   readOverlay.classList.add('open');
 }
 
@@ -13718,7 +13774,7 @@ document.addEventListener('click', ev => {
 });
 async function shareEntryImage(e){
   await withFullText(e);
-  const kicker = i18n(CAT_LABEL[e.category] || '') || CAT_LABEL[e.category] || '';
+  const kicker = i18n(entryLabel(e)) || entryLabel(e);
   let body = e.category === 'prayer' ? (document.getElementById('readBody').innerText || e.content) : e.content;
   body = cutText(body.replace(/\n+/g, ' '), e.category === 'saint' ? 380 : 620);
   let image = null;
@@ -13743,7 +13799,7 @@ function miniRow(e, extraHtml){
   row.className = 'mine-row';
   row.innerHTML = `
     <button class="mine-open" data-id="${e.id}">
-      <span class="mine-cat">${escapeHtml(CAT_LABEL[e.category] || e.category)}</span>
+      <span class="mine-cat">${escapeHtml(entryLabel(e))}</span>
       <span class="mine-title">${escapeHtml(e.title)}</span>
     </button>${extraHtml || ''}`;
   row.querySelector('.mine-open').addEventListener('click', () => openReadModal(e.id));
@@ -14953,8 +15009,12 @@ function renderRosaryStart(){
   if(!rosarySets().includes(rosarySet)) rosarySet = today;
   entryListEl.innerHTML = `
     <div class="devo-start">
+      <div class="devo-begin" style="--devo:${MYSTERY_STYLE[rosarySet].color}">
+        <button class="btn primary pill" id="rosaryBeginBtn">Begin the ${escapeHtml(MYSTERIES[rosarySet].name)}</button>
+        <span>Five decades · about 20 minutes</span>
+      </div>
       <div class="mystery-grid" role="radiogroup" aria-label="Mysteries">
-        ${rosarySets().map(key => {
+        ${[today, ...rosarySets().filter(k => k !== today)].map(key => {
           const m = MYSTERIES[key], st = MYSTERY_STYLE[key];
           return `<button class="mystery-card${key === rosarySet ? ' active' : ''}" role="radio" aria-checked="${key === rosarySet}" data-set="${key}" style="--devo:${st.color}">
             ${key === today ? '<span class="mystery-today">Today</span>' : ''}
@@ -14964,10 +15024,6 @@ function renderRosaryStart(){
             <ol>${m.list.map(x => `<li>${escapeHtml(x.name.replace(/^The /, ''))}</li>`).join('')}</ol>
           </button>`;
         }).join('')}
-      </div>
-      <div class="devo-begin" style="--devo:${MYSTERY_STYLE[rosarySet].color}">
-        <button class="btn primary pill" id="rosaryBeginBtn">Begin the ${escapeHtml(MYSTERIES[rosarySet].name)}</button>
-        <span>Five decades · about 20 minutes</span>
       </div>
       ${rosaryHowTo()}
     </div>`;

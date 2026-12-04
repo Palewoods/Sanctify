@@ -469,6 +469,7 @@
   }
 
   a{color:var(--wine-dark);}
+  a:where([data-route], .entry-name, .g-title){color:inherit; text-decoration:none;}
 
   ::selection{background:var(--gold-light); color:var(--ink);}
 
@@ -550,7 +551,7 @@
   }
   nav.sidebar ul{list-style:none; margin:0; padding:0;}
   nav.sidebar li{margin:1px 0;}
-  nav.sidebar button.navlink{
+  nav.sidebar a.navlink{
     width:100%; text-align:left; background:none; border:none; cursor:pointer;
     font-family:var(--font-text); font-size:0.97rem; color:var(--ink);
     padding:8px 10px 8px 12px; border-radius:var(--r-m);
@@ -559,13 +560,13 @@
   }
   .nl-icon{flex:0 0 20px; width:20px; height:20px; color:var(--cat-color, var(--ink-soft)); opacity:0.9;}
   .nl-icon svg{width:100%; height:100%; display:block;}
-  nav.sidebar button.navlink .count{margin-left:auto; color:var(--ink-soft); font-size:0.8rem;}
-  nav.sidebar button.navlink:hover{background:rgba(var(--ink-rgb),0.05); color:var(--wine-dark);}
-  nav.sidebar button.navlink.active{
+  nav.sidebar a.navlink .count{margin-left:auto; color:var(--ink-soft); font-size:0.8rem;}
+  nav.sidebar a.navlink:hover{background:rgba(var(--ink-rgb),0.05); color:var(--wine-dark);}
+  nav.sidebar a.navlink.active{
     background:color-mix(in srgb, var(--cat-color, var(--wine)) 14%, transparent);
     color:var(--ink); font-weight:600;
   }
-  nav.sidebar button.navlink.active .nl-icon{opacity:1;}
+  nav.sidebar a.navlink.active .nl-icon{opacity:1;}
   .nav-scrim{position:fixed; inset:0; z-index:54; background:rgba(20,15,10,0.45);}
   .nav-scrim[hidden]{display:none;}
 
@@ -591,7 +592,7 @@
     .searchbar{max-width:none;}
   }
   /* On narrow phones the edition switch lives in the menu, leaving room for the search box */
-  @media (max-width:420px){ #riteToggle{display:none;} }
+  @media (max-width:640px){ #riteToggle{display:none;} }
   @media (max-width:600px){
     .brand span{display:none;}
     .search-kbd{display:none;}
@@ -614,23 +615,23 @@
   .main-eyebrow{font-size:0.8rem; text-transform:none; letter-spacing:0; font-weight:600; color:var(--sec-color, var(--gold));}
   .main-eyebrow:empty{display:none;}
   main:focus{outline:none;}
-  nav.sidebar button.navlink[data-cat="prayer"]{--cat-color:var(--wine);}
-  nav.sidebar button.navlink[data-cat="saint"]{--cat-color:var(--gold);}
-  nav.sidebar button.navlink[data-cat="history"]{--cat-color:var(--green);}
-  nav.sidebar button.navlink[data-cat="book"]{--cat-color:var(--indigo);}
-  nav.sidebar button.navlink[data-cat="bible"]{--cat-color:var(--teal);}
-  nav.sidebar button.navlink[data-cat="calendar"]{--cat-color:var(--purple);}
-  nav.sidebar button.navlink[data-cat="rosary"]{--cat-color:var(--rose);}
-  nav.sidebar button.navlink[data-cat="stations"]{--cat-color:var(--wine);}
-  nav.sidebar button.navlink[data-cat="chaplet"]{--cat-color:var(--teal);}
-  nav.sidebar button.navlink[data-cat="sacredheart"]{--cat-color:var(--wine);}
-  nav.sidebar button.navlink[data-cat="shop"]{--cat-color:var(--amber);}
-  nav.sidebar button.navlink[data-cat="all"]{--cat-color:var(--ink);}
-  nav.sidebar button.navlink[data-cat="daily"]{--cat-color:var(--gold);}
-  nav.sidebar button.navlink[data-cat="theology"]{--cat-color:var(--purple);}
-  nav.sidebar button.navlink[data-cat="news"]{--cat-color:var(--amber);}
-  nav.sidebar button.navlink[data-cat="badges"]{--cat-color:var(--gold);}
-  nav.sidebar button.navlink[data-cat="moderate"]{--cat-color:var(--wine);}
+  nav.sidebar a.navlink[data-cat="prayer"]{--cat-color:var(--wine);}
+  nav.sidebar a.navlink[data-cat="saint"]{--cat-color:var(--gold);}
+  nav.sidebar a.navlink[data-cat="history"]{--cat-color:var(--green);}
+  nav.sidebar a.navlink[data-cat="book"]{--cat-color:var(--indigo);}
+  nav.sidebar a.navlink[data-cat="bible"]{--cat-color:var(--teal);}
+  nav.sidebar a.navlink[data-cat="calendar"]{--cat-color:var(--purple);}
+  nav.sidebar a.navlink[data-cat="rosary"]{--cat-color:var(--rose);}
+  nav.sidebar a.navlink[data-cat="stations"]{--cat-color:var(--wine);}
+  nav.sidebar a.navlink[data-cat="chaplet"]{--cat-color:var(--teal);}
+  nav.sidebar a.navlink[data-cat="sacredheart"]{--cat-color:var(--wine);}
+  nav.sidebar a.navlink[data-cat="shop"]{--cat-color:var(--amber);}
+  nav.sidebar a.navlink[data-cat="all"]{--cat-color:var(--ink);}
+  nav.sidebar a.navlink[data-cat="daily"]{--cat-color:var(--gold);}
+  nav.sidebar a.navlink[data-cat="theology"]{--cat-color:var(--purple);}
+  nav.sidebar a.navlink[data-cat="news"]{--cat-color:var(--amber);}
+  nav.sidebar a.navlink[data-cat="badges"]{--cat-color:var(--gold);}
+  nav.sidebar a.navlink[data-cat="moderate"]{--cat-color:var(--wine);}
 
   .side-actions{border-top:1px solid var(--line); padding-top:18px; display:flex; flex-direction:column; gap:8px;}
   .btn{
@@ -884,7 +885,7 @@
     position:absolute; top:16px; right:16px; padding:3px 9px; border-radius:var(--r-m); font-size:0.8rem; letter-spacing:0;
     text-transform:none; font-weight:700; color:var(--parchment-light); background:var(--devo);
   }
-  .devo-begin{display:flex; flex-direction:column; align-items:center; gap:8px; margin:28px 0 6px;}
+  .devo-begin{display:flex; flex-direction:column; align-items:center; gap:8px; margin:0 0 28px;}
   .devo-begin .btn{font-size:1.05rem; padding:14px 34px;}
   .devo-begin span{font-size:0.85rem; color:var(--ink-soft);}
   .devo-howto{max-width:760px; margin:28px auto 0; padding:2px 22px; border-radius:var(--r-l); border:1px solid var(--line); background:var(--parchment-light);}
@@ -959,7 +960,6 @@
   .row-patron{font-size:0.82rem; color:var(--gold); margin:-2px 0 6px;}
   .g-patron{
     font-size:0.72rem; color:var(--ink-soft); line-height:1.3; font-style:italic;
-    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
   }
   .sf-patron-search{
     display:flex; align-items:center; gap:8px; max-width:520px; margin-bottom:10px; padding:0 12px; height:40px;
@@ -1393,7 +1393,9 @@
   .patron-chip[disabled]{opacity:0.4; cursor:default; pointer-events:none;}
   .sf-toolbar{flex-wrap:wrap;}
   .sf-toolbar .view-count strong{color:var(--ink);}
-  .sf-clear{margin-left:10px; font-size:0.85rem;}
+  .sf-active{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-right:auto;}
+  .sf-active .patron-chip{display:inline-flex; gap:8px;}
+  .sf-clear{font-size:0.85rem;}
   .sf-toggles{display:flex; flex-wrap:wrap; gap:8px;}
   .sf-era-head{display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; margin:30px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line);}
   .sf-era-head h3{font-size:1.4rem; margin:0;}
@@ -2819,8 +2821,8 @@
   .footer-inner{align-items:flex-start;}
   .footer-cols{display:grid; grid-template-columns:repeat(auto-fit, minmax(130px, 1fr)); gap:10px 30px;}
   .footer-cols h4{font-family:var(--font-text); font-size:0.8rem; text-transform:none; letter-spacing:0; color:var(--ink); margin:0 0 10px;}
-  .footer-cols button{display:block; background:none; border:none; padding:3px 0; cursor:pointer; font-family:var(--font-text); font-size:0.88rem; color:var(--ink-soft); text-align:left;}
-  .footer-cols button:hover{color:var(--wine-dark);}
+  .footer-cols a{display:block; background:none; border:none; padding:3px 0; cursor:pointer; font-family:var(--font-text); font-size:0.88rem; color:var(--ink-soft); text-align:left;}
+  .footer-cols a:hover{color:var(--wine-dark);}
   .site-footer > .footer-note{max-width:1240px; margin:0 auto; padding:16px 24px 34px; border-top:1px solid var(--line); font-size:0.8rem;}
 
   @media (max-width:980px){
@@ -2909,7 +2911,6 @@
   .pc-rule{color:var(--gold); font-size:0.8rem; margin:7px 0 6px;}
   .pc-line{
     font-size:0.8rem; font-style:italic; color:var(--ink-soft); line-height:1.45;
-    display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;
   }
   .row-art{display:inline-block; width:26px; height:26px; vertical-align:-4px; margin-right:9px; color:var(--accent);}
   .list-heading{font-size:1.5rem; color:var(--wine-dark); border-bottom:1px solid var(--gold-light); padding-bottom:6px; margin:4px 0 0;}
@@ -3102,8 +3103,8 @@
   /* ---------- Drawer ---------- */
   nav.sidebar{transition:transform 0.4s var(--ease), visibility 0.4s; border-radius:0 22px 22px 0; box-shadow:var(--elev-3);}
   .nav-scrim{-webkit-backdrop-filter:blur(4px); backdrop-filter:blur(4px); animation:overlayIn 0.3s var(--ease) both;}
-  nav.sidebar button.navlink{transition:background 0.2s var(--ease), color 0.2s var(--ease), padding 0.25s var(--ease);}
-  nav.sidebar button.navlink:hover{padding-left:16px;}
+  nav.sidebar a.navlink{transition:background 0.2s var(--ease), color 0.2s var(--ease), padding 0.25s var(--ease);}
+  nav.sidebar a.navlink:hover{padding-left:16px;}
 
   /* ---------- Page entrance: the whole page fades in at once, crisp and quick ----------
      It moves with the "translate" property, which adds to an element's own transform instead of replacing it,
@@ -3219,11 +3220,11 @@
   .nav-group.collapsible > .group-body > ul{overflow:hidden; min-height:0; margin-left:22px; padding-left:10px; border-left:1px solid var(--hairline);}
   .nav-group.collapsible.open > .group-body{grid-template-rows:1fr; margin:2px 0 6px;}
   .nav-group.collapsible .group-body ul .nl-icon{display:none;}
-  .nav-group.collapsible .group-body ul button.navlink{font-size:0.92rem; padding:6px 10px; color:var(--ink-soft);}
-  .nav-group.collapsible .group-body ul button.navlink:hover{color:var(--ink);}
-  .nav-group.collapsible .group-body ul button.navlink.active{color:var(--ink);}
-  nav.sidebar button.navlink:hover{padding-left:12px;}
-  .nav-group.collapsible .group-body ul button.navlink:hover{padding-left:13px;}
+  .nav-group.collapsible .group-body ul a.navlink{font-size:0.92rem; padding:6px 10px; color:var(--ink-soft);}
+  .nav-group.collapsible .group-body ul a.navlink:hover{color:var(--ink);}
+  .nav-group.collapsible .group-body ul a.navlink.active{color:var(--ink);}
+  nav.sidebar a.navlink:hover{padding-left:12px;}
+  .nav-group.collapsible .group-body ul a.navlink:hover{padding-left:13px;}
 
   /* ---------- Wide screens: the side menu stays open beside the page ---------- */
   @media (min-width:1100px){
@@ -4003,8 +4004,8 @@
   .g-facts{display:flex; flex-wrap:wrap; gap:4px 12px; font-size:0.82rem; color:var(--ink-soft); font-variant-numeric:lining-nums;}
   .g-feast{display:inline-flex; align-items:center; gap:5px; color:var(--wine); font-weight:600;}
   .g-feast svg{width:14px; height:14px;}
-  .g-intro{font-size:0.9rem; line-height:1.5; color:var(--ink); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
-  .g-row .g-patron{font-size:0.82rem; font-style:normal; color:var(--ink-soft); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+  .g-intro{font-size:0.9rem; line-height:1.5; color:var(--ink);}
+  .g-row .g-patron{font-size:0.82rem; font-style:normal; color:var(--ink-soft);}
   .g-row .g-patron b, .g-works b{font-size:0.8rem; letter-spacing:0; text-transform:none; font-weight:700; color:var(--gold); margin-right:4px;}
   .g-works{display:flex; flex-wrap:wrap; align-items:center; gap:6px;}
   .g-work{padding:3px 10px; border:1px solid color-mix(in srgb, var(--gold) 45%, var(--line)); border-radius:var(--r-pill); background:color-mix(in srgb, var(--gold) 8%, transparent);
@@ -4015,7 +4016,6 @@
     .g-row{grid-template-columns:88px minmax(0, 1fr); gap:12px; padding:12px;}
     .g-row .saint-portrait.g-portrait{width:88px;}
     .g-row .g-title{font-size:1.15rem;}
-    .g-intro{-webkit-line-clamp:4;}
   }
   @media (prefers-reduced-motion:reduce){ .g-row, .g-row .saint-portrait img{transition:none;} }
 

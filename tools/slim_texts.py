@@ -8,12 +8,12 @@ moved keep their text, and the files are rebuilt with new content-hashed names.
     python tools/slim_texts.py
 """
 import hashlib, json, os, re, sys
+from previews import PREVIEW, preview
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INDEX = os.path.join(ROOT, 'app', 'data.js')
 OUT = os.path.join(ROOT, 'data', 'texts')
 CATS = ('saint', 'book', 'history')
-PREVIEW = 200      # long enough for every excerpt shown before an entry is opened (lists and cards show at most 200 characters)
 PER_FILE = 40
 
 JS_STR = r"'(?:[^'\\]|\\.)*'"
@@ -22,12 +22,6 @@ def js_decode(lit):
                   else {'n': '\n', 't': '\t', 'r': '\r'}.get(m.group(1), m.group(1)), lit[1:-1])
 def js_encode(text):
     return "'" + text.replace('\\', '\\\\').replace("'", "\\'").replace('\n', '\\n') + "'"
-
-def preview(text):
-    if len(text) <= PREVIEW + 20: return text
-    cut = text[:PREVIEW]
-    cut = cut[:cut.rfind(' ')] if ' ' in cut else cut
-    return cut.rstrip(' ,;:—–-') + '…'
 
 s = open(INDEX, encoding='utf-8').read()
 start = s.index('const SEED_DATA = [')
@@ -54,14 +48,15 @@ for a, b in zip(starts, starts[1:]):
         cm = re.search(r"\bcontent:(" + JS_STR + ")", block)
         if cm:
             text = js_decode(cm.group(1))
-            if not text.endswith('…') or eid not in known: full['content'] = text
+            # what is here is either the preview of a text already moved out, or a new text
+            if eid not in known or not known[eid]['content'].startswith(text.rstrip('…')): full['content'] = text
             full.setdefault('content', text)
             block = block[:cm.start(1)] + js_encode(preview(full['content'])) + block[cm.end(1):]
         im = re.search(r",?\s*\bintercession:(" + JS_STR + ")", block)
         if im:
             full['intercession'] = js_decode(im.group(1))
             block = block[:im.start()] + block[im.end():]
-        if full.get('content') and (len(full['content']) > PREVIEW + 20 or full.get('intercession')):
+        if full.get('content') and (len(full['content']) > PREVIEW or full.get('intercession')):
             texts[eid] = {k: full[k] for k in ('content', 'intercession') if full.get(k)}
             order[cat].append(eid)
             cm = re.search(r"\bcontent:" + JS_STR, block)

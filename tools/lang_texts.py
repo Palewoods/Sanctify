@@ -11,17 +11,11 @@ loads its English and its translation together; the language file names them und
 Each translation can carry content, intercession, and notable. Run tools/stamp.py afterwards.
 """
 import hashlib, json, os, re, sys
+from previews import preview
 sys.stdout.reconfigure(encoding='utf-8')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LANGS = ('es', 'pl', 'fr', 'pt', 'it', 'de', 'ru', 'uk')
 FIELDS = ('content', 'intercession', 'notable')
-PREVIEW = 200      # as in tools/slim_texts.py
-
-def preview(text):
-    if len(text) <= PREVIEW + 20: return text
-    cut = text[:PREVIEW]
-    cut = cut[:cut.rfind(' ')] if ' ' in cut else cut
-    return cut.rstrip(' ,;:—–-') + '…'
 
 # Which English file each long text is in
 data_js = open(os.path.join(ROOT, 'app', 'data.js'), encoding='utf-8').read()

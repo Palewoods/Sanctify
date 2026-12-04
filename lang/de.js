@@ -278,6 +278,9 @@ window.SANCTIFY_I18N = {
 "Time after Pentecost · green": "Zeit nach Pfingsten · grün",
 "Season after Pentecost": "Zeit nach Pfingsten",
 "Saint": "Heiliger",
+"Blessed": "Seliger",
+"Venerable": "Ehrwürdiger",
+"Servant of God": "Diener Gottes",
 "Read the Mass readings for this day (USCCB) ↗": "Die Messlesungen dieses Tages lesen (USCCB, englisch) ↗",
 "Pray the Liturgy of the Hours (Universalis) ↗": "Das Stundengebet beten (Universalis) ↗",
 "Find Mass and Confession times near you ↗": "Mess- und Beichtzeiten in deiner Nähe finden ↗",
@@ -440,8 +443,6 @@ window.SANCTIFY_I18N = {
 "Today’s mysteries": "Die Geheimnisse von heute",
 "Save": "Speichern",
 "Saved": "Gespeichert",
-"Save": "Speichern",
-"Saved": "Gespeichert",
 "Share": "Teilen",
 "Print": "Drucken",
 "Copy link": "Link kopieren",
@@ -493,7 +494,6 @@ window.SANCTIFY_I18N = {
 "The Byzantine tradition: the Divine Liturgy, the Jesus Prayer, Byzantine prayers, and the Byzantine calendar.": "Die byzantinische Tradition: die Göttliche Liturgie, das Jesusgebet, byzantinische Gebete und der byzantinische Kalender.",
 "English": "Englisch",
 "Discuss": "Diskutieren",
-"Listen": "Anhören",
 "Novena in progress": "Novene läuft",
 "Saved to My Sanctify": "In Mein Sanctify gespeichert",
 "Removed from My Sanctify": "Aus Mein Sanctify entfernt",
@@ -1286,7 +1286,6 @@ window.SANCTIFY_I18N = {
 "Share quote as image": "Zitat als Bild teilen",
 "Making the image…": "Bild wird erstellt…",
 "Image saved": "Bild gespeichert",
-"Read aloud": "Vorlesen",
 "The voice that reads prayers and pages when you press Listen. Sanctify picks the most natural voice your device has, or you can choose one.": "Die Stimme, die Gebete und Seiten vorliest, wenn du auf Anhören tippst. Sanctify wählt die natürlichste Stimme deines Geräts, oder du suchst dir eine aus.",
 "Voice": "Stimme",
 "Automatic (the most natural voice)": "Automatisch (die natürlichste Stimme)",
@@ -4618,7 +4617,7 @@ window.SANCTIFY_I18N = {
 "A simpler menu, and a Credits page.": "Ein einfacheres Menü und eine Seite „Mitwirkende“.",
 "What Sanctify keeps, where it keeps it, and the choices you have.": "Was Sanctify speichert, wo es gespeichert wird und welche Wahl du hast.",
 "The short version": "Kurz gesagt",
-"Sanctify is free, has no ads, and doesn’t track you. You can use all of it without an account, and it never asks for your email address, your real name, or your phone number.": "Sanctify ist kostenlos, ohne Werbung und verfolgt dich nicht. Du kannst alles ohne Konto nutzen, und es fragt nie nach deiner E-Mail-Adresse, deinem echten Namen oder deiner Telefonnummer.",
+"Sanctify is free, has no ads, and doesn’t track you. Read and pray without an account. Sign in to participate in the community. Sanctify never asks for your email address, your real name, or your phone number.": "Sanctify ist kostenlos, ohne Werbung und verfolgt dich nicht. Lies und bete ohne Konto. Melde dich an, um an der Gemeinschaft teilzunehmen. Sanctify fragt nie nach deiner E-Mail-Adresse, deinem echten Namen oder deiner Telefonnummer.",
 "Kept on your device": "Auf deinem Gerät gespeichert",
 "Your saved entries, novenas, intentions, prayer record, reading progress, badges, and settings (language, edition, theme, text size, and read-aloud voice) are kept only in this browser. They don’t leave your device unless you choose to move them.": "Deine gespeicherten Einträge, Novenen, Anliegen, dein Gebetsprotokoll, Lesefortschritt, deine Abzeichen und Einstellungen (Sprache, Ausgabe, Design, Schriftgröße und Vorlesestimme) bleiben nur in diesem Browser. Sie verlassen dein Gerät nur, wenn du sie selbst überträgst.",
 "You can download a backup of them, or erase them, in Settings.": "In den Einstellungen kannst du eine Sicherung herunterladen oder sie löschen.",
@@ -9322,745 +9321,745 @@ window.SANCTIFY_I18N = {
 },
 "entries": {
 "b1": {
-"content": "Ein Meilenstein der abendländischen Literatur: Die Bekenntnisse sind Augustins autobiographischer Bericht über seine unruhige Jugend, seine Jahre bei den Manichäern und seine Bekehrung zum…"
+"content": "Ein Meilenstein der abendländischen Literatur: Die Bekenntnisse sind Augustins autobiographischer Bericht über seine unruhige Jugend, seine Jahre bei den Manichäern und seine Bekehrung zum Christentum, durchgehend als Gebet unmittelbar an Gott gerichtet."
 },
 "b2": {
-"content": "Ein Andachtsbuch, das Demut, Loslösung von weltlichen Sorgen und innere Vereinigung mit Christus betont. Aus vier Büchern kurzer Betrachtungskapitel bestehend, gehört es nach der Bibel selbst zu den…"
+"content": "Ein Andachtsbuch, das Demut, Loslösung von weltlichen Sorgen und innere Vereinigung mit Christus betont."
 },
 "b3": {
-"content": "Für Laien statt für Kleriker oder Ordensleute geschrieben, zeigt dieses Werk, dass ein frommes Leben in den gewöhnlichen weltlichen Umständen möglich ist: in Ehe, Arbeit und Alltag. Sein…"
+"content": "Für Laien statt für Kleriker oder Ordensleute geschrieben, zeigt dieses Werk, dass ein frommes Leben in den gewöhnlichen weltlichen Umständen möglich ist: in Ehe, Arbeit und Alltag."
 },
 "b4": {
-"content": "Die geistliche Autobiographie der hl. Thérèse von Lisieux, zusammengestellt aus Manuskripten, die sie auf Wunsch ihrer Oberinnen im Karmel schrieb, und nach ihrem Tod veröffentlicht. Sie stellt ihren…"
+"content": "Die geistliche Autobiographie der hl. Thérèse von Lisieux, zusammengestellt aus Manuskripten, die sie auf Wunsch ihrer Oberinnen im Karmel schrieb, und nach ihrem Tod veröffentlicht."
 },
 "b5": {
-"content": "Eine unvollendete, aber monumentale Gesamtdarstellung der katholischen Theologie, aufgebaut als Folge von Fragen und Artikeln über Gott, Schöpfung, Moral, Christus und die Sakramente, in denen…"
+"content": "Eine unvollendete, aber monumentale Gesamtdarstellung der katholischen Theologie, aufgebaut als Folge von Fragen und Artikeln über Gott, Schöpfung, Moral, Christus und die Sakramente, in denen jeweils Einwände gegen eine begründete Antwort abgewogen werden."
 },
 "b6": {
-"content": "Eine kurze, praktische Anleitung für das klösterliche Gemeinschaftsleben, die gemeinsames Gebet, Handarbeit und Schweigen unter dem Leitwort ora et labora, „bete und arbeite“, ausbalanciert. Ihr Maß…"
+"content": "Eine kurze, praktische Anleitung für das klösterliche Gemeinschaftsleben, die gemeinsames Gebet, Handarbeit und Schweigen unter dem Leitwort ora et labora, „bete und arbeite“, ausbalanciert."
 },
 "b7": {
-"content": "Teresas reifes Hauptwerk über das Gebetsleben stellt die Seele als kristallene Burg mit sieben „Wohnungen“ dar, durch die der Mensch zur Vereinigung mit Gott wandert. Für ihre Mitschwestern im Karmel…"
+"content": "Teresas reifes Hauptwerk über das Gebetsleben stellt die Seele als kristallene Burg mit sieben „Wohnungen“ dar, durch die der Mensch zur Vereinigung mit Gott wandert."
 },
 "b8": {
-"content": "Ein Kommentar zu Johannes’ eigenem mystischem Gedicht, der den schmerzlichen, aber läuternden Durchgang durch geistliche Trockenheit und Dunkelheit auf dem Weg zu tieferer Vereinigung mit Gott…"
+"content": "Ein Kommentar zu Johannes’ eigenem mystischem Gedicht, der den schmerzlichen, aber läuternden Durchgang durch geistliche Trockenheit und Dunkelheit auf dem Weg zu tieferer Vereinigung mit Gott beschreibt."
 },
 "b9": {
-"content": "Nach der Plünderung Roms 410 geschrieben, antwortet Augustins umfangreiches Werk heidnischen Kritikern, die dem Christentum die Schuld an der Katastrophe gaben, und entfaltet zugleich eine Sicht der…"
+"content": "Nach der Plünderung Roms 410 geschrieben, antwortet Augustins umfangreiches Werk heidnischen Kritikern, die dem Christentum die Schuld an der Katastrophe gaben, und entfaltet zugleich eine Sicht der Geschichte als Entfaltung zweier Lieben: des irdischen Staates, gebaut auf Selbstliebe, und des Gottesstaates, gebaut auf Gottesliebe."
 },
 "b10": {
-"content": "Eine Abhandlung, die die völlige Weihe an Jesus durch Maria als sicheren und wirksamen Weg zur Heiligkeit empfiehlt. Nach dem Tod des Verfassers über ein Jahrhundert verschollen, bis sie…"
+"content": "Eine Abhandlung, die die völlige Weihe an Jesus durch Maria als sicheren und wirksamen Weg zur Heiligkeit empfiehlt."
 },
 "b11": {
-"content": "Eine kurze Sammlung von Briefen und Gesprächen eines Karmeliter-Laienbruders, der in der Klosterküche arbeitete, und beschreibt, wie er inmitten der gewöhnlichsten Arbeiten ein beständiges…"
+"content": "Eine kurze Sammlung von Briefen und Gesprächen eines Karmeliter-Laienbruders, der in der Klosterküche arbeitete, und beschreibt, wie er inmitten der gewöhnlichsten Arbeiten ein beständiges Bewusstsein der Gegenwart Gottes bewahrte."
 },
 "b12": {
-"content": "Eine unvollendete Sammlung von Notizen für eine geplante Verteidigung des christlichen Glaubens, nach Pascals Tod veröffentlicht. Ihre Fragmente kreisen um Vernunft, Zweifel und die Lage des…"
+"content": "Eine unvollendete Sammlung von Notizen für eine geplante Verteidigung des christlichen Glaubens, nach Pascals Tod veröffentlicht."
 },
 "b13": {
-"content": "Das geistliche Tagebuch, das Faustyna auf Weisung ihres Beichtvaters führte und in dem sie ihre Visionen Jesu und seine Botschaft der Göttlichen Barmherzigkeit festhielt. Es wurde zur Grundlage der…"
+"content": "Das geistliche Tagebuch, das Faustyna auf Weisung ihres Beichtvaters führte und in dem sie ihre Visionen Jesu und seine Botschaft der Göttlichen Barmherzigkeit festhielt."
 },
 "b14": {
-"content": "Eine geistreiche, an Paradoxen reiche Verteidigung des christlichen Glaubens, die Chestertons eigenen gedanklichen Weg zum rechtgläubigen Christentum als Abenteuer und nicht als Rückzug beschreibt.…"
+"content": "Eine geistreiche, an Paradoxen reiche Verteidigung des christlichen Glaubens, die Chestertons eigenen gedanklichen Weg zum rechtgläubigen Christentum als Abenteuer und nicht als Rückzug beschreibt."
 },
 "b15": {
-"content": "Die Autobiographie eines rastlosen jungen Intellektuellen, der zum Katholizismus konvertierte und in ein strenges Trappistenkloster eintrat und zu einem der einflussreichsten geistlichen…"
+"content": "Die Autobiographie eines rastlosen jungen Intellektuellen, der zum Katholizismus konvertierte und in ein strenges Trappistenkloster eintrat und zu einem der einflussreichsten geistlichen Schriftsteller des 20. Jahrhunderts wurde."
 },
 "b16": {
-"content": "Auch Lehre der zwölf Apostel genannt, ist die Didache ein kurzes Handbuch christlichen Lebens aus dem 1. oder frühen 2. Jahrhundert, 1873 wiederentdeckt. Sie beschreibt die „zwei Wege“ des Lebens und…"
+"content": "Auch Lehre der zwölf Apostel genannt, ist die Didache ein kurzes Handbuch christlichen Lebens aus dem 1. oder frühen 2. Jahrhundert, 1873 wiederentdeckt."
 },
 "b17": {
-"content": "Sieben Briefe, die der Bischof von Antiochien schrieb, während man ihn zum Martyrium nach Rom brachte. Er mahnt die Gemeinden, um ihre Bischöfe vereint zu bleiben, warnt vor denen, die leugnen, dass…"
+"content": "Sieben Briefe, die der Bischof von Antiochien schrieb, während man ihn zum Martyrium nach Rom brachte."
 },
 "b18": {
-"content": "Von Athanasius noch als jungem Mann geschrieben, erklärt diese Abhandlung, warum das Wort Gottes Mensch wurde: um das Bild Gottes im Menschen wiederherzustellen und den Tod von innen her zu besiegen…"
+"content": "Von Athanasius noch als jungem Mann geschrieben, erklärt diese Abhandlung, warum das Wort Gottes Mensch wurde: um das Bild Gottes im Menschen wiederherzustellen und den Tod von innen her zu besiegen, indem es starb und auferstand."
 },
 "b19": {
-"content": "Athanasius’ Lebensbeschreibung des hl. Antonius von Ägypten, des Einsiedlers, der sich in die Wüste zurückzog und mit Gebet und Fasten gegen die Versuchung kämpfte. Sie wurde zu einem der…"
+"content": "Athanasius’ Lebensbeschreibung des hl. Antonius von Ägypten, des Einsiedlers, der sich in die Wüste zurückzog und mit Gebet und Fasten gegen die Versuchung kämpfte."
 },
 "b20": {
-"content": "Auch als Apophthegmata Patrum bekannt, versammelt diese Sammlung kurze Sprüche und Geschichten der Einsiedler und Mönche der ägyptischen Wüste, darunter Abba Antonius, Abba Moses und Amma…"
+"content": "Auch als Apophthegmata Patrum bekannt, versammelt diese Sammlung kurze Sprüche und Geschichten der Einsiedler und Mönche der ägyptischen Wüste, darunter Abba Antonius, Abba Moses und Amma Synkletika."
 },
 "b21": {
-"content": "Im Gefängnis geschrieben, während Boethius auf seine Hinrichtung wartete, fragt dieser Dialog zwischen dem Autor und Frau Philosophie, wie ein guter Gott zulassen kann, dass die Guten leiden und die…"
+"content": "Im Gefängnis geschrieben, während Boethius auf seine Hinrichtung wartete, fragt dieser Dialog zwischen dem Autor und Frau Philosophie, wie ein guter Gott zulassen kann, dass die Guten leiden und die Bösen gedeihen."
 },
 "b22": {
-"content": "Bedas Geschichte verfolgt das Christentum in Britannien von der Römerzeit über die Mission des hl. Augustinus von Canterbury und der irischen Mönche bis in seine eigene Zeit. Er zitierte seine…"
+"content": "Bedas Geschichte verfolgt das Christentum in Britannien von der Römerzeit über die Mission des hl. Augustinus von Canterbury und der irischen Mönche bis in seine eigene Zeit."
 },
 "b23": {
-"content": "Eine Sammlung von Heiligenleben, geordnet nach den Festen des Kirchenjahres und zusammengestellt von einem dominikanischen Erzbischof von Genua. Nach der Bibel war sie das meistabgeschriebene Buch…"
+"content": "Eine Sammlung von Heiligenleben, geordnet nach den Festen des Kirchenjahres und zusammengestellt von einem dominikanischen Erzbischof von Genua. Nach der Bibel war sie das meistabgeschriebene Buch des Spätmittelalters."
 },
 "b24": {
-"content": "Eine beliebte Sammlung von Erzählungen über den hl. Franz von Assisi und seine ersten Gefährten, darunter die Vogelpredigt und die Zähmung des Wolfs von Gubbio. Sie stammt aus dem Jahrhundert nach…"
+"content": "Eine beliebte Sammlung von Erzählungen über den hl. Franz von Assisi und seine ersten Gefährten, darunter die Vogelpredigt und die Zähmung des Wolfs von Gubbio. Sie stammt aus dem Jahrhundert nach Franziskus’ Tod."
 },
 "b25": {
-"content": "Dantes Epos folgt der Reise des Dichters durch Hölle, Läuterungsberg und Paradies, geführt zuerst vom römischen Dichter Vergil und dann von Beatrice. Unterwegs begegnet er Heiligen, Sündern, Päpsten…"
+"content": "Dantes Epos folgt der Reise des Dichters durch Hölle, Läuterungsberg und Paradies, geführt zuerst vom römischen Dichter Vergil und dann von Beatrice."
 },
 "b26": {
-"content": "Eine praktische Anleitung zum kontemplativen Gebet, verfasst von einem unbekannten englischen Priester. Sie lehrt, dass Gott nicht durch das Denken erfasst, wohl aber durch die Liebe erreicht werden…"
+"content": "Eine praktische Anleitung zum kontemplativen Gebet, verfasst von einem unbekannten englischen Priester."
 },
 "b27": {
-"content": "Von Katharina in Ekstase diktiert, ist der Dialog ein Gespräch zwischen der Seele und Gott dem Vater. Er entfaltet das Bild Christi als Brücke zwischen Himmel und Erde und behandelt Unterscheidung…"
+"content": "Von Katharina in Ekstase diktiert, ist der Dialog ein Gespräch zwischen der Seele und Gott dem Vater."
 },
 "b28": {
-"content": "Juliana, eine Inkluse, die in einer an eine Kirche in Norwich angebauten Zelle lebte, empfing 1373 während einer schweren Krankheit sechzehn Visionen. Jahrzehntelang dachte sie darüber nach und…"
+"content": "Juliana, eine Inkluse, die in einer an eine Kirche in Norwich angebauten Zelle lebte, empfing 1373 während einer schweren Krankheit sechzehn Visionen."
 },
 "b29": {
-"content": "Kein Buch zum Durchlesen, sondern ein Handbuch zur Leitung von Exerzitien von etwa vier Wochen: Die Geistlichen Übungen führen den Übenden durch Betrachtungen über die Sünde, das Leben Christi, sein…"
+"content": "Kein Buch zum Durchlesen, sondern ein Handbuch zur Leitung von Exerzitien von etwa vier Wochen: Die Geistlichen Übungen führen den Übenden durch Betrachtungen über die Sünde, das Leben Christi, sein Leiden und seine Auferstehung."
 },
 "b30": {
-"content": "Für die Nonnen ihres ersten reformierten Klosters geschrieben, lehrt dieses Buch die Grundlagen des Gebets: gegenseitige Liebe, Loslösung und Demut. Die zweite Hälfte ist ein ausführlicher Kommentar…"
+"content": "Für die Nonnen ihres ersten reformierten Klosters geschrieben, lehrt dieses Buch die Grundlagen des Gebets: gegenseitige Liebe, Loslösung und Demut."
 },
 "b31": {
-"content": "Ein knappes Handbuch eines italienischen Theatinerpriesters über den Kampf gegen die Versuchung und das Wachsen in der Tugend. Es lehrt Misstrauen gegen sich selbst, Vertrauen auf Gott, den rechten…"
+"content": "Ein knappes Handbuch eines italienischen Theatinerpriesters über den Kampf gegen die Versuchung und das Wachsen in der Tugend."
 },
 "b32": {
-"content": "Das umfangreichste Werk des Franz von Sales verfolgt Entstehung, Wachstum und Vollendung der göttlichen Liebe in der Seele. Wo die Philothea praktisch und kurz ist, ist die Abhandlung eine tiefe…"
+"content": "Das umfangreichste Werk des Franz von Sales verfolgt Entstehung, Wachstum und Vollendung der göttlichen Liebe in der Seele."
 },
 "b33": {
-"content": "Der englische Priester Alban Butler verbrachte rund dreißig Jahre damit, diese gewaltige Sammlung von Heiligenleben zusammenzustellen, Tag für Tag durch das Jahr geordnet und auf sorgfältige…"
+"content": "Der englische Priester Alban Butler verbrachte rund dreißig Jahre damit, diese gewaltige Sammlung von Heiligenleben zusammenzustellen, Tag für Tag durch das Jahr geordnet und auf sorgfältige Forschung gestützt."
 },
 "b34": {
-"content": "Ein Kommentar zum Salve Regina, gefolgt von Betrachtungen über die Feste, Schmerzen und Tugenden Marias, mit Erzählungen von ihrer Fürsprache. Alfons schrieb es für einfache Gläubige.\n\nEs wurde…"
+"content": "Ein Kommentar zum Salve Regina, gefolgt von Betrachtungen über die Feste, Schmerzen und Tugenden Marias, mit Erzählungen von ihrer Fürsprache. Alfons schrieb es für einfache Gläubige."
 },
 "b35": {
-"content": "Aus Briefen und Notizen eines französischen Jesuiten und geistlichen Begleiters des 18. Jahrhunderts zusammengestellt, lehrt dieses Buch, dass Gottes Wille uns in jedem Augenblick und in jeder Lage…"
+"content": "Aus Briefen und Notizen eines französischen Jesuiten und geistlichen Begleiters des 18. Jahrhunderts zusammengestellt, lehrt dieses Buch, dass Gottes Wille uns in jedem Augenblick und in jeder Lage des gewöhnlichen Lebens erreicht."
 },
 "b36": {
-"content": "In der Lombardei der 1620er-Jahre angesiedelt, folgt Manzonis Roman zwei jungen Bauern, Renzo und Lucia, deren Hochzeit ein örtlicher Tyrann verhindert. Ihre Geschichte entfaltet sich durch…"
+"content": "In der Lombardei der 1620er-Jahre angesiedelt, folgt Manzonis Roman zwei jungen Bauern, Renzo und Lucia, deren Hochzeit ein örtlicher Tyrann verhindert."
 },
 "b37": {
-"content": "Ein historischer Roman des ersten Erzbischofs von Westminster, angesiedelt im Rom der Diokletianischen Verfolgung. Eine heidnische Adlige, Fabiola, begegnet dem Glauben von Christen, darunter die…"
+"content": "Ein historischer Roman des ersten Erzbischofs von Westminster, angesiedelt im Rom der Diokletianischen Verfolgung."
 },
 "b38": {
-"content": "Als Antwort auf einen Angriff des Romanciers Charles Kingsley geschrieben, zeichnet Newmans „Verteidigung seines Lebens“ die Entwicklung seiner religiösen Überzeugungen nach, von seiner evangelikalen…"
+"content": "Als Antwort auf einen Angriff des Romanciers Charles Kingsley geschrieben, zeichnet Newmans „Verteidigung seines Lebens“ die Entwicklung seiner religiösen Überzeugungen nach, von seiner evangelikalen Jugend über die Oxford-Bewegung bis zu seiner Aufnahme in die katholische Kirche 1845."
 },
 "b39": {
-"content": "Die Enzyklika Leos XIII. über Kapital und Arbeit, geschrieben als Antwort auf die Industrielle Revolution. Sie verteidigt das Privateigentum und lehnt den Sozialismus ab, besteht aber auf gerechtem…"
+"content": "Die Enzyklika Leos XIII. über Kapital und Arbeit, geschrieben als Antwort auf die Industrielle Revolution."
 },
 "b40": {
-"content": "Eine Sammlung von Essays, in denen Chesterton sich mit den führenden Denkern seiner Zeit auseinandersetzt, darunter George Bernard Shaw, H. G. Wells und Rudyard Kipling, und zeigt, dass ihre…"
+"content": "Eine Sammlung von Essays, in denen Chesterton sich mit den führenden Denkern seiner Zeit auseinandersetzt, darunter George Bernard Shaw, H. G. Wells und Rudyard Kipling, und zeigt, dass ihre Weltsichten unvollständig sind."
 },
 "b41": {
-"content": "Von einem anglikanischen Pfarrerssohn geschrieben, der katholischer Priester wurde, entwirft dieser frühe dystopische Roman eine säkulare Weltregierung und einen charismatischen Führer, der die…"
+"content": "Von einem anglikanischen Pfarrerssohn geschrieben, der katholischer Priester wurde, entwirft dieser frühe dystopische Roman eine säkulare Weltregierung und einen charismatischen Führer, der die Gefolgschaft der Welt gewinnt, während eine verfolgte Kirche um den Papst herum zusammenschrumpft."
 },
 "b42": {
-"content": "Die Mahnung eines französischen Trappistenabtes: Tätiger Dienst ohne inneres Gebetsleben wird leer. Er legt dar, dass alle fruchtbare apostolische Arbeit aus der Vereinigung mit Christus fließen…"
+"content": "Die Mahnung eines französischen Trappistenabtes: Tätiger Dienst ohne inneres Gebetsleben wird leer. Er legt dar, dass alle fruchtbare apostolische Arbeit aus der Vereinigung mit Christus fließen muss."
 },
 "b43": {
-"content": "Chestertons weit ausgreifende Nacherzählung der Menschheitsgeschichte, teils als Antwort auf H. G. Wells geschrieben, legt dar, dass der Mensch einzigartig unter den Geschöpfen und Christus…"
+"content": "Chestertons weit ausgreifende Nacherzählung der Menschheitsgeschichte, teils als Antwort auf H. G. Wells geschrieben, legt dar, dass der Mensch einzigartig unter den Geschöpfen und Christus einzigartig unter den religiösen Gestalten ist."
 },
 "b44": {
-"content": "Erzählt im Tagebuch eines jungen, kränklichen Priesters in einer französischen Landpfarrei, schildert der Roman seine Kämpfe mit einer feindseligen und gleichgültigen Gemeinde und sein eigenes Gefühl…"
+"content": "Erzählt im Tagebuch eines jungen, kränklichen Priesters in einer französischen Landpfarrei, schildert der Roman seine Kämpfe mit einer feindseligen und gleichgültigen Gemeinde und sein eigenes Gefühl des Versagens."
 },
 "b45": {
-"content": "Während der antikatholischen Verfolgung im Mexiko der 1930er-Jahre angesiedelt, folgt Greenes Roman einem namenlosen, zutiefst fehlerhaften „Whiskypriester“, der weiter die Sakramente spendet…"
+"content": "Während der antikatholischen Verfolgung im Mexiko der 1930er-Jahre angesiedelt, folgt Greenes Roman einem namenlosen, zutiefst fehlerhaften „Whiskypriester“, der weiter die Sakramente spendet, während er vor einem Polizeileutnant flieht, der die Religion ausrotten will."
 },
 "b46": {
-"content": "Charles Ryder erinnert sich an seine Verstrickung mit der aristokratischen katholischen Familie Flyte, von seiner Oxforder Freundschaft mit Sebastian Flyte bis zum Niedergang ihres großen Landsitzes.…"
+"content": "Charles Ryder erinnert sich an seine Verstrickung mit der aristokratischen katholischen Familie Flyte, von seiner Oxforder Freundschaft mit Sebastian Flyte bis zum Niedergang ihres großen Landsitzes."
 },
 "b47": {
-"content": "Der deutsche thomistische Philosoph legt dar, dass wahre Muße nicht Untätigkeit ist, sondern eine empfangende, betrachtende Haltung gegenüber der Wirklichkeit, die im Gottesdienst wurzelt.\n\nOhne die…"
+"content": "Der deutsche thomistische Philosoph legt dar, dass wahre Muße nicht Untätigkeit ist, sondern eine empfangende, betrachtende Haltung gegenüber der Wirklichkeit, die im Gottesdienst wurzelt."
 },
 "b48": {
-"content": "Die Autobiographie der Journalistin und Aktivistin, die mit Peter Maurin die Catholic-Worker-Bewegung gründete. Day erzählt von ihrer radikalen Jugend, der Geburt ihrer Tochter, ihrer Bekehrung und…"
+"content": "Die Autobiographie der Journalistin und Aktivistin, die mit Peter Maurin die Catholic-Worker-Bewegung gründete."
 },
 "b49": {
-"content": "Sheens ausführliche Betrachtung des Lebens Jesu hebt hervor, dass Christus, anders als jeder andere Mensch, in die Welt kam, um zu sterben. Sie bedenkt die Ereignisse des Evangeliums mit…"
+"content": "Sheens ausführliche Betrachtung des Lebens Jesu hebt hervor, dass Christus, anders als jeder andere Mensch, in die Welt kam, um zu sterben."
 },
 "b50": {
-"content": "O’Connors erster Erzählband, angesiedelt im Süden der USA, ist bekannt für schwarzen Humor und plötzliche Gewalt. Ihre Figuren begegnen der Gnade oft in schockierender und unwillkommener…"
+"content": "O’Connors erster Erzählband, angesiedelt im Süden der USA, ist bekannt für schwarzen Humor und plötzliche Gewalt. Ihre Figuren begegnen der Gnade oft in schockierender und unwillkommener Gestalt."
 },
 "b51": {
-"content": "Die sechzehn Dokumente des Zweiten Vatikanums umfassen vier Konstitutionen: über die Liturgie (Sacrosanctum Concilium), die Kirche (Lumen Gentium), die göttliche Offenbarung (Dei Verbum) und die…"
+"content": "Die sechzehn Dokumente des Zweiten Vatikanums umfassen vier Konstitutionen: über die Liturgie (Sacrosanctum Concilium), die Kirche (Lumen Gentium), die göttliche Offenbarung (Dei Verbum) und die Kirche in der Welt von heute (Gaudium et Spes)."
 },
 "b52": {
-"content": "Auf Vorlesungen beruhend, die der junge Theologe in Tübingen hielt, geht dieses Buch das Apostolische Glaubensbekenntnis durch, um zu erklären, was Glauben in einer skeptischen Moderne bedeutet.\n\nEs…"
+"content": "Auf Vorlesungen beruhend, die der junge Theologe in Tübingen hielt, geht dieses Buch das Apostolische Glaubensbekenntnis durch, um zu erklären, was Glauben in einer skeptischen Moderne bedeutet."
 },
 "b53": {
-"content": "Ciszek, ein amerikanischer Jesuit, der heimlich in die Sowjetunion ging, verbrachte dreiundzwanzig Jahre in sowjetischen Gefängnissen und sibirischen Arbeitslagern. Dieses Buch bedenkt die…"
+"content": "Ciszek, ein amerikanischer Jesuit, der heimlich in die Sowjetunion ging, verbrachte dreiundzwanzig Jahre in sowjetischen Gefängnissen und sibirischen Arbeitslagern. Dieses Buch bedenkt die geistlichen Lehren jener Jahre."
 },
 "b54": {
-"content": "Eine Reihe von 129 Katechesen, gehalten bei den wöchentlichen Generalaudienzen. Johannes Paul II. bedenkt die Bedeutung des menschlichen Leibes, der Sexualität und der Ehe im Licht von Schöpfung…"
+"content": "Eine Reihe von 129 Katechesen, gehalten bei den wöchentlichen Generalaudienzen. Johannes Paul II. bedenkt die Bedeutung des menschlichen Leibes, der Sexualität und der Ehe im Licht von Schöpfung, Sündenfall und Erlösung."
 },
 "b55": {
-"content": "Die amtliche Zusammenfassung katholischen Glaubens und Lebens in vier Teilen: das Glaubensbekenntnis, die Feier des christlichen Mysteriums (die Sakramente), das Leben in Christus (die Moral) und das…"
+"content": "Die amtliche Zusammenfassung katholischen Glaubens und Lebens in vier Teilen: das Glaubensbekenntnis, die Feier des christlichen Mysteriums (die Sakramente), das Leben in Christus (die Moral) und das christliche Gebet."
 },
 "b56": {
-"content": "Eine Enzyklika über das Verhältnis von Glaube und Vernunft, die eingangs beide mit zwei Flügeln vergleicht, mit denen sich der menschliche Geist zur Betrachtung der Wahrheit erhebt.\n\nSie ruft die…"
+"content": "Eine Enzyklika über das Verhältnis von Glaube und Vernunft, die eingangs beide mit zwei Flügeln vergleicht, mit denen sich der menschliche Geist zur Betrachtung der Wahrheit erhebt."
 },
 "b57": {
-"content": "Ein heutiger französischer Priester erklärt, dass wahre Freiheit nicht in der Beherrschung der Umstände liegt, sondern in Glaube, Hoffnung und Liebe, die uns annehmen lassen, was wir nicht ändern…"
+"content": "Ein heutiger französischer Priester erklärt, dass wahre Freiheit nicht in der Beherrschung der Umstände liegt, sondern in Glaube, Hoffnung und Liebe, die uns annehmen lassen, was wir nicht ändern können, und ganz in der Gegenwart leben lassen."
 },
 "b58": {
-"content": "Eine dreibändige Darstellung des Lebens Jesu, von den Kindheitsgeschichten über Taufe und öffentliches Wirken bis zu Passion und Auferstehung. Benedikt schrieb sie als persönliches Werk und stützte…"
+"content": "Eine dreibändige Darstellung des Lebens Jesu, von den Kindheitsgeschichten über Taufe und öffentliches Wirken bis zu Passion und Auferstehung."
 },
 "b59": {
-"content": "Das erste Apostolische Schreiben von Papst Franziskus ruft zu einer missionarischen Kirche auf, die an die Ränder hinausgeht und von der Freude des Evangeliums geprägt ist. Es behandelt die Predigt…"
+"content": "Das erste Apostolische Schreiben von Papst Franziskus ruft zu einer missionarischen Kirche auf, die an die Ränder hinausgeht und von der Freude des Evangeliums geprägt ist."
 },
 "b60": {
-"content": "Eine Enzyklika „über die Sorge für das gemeinsame Haus“, benannt nach dem Kehrvers des Sonnengesangs des hl. Franziskus. Sie verbindet die Sorge um die Umwelt mit der Sorge um die Armen und…"
+"content": "Eine Enzyklika „über die Sorge für das gemeinsame Haus“, benannt nach dem Kehrvers des Sonnengesangs des hl. Franziskus."
 },
 "b61": {
-"content": "Als betende Betrachtung geschrieben, sucht das Proslogion ein einziges Argument, das zeigt, dass Gott existiert. Anselm findet es im Begriff Gottes als dessen, worüber hinaus nichts Größeres gedacht…"
+"content": "Als betende Betrachtung geschrieben, sucht das Proslogion ein einziges Argument, das zeigt, dass Gott existiert."
 },
 "b62": {
-"content": "Eine kurze Abhandlung, die zwei Fragen beantwortet: warum Gott zu lieben ist und wie sehr. Bernhard beschreibt vier Stufen der Liebe, von der Selbstliebe um seiner selbst willen bis zur Selbstliebe…"
+"content": "Eine kurze Abhandlung, die zwei Fragen beantwortet: warum Gott zu lieben ist und wie sehr."
 },
 "b63": {
-"content": "Auf dem Berg La Verna geschrieben, wo der hl. Franziskus die Wundmale empfing, beschreibt dieses kurze Werk sechs Stufen, auf denen die Seele zu Gott aufsteigt: durch die geschaffene Welt, durch ihre…"
+"content": "Auf dem Berg La Verna geschrieben, wo der hl. Franziskus die Wundmale empfing, beschreibt dieses kurze Werk sechs Stufen, auf denen die Seele zu Gott aufsteigt: durch die geschaffene Welt, durch ihre eigenen Kräfte und schließlich über alles Verstehen hinaus in die liebende Vereinigung."
 },
 "b64": {
-"content": "Die Anleitung eines englischen Augustinerchorherrn zum kontemplativen Leben, für eine Inkluse geschrieben. Hilton beschreibt die Erneuerung der Seele von der Sünde bis zum wiederhergestellten Bild…"
+"content": "Die Anleitung eines englischen Augustinerchorherrn zum kontemplativen Leben, für eine Inkluse geschrieben."
 },
 "b65": {
-"content": "Mores geistreicher Dialog gibt den Bericht eines Reisenden über ein Inselgemeinwesen ohne Privateigentum wieder, mit religiöser Toleranz und gemeinschaftlichem Leben. Er schenkte der englischen…"
+"content": "Mores geistreicher Dialog gibt den Bericht eines Reisenden über ein Inselgemeinwesen ohne Privateigentum wieder, mit religiöser Toleranz und gemeinschaftlichem Leben."
 },
 "b66": {
-"content": "Im Tower von London geschrieben, während More auf seine Hinrichtung wartete, bedenkt dieses Gespräch zwischen einem alten Ungarn und seinem Neffen angesichts eines türkischen Einfalls, wie ein Christ…"
+"content": "Im Tower von London geschrieben, während More auf seine Hinrichtung wartete, bedenkt dieses Gespräch zwischen einem alten Ungarn und seinem Neffen angesichts eines türkischen Einfalls, wie ein Christ Verfolgung und Tod begegnen soll."
 },
 "b67": {
-"content": "Teresas Autobiographie, auf Geheiß ihrer Beichtväter geschrieben, erzählt von ihren lauen ersten Klosterjahren, ihrer Bekehrung und den mystischen Gnaden, die folgten. In ihrer Mitte steht eine…"
+"content": "Teresas Autobiographie, auf Geheiß ihrer Beichtväter geschrieben, erzählt von ihren lauen ersten Klosterjahren, ihrer Bekehrung und den mystischen Gnaden, die folgten."
 },
 "b68": {
-"content": "Als Gegenstück zur Dunklen Nacht ist der Aufstieg eine anspruchsvolle Anleitung zur „aktiven“ Läuterung der Sinne und des Geistes durch Loslösung von allem, was nicht Gott ist.\n\nSeine Skizze des…"
+"content": "Als Gegenstück zur Dunklen Nacht ist der Aufstieg eine anspruchsvolle Anleitung zur „aktiven“ Läuterung der Sinne und des Geistes durch Loslösung von allem, was nicht Gott ist."
 },
 "b69": {
-"content": "Gegen Ende seines Lebens diktierte Ignatius einem Mitbruder diesen Bericht über seine Bekehrung. Er umfasst seine Verwundung bei Pamplona, seine Bekehrung während der Genesung, seine Zeit in Manresa…"
+"content": "Gegen Ende seines Lebens diktierte Ignatius einem Mitbruder diesen Bericht über seine Bekehrung."
 },
 "b70": {
-"content": "Vom Konzil von Trient in Auftrag gegeben und unter dem hl. Pius V. veröffentlicht, wurde dieser Katechismus für Pfarrer zum Gebrauch im Unterricht geschrieben. Er behandelt das Glaubensbekenntnis…"
+"content": "Vom Konzil von Trient in Auftrag gegeben und unter dem hl. Pius V. veröffentlicht, wurde dieser Katechismus für Pfarrer zum Gebrauch im Unterricht geschrieben."
 },
 "b71": {
-"content": "Eine Sammlung von zweiundfünfzig kurzen Kapiteln oder „Rosen“, die Geschichte, Kraft und Weise des Rosenkranzgebets erklären, mit Erzählungen von seinen Früchten und praktischen Ratschlägen, ihn gut…"
+"content": "Eine Sammlung von zweiundfünfzig kurzen Kapiteln oder „Rosen“, die Geschichte, Kraft und Weise des Rosenkranzgebets erklären, mit Erzählungen von seinen Früchten und praktischen Ratschlägen, ihn gut zu beten."
 },
 "b72": {
-"content": "Ein Buch mit Betrachtungen über Tod, Gericht und Ewigkeit. Alfons schrieb es, um Sünder zur Umkehr zu bewegen und den Gläubigen zu helfen, jeden Tag im Licht der Ewigkeit zu leben.\n\nSein schlichter…"
+"content": "Ein Buch mit Betrachtungen über Tod, Gericht und Ewigkeit. Alfons schrieb es, um Sünder zur Umkehr zu bewegen und den Gläubigen zu helfen, jeden Tag im Licht der Ewigkeit zu leben."
 },
 "b73": {
-"content": "Geschrieben, während Newman überlegte, ob er katholisch werden sollte, legt dieser Essay dar, dass die christliche Lehre im Lauf der Zeit wie eine lebendige Idee wächst und ihre Folgerungen…"
+"content": "Geschrieben, während Newman überlegte, ob er katholisch werden sollte, legt dieser Essay dar, dass die christliche Lehre im Lauf der Zeit wie eine lebendige Idee wächst und ihre Folgerungen entfaltet, ohne ihr Wesen zu ändern."
 },
 "b74": {
-"content": "Vorträge, die Newman als Gründungsrektor der Katholischen Universität von Irland hielt. Er legt dar, dass eine Universität eine „freie Bildung“ des ganzen Geistes pflegen soll, mit der Theologie…"
+"content": "Vorträge, die Newman als Gründungsrektor der Katholischen Universität von Irland hielt."
 },
 "b75": {
-"content": "Ein langes dramatisches Gedicht, das die Seele des sterbenden alten Gerontius vom Sterbebett durch das Gericht bis ins Fegefeuer begleitet, an der Seite seines Schutzengels. Es enthält den Hymnus…"
+"content": "Ein langes dramatisches Gedicht, das die Seele des sterbenden alten Gerontius vom Sterbebett durch das Gericht bis ins Fegefeuer begleitet, an der Seite seines Schutzengels."
 },
 "b76": {
-"content": "Von einem Dichter geschrieben, der in Armut und Opiumsucht auf den Straßen Londons gelebt hatte, beschreibt diese Ode eine Seele auf der Flucht vor Gott, der ihr unermüdlich nachsetzt wie ein…"
+"content": "Von einem Dichter geschrieben, der in Armut und Opiumsucht auf den Straßen Londons gelebt hatte, beschreibt diese Ode eine Seele auf der Flucht vor Gott, der ihr unermüdlich nachsetzt wie ein Jagdhund."
 },
 "b77": {
-"content": "Im Rom Neros angesiedelt, folgt dieser historische Roman der Liebe eines römischen Offiziers, Marcus Vinicius, zu Lygia, einer jungen Christin, inmitten des großen Brandes und der anschließenden…"
+"content": "Im Rom Neros angesiedelt, folgt dieser historische Roman der Liebe eines römischen Offiziers, Marcus Vinicius, zu Lygia, einer jungen Christin, inmitten des großen Brandes und der anschließenden Verfolgung."
 },
 "b78": {
-"content": "Die erste Sammlung von Kriminalgeschichten um Pater Brown, einen kleinen, unscheinbaren katholischen Priester, der Verbrechen dank seiner tiefen, im Beichtstuhl erworbenen Kenntnis der menschlichen…"
+"content": "Die erste Sammlung von Kriminalgeschichten um Pater Brown, einen kleinen, unscheinbaren katholischen Priester, der Verbrechen dank seiner tiefen, im Beichtstuhl erworbenen Kenntnis der menschlichen Natur und der Sünde aufklärt."
 },
 "b79": {
-"content": "Ein kurzes, einflussreiches Buch des italienisch-deutschen Priesters Romano Guardini über das Wesen des katholischen Gottesdienstes. Guardini beschreibt die Liturgie als „Spiel“ vor Gott: nicht zu…"
+"content": "Ein kurzes, einflussreiches Buch des italienisch-deutschen Priesters Romano Guardini über das Wesen des katholischen Gottesdienstes."
 },
 "b80": {
-"content": "Hopkins, ein englischer Jesuitenpriester, schrieb verblüffend eigenständige Gedichte über die Herrlichkeit Gottes in der Natur, etwa „God’s Grandeur“, „Pied Beauty“ und „The Windhover“. Sein Freund…"
+"content": "Hopkins, ein englischer Jesuitenpriester, schrieb verblüffend eigenständige Gedichte über die Herrlichkeit Gottes in der Natur, etwa „God’s Grandeur“, „Pied Beauty“ und „The Windhover“. Sein Freund Robert Bridges veröffentlichte sie fast dreißig Jahre nach seinem Tod."
 },
 "b81": {
-"content": "Eine Trilogie, die dem Leben einer eigenwilligen Frau im katholischen Norwegen des 14. Jahrhunderts folgt, von der Kindheit über eine leidenschaftliche und schwierige Ehe bis ins Alter und zur…"
+"content": "Eine Trilogie, die dem Leben einer eigenwilligen Frau im katholischen Norwegen des 14. Jahrhunderts folgt, von der Kindheit über eine leidenschaftliche und schwierige Ehe bis ins Alter und zur endgültigen Hingabe an Gott."
 },
 "b82": {
-"content": "Chestertons lebendige Biographie zeigt Franziskus als Liebenden und „Troubadour“ Gottes und versucht, heutigen Lesern einen Heiligen zu erklären, der zugleich bezaubernd und rätselhaft wirkt.\n\nSie…"
+"content": "Chestertons lebendige Biographie zeigt Franziskus als Liebenden und „Troubadour“ Gottes und versucht, heutigen Lesern einen Heiligen zu erklären, der zugleich bezaubernd und rätselhaft wirkt."
 },
 "b83": {
-"content": "Eine Reihe von Betrachtungen über die Person und das Leben Jesu Christi, hervorgegangen aus Predigten, die Guardini über mehrere Jahre hielt. Sie geht die Evangelien mit theologischer Tiefe und…"
+"content": "Eine Reihe von Betrachtungen über die Person und das Leben Jesu Christi, hervorgegangen aus Predigten, die Guardini über mehrere Jahre hielt. Sie geht die Evangelien mit theologischer Tiefe und Ehrfurcht durch."
 },
 "b84": {
-"content": "Chestertons Porträt des hl. Thomas von Aquin, des großen, stillen Bruders, den seine Mitstudenten „den stummen Ochsen“ nannten. Es stellt Thomas’ Leben und seine Philosophie des gesunden…"
+"content": "Chestertons Porträt des hl. Thomas von Aquin, des großen, stillen Bruders, den seine Mitstudenten „den stummen Ochsen“ nannten."
 },
 "b85": {
-"content": "Ein in Australien geborener Laienapologet und Verleger erklärt die zentralen Glaubenslehren, von der Dreifaltigkeit bis zur Kirche, und legt dar, dass man die Wirklichkeit nur dann sieht, wie sie…"
+"content": "Ein in Australien geborener Laienapologet und Verleger erklärt die zentralen Glaubenslehren, von der Dreifaltigkeit bis zur Kirche, und legt dar, dass man die Wirklichkeit nur dann sieht, wie sie ist, wenn man sie im Licht Gottes sieht."
 },
 "b86": {
-"content": "Tolkiens Epos folgt dem Hobbit Frodo Beutlin auf seiner Fahrt, den Einen Ring zu zerstören. Tolkien, ein überzeugter Katholik, beschrieb es in einem Brief als ein im Grunde religiöses und…"
+"content": "Tolkiens Epos folgt dem Hobbit Frodo Beutlin auf seiner Fahrt, den Einen Ring zu zerstören. Tolkien, ein überzeugter Katholik, beschrieb es in einem Brief als ein im Grunde religiöses und katholisches Werk."
 },
 "b87": {
-"content": "Ein japanischer katholischer Schriftsteller erzählt die Geschichte eines portugiesischen Jesuiten des 17. Jahrhunderts, der während der Christenverfolgung nach Japan reist. Er ringt mit dem…"
+"content": "Ein japanischer katholischer Schriftsteller erzählt die Geschichte eines portugiesischen Jesuiten des 17. Jahrhunderts, der während der Christenverfolgung nach Japan reist."
 },
 "b88": {
-"content": "Die Enzyklika Pauls VI. über das menschliche Leben bekräftigt die Lehre der Kirche über die Ehe und die Weitergabe des Lebens, einschließlich ihrer Lehre gegen künstliche Empfängnisverhütung. Sie…"
+"content": "Die Enzyklika Pauls VI. über das menschliche Leben bekräftigt die Lehre der Kirche über die Ehe und die Weitergabe des Lebens, einschließlich ihrer Lehre gegen künstliche Empfängnisverhütung."
 },
 "b89": {
-"content": "Als Antworten auf Fragen des italienischen Journalisten Vittorio Messori geschrieben, behandelt dieses Buch Themen von der Existenz Gottes und dem Problem des Bösen bis zu den anderen Religionen und…"
+"content": "Als Antworten auf Fragen des italienischen Journalisten Vittorio Messori geschrieben, behandelt dieses Buch Themen von der Existenz Gottes und dem Problem des Bösen bis zu den anderen Religionen und dem Sinn der Erlösung."
 },
 "b90": {
-"content": "Die erste Enzyklika Benedikts XVI., „Gott ist die Liebe“, bedenkt das Verhältnis von Eros und Agape, menschlicher und göttlicher Liebe, sowie das karitative Wirken der Kirche als wesentlichen…"
+"content": "Die erste Enzyklika Benedikts XVI., „Gott ist die Liebe“, bedenkt das Verhältnis von Eros und Agape, menschlicher und göttlicher Liebe, sowie das karitative Wirken der Kirche als wesentlichen Ausdruck ihres Wesens."
 },
 "b91": {
-"content": "Eine Enzyklika über die christliche Hoffnung, deren Titel aus Römer 8,24 stammt: Auf Hoffnung hin sind wir gerettet. Benedikt bedenkt den Unterschied zwischen der aus dem Glauben erwachsenden…"
+"content": "Eine Enzyklika über die christliche Hoffnung, deren Titel aus Römer 8,24 stammt: Auf Hoffnung hin sind wir gerettet."
 },
 "b92": {
-"content": "Eine Sammlung privater Briefe von Mutter Teresa, nach ihrem Tod veröffentlicht. Sie enthüllte, dass sie fast fünfzig Jahre lang ein schmerzliches Gefühl der Abwesenheit Gottes erlebte, während sie…"
+"content": "Eine Sammlung privater Briefe von Mutter Teresa, nach ihrem Tod veröffentlicht."
 },
 "b93": {
-"content": "Die vierte und letzte Enzyklika von Papst Franziskus, über die menschliche und göttliche Liebe des Herzens Jesu Christi. Sie erschien im 350. Jubiläumsjahr der Herz-Jesu-Erscheinungen an die hl.…"
+"content": "Die vierte und letzte Enzyklika von Papst Franziskus, über die menschliche und göttliche Liebe des Herzens Jesu Christi. Sie erschien im 350. Jubiläumsjahr der Herz-Jesu-Erscheinungen an die hl. Margareta Maria Alacoque."
 },
 "b94": {
-"content": "Irenäus, der als Junge den hl. Polykarp, einen Schüler des hl. Johannes, gehört hatte, schrieb dieses Werk in fünf Büchern, um die gnostischen Gruppen zu widerlegen, die ein geheimes, gewöhnlichen…"
+"content": "Irenäus, der als Junge den hl. Polykarp, einen Schüler des hl. Johannes, gehört hatte, schrieb dieses Werk in fünf Büchern, um die gnostischen Gruppen zu widerlegen, die ein geheimes, gewöhnlichen Christen verborgenes Wissen für sich beanspruchten."
 },
 "b95": {
-"content": "An Kaiser Antoninus Pius gerichtet, verteidigt Justins Apologie die Christen gegen den Vorwurf des Atheismus und der Unmoral und stellt den Glauben als Erfüllung sowohl der Philosophie als auch der…"
+"content": "An Kaiser Antoninus Pius gerichtet, verteidigt Justins Apologie die Christen gegen den Vorwurf des Atheismus und der Unmoral und stellt den Glauben als Erfüllung sowohl der Philosophie als auch der hebräischen Propheten dar."
 },
 "b96": {
-"content": "Als die Gemeinde von Korinth ihre Presbyter absetzte, schrieb die Gemeinde von Rom, um den Frieden wiederherzustellen. Die Überlieferung schreibt den Brief Clemens zu, einem frühen Bischof von…"
+"content": "Als die Gemeinde von Korinth ihre Presbyter absetzte, schrieb die Gemeinde von Rom, um den Frieden wiederherzustellen. Die Überlieferung schreibt den Brief Clemens zu, einem frühen Bischof von Rom."
 },
 "b97": {
-"content": "Basilius schrieb diese Abhandlung, um die volle Gottheit des Heiligen Geistes gegen jene zu verteidigen, die bestritten, dass der Geist mit dem Vater und dem Sohn anzubeten sei.\n\nEr argumentiert aus…"
+"content": "Basilius schrieb diese Abhandlung, um die volle Gottheit des Heiligen Geistes gegen jene zu verteidigen, die bestritten, dass der Geist mit dem Vater und dem Sohn anzubeten sei."
 },
 "b98": {
-"content": "Als Dialog zwischen Johannes und seinem Freund Basilius geschrieben, den er mit einer List zur Annahme der Weihe gebracht hatte, während er selbst ihr auswich, erklärt diese Abhandlung, warum…"
+"content": "Als Dialog zwischen Johannes und seinem Freund Basilius geschrieben, den er mit einer List zur Annahme der Weihe gebracht hatte, während er selbst ihr auswich, erklärt diese Abhandlung, warum Johannes sich eines so großen Amtes unwürdig fühlte."
 },
 "b99": {
-"content": "Auch unter seinem lateinischen Titel De doctrina christiana bekannt, lehrt dieses Handbuch, die Schrift zu verstehen und auszulegen. Augustinus behandelt Zeichen und Dinge, die Regel der Liebe als…"
+"content": "Auch unter seinem lateinischen Titel De doctrina christiana bekannt, lehrt dieses Handbuch, die Schrift zu verstehen und auszulegen."
 },
 "b100": {
-"content": "Kurz nach Gregors Wahl zum Papst geschrieben, erklärt diese Anleitung für Bischöfe und Seelsorger, wer die Seelsorge übernehmen soll, wie er leben und wie er verschiedene Menschen lehren soll, von…"
+"content": "Kurz nach Gregors Wahl zum Papst geschrieben, erklärt diese Anleitung für Bischöfe und Seelsorger, wer die Seelsorge übernehmen soll, wie er leben und wie er verschiedene Menschen lehren soll, von Reichen und Armen bis zu Stolzen und Ängstlichen."
 },
 "b101": {
-"content": "Im Gespräch mit seinem Diakon Petrus erzählt Gregor die Geschichten heiliger Männer und Frauen Italiens, ihre Wunder und ihren Tod. Das zweite seiner vier Bücher ist die einzige frühe…"
+"content": "Im Gespräch mit seinem Diakon Petrus erzählt Gregor die Geschichten heiliger Männer und Frauen Italiens, ihre Wunder und ihren Tod."
 },
 "b102": {
-"content": "In diesem Dialog mit seinem Schüler Boso fragt Anselm, warum Gott Mensch werden musste, um die Welt zu retten. Seine Antwort, dass nur einer, der zugleich Gott und Mensch ist, für die Sünde der…"
+"content": "In diesem Dialog mit seinem Schüler Boso fragt Anselm, warum Gott Mensch werden musste, um die Welt zu retten."
 },
 "b103": {
-"content": "Scivias, kurz für „Wisse die Wege des Herrn“, hält sechsundzwanzig Visionen Hildegards und die ihr gegebenen Deutungen fest, über Schöpfung, Sündenfall, Erlösung, Kirche und Endzeit.\n\nDie Handschrift…"
+"content": "Scivias, kurz für „Wisse die Wege des Herrn“, hält sechsundzwanzig Visionen Hildegards und die ihr gegebenen Deutungen fest, über Schöpfung, Sündenfall, Erlösung, Kirche und Endzeit."
 },
 "b104": {
-"content": "Thomas schrieb dieses Werk, der Überlieferung nach auf Bitten des hl. Raimund von Peñafort, um den christlichen Glauben denen darzulegen, die die Autorität der Schrift nicht anerkennen, etwa…"
+"content": "Thomas schrieb dieses Werk, der Überlieferung nach auf Bitten des hl. Raimund von Peñafort, um den christlichen Glauben denen darzulegen, die die Autorität der Schrift nicht anerkennen, etwa muslimischen und jüdischen Denkern."
 },
 "b105": {
-"content": "Vom Franziskanerorden in Auftrag gegeben, war Bonaventuras Leben des hl. Franziskus jahrhundertelang die amtliche Biographie. Sie verfolgt Franziskus’ Bekehrung, seine Liebe zur Armut, die Gründung…"
+"content": "Vom Franziskanerorden in Auftrag gegeben, war Bonaventuras Leben des hl. Franziskus jahrhundertelang die amtliche Biographie."
 },
 "b106": {
-"content": "Katharina war eine verheiratete Laiin aus Genua, die jahrzehntelang im Krankenhaus der Stadt arbeitete. Ihr kurzer Traktat beschreibt das Fegefeuer von innen, als ein Feuer der Liebe Gottes, das die…"
+"content": "Katharina war eine verheiratete Laiin aus Genua, die jahrzehntelang im Krankenhaus der Stadt arbeitete. Ihr kurzer Traktat beschreibt das Fegefeuer von innen, als ein Feuer der Liebe Gottes, das die Seele läutert."
 },
 "b107": {
-"content": "Ludwig von Granada war ein spanischer Dominikaner und einer der großen geistlichen Schriftsteller des 16. Jahrhunderts. Die Lenkerin der Sünder legt die Gründe dar, warum wir Gott lieben und ihm…"
+"content": "Ludwig von Granada war ein spanischer Dominikaner und einer der großen geistlichen Schriftsteller des 16. Jahrhunderts."
 },
 "b108": {
-"content": "Johannes begann dieses Gedicht, während er in einer winzigen Zelle in Toledo gefangen war. Vom Hohenlied inspiriert, erzählt es von einer Braut, die ihren Geliebten über Berge und Wiesen sucht, bis…"
+"content": "Johannes begann dieses Gedicht, während er in einer winzigen Zelle in Toledo gefangen war."
 },
 "b109": {
-"content": "In vier kurzen Strophen und einem Kommentar beschreibt Johannes den höchsten in diesem Leben möglichen Zustand der Vereinigung mit Gott, in dem der Heilige Geist in der Seele brennt wie eine sanfte…"
+"content": "In vier kurzen Strophen und einem Kommentar beschreibt Johannes den höchsten in diesem Leben möglichen Zustand der Vereinigung mit Gott, in dem der Heilige Geist in der Seele brennt wie eine sanfte, lebendige Flamme."
 },
 "b110": {
-"content": "Während Exerzitien gegen Ende von Bellarmins Leben geschrieben, steigt dieses Büchlein fünfzehn „Stufen“ von der sichtbaren Welt zu ihrem Schöpfer empor und betrachtet die Erde, die Gewässer, die…"
+"content": "Während Exerzitien gegen Ende von Bellarmins Leben geschrieben, steigt dieses Büchlein fünfzehn „Stufen“ von der sichtbaren Welt zu ihrem Schöpfer empor und betrachtet die Erde, die Gewässer, die Himmel, die menschliche Seele und die Engel."
 },
 "b111": {
-"content": "Als junger Priester im savoyischen Chablais, das calvinistisch geworden war, schrieb Franz Flugblätter, die den katholischen Glauben erklärten, und schob sie unter den Türen hindurch, wenn die Leute…"
+"content": "Als junger Priester im savoyischen Chablais, das calvinistisch geworden war, schrieb Franz Flugblätter, die den katholischen Glauben erklärten, und schob sie unter den Türen hindurch, wenn die Leute seine Predigten nicht hören wollten."
 },
 "b112": {
-"content": "Dieses kleine Buch bietet einunddreißig kurze Betrachtungen, eine für jeden Tag des Monats, zur Begleitung eines Besuchs bei Jesus im Allerheiligsten Sakrament, dazu Gebete der geistlichen Kommunion…"
+"content": "Dieses kleine Buch bietet einunddreißig kurze Betrachtungen, eine für jeden Tag des Monats, zur Begleitung eines Besuchs bei Jesus im Allerheiligsten Sakrament, dazu Gebete der geistlichen Kommunion und Besuche bei der Gottesmutter."
 },
 "b113": {
-"content": "Alfons hielt dieses Werk für sein nützlichstes. Um den Hymnus des hl. Paulus auf die Liebe in 1 Korinther 13 aufgebaut, zeigt es, wie jede Eigenschaft der Liebe, von Geduld und Güte bis zu Demut und…"
+"content": "Alfons hielt dieses Werk für sein nützlichstes."
 },
 "b114": {
-"content": "Newmans philosophischstes Werk fragt, wie gewöhnliche Menschen mit Recht gewiss sein können über Dinge, die sie nicht streng beweisen können, auch über die Wahrheiten der Religion.\n\nEr unterscheidet…"
+"content": "Newmans philosophischstes Werk fragt, wie gewöhnliche Menschen mit Recht gewiss sein können über Dinge, die sie nicht streng beweisen können, auch über die Wahrheiten der Religion."
 },
 "b115": {
-"content": "Im Auftrag der Bischöfe der Vereinigten Staaten lehrte der Baltimore-Katechismus Generationen amerikanischer Katholiken den Glauben in kurzen, auswendig zu lernenden Fragen und Antworten wie „Wer hat…"
+"content": "Im Auftrag der Bischöfe der Vereinigten Staaten lehrte der Baltimore-Katechismus Generationen amerikanischer Katholiken den Glauben in kurzen, auswendig zu lernenden Fragen und Antworten wie „Wer hat uns erschaffen?"
 },
 "b116": {
-"content": "Die Enzyklika Leos XIII. über die christliche Philosophie rief dazu auf, die Philosophie des hl. Thomas von Aquin an katholischen Schulen und Seminaren wiederherzustellen.\n\nSie legt dar, dass Glaube…"
+"content": "Die Enzyklika Leos XIII. über die christliche Philosophie rief dazu auf, die Philosophie des hl. Thomas von Aquin an katholischen Schulen und Seminaren wiederherzustellen."
 },
 "b117": {
-"content": "Vierzig Jahre nach Rerum Novarum, auf dem Tiefpunkt der Weltwirtschaftskrise geschrieben, kritisiert diese Enzyklika über die gesellschaftliche Ordnung sowohl den ungezügelten Kapitalismus als auch…"
+"content": "Vierzig Jahre nach Rerum Novarum, auf dem Tiefpunkt der Weltwirtschaftskrise geschrieben, kritisiert diese Enzyklika über die gesellschaftliche Ordnung sowohl den ungezügelten Kapitalismus als auch den Kommunismus."
 },
 "b118": {
-"content": "Mitten im Zweiten Weltkrieg veröffentlicht, lehrt diese Enzyklika, dass die Kirche der mystische Leib Christi ist, mit Christus als Haupt und dem Heiligen Geist als Seele.\n\nSie erklärt, wie die…"
+"content": "Mitten im Zweiten Weltkrieg veröffentlicht, lehrt diese Enzyklika, dass die Kirche der mystische Leib Christi ist, mit Christus als Haupt und dem Heiligen Geist als Seele."
 },
 "b119": {
-"content": "In diesem Apostolischen Schreiben über die Evangelisierung in der Welt von heute erklärt Paul VI., dass die Kirche da ist, um zu evangelisieren.\n\nEr betont das Zeugnis des Lebens, die ausdrückliche…"
+"content": "In diesem Apostolischen Schreiben über die Evangelisierung in der Welt von heute erklärt Paul VI., dass die Kirche da ist, um zu evangelisieren."
 },
 "b120": {
-"content": "Die erste Enzyklika Johannes Pauls II., „Der Erlöser des Menschen“, entfaltet die Vision seines ganzen Pontifikats: Christus macht den Menschen sich selbst kund, und der Mensch ist der Weg der…"
+"content": "Die erste Enzyklika Johannes Pauls II., „Der Erlöser des Menschen“, entfaltet die Vision seines ganzen Pontifikats: Christus macht den Menschen sich selbst kund, und der Mensch ist der Weg der Kirche."
 },
 "b121": {
-"content": "In diesem Apostolischen Schreiben über den christlichen Sinn des menschlichen Leidens fragt Johannes Paul II., warum wir leiden, und findet die Antwort im Kreuz Christi, das dem Leiden erlösenden…"
+"content": "In diesem Apostolischen Schreiben über den christlichen Sinn des menschlichen Leidens fragt Johannes Paul II., warum wir leiden, und findet die Antwort im Kreuz Christi, das dem Leiden erlösenden Wert gibt."
 },
 "b122": {
-"content": "„Der Glanz der Wahrheit“ beginnt mit dem reichen jungen Mann, der Jesus fragt, was er Gutes tun soll, und legt von dort aus die Grundlagen der katholischen Morallehre dar.\n\nSie lehrt, dass Freiheit…"
+"content": "„Der Glanz der Wahrheit“ beginnt mit dem reichen jungen Mann, der Jesus fragt, was er Gutes tun soll, und legt von dort aus die Grundlagen der katholischen Morallehre dar."
 },
 "b123": {
-"content": "„Das Evangelium des Lebens“ verteidigt Wert und Unantastbarkeit jedes menschlichen Lebens von der Empfängnis bis zum natürlichen Tod gegen Abtreibung, Euthanasie und eine verbreitete „Kultur des…"
+"content": "„Das Evangelium des Lebens“ verteidigt Wert und Unantastbarkeit jedes menschlichen Lebens von der Empfängnis bis zum natürlichen Tod gegen Abtreibung, Euthanasie und eine verbreitete „Kultur des Todes“.\n\nEs ruft dazu auf, eine neue Kultur des Lebens aufzubauen: durch Gebet, Sorge für Mütter und Familien, Dienst an Kranken und Alten und Gesetze, die die Schwächsten schützen."
 },
 "b124": {
-"content": "Nach der Finanzkrise von 2008 veröffentlicht, wendet „Die Liebe in der Wahrheit“ die katholische Soziallehre auf Globalisierung, Wirtschaft, Technik und Umwelt an.\n\nBenedikt legt dar, dass echte…"
+"content": "Nach der Finanzkrise von 2008 veröffentlicht, wendet „Die Liebe in der Wahrheit“ die katholische Soziallehre auf Globalisierung, Wirtschaft, Technik und Umwelt an.\n\nBenedikt legt dar, dass echte Entwicklung dem ganzen Menschen dienen muss und dass Liebe, Gabe und Unentgeltlichkeit selbst auf dem Markt ihren Platz haben."
 },
 "b125": {
-"content": "„Das Licht des Glaubens“ wurde von Papst Benedikt XVI. begonnen und von Papst Franziskus vollendet und schließt eine Trilogie mit Benedikts Enzykliken über Liebe und Hoffnung ab.\n\nSie stellt den…"
+"content": "„Das Licht des Glaubens“ wurde von Papst Benedikt XVI. begonnen und von Papst Franziskus vollendet und schließt eine Trilogie mit Benedikts Enzykliken über Liebe und Hoffnung ab.\n\nSie stellt den Glauben als ein Licht dar, das das ganze menschliche Dasein erhellt, durch die Kirche empfangen und in den Sakramenten weitergegeben, und als Grundlage des Gemeinwohls."
 },
 "b126": {
-"content": "In diesem Apostolischen Schreiben über den Ruf zur Heiligkeit in der Welt von heute betont Franziskus, dass Heiligkeit für alle ist, nicht nur für Klerus und Ordensleute. Er spricht von den „Heiligen…"
+"content": "In diesem Apostolischen Schreiben über den Ruf zur Heiligkeit in der Welt von heute betont Franziskus, dass Heiligkeit für alle ist, nicht nur für Klerus und Ordensleute."
 },
 "b127": {
-"content": "Mit einem Titel, der auf den hl. Franz von Assisi zurückgeht, erschien diese Enzyklika über Geschwisterlichkeit und soziale Freundschaft während der COVID-19-Pandemie.\n\nAusgehend vom Gleichnis vom…"
+"content": "Mit einem Titel, der auf den hl. Franz von Assisi zurückgeht, erschien diese Enzyklika über Geschwisterlichkeit und soziale Freundschaft während der COVID-19-Pandemie."
 },
 "b128": {
-"content": "Eine knappe Zusammenfassung des Katechismus der Katholischen Kirche in 598 Fragen und Antworten, unter Kardinal Ratzinger erarbeitet und kurz nach seiner Wahl zum Papst Benedikt XVI.…"
+"content": "Eine knappe Zusammenfassung des Katechismus der Katholischen Kirche in 598 Fragen und Antworten, unter Kardinal Ratzinger erarbeitet und kurz nach seiner Wahl zum Papst Benedikt XVI. veröffentlicht."
 },
 "b129": {
-"content": "Der Jugendkatechismus der Katholischen Kirche wurde für junge Menschen geschrieben und beim Weltjugendtag 2011 in Madrid vorgestellt, mit einem Vorwort von Papst Benedikt XVI.\n\nIn 527 Fragen und…"
+"content": "Der Jugendkatechismus der Katholischen Kirche wurde für junge Menschen geschrieben und beim Weltjugendtag 2011 in Madrid vorgestellt, mit einem Vorwort von Papst Benedikt XVI."
 },
 "b130": {
-"content": "Dom Columba Marmion war ein aus Irland stammender Benediktinerabt von Maredsous in Belgien. Seine in diesem Buch gesammelten Vorträge stellen das christliche Leben als Teilhabe am Leben Christi durch…"
+"content": "Dom Columba Marmion war ein aus Irland stammender Benediktinerabt von Maredsous in Belgien."
 },
 "b131": {
-"content": "Antonin-Dalmace Sertillanges, ein französischer Dominikaner, schrieb diese praktische Anleitung für alle, die zu einem Leben des Studiums berufen sind. Gestützt auf Thomas von Aquin, versteht er…"
+"content": "Antonin-Dalmace Sertillanges, ein französischer Dominikaner, schrieb diese praktische Anleitung für alle, die zu einem Leben des Studiums berufen sind."
 },
 "b132": {
-"content": "Der deutsche Theologe Karl Adam zeichnete in diesem Buch die katholische Kirche als lebendigen Leib Christi, als Gemeinschaft des Glaubens, des Gottesdienstes und der Liebe, nicht bloß als…"
+"content": "Der deutsche Theologe Karl Adam zeichnete in diesem Buch die katholische Kirche als lebendigen Leib Christi, als Gemeinschaft des Glaubens, des Gottesdienstes und der Liebe, nicht bloß als Institution."
 },
 "b133": {
-"content": "Der englisch-französische Schriftsteller Hilaire Belloc vertritt in dieser herausfordernden Geschichtsdarstellung, dass der katholische Glaube die europäische Zivilisation geschaffen hat und das…"
+"content": "Der englisch-französische Schriftsteller Hilaire Belloc vertritt in dieser herausfordernden Geschichtsdarstellung, dass der katholische Glaube die europäische Zivilisation geschaffen hat und das Römische Reich nicht zerstört wurde, sondern in die Kirche überging."
 },
 "b134": {
-"content": "Belloc behandelt fünf große Herausforderungen der Kirche: den Arianismus, den Islam, die Albigenser, die Reformation und das, was er den „modernen Angriff“ nannte, einen Materialismus, der jede…"
+"content": "Belloc behandelt fünf große Herausforderungen der Kirche: den Arianismus, den Islam, die Albigenser, die Reformation und das, was er den „modernen Angriff“ nannte, einen Materialismus, der jede Religion verwirft."
 },
 "b135": {
-"content": "Dieses umfangreiche Werk eines führenden Dominikanertheologen in Rom (zu dessen Schülern der spätere Papst Johannes Paul II. gehörte) beschreibt das geistliche Leben in drei Stufen: den Reinigungsweg…"
+"content": "Dieses umfangreiche Werk eines führenden Dominikanertheologen in Rom (zu dessen Schülern der spätere Papst Johannes Paul II. gehörte) beschreibt das geistliche Leben in drei Stufen: den Reinigungsweg der Anfänger, den Erleuchtungsweg der Fortgeschrittenen und den Einigungsweg der Vollkommenen."
 },
 "b136": {
-"content": "Der französische Jesuit Henri de Lubac griff auf die Kirchenväter zurück, um zu zeigen, dass der katholische Glaube seinem Wesen nach sozial ist: Das Heil ist nicht bloß individuell, sondern die…"
+"content": "Der französische Jesuit Henri de Lubac griff auf die Kirchenväter zurück, um zu zeigen, dass der katholische Glaube seinem Wesen nach sozial ist: Das Heil ist nicht bloß individuell, sondern die Sammlung der ganzen Menschheit in dem einen Leib Christi."
 },
 "b137": {
-"content": "Der deutsche Philosoph Dietrich von Hildebrand, ein entschiedener Gegner der Nationalsozialisten, der aus Europa in die USA floh, beschreibt die inneren Haltungen, durch die ein Mensch von Christus…"
+"content": "Der deutsche Philosoph Dietrich von Hildebrand, ein entschiedener Gegner der Nationalsozialisten, der aus Europa in die USA floh, beschreibt die inneren Haltungen, durch die ein Mensch von Christus umgestaltet werden kann."
 },
 "b138": {
-"content": "Caryll Houselander, eine englische Laienmystikerin und Künstlerin, betrachtet die Jungfrau Maria als leeres Schilfrohr, durch das Gottes Musik erklingt.\n\nSie zeigt, wie Marias Leere, ihr Warten und…"
+"content": "Caryll Houselander, eine englische Laienmystikerin und Künstlerin, betrachtet die Jungfrau Maria als leeres Schilfrohr, durch das Gottes Musik erklingt."
 },
 "b139": {
-"content": "In einem seiner meistverkauften Bücher geht Fulton Sheen auf Angst und Frustration des modernen Menschen ein und vergleicht die Einsichten der Psychologie mit dem christlichen Verständnis von Sünde…"
+"content": "In einem seiner meistverkauften Bücher geht Fulton Sheen auf Angst und Frustration des modernen Menschen ein und vergleicht die Einsichten der Psychologie mit dem christlichen Verständnis von Sünde, Schuld und Gnade."
 },
 "b140": {
-"content": "Sheens Klassiker über die Ehe legt dar, dass es für eine dauerhafte Ehe drei braucht: einen Mann, eine Frau und Gott. Mit gewohntem Witz behandelt er den Unterschied zwischen Liebe und bloßer…"
+"content": "Sheens Klassiker über die Ehe legt dar, dass es für eine dauerhafte Ehe drei braucht: einen Mann, eine Frau und Gott."
 },
 "b141": {
-"content": "Der Trappistenmönch Thomas Merton bietet kurze Betrachtungen über das kontemplative Gebet, das wahre und das falsche Selbst und das Finden Gottes in der Stille.\n\nAls überarbeitete und erweiterte…"
+"content": "Der Trappistenmönch Thomas Merton bietet kurze Betrachtungen über das kontemplative Gebet, das wahre und das falsche Selbst und das Finden Gottes in der Stille."
 },
 "b142": {
-"content": "Als junger Bischof in Krakau geschrieben und auf jahrelange Gespräche mit jungen Paaren gestützt, beruht Wojtyłas philosophische Studie über Liebe und Sexualität auf der „personalistischen Norm“…"
+"content": "Als junger Bischof in Krakau geschrieben und auf jahrelange Gespräche mit jungen Paaren gestützt, beruht Wojtyłas philosophische Studie über Liebe und Sexualität auf der „personalistischen Norm“: Eine Person darf nie bloß als Mittel behandelt, sondern nur geliebt werden."
 },
 "b143": {
-"content": "In diesem kurzen, aber anspruchsvollen Buch legt der Schweizer Theologe Hans Urs von Balthasar dar, dass der christliche Glaube weniger durch historische Beweise oder philosophische Argumente…"
+"content": "In diesem kurzen, aber anspruchsvollen Buch legt der Schweizer Theologe Hans Urs von Balthasar dar, dass der christliche Glaube weniger durch historische Beweise oder philosophische Argumente glaubwürdig ist als durch die Herrlichkeit der sich verschenkenden Liebe Gottes, die in Christus offenbar wird."
 },
 "b144": {
-"content": "Edith Stein schrieb an dieser Studie über Johannes vom Kreuz zu seinem 400. Geburtstag, als sie 1942 von der Gestapo verhaftet wurde. Wenige Tage später starb sie in Auschwitz, und das Manuskript…"
+"content": "Edith Stein schrieb an dieser Studie über Johannes vom Kreuz zu seinem 400. Geburtstag, als sie 1942 von der Gestapo verhaftet wurde. Wenige Tage später starb sie in Auschwitz, und das Manuskript blieb unvollendet."
 },
 "b145": {
-"content": "Der Gründer des Opus Dei sammelte 999 kurze Betrachtungspunkte, um gewöhnlichen Menschen zu helfen, Heiligkeit in ihrer Arbeit und im Alltag zu suchen.\n\nDie knappen, direkten Sätze über Gebet…"
+"content": "Der Gründer des Opus Dei sammelte 999 kurze Betrachtungspunkte, um gewöhnlichen Menschen zu helfen, Heiligkeit in ihrer Arbeit und im Alltag zu suchen."
 },
 "b146": {
-"content": "Willa Cathers Roman folgt einem französischen Missionsbischof, Jean Marie Latour, und seinem Freund Pater Joseph Vaillant, die im 19. Jahrhundert im weiten Gebiet von New Mexico die Kirche…"
+"content": "Willa Cathers Roman folgt einem französischen Missionsbischof, Jean Marie Latour, und seinem Freund Pater Joseph Vaillant, die im 19. Jahrhundert im weiten Gebiet von New Mexico die Kirche aufbauen."
 },
 "b147": {
-"content": "Evelyn Waugh, damals frisch konvertiert, schrieb diese lebendige Biographie des elisabethanischen Jesuitenmärtyrers Edmund Campion und schenkte den Erlös der Campion Hall in Oxford.\n\nMit dem Können…"
+"content": "Evelyn Waugh, damals frisch konvertiert, schrieb diese lebendige Biographie des elisabethanischen Jesuitenmärtyrers Edmund Campion und schenkte den Erlös der Campion Hall in Oxford."
 },
 "b148": {
-"content": "Im London während und nach dem Blitz angesiedelt, wird Greenes Roman von einem Schriftsteller erzählt, dessen Geliebte Sarah ihre Affäre plötzlich beendet. Auf der Suche nach dem Grund entdeckt er…"
+"content": "Im London während und nach dem Blitz angesiedelt, wird Greenes Roman von einem Schriftsteller erzählt, dessen Geliebte Sarah ihre Affäre plötzlich beendet."
 },
 "b149": {
-"content": "Binx Bolling, ein Börsenmakler aus New Orleans, der sich in Filmen verliert, begibt sich in der Woche vor dem Mardi Gras auf eine „Suche“ nach Sinn.\n\nWalker Percy, Konvertit und Arzt, der Romancier…"
+"content": "Binx Bolling, ein Börsenmakler aus New Orleans, der sich in Filmen verliert, begibt sich in der Woche vor dem Mardi Gras auf eine „Suche“ nach Sinn."
 },
 "b150": {
-"content": "Flannery O’Connors erster Roman folgt Hazel Motes, einem jungen Kriegsheimkehrer, der die „Kirche ohne Christus“ gründet, um dem Jesus zu entkommen, der ihn verfolgt.\n\nDüster-komisch und gewaltsam…"
+"content": "Flannery O’Connors erster Roman folgt Hazel Motes, einem jungen Kriegsheimkehrer, der die „Kirche ohne Christus“ gründet, um dem Jesus zu entkommen, der ihn verfolgt."
 },
 "b151": {
-"content": "Pater Elijah Schäfer, ein Holocaust-Überlebender, der Karmelit wurde, wird vom Papst in geheimer Mission ausgesandt, um einem charismatischen Politiker entgegenzutreten, der der Antichrist sein…"
+"content": "Pater Elijah Schäfer, ein Holocaust-Überlebender, der Karmelit wurde, wird vom Papst in geheimer Mission ausgesandt, um einem charismatischen Politiker entgegenzutreten, der der Antichrist sein könnte."
 },
 "b152": {
-"content": "Als Hommage an Romano Guardinis gleichnamiges Buch geschrieben, erkundet Kardinal Ratzingers Studie den Sinn des christlichen Gottesdienstes: seine Wurzeln im Alten Testament, seine Ausrichtung auf…"
+"content": "Als Hommage an Romano Guardinis gleichnamiges Buch geschrieben, erkundet Kardinal Ratzingers Studie den Sinn des christlichen Gottesdienstes: seine Wurzeln im Alten Testament, seine Ausrichtung auf Gott und den Ort heiliger Zeit und heiligen Raumes, der Kunst, der Musik und der Gebärden."
 },
 "b153": {
-"content": "Zwei Philosophen des Boston College legen klare, knappe Argumente für die Existenz Gottes, die Gottheit Christi, die Auferstehung, das Leben nach dem Tod und die Zuverlässigkeit der Schrift vor und…"
+"content": "Zwei Philosophen des Boston College legen klare, knappe Argumente für die Existenz Gottes, die Gottheit Christi, die Auferstehung, das Leben nach dem Tod und die Zuverlässigkeit der Schrift vor und beantworten häufige Einwände wie das Problem des Bösen."
 },
 "b154": {
-"content": "Scott Hahn, ein ehemaliger presbyterianischer Pastor, der katholisch wurde, zeigt, wie die Offenbarung des Johannes die himmlische Liturgie beschreibt, die jede Messe auf Erden gegenwärtig macht.\n\nEr…"
+"content": "Scott Hahn, ein ehemaliger presbyterianischer Pastor, der katholisch wurde, zeigt, wie die Offenbarung des Johannes die himmlische Liturgie beschreibt, die jede Messe auf Erden gegenwärtig macht."
 },
 "b155": {
-"content": "Scott und Kimberly Hahn erzählen in abwechselnden Kapiteln von ihrem Weg aus dem evangelikalen Protestantismus in die katholische Kirche, auch von der Belastung, die ihre Überzeugungen für ihre Ehe…"
+"content": "Scott und Kimberly Hahn erzählen in abwechselnden Kapiteln von ihrem Weg aus dem evangelikalen Protestantismus in die katholische Kirche, auch von der Belastung, die ihre Überzeugungen für ihre Ehe bedeuteten, als Scott Jahre vor Kimberly konvertierte."
 },
 "b156": {
-"content": "Der Bibelwissenschaftler Brant Pitre untersucht die jüdischen Hoffnungen auf ein neues Pessach, ein neues Manna und die Schaubrote im Tempel und zeigt, wie Jesus sie beim Letzten Abendmahl…"
+"content": "Der Bibelwissenschaftler Brant Pitre untersucht die jüdischen Hoffnungen auf ein neues Pessach, ein neues Manna und die Schaubrote im Tempel und zeigt, wie Jesus sie beim Letzten Abendmahl erfüllte."
 },
 "b157": {
-"content": "Dieses kleine, beliebte Buch erklärt, warum der Friede des Herzens für das geistliche Leben wesentlich ist und wie wir ihn durch Angst, Skrupel und den Wunsch, alles zu kontrollieren…"
+"content": "Dieses kleine, beliebte Buch erklärt, warum der Friede des Herzens für das geistliche Leben wesentlich ist und wie wir ihn durch Angst, Skrupel und den Wunsch, alles zu kontrollieren, verlieren."
 },
 "b158": {
-"content": "Diese Exerzitien zum Selbermachen bereiten in dreiunddreißig Tagen auf die Marienweihe vor, gestützt auf die Lehre von vier großen marianischen Heiligen: Ludwig Maria Grignion von Montfort…"
+"content": "Diese Exerzitien zum Selbermachen bereiten in dreiunddreißig Tagen auf die Marienweihe vor, gestützt auf die Lehre von vier großen marianischen Heiligen: Ludwig Maria Grignion von Montfort, Maximilian Kolbe, Teresa von Kalkutta und Johannes Paul II.\n\nIhre kurzen täglichen Lesungen haben sie in Pfarreien und Kleingruppen beliebt gemacht."
 },
 "b159": {
-"content": "In diesem buchlangen Interview denkt Kardinal Robert Sarah aus Guinea über die Notwendigkeit der Stille in einer lärmsüchtigen Welt nach. Er legt dar, dass Gott in der Stille spricht und wir ihn nur…"
+"content": "In diesem buchlangen Interview denkt Kardinal Robert Sarah aus Guinea über die Notwendigkeit der Stille in einer lärmsüchtigen Welt nach."
 },
 "b160": {
-"content": "Pater Walter Ciszek, ein amerikanischer Jesuit, ging 1940 heimlich in die Sowjetunion und verbrachte dreiundzwanzig Jahre in Gefängnissen, in der Lubjanka und in sibirischen Arbeitslagern, bevor er…"
+"content": "Pater Walter Ciszek, ein amerikanischer Jesuit, ging 1940 heimlich in die Sowjetunion und verbrachte dreiundzwanzig Jahre in Gefängnissen, in der Lubjanka und in sibirischen Arbeitslagern, bevor er bei einem Gefangenenaustausch freikam."
 },
 "b161": {
-"content": "Ein frommer katholischer Hochländer und ein feuriger Atheist verabreden ein Duell über die Religion, doch Polizei, Presse und die ganze moderne Welt kommen ihnen ständig dazwischen.\n\nAuf ihrer Flucht…"
+"content": "Ein frommer katholischer Hochländer und ein feuriger Atheist verabreden ein Duell über die Religion, doch Polizei, Presse und die ganze moderne Welt kommen ihnen ständig dazwischen."
 },
 "b162": {
-"content": "Wenige Jahre nach seiner eigenen Aufnahme in die Kirche 1922 geschrieben, beschreibt Chestertons kurzes Buch die Stufen, die ein Mensch auf dem Weg zum katholischen Glauben durchläuft: erst…"
+"content": "Wenige Jahre nach seiner eigenen Aufnahme in die Kirche 1922 geschrieben, beschreibt Chestertons kurzes Buch die Stufen, die ein Mensch auf dem Weg zum katholischen Glauben durchläuft: erst herablassende Duldung, dann Entdeckung, schließlich Flucht, bevor er sich ergibt."
 },
 "b163": {
-"content": "Ronald Knox, ein anglikanischer Geistlicher, der katholischer Priester wurde, erklärt klar und geistreich, warum er glaubt, was die katholische Kirche lehrt, von der Existenz Gottes bis zur Autorität…"
+"content": "Ronald Knox, ein anglikanischer Geistlicher, der katholischer Priester wurde, erklärt klar und geistreich, warum er glaubt, was die katholische Kirche lehrt, von der Existenz Gottes bis zur Autorität der Kirche."
 },
 "b164": {
-"content": "Der italienisch-deutsche Priester Romano Guardini untersucht, wie die Neuzeit mit ihrem Vertrauen auf Natur, autonomes Individuum und Kultur etwas Neuem weicht: einem Zeitalter der Massengesellschaft…"
+"content": "Der italienisch-deutsche Priester Romano Guardini untersucht, wie die Neuzeit mit ihrem Vertrauen auf Natur, autonomes Individuum und Kultur etwas Neuem weicht: einem Zeitalter der Massengesellschaft und ungeheurer technischer Macht ohne entsprechendes Wachstum des Gewissens."
 },
 "b165": {
-"content": "Josefa Menéndez war eine spanische Laienschwester der Gesellschaft vom Heiligsten Herzen, die 1923 mit dreiunddreißig Jahren starb. Ihre Oberinnen schrieben die Botschaften auf, die sie nach eigenem…"
+"content": "Josefa Menéndez war eine spanische Laienschwester der Gesellschaft vom Heiligsten Herzen, die 1923 mit dreiunddreißig Jahren starb."
 },
 "b166": {
-"content": "Thérèses Briefe an ihre Schwestern, ihre Cousinen und zwei Missionspriester, die sie als geistliche Brüder annahm, zeigen den kleinen Weg in der Praxis, in ihren eigenen Worten und ohne die…"
+"content": "Thérèses Briefe an ihre Schwestern, ihre Cousinen und zwei Missionspriester, die sie als geistliche Brüder annahm, zeigen den kleinen Weg in der Praxis, in ihren eigenen Worten und ohne die Bearbeitung ihrer Autobiographie."
 },
 "b167": {
-"content": "Eines der meistgelesenen Bücher der frühen Kirche, hält der Hirt die Visionen fest, die Hermas, ein ehemaliger Sklave in Rom, von einer Frau, die die Kirche darstellt, und von einem Engel in Gestalt…"
+"content": "Eines der meistgelesenen Bücher der frühen Kirche, hält der Hirt die Visionen fest, die Hermas, ein ehemaliger Sklave in Rom, von einer Frau, die die Kirche darstellt, und von einem Engel in Gestalt eines Hirten empfing."
 },
 "b168": {
-"content": "Ein kurzer, eleganter Brief eines unbekannten Christen an einen fragenden Heiden namens Diognet, der erklärt, warum Christen Götzen und jüdische Opfer ablehnen und warum sie einander lieben.\n\nSeine…"
+"content": "Ein kurzer, eleganter Brief eines unbekannten Christen an einen fragenden Heiden namens Diognet, der erklärt, warum Christen Götzen und jüdische Opfer ablehnen und warum sie einander lieben."
 },
 "b169": {
-"content": "Ein Brief der Gemeinde von Smyrna, der Verhaftung und Tod ihres betagten Bischofs, des hl. Polykarp, eines Schülers des Apostels Johannes, beschreibt. Aufgefordert, Christus zu lästern, antwortete…"
+"content": "Ein Brief der Gemeinde von Smyrna, der Verhaftung und Tod ihres betagten Bischofs, des hl. Polykarp, eines Schülers des Apostels Johannes, beschreibt."
 },
 "b170": {
-"content": "Polykarp schrieb an die Gemeinde von Philippi, die ihn um die Briefe des hl. Ignatius von Antiochien gebeten hatte. Er ermutigt sie zu Glauben, Gerechtigkeit und Geduld und warnt vor Habgier und…"
+"content": "Polykarp schrieb an die Gemeinde von Philippi, die ihn um die Briefe des hl. Ignatius von Antiochien gebeten hatte. Er ermutigt sie zu Glauben, Gerechtigkeit und Geduld und warnt vor Habgier und Irrlehre."
 },
 "b171": {
-"content": "Justin erzählt von seiner Bekehrung von der Philosophie zu Christus und von einem langen Streitgespräch mit einem jüdischen Lehrer namens Tryphon in Ephesus.\n\nEr zeigt aus dem Alten Testament, dass…"
+"content": "Justin erzählt von seiner Bekehrung von der Philosophie zu Christus und von einem langen Streitgespräch mit einem jüdischen Lehrer namens Tryphon in Ephesus."
 },
 "b172": {
-"content": "Drei Bücher des Bischofs von Antiochien an einen heidnischen Freund, die den christlichen Glauben an den einen Schöpfer erklären und die Schrift gegen heidnische Mythen verteidigen.\n\nTheophilus ist…"
+"content": "Drei Bücher des Bischofs von Antiochien an einen heidnischen Freund, die den christlichen Glauben an den einen Schöpfer erklären und die Schrift gegen heidnische Mythen verteidigen."
 },
 "b173": {
-"content": "Ein großer Teil dieses Berichts wurde von Perpetua selbst geschrieben, einer jungen Adligen und stillenden Mutter aus Karthago, im Gefängnis, während sie mit ihrer Sklavin Felicitas und anderen…"
+"content": "Ein großer Teil dieses Berichts wurde von Perpetua selbst geschrieben, einer jungen Adligen und stillenden Mutter aus Karthago, im Gefängnis, während sie mit ihrer Sklavin Felicitas und anderen Katechumenen auf das Martyrium wartete."
 },
 "b174": {
-"content": "Clemens, Leiter der Katechetenschule von Alexandria, stellt Christus als den göttlichen Lehrer dar, der seine Kinder zu einem tugendhaften Leben erzieht.\n\nDas Werk gibt ausführliche und oft…"
+"content": "Clemens, Leiter der Katechetenschule von Alexandria, stellt Christus als den göttlichen Lehrer dar, der seine Kinder zu einem tugendhaften Leben erzieht."
 },
 "b175": {
-"content": "Eine Predigt über den reichen Jüngling aus Markus 10. Clemens legt dar, dass Reichtum an sich nicht verurteilt ist; entscheidend sind die innere Freiheit des Herzens und der großzügige Gebrauch des…"
+"content": "Eine Predigt über den reichen Jüngling aus Markus 10. Clemens legt dar, dass Reichtum an sich nicht verurteilt ist; entscheidend sind die innere Freiheit des Herzens und der großzügige Gebrauch des Besitzes für andere."
 },
 "b176": {
-"content": "Der erste Versuch einer systematischen christlichen Theologie, über Gott, die Dreifaltigkeit, die Schöpfung, die Vernunftwesen, den freien Willen und die Auslegung der Schrift.\n\nOrigenes war ein…"
+"content": "Der erste Versuch einer systematischen christlichen Theologie, über Gott, die Dreifaltigkeit, die Schöpfung, die Vernunftwesen, den freien Willen und die Auslegung der Schrift."
 },
 "b177": {
-"content": "Eine Punkt-für-Punkt-Erwiderung auf Die wahre Lehre, einen Angriff des heidnischen Philosophen Kelsos auf das Christentum.\n\nOrigenes antwortet auf den Vorwurf, Christen seien unwissend und…"
+"content": "Eine Punkt-für-Punkt-Erwiderung auf Die wahre Lehre, einen Angriff des heidnischen Philosophen Kelsos auf das Christentum."
 },
 "b178": {
-"content": "Während einer Spaltung in Rom und Karthago nach der Verfolgung des Decius geschrieben, betont dieser Traktat, dass es nur eine Kirche gibt, auf Petrus gegründet, und dass niemand sich von ihr trennen…"
+"content": "Während einer Spaltung in Rom und Karthago nach der Verfolgung des Decius geschrieben, betont dieser Traktat, dass es nur eine Kirche gibt, auf Petrus gegründet, und dass niemand sich von ihr trennen kann, ohne Christus zu verlassen."
 },
 "b179": {
-"content": "Ein schöner Kommentar zum Vaterunser, Bitte für Bitte, für die Christen von Karthago geschrieben.\n\nCyprian erklärt, dass wir in der Mehrzahl beten, weil wir ein Volk sind, und dass das „tägliche…"
+"content": "Ein schöner Kommentar zum Vaterunser, Bitte für Bitte, für die Christen von Karthago geschrieben."
 },
 "b180": {
-"content": "Der afrikanische Schriftsteller Tertullian legt dar, dass Häretiker nicht einmal das Recht haben, die Schrift zu gebrauchen, denn sie gehört der Kirche, die sie von den Aposteln empfangen hat.\n\nDer…"
+"content": "Der afrikanische Schriftsteller Tertullian legt dar, dass Häretiker nicht einmal das Recht haben, die Schrift zu gebrauchen, denn sie gehört der Kirche, die sie von den Aposteln empfangen hat."
 },
 "b181": {
-"content": "Die älteste erhaltene Abhandlung über eines der Sakramente. Tertullian erklärt, warum für die Taufe das Wasser gewählt wurde, beschreibt den Ritus mit Salbung und Handauflegung und antwortet denen…"
+"content": "Die älteste erhaltene Abhandlung über eines der Sakramente."
 },
 "b182": {
-"content": "Ein anmutiger lateinischer Dialog am Strand von Ostia, in dem der Christ Octavius seinem heidnischen Freund Caecilius antwortet, der einer Serapis-Statue eine Kusshand zugeworfen hat.\n\nOctavius…"
+"content": "Ein anmutiger lateinischer Dialog am Strand von Ostia, in dem der Christ Octavius seinem heidnischen Freund Caecilius antwortet, der einer Serapis-Statue eine Kusshand zugeworfen hat."
 },
 "b183": {
-"content": "Laktanz, ein berühmter Rhetoriklehrer, schrieb diese erste lateinische Darstellung des christlichen Glaubens während der Großen Verfolgung, um gebildeten Heiden zu zeigen, dass das Christentum wahre…"
+"content": "Laktanz, ein berühmter Rhetoriklehrer, schrieb diese erste lateinische Darstellung des christlichen Glaubens während der Großen Verfolgung, um gebildeten Heiden zu zeigen, dass das Christentum wahre Weisheit und wahre Religion ist."
 },
 "b184": {
-"content": "Die erste Kirchengeschichte, von den Aposteln bis zum Sieg Konstantins. Eusebius zählt die Bischöfe der großen Kirchen auf, beschreibt die Märtyrer und zitiert viele frühe Schriften, die sonst…"
+"content": "Die erste Kirchengeschichte, von den Aposteln bis zum Sieg Konstantins. Eusebius zählt die Bischöfe der großen Kirchen auf, beschreibt die Märtyrer und zitiert viele frühe Schriften, die sonst verloren wären."
 },
 "b185": {
-"content": "Athanasius’ große Verteidigung der Lehre des Konzils von Nizäa, dass der Sohn „wesensgleich“ mit dem Vater ist.\n\nEr beantwortet die Lieblingsbelegstellen der Arianer eine nach der anderen und zeigt…"
+"content": "Athanasius’ große Verteidigung der Lehre des Konzils von Nizäa, dass der Sohn „wesensgleich“ mit dem Vater ist."
 },
 "b186": {
-"content": "Ein Prolog und dreiundzwanzig Katechesen, gehalten in der Grabeskirche für die Taufbewerber vor Ostern und für die Neugetauften.\n\nDie ersten achtzehn erklären das Glaubensbekenntnis von Jerusalem.…"
+"content": "Ein Prolog und dreiundzwanzig Katechesen, gehalten in der Grabeskirche für die Taufbewerber vor Ostern und für die Neugetauften.\n\nDie ersten achtzehn erklären das Glaubensbekenntnis von Jerusalem."
 },
 "b187": {
-"content": "Fünf in Konstantinopel gehaltene Predigten, die Gregor den Titel „der Theologe“ eintrugen. Er verteidigt die Gottheit des Sohnes und des Heiligen Geistes und erklärt, wie Gott einer und dreifaltig…"
+"content": "Fünf in Konstantinopel gehaltene Predigten, die Gregor den Titel „der Theologe“ eintrugen. Er verteidigt die Gottheit des Sohnes und des Heiligen Geistes und erklärt, wie Gott einer und dreifaltig sein kann."
 },
 "b188": {
-"content": "Neun Fastenhomilien über die sechs Schöpfungstage der Genesis, von Basilius vor dem arbeitenden Volk von Caesarea gehalten.\n\nBasilius freut sich an der Schönheit und Ordnung der Natur, von Fischen…"
+"content": "Neun Fastenhomilien über die sechs Schöpfungstage der Genesis, von Basilius vor dem arbeitenden Volk von Caesarea gehalten."
 },
 "b189": {
-"content": "Ein Handbuch für Glaubenslehrer, das Dreifaltigkeit, Menschwerdung, Taufe und Eucharistie erklärt und die Einwände von Heiden und Juden beantwortet.\n\nGregor erklärt, warum Gott Mensch wurde und wie…"
+"content": "Ein Handbuch für Glaubenslehrer, das Dreifaltigkeit, Menschwerdung, Taufe und Eucharistie erklärt und die Einwände von Heiden und Juden beantwortet."
 },
 "b190": {
-"content": "Als Ergänzung zum Hexaemeron seines Bruders Basilius geschrieben, bedenkt diese Abhandlung die Erschaffung des Menschen nach dem Bild Gottes.\n\nGregor erkundet die Würde des Menschen als „königliches“…"
+"content": "Als Ergänzung zum Hexaemeron seines Bruders Basilius geschrieben, bedenkt diese Abhandlung die Erschaffung des Menschen nach dem Bild Gottes."
 },
 "b191": {
-"content": "Gregor erzählt von einem Gespräch mit seiner sterbenden Schwester, der hl. Makrina, die er „die Lehrerin“ nennt. In Trauer um ihren Bruder Basilius befragt er sie über den Tod, die Seele und die…"
+"content": "Gregor erzählt von einem Gespräch mit seiner sterbenden Schwester, der hl. Makrina, die er „die Lehrerin“ nennt. In Trauer um ihren Bruder Basilius befragt er sie über den Tod, die Seele und die Auferstehung des Leibes."
 },
 "b192": {
-"content": "Gregor erzählt zuerst die Geschichte des Mose nach und liest sie dann als Allegorie des Weges der Seele zu Gott: vom Licht des brennenden Dornbuschs durch die Wolke bis in das Dunkel des Sinai, wo…"
+"content": "Gregor erzählt zuerst die Geschichte des Mose nach und liest sie dann als Allegorie des Weges der Seele zu Gott: vom Licht des brennenden Dornbuschs durch die Wolke bis in das Dunkel des Sinai, wo Gott jenseits aller Begriffe gefunden wird."
 },
 "b193": {
-"content": "Ambrosius erklärt den Neugetauften die Bedeutung der Riten, die sie gerade in der Osternacht empfangen haben: die Öffnung der Ohren, die Taufe, die Salbung und die Eucharistie.\n\nEr lehrt klar, dass…"
+"content": "Ambrosius erklärt den Neugetauften die Bedeutung der Riten, die sie gerade in der Osternacht empfangen haben: die Öffnung der Ohren, die Taufe, die Salbung und die Eucharistie."
 },
 "b194": {
-"content": "Nach Ciceros Schrift Über die Pflichten gestaltet, wurde dieses Werk für die Priester Mailands geschrieben, wurde aber zum ersten christlichen Ethikhandbuch.\n\nAmbrosius behandelt Klugheit…"
+"content": "Nach Ciceros Schrift Über die Pflichten gestaltet, wurde dieses Werk für die Priester Mailands geschrieben, wurde aber zum ersten christlichen Ethikhandbuch."
 },
 "b195": {
-"content": "Ambrosius schrieb dieses Werk für seine Schwester Marcellina, die von Papst Liberius den Schleier der gottgeweihten Jungfrau empfangen hatte.\n\nEr preist die gottgeweihte Jungfräulichkeit und stellt…"
+"content": "Ambrosius schrieb dieses Werk für seine Schwester Marcellina, die von Papst Liberius den Schleier der gottgeweihten Jungfrau empfangen hatte."
 },
 "b196": {
-"content": "Während Hilarius’ Verbannung nach Kleinasien wegen seines Widerstands gegen den Arianismus geschrieben, war es das erste große lateinische Werk über die Dreifaltigkeit.\n\nHilarius verteidigt die wahre…"
+"content": "Während Hilarius’ Verbannung nach Kleinasien wegen seines Widerstands gegen den Arianismus geschrieben, war es das erste große lateinische Werk über die Dreifaltigkeit."
 },
 "b197": {
-"content": "Ephräm, die „Harfe des Geistes“, schrieb diese syrischen Hymnen zum Fest der Geburt Christi. Sie staunen über das Paradox der Menschwerdung: der Schöpfer an der Brust seiner Mutter, der Hochbetagte…"
+"content": "Ephräm, die „Harfe des Geistes“, schrieb diese syrischen Hymnen zum Fest der Geburt Christi. Sie staunen über das Paradox der Menschwerdung: der Schöpfer an der Brust seiner Mutter, der Hochbetagte als kleines Kind."
 },
 "b198": {
-"content": "Dreiundzwanzig kurze Abhandlungen, auf Syrisch geschrieben von einem Mönchsbischof im Perserreich, außerhalb der römischen Welt.\n\nAphrahat schreibt über Glauben, Liebe, Fasten, Gebet, Demut und die…"
+"content": "Dreiundzwanzig kurze Abhandlungen, auf Syrisch geschrieben von einem Mönchsbischof im Perserreich, außerhalb der römischen Welt."
 },
 "b199": {
-"content": "Neunzig in Antiochien gehaltene Predigten, die zu den größten Matthäuskommentaren der frühen Kirche gehören.\n\nChrysostomus, der „Goldmund“, geht mühelos von der Erklärung des Textes dazu über, seine…"
+"content": "Neunzig in Antiochien gehaltene Predigten, die zu den größten Matthäuskommentaren der frühen Kirche gehören."
 },
 "b200": {
-"content": "Als in Antiochien Unruhen ausbrachen und das Volk die Statuen des Kaisers und seiner Familie stürzte, fürchtete die ganze Stadt eine furchtbare Strafe.\n\nIn den bangen Fastenwochen danach hielt der…"
+"content": "Als in Antiochien Unruhen ausbrachen und das Volk die Statuen des Kaisers und seiner Familie stürzte, fürchtete die ganze Stadt eine furchtbare Strafe."
 },
 "b201": {
-"content": "Hieronymus’ Antwort an Helvidius, der behauptete, Maria habe nach Jesus weitere Kinder gehabt.\n\nHieronymus zeigt aus der Schrift, dass „Erstgeborener“ keine späteren Kinder voraussetzt und die…"
+"content": "Hieronymus’ Antwort an Helvidius, der behauptete, Maria habe nach Jesus weitere Kinder gehabt."
 },
 "b202": {
-"content": "Hieronymus’ kurzer, reizender Bericht über den hl. Paulus von Theben, der vor der Verfolgung des Decius floh und rund neunzig Jahre allein in der ägyptischen Wüste lebte.\n\nEr erzählt vom Besuch des…"
+"content": "Hieronymus’ kurzer, reizender Bericht über den hl. Paulus von Theben, der vor der Verfolgung des Decius floh und rund neunzig Jahre allein in der ägyptischen Wüste lebte."
 },
 "b203": {
-"content": "Mehr als hundert Briefe des großen Bibelübersetzers an Freunde, Päpste, Mönche und vornehme Römerinnen, die er im Studium der Schrift anleitete.\n\nSie reichen von geistlicher Begleitung und…"
+"content": "Mehr als hundert Briefe des großen Bibelübersetzers an Freunde, Päpste, Mönche und vornehme Römerinnen, die er im Studium der Schrift anleitete."
 },
 "b204": {
-"content": "Fünfzehn Bücher, in denen Augustinus zuerst den Glauben der Kirche an die Dreifaltigkeit aus der Schrift darlegt und dann ein gewisses Verständnis davon sucht.\n\nEr findet Bilder der Dreifaltigkeit in…"
+"content": "Fünfzehn Bücher, in denen Augustinus zuerst den Glauben der Kirche an die Dreifaltigkeit aus der Schrift darlegt und dann ein gewisses Verständnis davon sucht."
 },
 "b205": {
-"content": "Ein „Handbüchlein“ über Glaube, Hoffnung und Liebe, auf Bitten eines Laien namens Laurentius geschrieben.\n\nDem Glaubensbekenntnis für den Glauben und dem Vaterunser für die Hoffnung folgend, gibt…"
+"content": "Ein „Handbüchlein“ über Glaube, Hoffnung und Liebe, auf Bitten eines Laien namens Laurentius geschrieben."
 },
 "b206": {
-"content": "Hundertvierundzwanzig Predigten über das Johannesevangelium, vor dem einfachen Volk von Hippo gehalten.\n\nAugustinus bedenkt Christus, das fleischgewordene Wort, die Sakramente, die aus seiner Seite…"
+"content": "Hundertvierundzwanzig Predigten über das Johannesevangelium, vor dem einfachen Volk von Hippo gehalten."
 },
 "b207": {
-"content": "Zehn Predigten aus der Osterwoche über den ersten Johannesbrief, den Brief der Liebe.\n\nAugustinus lehrt, dass die Liebe das Kennzeichen des wahren Christen und der Kirche ist und dass die Liebe zu…"
+"content": "Zehn Predigten aus der Osterwoche über den ersten Johannesbrief, den Brief der Liebe."
 },
 "b208": {
-"content": "Augustinus’ Kommentar zu allen hundertfünfzig Psalmen, zu einem großen Teil Predigten vor seinem Volk.\n\nEr hört in den Psalmen die Stimme des „ganzen Christus“, Haupt und Leib: bald betet Christus…"
+"content": "Augustinus’ Kommentar zu allen hundertfünfzig Psalmen, zu einem großen Teil Predigten vor seinem Volk."
 },
 "b209": {
-"content": "Kurz nach Augustinus’ Priesterweihe geschrieben, stellt dieser Kommentar die Bergpredigt als vollkommenes Vorbild christlichen Lebens dar.\n\nEr verbindet die Seligpreisungen mit den sieben Gaben des…"
+"content": "Kurz nach Augustinus’ Priesterweihe geschrieben, stellt dieser Kommentar die Bergpredigt als vollkommenes Vorbild christlichen Lebens dar."
 },
 "b210": {
-"content": "Kurz vor seiner Taufe in Cassiciacum geschrieben, sind die Selbstgespräche ein Dialog zwischen Augustinus und seiner eigenen Vernunft darüber, wie man Gott und die Seele erkennt.\n\nSie beginnen mit…"
+"content": "Kurz vor seiner Taufe in Cassiciacum geschrieben, sind die Selbstgespräche ein Dialog zwischen Augustinus und seiner eigenen Vernunft darüber, wie man Gott und die Seele erkennt."
 },
 "b211": {
-"content": "Der hl. Paulinus von Nola fragte Augustinus, ob es den Toten nütze, in der Nähe eines Märtyrergrabes bestattet zu werden.\n\nAugustinus antwortet, dass der Ort des Begräbnisses weniger zählt als die…"
+"content": "Der hl. Paulinus von Nola fragte Augustinus, ob es den Toten nütze, in der Nähe eines Märtyrergrabes bestattet zu werden."
 },
 "b212": {
-"content": "Cassian durchwanderte als junger Mönch die Wüsten Ägyptens und schrieb später vierundzwanzig Gespräche mit den großen Äbten auf, die er dort traf, über Gebet, Unterscheidung, Keuschheit, Freundschaft…"
+"content": "Cassian durchwanderte als junger Mönch die Wüsten Ägyptens und schrieb später vierundzwanzig Gespräche mit den großen Äbten auf, die er dort traf, über Gebet, Unterscheidung, Keuschheit, Freundschaft und Vollkommenheit."
 },
 "b213": {
-"content": "Für Mönche in Gallien geschrieben, beschreiben die Einrichtungen Kleidung, Gebet und Alltag der ägyptischen Mönche.\n\nDie zweite Hälfte behandelt die acht Hauptlaster, von der Völlerei bis zum Stolz…"
+"content": "Für Mönche in Gallien geschrieben, beschreiben die Einrichtungen Kleidung, Gebet und Alltag der ägyptischen Mönche.\n\nDie zweite Hälfte behandelt die acht Hauptlaster, von der Völlerei bis zum Stolz, und ihre Heilmittel."
 },
 "b214": {
-"content": "Eine kurze Anleitung, wahre katholische Lehre von Häresie zu unterscheiden. Vinzenz lehrt, wir müssten festhalten, was überall, immer und von allen geglaubt worden ist.\n\nEr erklärt auch, dass die…"
+"content": "Eine kurze Anleitung, wahre katholische Lehre von Häresie zu unterscheiden. Vinzenz lehrt, wir müssten festhalten, was überall, immer und von allen geglaubt worden ist."
 },
 "b215": {
-"content": "Sechsundneunzig Predigten, die Papst Leo in Rom zu den Festen und Zeiten des Kirchenjahres hielt: Weihnachten, Epiphanie, Fastenzeit, Passion, Ostern, Pfingsten und das Fest der Heiligen Petrus und…"
+"content": "Sechsundneunzig Predigten, die Papst Leo in Rom zu den Festen und Zeiten des Kirchenjahres hielt: Weihnachten, Epiphanie, Fastenzeit, Passion, Ostern, Pfingsten und das Fest der Heiligen Petrus und Paulus."
 },
 "b216": {
-"content": "Ein Brief Papst Leos an Flavian, Patriarch von Konstantinopel, der erklärt, dass Christus eine Person in zwei Naturen ist, der göttlichen und der menschlichen, deren jede in Gemeinschaft mit der…"
+"content": "Ein Brief Papst Leos an Flavian, Patriarch von Konstantinopel, der erklärt, dass Christus eine Person in zwei Naturen ist, der göttlichen und der menschlichen, deren jede in Gemeinschaft mit der anderen wirkt."
 },
 "b217": {
-"content": "Eine Biographie des hl. Martin von Tours von einem Freund, der ihn persönlich kannte, noch zu Martins Lebzeiten geschrieben.\n\nSie erzählt, wie der Soldat Martin seinen Mantel mit einem Bettler…"
+"content": "Eine Biographie des hl. Martin von Tours von einem Freund, der ihn persönlich kannte, noch zu Martins Lebzeiten geschrieben."
 },
 "b218": {
-"content": "Ein gewaltiger Kommentar zum Buch Ijob, begonnen als Vorträge für Mönche in Konstantinopel, als Gregor dort päpstlicher Gesandter war.\n\nGregor liest Ijob im historischen, allegorischen und…"
+"content": "Ein gewaltiger Kommentar zum Buch Ijob, begonnen als Vorträge für Mönche in Konstantinopel, als Gregor dort päpstlicher Gesandter war."
 },
 "b219": {
-"content": "Isidor sammelte das Wissen der antiken Welt in zwanzig Büchern, die den Ursprung von Wörtern und Dingen erklären: Grammatik, Medizin, Recht, Theologie, Tiere, Steine, Städte, Schiffe und vieles…"
+"content": "Isidor sammelte das Wissen der antiken Welt in zwanzig Büchern, die den Ursprung von Wörtern und Dingen erklären: Grammatik, Medizin, Recht, Theologie, Tiere, Steine, Städte, Schiffe und vieles mehr."
 },
 "b220": {
-"content": "Vom Abt des Sinai verfasst, beschreibt die Leiter das geistliche Leben in dreißig Stufen, von der Absage an die Welt über Gehorsam, Buße, Gedenken an den Tod und Demut bis zu den Tugenden des…"
+"content": "Vom Abt des Sinai verfasst, beschreibt die Leiter das geistliche Leben in dreißig Stufen, von der Absage an die Welt über Gehorsam, Buße, Gedenken an den Tod und Demut bis zu den Tugenden des Glaubens, der Hoffnung und der Liebe."
 },
 "b221": {
-"content": "Vier Gruppen von je hundert kurzen Sprüchen über die Liebe zu Gott und zum Nächsten, für einen Mönch namens Elpidius geschrieben.\n\nMaximus lehrt, dass die Liebe aus der Loslösung erwächst und wer…"
+"content": "Vier Gruppen von je hundert kurzen Sprüchen über die Liebe zu Gott und zum Nächsten, für einen Mönch namens Elpidius geschrieben."
 },
 "b222": {
-"content": "Als dritter Teil der Quelle der Erkenntnis des Johannes von Damaskus fasst es die Lehre der griechischen Väter über Gott, Schöpfung, Christus, Sakramente, Maria, die Heiligen und die Ikonen…"
+"content": "Als dritter Teil der Quelle der Erkenntnis des Johannes von Damaskus fasst es die Lehre der griechischen Väter über Gott, Schöpfung, Christus, Sakramente, Maria, die Heiligen und die Ikonen zusammen."
 },
 "b223": {
-"content": "Drei Abhandlungen zur Verteidigung der heiligen Ikonen, als der byzantinische Kaiser begann, sie zu zerstören.\n\nJohannes legt dar, dass der unsichtbare Gott nicht abgebildet werden kann, dass wir…"
+"content": "Drei Abhandlungen zur Verteidigung der heiligen Ikonen, als der byzantinische Kaiser begann, sie zu zerstören."
 },
 "b224": {
-"content": "Palladius lebte jahrelang unter den Mönchen Ägyptens und Palästinas und schrieb später diese Porträts der Männer und Frauen, die er dort kannte, gewidmet Lausus, einem Beamten am Kaiserhof.\n\nEs…"
+"content": "Palladius lebte jahrelang unter den Mönchen Ägyptens und Palästinas und schrieb später diese Porträts der Männer und Frauen, die er dort kannte, gewidmet Lausus, einem Beamten am Kaiserhof."
 },
 "b225": {
-"content": "Eine Sammlung von Hunderten kurzer Geschichten und Sprüche, die der Mönch Johannes Moschos auf seinen Reisen durch die Klöster Palästinas, Ägyptens, Syriens und des Sinai zusammentrug.\n\nSie zeichnet…"
+"content": "Eine Sammlung von Hunderten kurzer Geschichten und Sprüche, die der Mönch Johannes Moschos auf seinen Reisen durch die Klöster Palästinas, Ägyptens, Syriens und des Sinai zusammentrug."
 },
 "b226": {
-"content": "Fünfundneunzig Gebete, jedes überschrieben mit „Gespräch mit Gott aus der Tiefe des Herzens“, verfasst vom armenischen Mönch Gregor von Narek gegen Ende seines Lebens.\n\nDarin bekennt der Dichter…"
+"content": "Fünfundneunzig Gebete, jedes überschrieben mit „Gespräch mit Gott aus der Tiefe des Herzens“, verfasst vom armenischen Mönch Gregor von Narek gegen Ende seines Lebens."
 },
 "b227": {
-"content": "Philokalie bedeutet „Liebe zum Schönen“. Diese Anthologie sammelt Schriften östlicher geistlicher Meister vom 4. bis zum 15. Jahrhundert über Wachsamkeit, Reinheit des Herzens und das…"
+"content": "Philokalie bedeutet „Liebe zum Schönen“. Diese Anthologie sammelt Schriften östlicher geistlicher Meister vom 4. bis zum 15. Jahrhundert über Wachsamkeit, Reinheit des Herzens und das Herzensgebet."
 },
 "b228": {
-"content": "Ein wandernder russischer Pilger hört in der Kirche das Wort des hl. Paulus, „ohne Unterlass zu beten“, und macht sich auf, um zu lernen, wie das geht. Ein geistlicher Vater lehrt ihn das Jesusgebet…"
+"content": "Ein wandernder russischer Pilger hört in der Kirche das Wort des hl. Paulus, „ohne Unterlass zu beten“, und macht sich auf, um zu lernen, wie das geht."
 },
 "b229": {
-"content": "Ein frühchristlicher Brief, der Überlieferung nach, aber nicht sicher, dem hl. Barnabas zugeschrieben, der das Alte Testament als Hinweis auf Christus liest.\n\nEr endet mit den „zwei Wegen“, dem Weg…"
+"content": "Ein frühchristlicher Brief, der Überlieferung nach, aber nicht sicher, dem hl. Barnabas zugeschrieben, der das Alte Testament als Hinweis auf Christus liest."
 },
 "b230": {
-"content": "Die alte eucharistische Liturgie der Kirche von Jerusalem, der Überlieferung nach dem hl. Jakobus, dem ersten Bischof der Stadt, zugeschrieben.\n\nSie wird in einigen Ostkirchen an bestimmten Tagen…"
+"content": "Die alte eucharistische Liturgie der Kirche von Jerusalem, der Überlieferung nach dem hl. Jakobus, dem ersten Bischof der Stadt, zugeschrieben."
 },
 "b231": {
-"content": "Die eucharistische Liturgie, die an den meisten Tagen des Jahres in den byzantinischen Kirchen, katholischen wie orthodoxen, gefeiert wird und nach dem großen Erzbischof von Konstantinopel benannt…"
+"content": "Die eucharistische Liturgie, die an den meisten Tagen des Jahres in den byzantinischen Kirchen, katholischen wie orthodoxen, gefeiert wird und nach dem großen Erzbischof von Konstantinopel benannt ist."
 },
 "b232": {
-"content": "Eine beliebte christliche Erzählung, in der der indische Prinz Josaphat, den sein Vater von jeder Kenntnis des Leidens fernhält, durch den Einsiedler Barlaam mit einer Reihe von Gleichnissen bekehrt…"
+"content": "Eine beliebte christliche Erzählung, in der der indische Prinz Josaphat, den sein Vater von jeder Kenntnis des Leidens fernhält, durch den Einsiedler Barlaam mit einer Reihe von Gleichnissen bekehrt wird."
 },
 "b233": {
-"content": "Drei Abhandlungen gegen die Ikonoklasten, die im Byzantinischen Reich die Ikonen zerstörten. Der hl. Johannes erklärt, warum Christen Bilder verehren dürfen: Weil der unsichtbare Gott in Christus…"
+"content": "Drei Abhandlungen gegen die Ikonoklasten, die im Byzantinischen Reich die Ikonen zerstörten."
 },
 "b234": {
-"content": "Eine kurze erbauliche Lebensbeschreibung des hl. Columba (Colmcille), des irischen Abtes, der das Kloster Iona gründete und den Pikten Schottlands das Evangelium brachte, gestützt auf die alten…"
+"content": "Eine kurze erbauliche Lebensbeschreibung des hl. Columba (Colmcille), des irischen Abtes, der das Kloster Iona gründete und den Pikten Schottlands das Evangelium brachte, gestützt auf die alten Berichte über seine Prophezeiungen, Wunder und Visionen."
 },
 "b235": {
-"content": "Die Briefe des großen Bischofs von Mailand an Kaiser, Bischöfe und Freunde. Darunter sind seine feste Haltung gegenüber Kaiser Theodosius nach dem Massaker von Thessalonich, seine Verteidigung der…"
+"content": "Die Briefe des großen Bischofs von Mailand an Kaiser, Bischöfe und Freunde."
 },
 "b236": {
 "content": "Eine Auswahl aus den Predigten und Briefen des „goldmündigen“ Erzbischofs von Konstantinopel, eingeleitet durch eine Skizze seines Lebens und seiner Verbannung. Englische Übersetzung von Mary H. Allies (1889)."
 },
 "b237": {
-"content": "Die Werke des großen Lehrers der Katechetenschule von Alexandria: die Mahnrede an die Heiden, die zu Christus, dem wahren Wort, einlädt; der Erzieher, eine Anleitung zu christlichem Verhalten; und…"
+"content": "Die Werke des großen Lehrers der Katechetenschule von Alexandria: die Mahnrede an die Heiden, die zu Christus, dem wahren Wort, einlädt; der Erzieher, eine Anleitung zu christlichem Verhalten; und die Teppiche (Stromateis) über Glauben und wahre Erkenntnis."
 },
 "b238": {
 "content": "Bernhards Lebensbeschreibung seines Freundes, des hl. Malachias, Erzbischof von Armagh, der die Kirche in Irland reformierte und 1148 in Clairvaux in Bernhards Armen starb. Englische Übersetzung mit Anmerkungen von H. J. Lawlor (1920)."
 },
 "b239": {
-"content": "Eine kurze Abhandlung über Loslösung, Sammlung und das Ruhen des Geistes in Gott allein. Lange wurde sie unter dem Namen des hl. Albertus Magnus gedruckt, doch heute nimmt man an, dass sie später…"
+"content": "Eine kurze Abhandlung über Loslösung, Sammlung und das Ruhen des Geistes in Gott allein."
 },
 "b240": {
-"content": "Die Fragen der Summa theologiae über Religion, Andacht, Gebet sowie tätiges und beschauliches Leben, in einem Buch zusammengefasst. Thomas erklärt, was Gebet ist, warum wir beten, obwohl Gott unsere…"
+"content": "Die Fragen der Summa theologiae über Religion, Andacht, Gebet sowie tätiges und beschauliches Leben, in einem Buch zusammengefasst."
 },
 "b241": {
-"content": "Briefe, die die hl. Katharina Päpsten, Herrschern, Soldaten, Gefangenen und ihrer geistlichen Familie diktierte, glühend vor Liebe zu Christus und der Kirche, in denen sie Papst Gregor XI. drängt…"
+"content": "Briefe, die die hl. Katharina Päpsten, Herrschern, Soldaten, Gefangenen und ihrer geistlichen Familie diktierte, glühend vor Liebe zu Christus und der Kirche, in denen sie Papst Gregor XI. drängt, aus Avignon nach Rom zurückzukehren."
 },
 "b242": {
-"content": "Die Herausforderung des Jesuitenmärtyrers an die protestantischen Gelehrten Englands, auf einer geheimen Presse gedruckt und am Tag der Abschlussfeier 1581 auf den Bänken der Universitätskirche von…"
+"content": "Die Herausforderung des Jesuitenmärtyrers an die protestantischen Gelehrten Englands, auf einer geheimen Presse gedruckt und am Tag der Abschlussfeier 1581 auf den Bänken der Universitätskirche von Oxford ausgelegt."
 },
 "b243": {
-"content": "Eine schlichte, freundliche Erklärung des katholischen Glaubens, vom Erzbischof von Baltimore für amerikanische Protestanten geschrieben. Sie behandelt Kirche, Papsttum, Heilige, Sakramente und…"
+"content": "Eine schlichte, freundliche Erklärung des katholischen Glaubens, vom Erzbischof von Baltimore für amerikanische Protestanten geschrieben."
 },
 "b244": {
 "content": "Kurze Betrachtungen über die scheinbaren Widersprüche der Kirche, die zugleich menschlich und göttlich, reich und arm, im Frieden und im Krieg ist, und wie die Paradoxe Christi selbst in seinem Leib gelebt werden."
 },
 "b245": {
-"content": "Ein historischer Roman über die elisabethanische Verfolgung in Derbyshire, wo der junge Robin Audrey und Marjorie Manners ihre Heiratshoffnungen aufgeben, damit Robin Priester werden kann in einem…"
+"content": "Ein historischer Roman über die elisabethanische Verfolgung in Derbyshire, wo der junge Robin Audrey und Marjorie Manners ihre Heiratshoffnungen aufgeben, damit Robin Priester werden kann in einem Land, in dem auf die Feier der Messe die Todesstrafe steht."
 },
 "b246": {
 "content": "Ein Roman über die Auflösung der Klöster unter Heinrich VIII., der zwei Brüdern folgt, einer im Dienst Thomas Cromwells, der andere Mönch in Lewes, mit dem hl. Thomas More unter den Figuren."
 },
 "b247": {
-"content": "Ein Gegenstück zu Der Herr der Welt. Stellte jener Roman sich eine Welt vor, die sich von Christus abwendet, so entwirft dieser eine Zukunft, in der die Kirche die Gefolgschaft der Völker…"
+"content": "Ein Gegenstück zu Der Herr der Welt."
 },
 "b248": {
 "content": "Newmans Roman über Charles Reding, einen Oxforder Studenten, der inmitten der Debatten der Oxford-Bewegung langsam und unter großen persönlichen Opfern seinen Weg in die katholische Kirche findet. Kurz nach Newmans eigener Konversion geschrieben."
@@ -10093,7 +10092,7 @@ window.SANCTIFY_I18N = {
 "content": "Betrachtungen über das Leben und die Geheimnisse der Jungfrau Maria, von der Unbefleckten Empfängnis bis zur Aufnahme in den Himmel, zum Gebet durch das Jahr."
 },
 "b258": {
-"content": "Eine anschauliche Schilderung des Leidens Christi nach den Visionen der sel. Anna Katharina Emmerick, wie sie der Dichter Clemens Brentano aufschrieb. Sie hat die Frömmigkeit vieler Leser genährt…"
+"content": "Eine anschauliche Schilderung des Leidens Christi nach den Visionen der sel. Anna Katharina Emmerick, wie sie der Dichter Clemens Brentano aufschrieb."
 },
 "b259": {
 "content": "Die Geschichte der Erscheinungen der Gottesmutter vor der hl. Katharina Labouré in Paris 1830 und der Verbreitung der Wundertätigen Medaille, geschrieben von dem Lazaristenpriester, der ihr Beichtvater war."
@@ -10123,22 +10122,22 @@ window.SANCTIFY_I18N = {
 "content": "Ein klassisches katholisches Gebetbuch des späten 18. und des 19. Jahrhunderts mit täglichen Gebeten, Andachten zur Messe und zu den Sakramenten, Litaneien und Gebeten für die Feste des Jahres."
 },
 "b268": {
-"content": "Sieben kurze Andachtstraktate, erstmals 1521 von Henry Pepwell gedruckt, mit Abschnitten von Katharina von Siena, Walter Hilton, dem Verfasser der Wolke des Nichtwissens und Margery Kempe.…"
+"content": "Sieben kurze Andachtstraktate, erstmals 1521 von Henry Pepwell gedruckt, mit Abschnitten von Katharina von Siena, Walter Hilton, dem Verfasser der Wolke des Nichtwissens und Margery Kempe."
 },
 "b269": {
 "content": "Die zweite Sammlung von Geschichten über Chestertons Priesterdetektiv, der Verbrechen dank seiner in Jahren im Beichtstuhl gewonnenen Kenntnis der menschlichen Natur und der Sünde aufklärt."
 },
 "b270": {
-"content": "Der deutsche Jesuit Joseph Deharbe schrieb einen der meistverwendeten Katechismen des 19. Jahrhunderts, über Generationen in Deutschland und unter deutschsprachigen Katholiken in Amerika…"
+"content": "Der deutsche Jesuit Joseph Deharbe schrieb einen der meistverwendeten Katechismen des 19. Jahrhunderts, über Generationen in Deutschland und unter deutschsprachigen Katholiken in Amerika gelehrt."
 },
 "b271": {
-"content": "Der kürzeste der Baltimore-Katechismen, für Kinder zur Vorbereitung auf die Erstkommunion verfasst. In 33 kurzen Lektionen mit Fragen und Antworten behandelt er Gott und Schöpfung, Sünde und…"
+"content": "Der kürzeste der Baltimore-Katechismen, für Kinder zur Vorbereitung auf die Erstkommunion verfasst."
 },
 "b272": {
-"content": "Der fortgeschrittene Baltimore-Katechismus, als zweijähriger Kurs für Schüler nach der Firmung verfasst. Er enthält die Fragen von Nr. 2 und fügt viele weitere hinzu, die sie erklären, Begriffe…"
+"content": "Der fortgeschrittene Baltimore-Katechismus, als zweijähriger Kurs für Schüler nach der Firmung verfasst."
 },
 "b273": {
-"content": "Für Katecheten und ältere Schüler geschrieben und oft Baltimore-Katechismus Nr. 4 genannt. Sie geht den Katechismus Frage für Frage durch und erklärt jede Antwort in einfachen Worten mit Beispielen…"
+"content": "Für Katecheten und ältere Schüler geschrieben und oft Baltimore-Katechismus Nr. 4 genannt. Sie geht den Katechismus Frage für Frage durch und erklärt jede Antwort in einfachen Worten mit Beispielen aus dem Alltag."
 },
 "bib1": {
 "content": "Erzählt vom Ursprung der Welt, vom Fall des Menschen und vom Bund Gottes mit den Erzvätern Abraham, Isaak und Jakob und endet mit der Familie Josefs, die sich in Ägypten niedergelassen hat."
@@ -10360,976 +10359,976 @@ window.SANCTIFY_I18N = {
 "content": "Apokalyptische Visionen eines kosmischen Kampfes und des endgültigen Sieges Gottes, die einer verfolgten Kirche Hoffnung und Ausdauer schenken."
 },
 "h1": {
-"content": "Das von Kaiser Konstantin einberufene Erste Konzil von Nizäa war das erste ökumenische Konzil der Kirche. Es trat vor allem wegen des arianischen Streits zusammen, der die Gottheit Christi in Frage…"
+"content": "Das von Kaiser Konstantin einberufene Erste Konzil von Nizäa war das erste ökumenische Konzil der Kirche."
 },
 "h2": {
-"content": "Der hl. Benedikt von Nursia gründete das Kloster Montecassino und schrieb eine Regel für das klösterliche Leben, die Gebet, Handarbeit und Gemeinschaftsleben unter dem Leitwort ora et labora, „bete…"
+"content": "Der hl. Benedikt von Nursia gründete das Kloster Montecassino und schrieb eine Regel für das klösterliche Leben, die Gebet, Handarbeit und Gemeinschaftsleben unter dem Leitwort ora et labora, „bete und arbeite“, ins Gleichgewicht bringt."
 },
 "h3": {
-"content": "Lange angestaute Spannungen zwischen der lateinischsprachigen Kirche mit Zentrum Rom und der griechischsprachigen Kirche mit Zentrum Konstantinopel entluden sich 1054, als der Legat Papst Leos IX.…"
+"content": "Lange angestaute Spannungen zwischen der lateinischsprachigen Kirche mit Zentrum Rom und der griechischsprachigen Kirche mit Zentrum Konstantinopel entluden sich 1054, als der Legat Papst Leos IX. und Patriarch Michael Kerullarios einander exkommunizierten."
 },
 "h4": {
-"content": "Als Antwort auf die protestantische Reformation einberufen, tagte das Konzil von Trient mit Unterbrechungen achtzehn Jahre lang, um die katholische Lehre zu klären und die kirchliche Disziplin zu…"
+"content": "Als Antwort auf die protestantische Reformation einberufen, tagte das Konzil von Trient mit Unterbrechungen achtzehn Jahre lang, um die katholische Lehre zu klären und die kirchliche Disziplin zu reformieren."
 },
 "h5": {
-"content": "Von Papst Johannes XXIII. einberufen und unter Paul VI. abgeschlossen, sollte das Zweite Vatikanische Konzil das Verhältnis der Kirche zur modernen Welt erneuern. Es verabschiedete sechzehn Dokumente…"
+"content": "Von Papst Johannes XXIII. einberufen und unter Paul VI. abgeschlossen, sollte das Zweite Vatikanische Konzil das Verhältnis der Kirche zur modernen Welt erneuern."
 },
 "h6": {
-"content": "Fünfzig Tage nach der Auferstehung kam der Heilige Geist auf die Apostel herab, die mit Maria in Jerusalem versammelt waren. Nach Apostelgeschichte 2 predigte Petrus vor Scharen von Pilgern aus der…"
+"content": "Fünfzig Tage nach der Auferstehung kam der Heilige Geist auf die Apostel herab, die mit Maria in Jerusalem versammelt waren."
 },
 "h7": {
-"content": "Als Heiden in die Kirche aufgenommen wurden, entstand der Streit, ob sie sich beschneiden lassen und das ganze mosaische Gesetz halten müssten. Paulus und Barnabas zogen nach Jerusalem, wo die…"
+"content": "Als Heiden in die Kirche aufgenommen wurden, entstand der Streit, ob sie sich beschneiden lassen und das ganze mosaische Gesetz halten müssten."
 },
 "h8": {
-"content": "Etwa ein Jahrzehnt lang reiste Paulus Tausende Kilometer durch Kleinasien, Makedonien und Griechenland und gründete Gemeinden in Städten wie Philippi, Thessalonich, Korinth und Ephesus.\n\nSeine Briefe…"
+"content": "Etwa ein Jahrzehnt lang reiste Paulus Tausende Kilometer durch Kleinasien, Makedonien und Griechenland und gründete Gemeinden in Städten wie Philippi, Thessalonich, Korinth und Ephesus."
 },
 "h9": {
-"content": "Nachdem 64 ein großer Brand Rom verwüstet hatte, gab Kaiser Nero den Christen die Schuld und löste die erste kaiserliche Verfolgung aus. Der Historiker Tacitus berichtet von Christen, die von Hunden…"
+"content": "Nachdem 64 ein großer Brand Rom verwüstet hatte, gab Kaiser Nero den Christen die Schuld und löste die erste kaiserliche Verfolgung aus."
 },
 "h10": {
-"content": "Während des jüdischen Aufstands gegen Rom belagerten die Legionen des Titus Jerusalem und zerstörten im Jahr 70 den Zweiten Tempel; so erfüllte sich Jesu Wort, dass kein Stein auf dem anderen bleiben…"
+"content": "Während des jüdischen Aufstands gegen Rom belagerten die Legionen des Titus Jerusalem und zerstörten im Jahr 70 den Zweiten Tempel; so erfüllte sich Jesu Wort, dass kein Stein auf dem anderen bleiben werde."
 },
 "h11": {
-"content": "Die 27 Bücher des Neuen Testaments entstanden etwa zwischen 50 und 100. Zuerst kamen die Paulusbriefe, dann die Evangelien nach Markus, Matthäus und Lukas und zuletzt das Johannesevangelium und die…"
+"content": "Die 27 Bücher des Neuen Testaments entstanden etwa zwischen 50 und 100. Zuerst kamen die Paulusbriefe, dann die Evangelien nach Markus, Matthäus und Lukas und zuletzt das Johannesevangelium und die Offenbarung."
 },
 "h12": {
-"content": "Zweieinhalb Jahrhunderte lang war das Christentum im Römischen Reich eine verbotene Religion. Die Verfolgung war zunächst vereinzelt und örtlich, wurde aber unter Decius (250) und Valerian (257–258)…"
+"content": "Zweieinhalb Jahrhunderte lang war das Christentum im Römischen Reich eine verbotene Religion."
 },
 "h13": {
-"content": "Um 270 verschenkte der hl. Antonius von Ägypten seinen Besitz und zog sich in die Wüste zurück. Tausende folgten ihm und lebten als Einsiedler oder in Gemeinschaften, die der hl. Pachomius…"
+"content": "Um 270 verschenkte der hl. Antonius von Ägypten seinen Besitz und zog sich in die Wüste zurück. Tausende folgten ihm und lebten als Einsiedler oder in Gemeinschaften, die der hl. Pachomius ordnete."
 },
 "h14": {
-"content": "Nach seinem Sieg an der Milvischen Brücke 312, den er dem Gott der Christen zuschrieb, vereinbarte Kaiser Konstantin mit seinem Mitkaiser Licinius religiöse Duldung im ganzen Reich.\n\nChristen durften…"
+"content": "Nach seinem Sieg an der Milvischen Brücke 312, den er dem Gott der Christen zuschrieb, vereinbarte Kaiser Konstantin mit seinem Mitkaiser Licinius religiöse Duldung im ganzen Reich."
 },
 "h15": {
-"content": "Das zweite ökumenische Konzil, von Kaiser Theodosius I. einberufen, bekräftigte nach Jahrzehnten des arianischen Streits den Glauben von Nizäa. Auf die Theologie der kappadokischen Väter gestützt…"
+"content": "Das zweite ökumenische Konzil, von Kaiser Theodosius I. einberufen, bekräftigte nach Jahrzehnten des arianischen Streits den Glauben von Nizäa."
 },
 "h16": {
-"content": "Im Auftrag von Papst Damasus I. begann der hl. Hieronymus 382, die lateinischen Evangelien zu überarbeiten, und übersetzte dann jahrelang in Betlehem das Alte Testament unmittelbar aus dem…"
+"content": "Im Auftrag von Papst Damasus I. begann der hl. Hieronymus 382, die lateinischen Evangelien zu überarbeiten, und übersetzte dann jahrelang in Betlehem das Alte Testament unmittelbar aus dem Hebräischen."
 },
 "h17": {
-"content": "Das Konzil von Ephesus (431) verwarf die Lehre des Nestorius und bekräftigte, dass Maria Theotokos ist, „Gottesgebärerin“, weil das Kind, das sie gebar, wahrhaft Gott ist.\n\nDas Konzil von Chalkedon…"
+"content": "Das Konzil von Ephesus (431) verwarf die Lehre des Nestorius und bekräftigte, dass Maria Theotokos ist, „Gottesgebärerin“, weil das Kind, das sie gebar, wahrhaft Gott ist."
 },
 "h18": {
-"content": "Im 5. Jahrhundert ließen sich germanische Völker im ganzen Westreich nieder. Rom wurde 410 von den Westgoten geplündert, was Augustinus veranlasste, Der Gottesstaat zu schreiben, und 455 erneut von…"
+"content": "Im 5. Jahrhundert ließen sich germanische Völker im ganzen Westreich nieder. Rom wurde 410 von den Westgoten geplündert, was Augustinus veranlasste, Der Gottesstaat zu schreiben, und 455 erneut von den Vandalen."
 },
 "h19": {
-"content": "Chlodwig, König der Franken, wurde vom hl. Remigius in Reims getauft, wahrscheinlich um 496, ermutigt von seiner christlichen Frau, der hl. Chlothilde. Anders als die meisten germanischen Herrscher…"
+"content": "Chlodwig, König der Franken, wurde vom hl. Remigius in Reims getauft, wahrscheinlich um 496, ermutigt von seiner christlichen Frau, der hl. Chlothilde."
 },
 "h20": {
-"content": "590 inmitten von Pest und Invasionen zum Papst gewählt, ordnete Gregor die Armenfürsorge und Verwaltung der Kirche neu. 597 sandte er den hl. Augustinus von Canterbury mit einer Schar Mönche zu den…"
+"content": "590 inmitten von Pest und Invasionen zum Papst gewählt, ordnete Gregor die Armenfürsorge und Verwaltung der Kirche neu. 597 sandte er den hl. Augustinus von Canterbury mit einer Schar Mönche zu den Angelsachsen."
 },
 "h21": {
-"content": "Innerhalb eines Jahrhunderts nach Mohammeds Tod 632 eroberten arabische Heere das Heilige Land, Syrien, Ägypten, Nordafrika und den größten Teil Spaniens, Länder, die zu den ältesten Zentren des…"
+"content": "Innerhalb eines Jahrhunderts nach Mohammeds Tod 632 eroberten arabische Heere das Heilige Land, Syrien, Ägypten, Nordafrika und den größten Teil Spaniens, Länder, die zu den ältesten Zentren des Christentums gehörten."
 },
 "h22": {
-"content": "726 begann der byzantinische Kaiser Leo III. einen Feldzug gegen religiöse Bilder, die manche für Götzendienst hielten. Ikonen wurden zerstört und ihre Verteidiger verfolgt.\n\nDas Zweite Konzil von…"
+"content": "726 begann der byzantinische Kaiser Leo III. einen Feldzug gegen religiöse Bilder, die manche für Götzendienst hielten. Ikonen wurden zerstört und ihre Verteidiger verfolgt."
 },
 "h23": {
-"content": "Am Weihnachtstag 800 krönte Papst Leo III. Karl den Großen, den König der Franken, im Petersdom zum Kaiser. Damit entstand ein westliches Kaiserreich im Bund mit dem Papsttum.\n\nKarl förderte die…"
+"content": "Am Weihnachtstag 800 krönte Papst Leo III. Karl den Großen, den König der Franken, im Petersdom zum Kaiser. Damit entstand ein westliches Kaiserreich im Bund mit dem Papsttum."
 },
 "h24": {
-"content": "Herzog Wilhelm von Aquitanien gründete 910 die Benediktinerabtei Cluny in Burgund und stellte sie unmittelbar unter den Schutz des Papstes, außerhalb der Gewalt örtlicher Herren und Bischöfe.\n\nCluny…"
+"content": "Herzog Wilhelm von Aquitanien gründete 910 die Benediktinerabtei Cluny in Burgund und stellte sie unmittelbar unter den Schutz des Papstes, außerhalb der Gewalt örtlicher Herren und Bischöfe."
 },
 "h25": {
-"content": "Fürst Wladimir von Kiew ließ sich 988 taufen und ordnete die Massentaufe seines Volkes im Dnjepr an. Laut der Chronik berichteten seine Gesandten nach dem Besuch der Hagia Sophia in Konstantinopel…"
+"content": "Fürst Wladimir von Kiew ließ sich 988 taufen und ordnete die Massentaufe seines Volkes im Dnjepr an. Laut der Chronik berichteten seine Gesandten nach dem Besuch der Hagia Sophia in Konstantinopel, sie hätten nicht gewusst, ob sie im Himmel oder auf Erden seien."
 },
 "h26": {
-"content": "Papst Gregor VII. bemühte sich, die Kirche von der Herrschaft der Laien zu befreien, den Kauf und Verkauf kirchlicher Ämter zu bekämpfen und den Zölibat der Geistlichen durchzusetzen. Sein Anspruch…"
+"content": "Papst Gregor VII. bemühte sich, die Kirche von der Herrschaft der Laien zu befreien, den Kauf und Verkauf kirchlicher Ämter zu bekämpfen und den Zölibat der Geistlichen durchzusetzen."
 },
 "h27": {
-"content": "1095 rief Papst Urban II. die Ritter des Westens auf, dem Byzantinischen Reich zu helfen und Jerusalem zurückzugewinnen. Der Erste Kreuzzug nahm die Stadt 1099 unter schrecklichen Massakern ein.…"
+"content": "1095 rief Papst Urban II. die Ritter des Westens auf, dem Byzantinischen Reich zu helfen und Jerusalem zurückzugewinnen. Der Erste Kreuzzug nahm die Stadt 1099 unter schrecklichen Massakern ein."
 },
 "h28": {
-"content": "Aus den Domschulen entstanden die ersten Universitäten in Bologna, Paris und Oxford. Gelehrte wie Anselm, Petrus Lombardus, Albertus Magnus, Thomas von Aquin und Bonaventura nutzten die Logik und die…"
+"content": "Aus den Domschulen entstanden die ersten Universitäten in Bologna, Paris und Oxford."
 },
 "h29": {
-"content": "Die Bruderschaft des hl. Franz von Assisi wurde 1209 bestätigt, der Predigerorden des hl. Dominikus 1216. Anders als Mönche, die an ein Kloster gebunden sind, lebten diese Brüder in Armut…"
+"content": "Die Bruderschaft des hl. Franz von Assisi wurde 1209 bestätigt, der Predigerorden des hl. Dominikus 1216."
 },
 "h30": {
-"content": "Das von Papst Innozenz III. einberufene Vierte Laterankonzil war das größte Konzil des Mittelalters. Es definierte die Realpräsenz mit dem Wort „Transsubstantiation“.\n\nEs verpflichtete die Katholiken…"
+"content": "Das von Papst Innozenz III. einberufene Vierte Laterankonzil war das größte Konzil des Mittelalters."
 },
 "h31": {
-"content": "Inmitten der Gewalt in Italien und unter dem Druck der französischen Krone ließ sich Papst Clemens V. 1309 in Avignon nieder. Sieben Päpste, alle Franzosen, regierten von dort fast siebzig Jahre…"
+"content": "Inmitten der Gewalt in Italien und unter dem Druck der französischen Krone ließ sich Papst Clemens V. 1309 in Avignon nieder. Sieben Päpste, alle Franzosen, regierten von dort fast siebzig Jahre lang."
 },
 "h32": {
-"content": "Nach dem Tod Gregors XI. führte eine umstrittene Wahl zu zwei rivalisierenden Päpsten, einem in Rom und einem in Avignon. Ein Versuch, die Krise 1409 in Pisa zu lösen, brachte einen dritten Anwärter…"
+"content": "Nach dem Tod Gregors XI. führte eine umstrittene Wahl zu zwei rivalisierenden Päpsten, einem in Rom und einem in Avignon. Ein Versuch, die Krise 1409 in Pisa zu lösen, brachte einen dritten Anwärter hervor."
 },
 "h33": {
-"content": "Als das Byzantinische Reich von den osmanischen Türken bedroht war, trafen sich griechische und lateinische Bischöfe in Ferrara und Florenz und unterzeichneten 1439 ein Unionsdekret. Es folgten…"
+"content": "Als das Byzantinische Reich von den osmanischen Türken bedroht war, trafen sich griechische und lateinische Bischöfe in Ferrara und Florenz und unterzeichneten 1439 ein Unionsdekret."
 },
 "h34": {
-"content": "Nach der Fahrt des Kolumbus 1492 brachten spanische und portugiesische Missionare den Glauben nach Amerika. Ordensleute wie Bartolomé de las Casas prangerten die brutale Behandlung der indigenen…"
+"content": "Nach der Fahrt des Kolumbus 1492 brachten spanische und portugiesische Missionare den Glauben nach Amerika."
 },
 "h35": {
-"content": "Am 31. Oktober 1517 verbreitete der Augustinermönch Martin Luther seine 95 Thesen gegen den Ablasshandel. Der Streit wuchs zum Bruch mit Rom über Autorität, Rechtfertigung und Sakramente.\n\nInnerhalb…"
+"content": "Am 31. Oktober 1517 verbreitete der Augustinermönch Martin Luther seine 95 Thesen gegen den Ablasshandel. Der Streit wuchs zum Bruch mit Rom über Autorität, Rechtfertigung und Sakramente."
 },
 "h36": {
-"content": "Als Papst Clemens VII. sich weigerte, die Ehe Heinrichs VIII. mit Katharina von Aragón zu annullieren, verabschiedete das Parlament 1534 die Suprematsakte, die den König zum Oberhaupt der Kirche in…"
+"content": "Als Papst Clemens VII. sich weigerte, die Ehe Heinrichs VIII. mit Katharina von Aragón zu annullieren, verabschiedete das Parlament 1534 die Suprematsakte, die den König zum Oberhaupt der Kirche in England machte."
 },
 "h37": {
-"content": "Papst Paul III. bestätigte 1540 die Gesellschaft Jesu des hl. Ignatius von Loyola. Die Jesuiten gründeten Schulen und Universitäten in ganz Europa und sandten Missionare wie den hl. Franz Xaver nach…"
+"content": "Papst Paul III. bestätigte 1540 die Gesellschaft Jesu des hl. Ignatius von Loyola."
 },
 "h38": {
-"content": "Am 7. Oktober 1571 besiegte die Flotte der von Papst Pius V. gebildeten Heiligen Liga die osmanische Flotte vor der Küste Griechenlands und hielt die osmanische Ausbreitung zur See im Mittelmeer…"
+"content": "Am 7. Oktober 1571 besiegte die Flotte der von Papst Pius V. gebildeten Heiligen Liga die osmanische Flotte vor der Küste Griechenlands und hielt die osmanische Ausbreitung zur See im Mittelmeer auf."
 },
 "h39": {
-"content": "Die Revolution beschlagnahmte das Kirchengut, löste die Orden auf und verlangte 1790 von den Priestern einen Eid auf den Staat. Tausende Priester, Ordensleute und Laien, die sich weigerten, wurden…"
+"content": "Die Revolution beschlagnahmte das Kirchengut, löste die Orden auf und verlangte 1790 von den Priestern einen Eid auf den Staat."
 },
 "h40": {
-"content": "Am 8. Dezember 1854 definierte Papst Pius IX. feierlich, dass die Jungfrau Maria vom ersten Augenblick ihrer Empfängnis an von der Erbsünde bewahrt blieb.\n\nVier Jahre später erschien Maria in Lourdes…"
+"content": "Am 8. Dezember 1854 definierte Papst Pius IX. feierlich, dass die Jungfrau Maria vom ersten Augenblick ihrer Empfängnis an von der Erbsünde bewahrt blieb."
 },
 "h41": {
-"content": "Papst Pius IX. berief 1869 das zwanzigste ökumenische Konzil ein. Seine Konstitution Dei Filius lehrte die Harmonie von Glaube und Vernunft, und Pastor Aeternus definierte den päpstlichen Primat und…"
+"content": "Papst Pius IX. berief 1869 das zwanzigste ökumenische Konzil ein."
 },
 "h42": {
-"content": "Angesichts der Not der Industriellen Revolution veröffentlichte Papst Leo XIII. Rerum Novarum „über die Arbeiterfrage“. Er verteidigte das Privateigentum und lehnte den Sozialismus ab, bestand aber…"
+"content": "Angesichts der Not der Industriellen Revolution veröffentlichte Papst Leo XIII."
 },
 "h43": {
-"content": "Von Mai bis Oktober 1917 erschien die Jungfrau Maria in Fatima in Portugal sechsmal drei Hirtenkindern, Lúcia dos Santos und ihren Vettern Francisco und Jacinta Marto. Sie bat um das tägliche…"
+"content": "Von Mai bis Oktober 1917 erschien die Jungfrau Maria in Fatima in Portugal sechsmal drei Hirtenkindern, Lúcia dos Santos und ihren Vettern Francisco und Jacinta Marto."
 },
 "h44": {
-"content": "Seit 1870 betrachteten sich die Päpste als Gefangene im Vatikan. 1929 unterzeichneten der Heilige Stuhl und Italien die Lateranverträge, die die Vatikanstadt als unabhängigen souveränen Staat…"
+"content": "Seit 1870 betrachteten sich die Päpste als Gefangene im Vatikan. 1929 unterzeichneten der Heilige Stuhl und Italien die Lateranverträge, die die Vatikanstadt als unabhängigen souveränen Staat anerkannten."
 },
 "h45": {
-"content": "Die Enzyklika Pius’ XI. Mit brennender Sorge (1937), nach Deutschland geschmuggelt und von den Kanzeln verlesen, verurteilte die NS-Ideologie. Während des Krieges versteckte die Kirche viele Juden in…"
+"content": "Die Enzyklika Pius’ XI. Mit brennender Sorge (1937), nach Deutschland geschmuggelt und von den Kanzeln verlesen, verurteilte die NS-Ideologie."
 },
 "h46": {
-"content": "Am 1. November 1950 definierte Papst Pius XII. feierlich, dass die Jungfrau Maria nach Vollendung ihres irdischen Lebens mit Leib und Seele in die himmlische Herrlichkeit aufgenommen wurde.\n\nEs war…"
+"content": "Am 1. November 1950 definierte Papst Pius XII. feierlich, dass die Jungfrau Maria nach Vollendung ihres irdischen Lebens mit Leib und Seele in die himmlische Herrlichkeit aufgenommen wurde."
 },
 "h47": {
-"content": "Karol Wojtyła aus Krakau wurde 1978 als erster nichtitalienischer Papst seit 455 Jahren gewählt. Sein erster Besuch im kommunistischen Polen 1979 beflügelte die Solidarność-Bewegung, die 1989 zum…"
+"content": "Karol Wojtyła aus Krakau wurde 1978 als erster nichtitalienischer Papst seit 455 Jahren gewählt."
 },
 "h48": {
-"content": "Von der Bischofssynode 1985 erbeten und unter der Leitung von Kardinal Joseph Ratzinger erarbeitet, wurde der Katechismus 1992 von Johannes Paul II. veröffentlicht; die maßgebliche lateinische…"
+"content": "Von der Bischofssynode 1985 erbeten und unter der Leitung von Kardinal Joseph Ratzinger erarbeitet, wurde der Katechismus 1992 von Johannes Paul II. veröffentlicht; die maßgebliche lateinische Ausgabe folgte 1997."
 },
 "h49": {
-"content": "Kardinal Joseph Ratzinger wurde 2005 als Benedikt XVI. gewählt. 2013 trat er als erster Papst seit fast 600 Jahren zurück. Sein Nachfolger, Jorge Mario Bergoglio aus Buenos Aires, nahm den Namen…"
+"content": "Kardinal Joseph Ratzinger wurde 2005 als Benedikt XVI. gewählt. 2013 trat er als erster Papst seit fast 600 Jahren zurück."
 },
 "h50": {
-"content": "Nach alter spanischer Überlieferung erschien die Jungfrau Maria dem hl. Jakobus dem Älteren, als er über die geringen Erfolge seiner Predigt in Spanien entmutigt war. Sie soll auf einer Jaspissäule…"
+"content": "Nach alter spanischer Überlieferung erschien die Jungfrau Maria dem hl. Jakobus dem Älteren, als er über die geringen Erfolge seiner Predigt in Spanien entmutigt war."
 },
 "h51": {
-"content": "Der Überlieferung nach hatte die sächsische Adlige Richeldis de Faverches 1061 in Walsingham in Norfolk eine Vision der Jungfrau Maria. Ihr wurde das Haus in Nazaret gezeigt, in dem die Verkündigung…"
+"content": "Der Überlieferung nach hatte die sächsische Adlige Richeldis de Faverches 1061 in Walsingham in Norfolk eine Vision der Jungfrau Maria."
 },
 "h52": {
-"content": "Nach karmelitischer Überlieferung erschien die Jungfrau Maria 1251 dem hl. Simon Stock, dem Generalprior der Karmeliten, in Cambridge in England. Sie soll ihm das braune Skapulier als Zeichen ihres…"
+"content": "Nach karmelitischer Überlieferung erschien die Jungfrau Maria 1251 dem hl. Simon Stock, dem Generalprior der Karmeliten, in Cambridge in England."
 },
 "h53": {
-"content": "Im Dezember 1531 erschien die Jungfrau Maria viermal dem hl. Juan Diego, einem bekehrten Indigenen, auf dem Hügel Tepeyac vor Mexiko-Stadt. Sie sprach zu ihm in seiner Muttersprache Nahuatl und bat…"
+"content": "Im Dezember 1531 erschien die Jungfrau Maria viermal dem hl. Juan Diego, einem bekehrten Indigenen, auf dem Hügel Tepeyac vor Mexiko-Stadt. Sie sprach zu ihm in seiner Muttersprache Nahuatl und bat um eine Kirche."
 },
 "h54": {
-"content": "In den französischen Alpen erschien die Jungfrau Maria ab 1664 der armen, ungebildeten Hirtin Benoîte Rencurel, nach ihrem Bericht über mehr als fünfzig Jahre hinweg. Maria bat sie, eine Kirche und…"
+"content": "In den französischen Alpen erschien die Jungfrau Maria ab 1664 der armen, ungebildeten Hirtin Benoîte Rencurel, nach ihrem Bericht über mehr als fünfzig Jahre hinweg."
 },
 "h55": {
-"content": "1830 sah die hl. Katharina Labouré, eine Novizin der Barmherzigen Schwestern, mehrmals die Jungfrau Maria in der Kapelle ihres Klosters in der Rue du Bac in Paris. Maria zeigte ihr den Entwurf einer…"
+"content": "1830 sah die hl. Katharina Labouré, eine Novizin der Barmherzigen Schwestern, mehrmals die Jungfrau Maria in der Kapelle ihres Klosters in der Rue du Bac in Paris."
 },
 "h56": {
-"content": "Am 19. September 1846 sahen zwei junge Hirten, Maximin Giraud und Mélanie Calvat, hoch in den französischen Alpen eine weinende Frau, die auf einem Stein saß. Sie sprach von ihrem Schmerz über die…"
+"content": "Am 19. September 1846 sahen zwei junge Hirten, Maximin Giraud und Mélanie Calvat, hoch in den französischen Alpen eine weinende Frau, die auf einem Stein saß."
 },
 "h57": {
-"content": "Zwischen dem 11. Februar und dem 16. Juli 1858 sah die vierzehnjährige hl. Bernadette Soubirous achtzehnmal eine junge Dame in der Grotte von Massabielle bei Lourdes. Die Dame bat um Gebet und Buße…"
+"content": "Zwischen dem 11. Februar und dem 16. Juli 1858 sah die vierzehnjährige hl. Bernadette Soubirous achtzehnmal eine junge Dame in der Grotte von Massabielle bei Lourdes."
 },
 "h58": {
-"content": "Im Oktober 1859 sah die junge belgische Einwanderin Adele Brise bei Green Bay in Wisconsin eine weiß gekleidete Frau. Die Frau bat sie, für die Sünder zu beten und die Kinder in diesem wilden Land zu…"
+"content": "Im Oktober 1859 sah die junge belgische Einwanderin Adele Brise bei Green Bay in Wisconsin eine weiß gekleidete Frau."
 },
 "h59": {
-"content": "Am Abend des 17. Januar 1871, während des Deutsch-Französischen Krieges, als preußische Truppen sich dem Dorf Pontmain näherten, sahen mehrere Kinder die Jungfrau Maria am Nachthimmel. Sie trug ein…"
+"content": "Am Abend des 17. Januar 1871, während des Deutsch-Französischen Krieges, als preußische Truppen sich dem Dorf Pontmain näherten, sahen mehrere Kinder die Jungfrau Maria am Nachthimmel."
 },
 "h60": {
-"content": "Am regnerischen Abend des 21. August 1879 sahen fünfzehn Dorfbewohner von Knock im County Mayo an der Giebelwand ihrer Pfarrkirche eine stille Erscheinung. Sie zeigte die Jungfrau Maria, den hl.…"
+"content": "Am regnerischen Abend des 21. August 1879 sahen fünfzehn Dorfbewohner von Knock im County Mayo an der Giebelwand ihrer Pfarrkirche eine stille Erscheinung."
 },
 "h61": {
-"content": "Zwischen November 1932 und Januar 1933 berichteten fünf Kinder in Beauraing in Belgien von 33 Erscheinungen der Jungfrau Maria nahe dem Garten einer Klosterschule. Sie zeigte ihnen ein goldenes Herz…"
+"content": "Zwischen November 1932 und Januar 1933 berichteten fünf Kinder in Beauraing in Belgien von 33 Erscheinungen der Jungfrau Maria nahe dem Garten einer Klosterschule."
 },
 "h62": {
-"content": "Wenige Wochen nach Beauraing sah die elfjährige Mariette Beco achtmal eine Frau in Weiß nahe dem Elternhaus in Banneux in Belgien. Die Frau nannte sich die „Jungfrau der Armen“, führte Mariette zu…"
+"content": "Wenige Wochen nach Beauraing sah die elfjährige Mariette Beco achtmal eine Frau in Weiß nahe dem Elternhaus in Banneux in Belgien."
 },
 "h63": {
-"content": "1973 berichtete Schwester Agnes Katsuko Sasagawa, eine gehörlose Ordensfrau in Akita in Japan, von Botschaften der Jungfrau Maria, die zu Gebet, Buße und Sühne mit dem Rosenkranz aufriefen. Eine…"
+"content": "1973 berichtete Schwester Agnes Katsuko Sasagawa, eine gehörlose Ordensfrau in Akita in Japan, von Botschaften der Jungfrau Maria, die zu Gebet, Buße und Sühne mit dem Rosenkranz aufriefen."
 },
 "h64": {
-"content": "Ab November 1981 berichteten mehrere Schülerinnen einer Mädchenschule in Kibeho in Ruanda von Erscheinungen der Jungfrau Maria, die sich „Mutter des Wortes“ nannte. Sie rief zu Umkehr, Gebet und zum…"
+"content": "Ab November 1981 berichteten mehrere Schülerinnen einer Mädchenschule in Kibeho in Ruanda von Erscheinungen der Jungfrau Maria, die sich „Mutter des Wortes“ nannte."
 },
 "h65": {
-"content": "Seit Juni 1981 berichten mehrere Seher im Dorf Medjugorje in Bosnien und Herzegowina von fortwährenden Botschaften der Jungfrau Maria unter dem Titel „Königin des Friedens“. Millionen Pilger kamen…"
+"content": "Seit Juni 1981 berichten mehrere Seher im Dorf Medjugorje in Bosnien und Herzegowina von fortwährenden Botschaften der Jungfrau Maria unter dem Titel „Königin des Friedens“. Millionen Pilger kamen dorthin, und viele berichten von Bekehrungen, Beichten und Berufungen."
 },
 "h66": {
-"content": "Berichte über Erscheinungen werden zuerst vom Ortsbischof untersucht. Geprüft werden die Übereinstimmung mit der Lehre, der Charakter der Seher, bleibende geistliche Früchte und etwaige Heilungen.…"
+"content": "Berichte über Erscheinungen werden zuerst vom Ortsbischof untersucht. Geprüft werden die Übereinstimmung mit der Lehre, der Charakter der Seher, bleibende geistliche Früchte und etwaige Heilungen."
 },
 "h67": {
-"content": "Als Junge von Plünderern verschleppt und in Irland versklavt, floh Patrick nach Britannien und kehrte später als Bischof zurück, der Überlieferung nach 432. Er predigte auf der ganzen Insel und…"
+"content": "Als Junge von Plünderern verschleppt und in Irland versklavt, floh Patrick nach Britannien und kehrte später als Bischof zurück, der Überlieferung nach 432. Er predigte auf der ganzen Insel und weihte Geistliche."
 },
 "h68": {
-"content": "Galileo Galileis Entdeckungen mit dem Fernrohr stützten die Sicht des Kopernikus, dass die Erde um die Sonne kreist. Nach Jahren des Streits verurteilte ihn die römische Inquisition 1633, weil er den…"
+"content": "Galileo Galileis Entdeckungen mit dem Fernrohr stützten die Sicht des Kopernikus, dass die Erde um die Sonne kreist."
 },
 "h69": {
-"content": "Unter dem Druck der katholischen Monarchien Portugal, Frankreich und Spanien, die die Jesuiten bereits aus ihren Gebieten vertrieben hatten, hob Papst Clemens XIV. 1773 die Gesellschaft Jesu auf.…"
+"content": "Unter dem Druck der katholischen Monarchien Portugal, Frankreich und Spanien, die die Jesuiten bereits aus ihren Gebieten vertrieben hatten, hob Papst Clemens XIV. 1773 die Gesellschaft Jesu auf."
 },
 "h70": {
-"content": "Eine Gruppe anglikanischer Geistlicher in Oxford, darunter John Henry Newman, John Keble und Edward Pusey, wollte das katholische Erbe der Kirche von England wiedergewinnen: die apostolische…"
+"content": "Eine Gruppe anglikanischer Geistlicher in Oxford, darunter John Henry Newman, John Keble und Edward Pusey, wollte das katholische Erbe der Kirche von England wiedergewinnen: die apostolische Sukzession, die Sakramente und die Kirchenväter."
 },
 "h71": {
-"content": "Nachdem das Christentum in Japan Anfang des 17. Jahrhunderts verboten worden war, bewahrten Tausende Gläubige ihren Glauben über zwei Jahrhunderte lang im Verborgenen, ohne Priester. Sie tauften ihre…"
+"content": "Nachdem das Christentum in Japan Anfang des 17. Jahrhunderts verboten worden war, bewahrten Tausende Gläubige ihren Glauben über zwei Jahrhunderte lang im Verborgenen, ohne Priester."
 },
 "h72": {
-"content": "Als die mexikanische Regierung die antiklerikalen Gesetze streng durchsetzte, wies sie ausländische Priester aus, schloss Kirchen und verbot den öffentlichen Gottesdienst. Daraufhin erhoben sich…"
+"content": "Als die mexikanische Regierung die antiklerikalen Gesetze streng durchsetzte, wies sie ausländische Priester aus, schloss Kirchen und verbot den öffentlichen Gottesdienst."
 },
 "h73": {
-"content": "Nach Jahren der Suche in der Philosophie und in der Sekte der Manichäer saß der glänzende Lehrer Augustinus weinend in einem Garten in Mailand, als er eine Kinderstimme singen hörte: „Nimm und lies.“…"
+"content": "Nach Jahren der Suche in der Philosophie und in der Sekte der Manichäer saß der glänzende Lehrer Augustinus weinend in einem Garten in Mailand, als er eine Kinderstimme singen hörte: „Nimm und lies.“ Er schlug den Brief des Paulus an die Römer auf und las die Aufforderung, den Herrn Jesus Christus anzuziehen."
 },
 "h74": {
-"content": "Regionalsynoden in Nordafrika, in Hippo 393 und in Karthago 397, stellten eine Liste der biblischen Bücher auf, die der heutigen katholischen Bibel entspricht, einschließlich der deuterokanonischen…"
+"content": "Regionalsynoden in Nordafrika, in Hippo 393 und in Karthago 397, stellten eine Liste der biblischen Bücher auf, die der heutigen katholischen Bibel entspricht, einschließlich der deuterokanonischen Bücher des Alten Testaments."
 },
 "h75": {
-"content": "Die Zweite Synode von Orange in Südgallien beendete einen langen Streit über den „Semipelagianismus“, die Vorstellung, der erste Schritt zu Gott komme allein aus menschlicher Anstrengung. Gestützt…"
+"content": "Die Zweite Synode von Orange in Südgallien beendete einen langen Streit über den „Semipelagianismus“, die Vorstellung, der erste Schritt zu Gott komme allein aus menschlicher Anstrengung."
 },
 "h76": {
-"content": "Von den Langobarden bedroht, überquerte Papst Stephan II. die Alpen, um Pippin den Jüngeren, den König der Franken, um Hilfe zu bitten. Pippin besiegte die Langobarden und übertrug dem Papst die…"
+"content": "Von den Langobarden bedroht, überquerte Papst Stephan II. die Alpen, um Pippin den Jüngeren, den König der Franken, um Hilfe zu bitten."
 },
 "h77": {
-"content": "Auf der Suche nach strengerer Befolgung der Regel des hl. Benedikt gründeten der hl. Robert von Molesme, der hl. Alberich und der hl. Stephan Harding ein neues Kloster in Cîteaux in Burgund. Die…"
+"content": "Auf der Suche nach strengerer Befolgung der Regel des hl. Benedikt gründeten der hl. Robert von Molesme, der hl. Alberich und der hl. Stephan Harding ein neues Kloster in Cîteaux in Burgund."
 },
 "h78": {
-"content": "Am 29. Dezember 1170 ermordeten vier Ritter König Heinrichs II. Erzbischof Thomas Becket in der Kathedrale von Canterbury nach einem langen Streit um die Freiheit der Kirche von königlicher…"
+"content": "Am 29. Dezember 1170 ermordeten vier Ritter König Heinrichs II. Erzbischof Thomas Becket in der Kathedrale von Canterbury nach einem langen Streit um die Freiheit der Kirche von königlicher Kontrolle."
 },
 "h79": {
-"content": "An Weihnachten 1223 wollte der hl. Franz von Assisi mit eigenen Augen die Armut sehen, in der Christus geboren wurde. In einer Höhle in Greccio richtete er eine Krippe mit Heu, Ochs und Esel her, und…"
+"content": "An Weihnachten 1223 wollte der hl. Franz von Assisi mit eigenen Augen die Armut sehen, in der Christus geboren wurde."
 },
 "h80": {
-"content": "Angeregt durch die Visionen der hl. Juliana von Lüttich, die sich ein Fest zu Ehren der Eucharistie wünschte, führte Papst Urban IV. 1264 für die ganze Kirche das Hochfest des Leibes und Blutes…"
+"content": "Angeregt durch die Visionen der hl. Juliana von Lüttich, die sich ein Fest zu Ehren der Eucharistie wünschte, führte Papst Urban IV. 1264 für die ganze Kirche das Hochfest des Leibes und Blutes Christi ein."
 },
 "h81": {
-"content": "Papst Bonifatius VIII. verkündete im Jahr 1300 das erste Jubeljahr, das Heilige Jahr, und gewährte Pilgern, die die Basiliken St. Peter und St. Paul in Rom besuchten, einen besonderen Ablass. Riesige…"
+"content": "Papst Bonifatius VIII. verkündete im Jahr 1300 das erste Jubeljahr, das Heilige Jahr, und gewährte Pilgern, die die Basiliken St. Peter und St. Paul in Rom besuchten, einen besonderen Ablass."
 },
 "h82": {
-"content": "Die Beulenpest raffte in wenigen Jahren vielleicht ein Drittel bis die Hälfte der Bevölkerung Europas dahin. Viele Priester, Ordensmänner und Ordensfrauen starben bei der Pflege der Kranken und der…"
+"content": "Die Beulenpest raffte in wenigen Jahren vielleicht ein Drittel bis die Hälfte der Bevölkerung Europas dahin. Viele Priester, Ordensmänner und Ordensfrauen starben bei der Pflege der Kranken und der Bestattung der Toten."
 },
 "h83": {
-"content": "Das junge Bauernmädchen, das sich von den Stimmen der Heiligen Michael, Katharina und Margareta geführt wusste, führte 1429 die französischen Truppen zur Befreiung des belagerten Orléans und erlebte…"
+"content": "Das junge Bauernmädchen, das sich von den Stimmen der Heiligen Michael, Katharina und Margareta geführt wusste, führte 1429 die französischen Truppen zur Befreiung des belagerten Orléans und erlebte die Krönung Karls VII. in Reims."
 },
 "h84": {
-"content": "Am 29. Mai 1453 eroberte der osmanische Sultan Mehmed II. nach langer Belagerung Konstantinopel und beendete nach über tausend Jahren das Byzantinische Reich. Die große Kirche Hagia Sophia wurde in…"
+"content": "Am 29. Mai 1453 eroberte der osmanische Sultan Mehmed II. nach langer Belagerung Konstantinopel und beendete nach über tausend Jahren das Byzantinische Reich."
 },
 "h85": {
-"content": "Johannes Gutenbergs Druckerei in Mainz stellte das erste große mit beweglichen Lettern gedruckte Buch Europas her: eine zweibändige lateinische Vulgata-Bibel. Etwa 180 Exemplare entstanden, von denen…"
+"content": "Johannes Gutenbergs Druckerei in Mainz stellte das erste große mit beweglichen Lettern gedruckte Buch Europas her: eine zweibändige lateinische Vulgata-Bibel."
 },
 "h86": {
-"content": "Einer der ersten Jesuiten, der hl. Franz Xaver, traf 1542 in Goa in Indien ein. Im folgenden Jahrzehnt predigte er in Indien, auf der Malaiischen Halbinsel und auf den Molukken, und 1549 erreichte er…"
+"content": "Einer der ersten Jesuiten, der hl. Franz Xaver, traf 1542 in Goa in Indien ein."
 },
 "h87": {
-"content": "In Ausführung eines Beschlusses des Konzils von Trient veröffentlichte Papst Pius V. 1570 mit der Bulle Quo Primum ein überarbeitetes Römisches Messbuch. Es vereinheitlichte die Feier der Messe im…"
+"content": "In Ausführung eines Beschlusses des Konzils von Trient veröffentlichte Papst Pius V. 1570 mit der Bulle Quo Primum ein überarbeitetes Römisches Messbuch."
 },
 "h88": {
-"content": "Der julianische Kalender war gegenüber den Jahreszeiten um zehn Tage verschoben, was den Ostertermin beeinträchtigte. Papst Gregor XIII. reformierte 1582 gestützt auf die Arbeit von Aloysius Lilius…"
+"content": "Der julianische Kalender war gegenüber den Jahreszeiten um zehn Tage verschoben, was den Ostertermin beeinträchtigte."
 },
 "h89": {
-"content": "Der italienische Jesuit Matteo Ricci kam 1582 nach Macau und verbrachte fast drei Jahrzehnte in China. Er beherrschte das Chinesische, kleidete sich wie ein Gelehrter, teilte europäische Mathematik…"
+"content": "Der italienische Jesuit Matteo Ricci kam 1582 nach Macau und verbrachte fast drei Jahrzehnte in China."
 },
 "h90": {
-"content": "Ab 1609 organisierten jesuitische Missionare das Volk der Guaraní in sich selbst verwaltenden Missionsdörfern, den „Reduktionen“, im heutigen Paraguay, Argentinien und Brasilien. Die Dörfer schützten…"
+"content": "Ab 1609 organisierten jesuitische Missionare das Volk der Guaraní in sich selbst verwaltenden Missionsdörfern, den „Reduktionen“, im heutigen Paraguay, Argentinien und Brasilien."
 },
 "h91": {
-"content": "Papst Gregor XV. gründete die Heilige Kongregation für die Glaubensverbreitung (Propaganda Fide), um die weltweiten Missionen der Kirche zu koordinieren. Sie bildete einheimische Geistliche aus…"
+"content": "Papst Gregor XV. gründete die Heilige Kongregation für die Glaubensverbreitung (Propaganda Fide), um die weltweiten Missionen der Kirche zu koordinieren."
 },
 "h92": {
-"content": "Nach der deutschen Reichsgründung begann Reichskanzler Otto von Bismarck einen „Kulturkampf“ gegen die katholische Kirche. Gesetze vertrieben die Jesuiten, stellten Priesterseminare und Klerus unter…"
+"content": "Nach der deutschen Reichsgründung begann Reichskanzler Otto von Bismarck einen „Kulturkampf“ gegen die katholische Kirche."
 },
 "h93": {
-"content": "Im Spanischen Bürgerkrieg wurden Tausende Katholiken aus Hass auf den Glauben getötet, darunter 13 Bischöfe, mehr als 4000 Diözesanpriester, über 2000 Ordensmänner und fast 300 Ordensfrauen sowie…"
+"content": "Im Spanischen Bürgerkrieg wurden Tausende Katholiken aus Hass auf den Glauben getötet, darunter 13 Bischöfe, mehr als 4000 Diözesanpriester, über 2000 Ordensmänner und fast 300 Ordensfrauen sowie viele Laien."
 },
 "h94": {
-"content": "Im Januar 1964 trafen sich Papst Paul VI. und der Ökumenische Patriarch Athenagoras in Jerusalem, die erste Begegnung eines Papstes mit einem Patriarchen von Konstantinopel seit über fünf…"
+"content": "Im Januar 1964 trafen sich Papst Paul VI. und der Ökumenische Patriarch Athenagoras in Jerusalem, die erste Begegnung eines Papstes mit einem Patriarchen von Konstantinopel seit über fünf Jahrhunderten."
 },
 "h95": {
-"content": "Papst Johannes Paul II. lud junge Menschen zum Palmsonntag im Heiligen Jahr 1984 und im Internationalen Jahr der Jugend 1985 nach Rom ein. Der erste Weltjugendtag wurde 1986 in den Diözesen gefeiert…"
+"content": "Papst Johannes Paul II. lud junge Menschen zum Palmsonntag im Heiligen Jahr 1984 und im Internationalen Jahr der Jugend 1985 nach Rom ein."
 },
 "h96": {
-"content": "Papst Johannes Paul II. öffnete an Heiligabend 1999 die Heilige Pforte von St. Peter und eröffnete das Große Jubiläum zum zweitausendsten Jahrestag der Geburt Christi. Millionen Pilger kamen nach…"
+"content": "Papst Johannes Paul II. öffnete an Heiligabend 1999 die Heilige Pforte von St. Peter und eröffnete das Große Jubiläum zum zweitausendsten Jahrestag der Geburt Christi. Millionen Pilger kamen nach Rom."
 },
 "h97": {
-"content": "Am Sonntag der Barmherzigkeit, dem 27. April 2014, sprach Papst Franziskus auf dem Petersplatz zwei seiner Vorgänger heilig, Papst Johannes XXIII. und Papst Johannes Paul II. Der emeritierte Papst…"
+"content": "Am Sonntag der Barmherzigkeit, dem 27. April 2014, sprach Papst Franziskus auf dem Petersplatz zwei seiner Vorgänger heilig, Papst Johannes XXIII. und Papst Johannes Paul II. Der emeritierte Papst Benedikt XVI. war anwesend, sodass an einer einzigen Feier vier Päpste beteiligt waren."
 },
 "h98": {
-"content": "Am 15. April 2019, dem Montag der Karwoche, brach im Dach von Notre-Dame de Paris ein Feuer aus. Der Vierungsturm stürzte ein, während Menschenmengen zusahen und beteten, doch die Feuerwehr rettete…"
+"content": "Am 15. April 2019, dem Montag der Karwoche, brach im Dach von Notre-Dame de Paris ein Feuer aus."
 },
 "h99": {
-"content": "Papst Franziskus eröffnete im Oktober 2021 eine weltweite Bischofssynode unter dem Thema „Für eine synodale Kirche: Gemeinschaft, Teilhabe und Sendung“. Sie begann mit Beratungen in Pfarreien und…"
+"content": "Papst Franziskus eröffnete im Oktober 2021 eine weltweite Bischofssynode unter dem Thema „Für eine synodale Kirche: Gemeinschaft, Teilhabe und Sendung“. Sie begann mit Beratungen in Pfarreien und Diözesen auf der ganzen Welt, gefolgt von zwei Versammlungen in Rom im Oktober 2023 und Oktober 2024."
 },
 "h100": {
-"content": "Papst Franziskus öffnete an Heiligabend 2024 die Heilige Pforte von St. Peter und begann ein Heiliges Jahr unter dem Leitwort „Pilger der Hoffnung“. Millionen Pilger reisten nach Rom.\n\nPapst…"
+"content": "Papst Franziskus öffnete an Heiligabend 2024 die Heilige Pforte von St. Peter und begann ein Heiliges Jahr unter dem Leitwort „Pilger der Hoffnung“. Millionen Pilger reisten nach Rom."
 },
 "h101": {
-"content": "Nach der byzantinischen Niederlage bei Manzikert 1071 überrannten die Seldschuken den größten Teil Kleinasiens, und Kaiser Alexios I. Komnenos bat den Westen um Hilfe. Im November 1095 rief Papst…"
+"content": "Nach der byzantinischen Niederlage bei Manzikert 1071 überrannten die Seldschuken den größten Teil Kleinasiens, und Kaiser Alexios I. Komnenos bat den Westen um Hilfe."
 },
 "h102": {
-"content": "Die Kreuzzüge brachten eine neue Form des Ordenslebens hervor: Ritter, die Gelübde der Armut, Keuschheit und des Gehorsams ablegten. Die Johanniter gingen aus einem Pilgerhospital in Jerusalem hervor…"
+"content": "Die Kreuzzüge brachten eine neue Form des Ordenslebens hervor: Ritter, die Gelübde der Armut, Keuschheit und des Gehorsams ablegten."
 },
 "h103": {
-"content": "Als 1144 die Kreuzfahrergrafschaft Edessa fiel, rief Papst Eugen III. zu einem neuen Kreuzzug auf, und der hl. Bernhard von Clairvaux predigte ihn mit außerordentlicher Kraft in Frankreich und…"
+"content": "Als 1144 die Kreuzfahrergrafschaft Edessa fiel, rief Papst Eugen III. zu einem neuen Kreuzzug auf, und der hl. Bernhard von Clairvaux predigte ihn mit außerordentlicher Kraft in Frankreich und Deutschland."
 },
 "h104": {
-"content": "1187 vernichtete der muslimische Sultan Saladin das Heer des Königreichs Jerusalem an den Hörnern von Hattin und eroberte im Oktober die Heilige Stadt. Der Westen antwortete mit dem Dritten Kreuzzug…"
+"content": "1187 vernichtete der muslimische Sultan Saladin das Heer des Königreichs Jerusalem an den Hörnern von Hattin und eroberte im Oktober die Heilige Stadt."
 },
 "h105": {
-"content": "Der Vierte Kreuzzug erreichte das Heilige Land nie. Tief bei Venedig verschuldet, griffen die Kreuzfahrer zuerst die katholische Stadt Zara an und wurden von Papst Innozenz III. exkommuniziert. Dann…"
+"content": "Der Vierte Kreuzzug erreichte das Heilige Land nie. Tief bei Venedig verschuldet, griffen die Kreuzfahrer zuerst die katholische Stadt Zara an und wurden von Papst Innozenz III. exkommuniziert."
 },
 "h106": {
-"content": "In Südfrankreich lehrten die Katharer, die materielle Welt sei böse, und lehnten die Sakramente und die Kirche ab. Der hl. Dominikus predigte unter ihnen in Armut, doch nach der Ermordung eines…"
+"content": "In Südfrankreich lehrten die Katharer, die materielle Welt sei böse, und lehnten die Sakramente und die Kirche ab. Der hl. Dominikus predigte unter ihnen in Armut, doch nach der Ermordung eines päpstlichen Legaten 1208 rief Papst Innozenz III. zu einem Kreuzzug gegen sie auf."
 },
 "h107": {
-"content": "Während des Fünften Kreuzzugs, als das Kreuzfahrerheer Damiette in Ägypten belagerte, überschritt der hl. Franz von Assisi mit Bruder Illuminatus die Frontlinien, um Sultan al-Kamil das Evangelium zu…"
+"content": "Während des Fünften Kreuzzugs, als das Kreuzfahrerheer Damiette in Ägypten belagerte, überschritt der hl. Franz von Assisi mit Bruder Illuminatus die Frontlinien, um Sultan al-Kamil das Evangelium zu verkünden."
 },
 "h108": {
-"content": "Kaiser Friedrich II. hatte gelobt, auf Kreuzzug zu gehen, zögerte aber so lange, dass Papst Gregor IX. ihn exkommunizierte. Er zog trotzdem, noch immer gebannt, und verhandelte, statt zu kämpfen, mit…"
+"content": "Kaiser Friedrich II. hatte gelobt, auf Kreuzzug zu gehen, zögerte aber so lange, dass Papst Gregor IX. ihn exkommunizierte. Er zog trotzdem, noch immer gebannt, und verhandelte, statt zu kämpfen, mit Sultan al-Kamil."
 },
 "h109": {
-"content": "König Ludwig IX. von Frankreich, ein Mann tiefer persönlicher Heiligkeit, führte 1248 den Sechsten Kreuzzug nach Ägypten. Nach einem ersten Erfolg bei Damiette wurde sein Heer bei Mansura geschlagen…"
+"content": "König Ludwig IX. von Frankreich, ein Mann tiefer persönlicher Heiligkeit, führte 1248 den Sechsten Kreuzzug nach Ägypten."
 },
 "h110": {
-"content": "Nach fast zwei Jahrhunderten fiel im Mai 1291 nach sechswöchiger Belagerung die letzte große Kreuzfahrerfestung Akkon an den Mamlukensultan al-Aschraf Chalil. Templer und Johanniter kämpften bis…"
+"content": "Nach fast zwei Jahrhunderten fiel im Mai 1291 nach sechswöchiger Belagerung die letzte große Kreuzfahrerfestung Akkon an den Mamlukensultan al-Aschraf Chalil."
 },
 "h111": {
-"content": "Fast acht Jahrhunderte lang nach der muslimischen Eroberung von 711 drangen die christlichen Königreiche Nordspaniens langsam nach Süden vor. Die Päpste verliehen diesem Kampf den Rang eines…"
+"content": "Fast acht Jahrhunderte lang nach der muslimischen Eroberung von 711 drangen die christlichen Königreiche Nordspaniens langsam nach Süden vor."
 },
 "h112": {
-"content": "Am Freitag, dem 13. Oktober 1307, ließ König Philipp IV. von Frankreich, der den Templern große Summen schuldete, alle Templer in Frankreich unter dem Vorwurf der Ketzerei und Gotteslästerung…"
+"content": "Am Freitag, dem 13. Oktober 1307, ließ König Philipp IV. von Frankreich, der den Templern große Summen schuldete, alle Templer in Frankreich unter dem Vorwurf der Ketzerei und Gotteslästerung verhaften."
 },
 "h113": {
-"content": "Im 13. Jahrhundert genehmigten die Päpste Kreuzzüge gegen die heidnischen Völker des Baltikums. Der Deutsche Orden eroberte Preußen und mit dem Livländischen Orden einen großen Teil des heutigen…"
+"content": "Im 13. Jahrhundert genehmigten die Päpste Kreuzzüge gegen die heidnischen Völker des Baltikums."
 },
 "h114": {
-"content": "1565 sandte der osmanische Sultan Süleyman der Prächtige eine große Flotte und ein Heer gegen Malta, das die Johanniter unter Großmeister Jean de la Valette hielten. Fast vier Monate lang…"
+"content": "1565 sandte der osmanische Sultan Süleyman der Prächtige eine große Flotte und ein Heer gegen Malta, das die Johanniter unter Großmeister Jean de la Valette hielten."
 },
 "h115": {
-"content": "1683 belagerte ein riesiges osmanisches Heer Wien, die Hauptstadt des Heiligen Römischen Reiches. Papst sel. Innozenz XI. bemühte sich unermüdlich, die christlichen Fürsten zu einen, und König Jan…"
+"content": "1683 belagerte ein riesiges osmanisches Heer Wien, die Hauptstadt des Heiligen Römischen Reiches. Papst sel. Innozenz XI. bemühte sich unermüdlich, die christlichen Fürsten zu einen, und König Jan III."
 },
 "h116": {
-"content": "Am ersten Fastensonntag des Großen Jubiläums 2000 leitete Papst Johannes Paul II. im Petersdom eine feierliche Liturgie, in der er Gott um Vergebung für die Sünden bat, die Glieder der Kirche im Lauf…"
+"content": "Am ersten Fastensonntag des Großen Jubiläums 2000 leitete Papst Johannes Paul II. im Petersdom eine feierliche Liturgie, in der er Gott um Vergebung für die Sünden bat, die Glieder der Kirche im Lauf der Jahrhunderte begangen haben."
 },
 "h117": {
-"content": "Im Northumbrien des 7. Jahrhunderts feierten die von irischen Mönchen geprägten Christen und die in römischer Tradition geformten Ostern an verschiedenen Tagen, sodass König und Königin es manchmal…"
+"content": "Im Northumbrien des 7. Jahrhunderts feierten die von irischen Mönchen geprägten Christen und die in römischer Tradition geformten Ostern an verschiedenen Tagen, sodass König und Königin es manchmal in verschiedenen Wochen begingen."
 },
 "h118": {
-"content": "Ein Jahrhundert nach Mohammeds Tod hatten die Heere der Umayyaden Nordafrika und Spanien erobert und die Pyrenäen nach Gallien überschritten. Im Oktober 732 besiegte der fränkische Hausmeier Karl…"
+"content": "Ein Jahrhundert nach Mohammeds Tod hatten die Heere der Umayyaden Nordafrika und Spanien erobert und die Pyrenäen nach Gallien überschritten."
 },
 "h119": {
-"content": "966 ließ sich Herzog Mieszko I., Herrscher der Polanen, taufen und führte sein Volk in den christlichen Westen. Seine Ehe mit der christlichen Prinzessin Dobrawa von Böhmen hatte den Weg…"
+"content": "966 ließ sich Herzog Mieszko I., Herrscher der Polanen, taufen und führte sein Volk in den christlichen Westen. Seine Ehe mit der christlichen Prinzessin Dobrawa von Böhmen hatte den Weg bereitet."
 },
 "h120": {
-"content": "1595 schickte die Mehrheit der orthodoxen Bischöfe der Kiewer Metropolie in Polen-Litauen Vertreter nach Rom und trat in volle Gemeinschaft mit dem Papst, unter Beibehaltung ihrer byzantinischen…"
+"content": "1595 schickte die Mehrheit der orthodoxen Bischöfe der Kiewer Metropolie in Polen-Litauen Vertreter nach Rom und trat in volle Gemeinschaft mit dem Papst, unter Beibehaltung ihrer byzantinischen Liturgie, ihres Kalenders und ihres verheirateten Klerus."
 },
 "h121": {
-"content": "Am 24. April 1646 versammelten sich dreiundsechzig orthodoxe Priester der Karpatenregion in der Burgkapelle von Uschhorod und bekannten ihren Glauben in Gemeinschaft mit dem Papst in Rom, unter…"
+"content": "Am 24. April 1646 versammelten sich dreiundsechzig orthodoxe Priester der Karpatenregion in der Burgkapelle von Uschhorod und bekannten ihren Glauben in Gemeinschaft mit dem Papst in Rom, unter Beibehaltung ihres byzantinischen Ritus und ihrer Bräuche."
 },
 "h122": {
-"content": "Papst Julius II. beauftragte Michelangelo, der sich als Bildhauer verstand, die Decke der Sixtinischen Kapelle auszumalen. Vier Jahre lang arbeitete er auf Gerüsten und malte mehr als dreihundert…"
+"content": "Papst Julius II. beauftragte Michelangelo, der sich als Bildhauer verstand, die Decke der Sixtinischen Kapelle auszumalen."
 },
 "h123": {
-"content": "Während der Schreckensherrschaft der Französischen Revolution weigerten sich die sechzehn Unbeschuhten Karmelitinnen von Compiègne, ihr Ordensleben aufzugeben. Sie wurden als „Fanatikerinnen“…"
+"content": "Während der Schreckensherrschaft der Französischen Revolution weigerten sich die sechzehn Unbeschuhten Karmelitinnen von Compiègne, ihr Ordensleben aufzugeben."
 },
 "h124": {
-"content": "Papst Pius VII. hatte 1801 ein Konkordat mit Napoleon geschlossen und 1804 sogar an seiner Krönung teilgenommen. Als der Papst sich aber weigerte, sich Napoleons Blockade gegen Großbritannien…"
+"content": "Papst Pius VII. hatte 1801 ein Konkordat mit Napoleon geschlossen und 1804 sogar an seiner Krönung teilgenommen."
 },
 "h125": {
-"content": "Am 20. September 1870 durchbrachen italienische Truppen an der Porta Pia die Mauern Roms, und der Kirchenstaat, der über tausend Jahre bestanden hatte, ging zu Ende. Papst sel. Pius IX. weigerte…"
+"content": "Am 20. September 1870 durchbrachen italienische Truppen an der Porta Pia die Mauern Roms, und der Kirchenstaat, der über tausend Jahre bestanden hatte, ging zu Ende. Papst sel."
 },
 "h126": {
-"content": "Jahrhundertelang waren die Gesetze der Kirche auf viele Sammlungen verstreut. Papst Pius X. begann, sie in einem einzigen Gesetzbuch zusammenzufassen, und Papst Benedikt XV. promulgierte 1917 den…"
+"content": "Jahrhundertelang waren die Gesetze der Kirche auf viele Sammlungen verstreut."
 },
 "s1": {
-"content": "Als Sohn eines reichen Tuchhändlers in Assisi geboren, gab Franziskus nach einer Reihe von Bekehrungen ein bequemes Leben auf, wählte die radikale Armut und gründete den Franziskanerorden. Er…"
+"content": "Als Sohn eines reichen Tuchhändlers in Assisi geboren, gab Franziskus nach einer Reihe von Bekehrungen ein bequemes Leben auf, wählte die radikale Armut und gründete den Franziskanerorden."
 },
 "s2": {
-"content": "Die französische Karmelitin, die mit vierundzwanzig Jahren an Tuberkulose starb, ist bekannt für ihren „kleinen Weg“: die Überzeugung, dass Heiligkeit nicht in großen Taten liegt, sondern in kleinen…"
+"content": "Die französische Karmelitin, die mit vierundzwanzig Jahren an Tuberkulose starb, ist bekannt für ihren „kleinen Weg“: die Überzeugung, dass Heiligkeit nicht in großen Taten liegt, sondern in kleinen Akten der Liebe, die mit großer Treue getan werden."
 },
 "s3": {
-"content": "In Nordafrika geboren, verbrachte Augustinus seine Jugend mit weltlichem Ehrgeiz und manichäischer Philosophie, bevor er sich 386 auf dramatische Weise zum Christentum bekehrte, wie er in seinen…"
+"content": "In Nordafrika geboren, verbrachte Augustinus seine Jugend mit weltlichem Ehrgeiz und manichäischer Philosophie, bevor er sich 386 auf dramatische Weise zum Christentum bekehrte, wie er in seinen Bekenntnissen erzählt."
 },
 "s4": {
-"content": "Der italienische Dominikaner, einer der größten Philosophen und Theologen des Mittelalters, suchte den Glauben mit der damals wiederentdeckten Philosophie des Aristoteles zu versöhnen. Sein…"
+"content": "Der italienische Dominikaner, einer der größten Philosophen und Theologen des Mittelalters, suchte den Glauben mit der damals wiederentdeckten Philosophie des Aristoteles zu versöhnen."
 },
 "s5": {
-"content": "Die spanische Karmelitin und Mystikerin reformierte ihren Orden, um ihn zu strengerer kontemplativer Lebensweise zurückzuführen, und gründete zusammen mit dem hl. Johannes vom Kreuz die Unbeschuhten…"
+"content": "Die spanische Karmelitin und Mystikerin reformierte ihren Orden, um ihn zu strengerer kontemplativer Lebensweise zurückzuführen, und gründete zusammen mit dem hl. Johannes vom Kreuz die Unbeschuhten Karmeliten."
 },
 "s6": {
-"content": "Das Bauernmädchen aus Domrémy glaubte, Visionen zu empfangen, die ihr auftrugen, Karl VII. zu unterstützen und die französischen Truppen im Hundertjährigen Krieg zu führen. 1429 führte sie das Heer…"
+"content": "Das Bauernmädchen aus Domrémy glaubte, Visionen zu empfangen, die ihr auftrugen, Karl VII. zu unterstützen und die französischen Truppen im Hundertjährigen Krieg zu führen."
 },
 "s7": {
-"content": "Ein Fischer aus Galiläa, von Christus berufen, der „Fels“ zu sein, auf den die Kirche gebaut werden sollte: Petrus war der Anführer der Zwölf und nach der Überlieferung der erste Bischof von Rom.…"
+"content": "Ein Fischer aus Galiläa, von Christus berufen, der „Fels“ zu sein, auf den die Kirche gebaut werden sollte: Petrus war der Anführer der Zwölf und nach der Überlieferung der erste Bischof von Rom."
 },
 "s8": {
-"content": "Einst als Saulus ein eifriger Verfolger der Christen, wurde Paulus durch die Begegnung mit dem auferstandenen Christus auf dem Weg nach Damaskus verwandelt. Er wurde zum größten Missionar der Kirche…"
+"content": "Einst als Saulus ein eifriger Verfolger der Christen, wurde Paulus durch die Begegnung mit dem auferstandenen Christus auf dem Weg nach Damaskus verwandelt."
 },
 "s9": {
-"content": "In seinem eigenen Evangelium „der Jünger, den Jesus liebte“ genannt, gehörte Johannes zu den ersten berufenen Aposteln und war bei der Verklärung und der Kreuzigung zugegen, wo Christus ihm seine…"
+"content": "In seinem eigenen Evangelium „der Jünger, den Jesus liebte“ genannt, gehörte Johannes zu den ersten berufenen Aposteln und war bei der Verklärung und der Kreuzigung zugegen, wo Christus ihm seine Mutter Maria anvertraute."
 },
 "s10": {
-"content": "Von Christus aus schwerer Bedrängnis befreit, wurde Maria Magdalena eine seiner treuesten Jüngerinnen und war bei der Kreuzigung zugegen, als viele andere geflohen waren. Sie war die erste Zeugin der…"
+"content": "Von Christus aus schwerer Bedrängnis befreit, wurde Maria Magdalena eine seiner treuesten Jüngerinnen und war bei der Kreuzigung zugegen, als viele andere geflohen waren."
 },
 "s11": {
-"content": "Als Bräutigam Marias und Ziehvater Jesu erscheint Josef in der Schrift nur durch sein Handeln: Er folgt den Botschaften des Engels im Traum, beschützt die Heilige Familie auf der Flucht nach Ägypten…"
+"content": "Als Bräutigam Marias und Ziehvater Jesu erscheint Josef in der Schrift nur durch sein Handeln: Er folgt den Botschaften des Engels im Traum, beschützt die Heilige Familie auf der Flucht nach Ägypten und lehrt Jesus das Zimmermannshandwerk."
 },
 "s12": {
-"content": "Obwohl die Schrift sie nicht nennt, wird die hl. Anna seit der frühen Kirche der Überlieferung nach als Mutter der Jungfrau Maria und Großmutter Jesu verehrt. Ihre Verehrung verbreitete sich im…"
+"content": "Obwohl die Schrift sie nicht nennt, wird die hl. Anna seit der frühen Kirche der Überlieferung nach als Mutter der Jungfrau Maria und Großmutter Jesu verehrt."
 },
 "s13": {
-"content": "In Nursia in Italien geboren, zog sich Benedikt als junger Mann aus der Gesellschaft zurück, um als Einsiedler zu leben, bevor er das Kloster Montecassino gründete und seine berühmte Regel schrieb…"
+"content": "In Nursia in Italien geboren, zog sich Benedikt als junger Mann aus der Gesellschaft zurück, um als Einsiedler zu leben, bevor er das Kloster Montecassino gründete und seine berühmte Regel schrieb, die Gebet, Handarbeit und Gemeinschaftsleben unter dem Leitwort ora et labora ins Gleichgewicht brachte."
 },
 "s14": {
-"content": "Als Jugendlicher im römischen Britannien gefangen genommen und in Irland versklavt, entkam Patrick nach sechs Jahren, kehrte aber später als Missionsbischof zurück, nachdem er sich in einer Vision…"
+"content": "Als Jugendlicher im römischen Britannien gefangen genommen und in Irland versklavt, entkam Patrick nach sechs Jahren, kehrte aber später als Missionsbischof zurück, nachdem er sich in einer Vision berufen fühlte."
 },
 "s15": {
-"content": "Ein in Portugal geborener Franziskanerbruder, berühmt für seine Predigten und seine tiefe Schriftkenntnis: Antonius wurde wegen der Klarheit und Kraft seiner Predigten zum Kirchenlehrer erhoben.…"
+"content": "Ein in Portugal geborener Franziskanerbruder, berühmt für seine Predigten und seine tiefe Schriftkenntnis: Antonius wurde wegen der Klarheit und Kraft seiner Predigten zum Kirchenlehrer erhoben."
 },
 "s16": {
-"content": "Judas Thaddäus, einer der zwölf Apostel, gilt traditionell als Verfasser des neutestamentlichen Briefes, der seinen Namen trägt, und soll in Mesopotamien und Persien das Evangelium verkündet haben…"
+"content": "Judas Thaddäus, einer der zwölf Apostel, gilt traditionell als Verfasser des neutestamentlichen Briefes, der seinen Namen trägt, und soll in Mesopotamien und Persien das Evangelium verkündet haben, bevor er dort den Märtyrertod starb."
 },
 "s17": {
-"content": "Als Bischof in Kleinasien zu Beginn des 4. Jahrhunderts wurde Nikolaus berühmt für seine verborgene Großzügigkeit, vor allem dafür, dass er drei armen Schwestern die Mitgift verschaffte, indem er im…"
+"content": "Als Bischof in Kleinasien zu Beginn des 4. Jahrhunderts wurde Nikolaus berühmt für seine verborgene Großzügigkeit, vor allem dafür, dass er drei armen Schwestern die Mitgift verschaffte, indem er im Schutz der Nacht Gold durch ihr Fenster warf, damit sie nicht ins Elend fielen."
 },
 "s18": {
-"content": "Ein Soldat des römischen Heeres: Georg erlitt unter Kaiser Diokletian das Martyrium, weil er sich weigerte, seinem christlichen Glauben abzuschwören; er soll lange Folter mit standhaftem Mut ertragen…"
+"content": "Ein Soldat des römischen Heeres: Georg erlitt unter Kaiser Diokletian das Martyrium, weil er sich weigerte, seinem christlichen Glauben abzuschwören; er soll lange Folter mit standhaftem Mut ertragen haben, bevor er hingerichtet wurde."
 },
 "s19": {
-"content": "Sebastian, ein Hauptmann der kaiserlichen Garde in Rom, wurde als heimlicher Christ entdeckt und der Überlieferung nach zum Tod durch Pfeile verurteilt und für tot liegen gelassen. Er überlebte…"
+"content": "Sebastian, ein Hauptmann der kaiserlichen Garde in Rom, wurde als heimlicher Christ entdeckt und der Überlieferung nach zum Tod durch Pfeile verurteilt und für tot liegen gelassen."
 },
 "s20": {
-"content": "Monika, die Mutter des hl. Augustinus, betete jahrzehntelang um die Bekehrung ihres Sohnes, während er sich in weltlichem Ehrgeiz und irrigen Lehren verlor. Ihre Geduld und ihre Tränen waren, wie…"
+"content": "Monika, die Mutter des hl. Augustinus, betete jahrzehntelang um die Bekehrung ihres Sohnes, während er sich in weltlichem Ehrgeiz und irrigen Lehren verlor."
 },
 "s21": {
-"content": "Als glänzender und bekanntermaßen reizbarer Gelehrter widmete Hieronymus einen Großteil seines Lebens der Übersetzung der Bibel aus dem Hebräischen und Griechischen ins Lateinische; so entstand die…"
+"content": "Als glänzender und bekanntermaßen reizbarer Gelehrter widmete Hieronymus einen Großteil seines Lebens der Übersetzung der Bibel aus dem Hebräischen und Griechischen ins Lateinische; so entstand die Vulgata, die über tausend Jahre der maßgebliche Bibeltext der Kirche blieb."
 },
 "s22": {
-"content": "Ein römischer Statthalter, der unerwartet vom Volk zum Bischof von Mailand ausgerufen wurde, als er noch ungetaufter Katechumene war: Ambrosius wurde einer der einflussreichsten Kirchenmänner seiner…"
+"content": "Ein römischer Statthalter, der unerwartet vom Volk zum Bischof von Mailand ausgerufen wurde, als er noch ungetaufter Katechumene war: Ambrosius wurde einer der einflussreichsten Kirchenmänner seiner Zeit, unterwies Augustinus und bot Kaisern in Fragen kirchlicher Autorität mutig die Stirn."
 },
 "s23": {
-"content": "Ein in der Schlacht verwundeter spanischer Soldat: Ignatius erlebte während einer langen Genesung eine tiefe Bekehrung und gründete später die Gesellschaft Jesu (die Jesuiten), um der Kirche durch…"
+"content": "Ein in der Schlacht verwundeter spanischer Soldat: Ignatius erlebte während einer langen Genesung eine tiefe Bekehrung und gründete später die Gesellschaft Jesu (die Jesuiten), um der Kirche durch Bildung, Mission und geistliche Begleitung zu dienen."
 },
 "s24": {
-"content": "Ein enger Gefährte des hl. Ignatius von Loyola und einer der ersten Jesuiten: Franz Xaver wurde einer der weitestgereisten christlichen Missionare der Geschichte, zog durch Indien, Südostasien und…"
+"content": "Ein enger Gefährte des hl. Ignatius von Loyola und einer der ersten Jesuiten: Franz Xaver wurde einer der weitestgereisten christlichen Missionare der Geschichte, zog durch Indien, Südostasien und Japan, um das Evangelium zu verkünden, und soll Zehntausende getauft haben."
 },
 "s25": {
-"content": "Bekannt als der Pfarrer von Ars, nach der kleinen französischen Pfarrei, der er über vierzig Jahre diente, hatte Johannes Maria Vianney im Seminar große Mühe mit dem Studium und wurde doch einer der…"
+"content": "Bekannt als der Pfarrer von Ars, nach der kleinen französischen Pfarrei, der er über vierzig Jahre diente, hatte Johannes Maria Vianney im Seminar große Mühe mit dem Studium und wurde doch einer der gesuchtesten Beichtväter der Geschichte: Er soll bis zu sechzehn Stunden täglich Beichte gehört haben, während Pilger aus ganz Europa zu ihm kamen."
 },
 "s26": {
-"content": "Ein italienischer Kapuziner, der rund fünfzig Jahre lang die sichtbaren Wundmale Christi trug: Pater Pio wurde zu einer der gesuchtesten geistlichen Gestalten des 20. Jahrhunderts und zog gewaltige…"
+"content": "Ein italienischer Kapuziner, der rund fünfzig Jahre lang die sichtbaren Wundmale Christi trug: Pater Pio wurde zu einer der gesuchtesten geistlichen Gestalten des 20. Jahrhunderts und zog gewaltige Menschenmengen in sein Kloster in San Giovanni Rotondo."
 },
 "s27": {
-"content": "Ein polnischer Franziskanerpater, in Auschwitz inhaftiert: Kolbe bot an, an Stelle eines Mitgefangenen zu sterben, eines Ehemanns und Vaters, der als Strafe für die Flucht eines anderen Häftlings zum…"
+"content": "Ein polnischer Franziskanerpater, in Auschwitz inhaftiert: Kolbe bot an, an Stelle eines Mitgefangenen zu sterben, eines Ehemanns und Vaters, der als Strafe für die Flucht eines anderen Häftlings zum Hungertod bestimmt worden war."
 },
 "s28": {
-"content": "Eine polnische Ordensfrau aus einfachen Verhältnissen und mit wenig Schulbildung: Faustyna berichtete von Visionen Jesu, der sie bat, die Verehrung seiner Göttlichen Barmherzigkeit zu verbreiten. Ihr…"
+"content": "Eine polnische Ordensfrau aus einfachen Verhältnissen und mit wenig Schulbildung: Faustyna berichtete von Visionen Jesu, der sie bat, die Verehrung seiner Göttlichen Barmherzigkeit zu verbreiten."
 },
 "s29": {
-"content": "Als Karol Wojtyła in Polen geboren, überlebte er die deutsche Besatzung und die kommunistische Herrschaft, bevor er 1978 zum Papst gewählt wurde, dem ersten Nichtitaliener seit über vier…"
+"content": "Als Karol Wojtyła in Polen geboren, überlebte er die deutsche Besatzung und die kommunistische Herrschaft, bevor er 1978 zum Papst gewählt wurde, dem ersten Nichtitaliener seit über vier Jahrhunderten."
 },
 "s30": {
-"content": "Als Anjezë Gonxhe Bojaxhiu im heutigen Nordmazedonien geboren, unterrichtete Mutter Teresa fast zwanzig Jahre lang, bevor sie sich berufen fühlte, den „Ärmsten der Armen“ auf den Straßen Kalkuttas zu…"
+"content": "Als Anjezë Gonxhe Bojaxhiu im heutigen Nordmazedonien geboren, unterrichtete Mutter Teresa fast zwanzig Jahre lang, bevor sie sich berufen fühlte, den „Ärmsten der Armen“ auf den Straßen Kalkuttas zu dienen."
 },
 "s31": {
-"content": "Jung mit einem gewalttätigen und untreuen Mann verheiratet, ertrug Rita achtzehn Jahre Ehe bis zu seinem Tod und verlor später auch ihre beiden Söhne. Dann trat sie in ein Augustinerinnenkloster ein…"
+"content": "Jung mit einem gewalttätigen und untreuen Mann verheiratet, ertrug Rita achtzehn Jahre Ehe bis zu seinem Tod und verlor später auch ihre beiden Söhne."
 },
 "s32": {
-"content": "Bernadette, ein armes, kränkliches vierzehnjähriges Mädchen aus Lourdes in Frankreich, berichtete von achtzehn Erscheinungen einer „schönen Dame“, die sich als die Unbefleckte Empfängnis zu erkennen…"
+"content": "Bernadette, ein armes, kränkliches vierzehnjähriges Mädchen aus Lourdes in Frankreich, berichtete von achtzehn Erscheinungen einer „schönen Dame“, die sich als die Unbefleckte Empfängnis zu erkennen gab und ihr eine Quelle zeigte, die durch berichtete Heilungen berühmt wurde."
 },
 "s33": {
-"content": "Als italienische Laiin und Dominikanerterziarin erlebte Katharina schon in jungen Jahren eine tiefe mystische Einheit mit Christus und wurde zu einer einflussreichen Stimme in kirchlichen…"
+"content": "Als italienische Laiin und Dominikanerterziarin erlebte Katharina schon in jungen Jahren eine tiefe mystische Einheit mit Christus und wurde zu einer einflussreichen Stimme in kirchlichen Angelegenheiten; berühmt ist, dass sie Papst Gregor XI. bewog, das Papsttum von Avignon nach Rom zurückzubringen."
 },
 "s34": {
-"content": "Als wohlhabende episkopalische Witwe mit fünf Kindern wurde Elizabeth Ann Seton katholisch, nachdem sie in Italien dem Glauben begegnet war – eine Entscheidung, die sie einen Großteil ihres…"
+"content": "Als wohlhabende episkopalische Witwe mit fünf Kindern wurde Elizabeth Ann Seton katholisch, nachdem sie in Italien dem Glauben begegnet war – eine Entscheidung, die sie einen Großteil ihres gesellschaftlichen Ansehens und den Rückhalt ihrer Familie kostete."
 },
 "s35": {
-"content": "Ein spanischer Priester, beunruhigt über die Ausbreitung der Häresie in Südfrankreich: Dominikus gründete den Predigerorden, die Dominikaner, der sich gründlichem Studium und öffentlicher Predigt zur…"
+"content": "Ein spanischer Priester, beunruhigt über die Ausbreitung der Häresie in Südfrankreich: Dominikus gründete den Predigerorden, die Dominikaner, der sich gründlichem Studium und öffentlicher Predigt zur Verteidigung der katholischen Lehre widmete."
 },
 "s36": {
-"content": "Ein französischer Priester, der vor seiner Weihe selbst Sklaverei erlebt hatte: Vinzenz von Paul widmete sein Leben der planmäßigen Sorge für Arme, Kranke und verlassene Kinder, gründete die…"
+"content": "Ein französischer Priester, der vor seiner Weihe selbst Sklaverei erlebt hatte: Vinzenz von Paul widmete sein Leben der planmäßigen Sorge für Arme, Kranke und verlassene Kinder, gründete die Kongregation der Mission und mit der hl. Louise de Marillac die Töchter der christlichen Liebe."
 },
 "s37": {
-"content": "Als Isabel Flores de Oliva in Lima, Peru, geboren, führte Rosa ein Leben intensiver Buße und des Gebets, während sie ihre Familie mit Stickerei und Gartenarbeit unterhielt; sie widerstand dem Druck…"
+"content": "Als Isabel Flores de Oliva in Lima, Peru, geboren, führte Rosa ein Leben intensiver Buße und des Gebets, während sie ihre Familie mit Stickerei und Gartenarbeit unterhielt; sie widerstand dem Druck zu heiraten, um ihr Leben Christus zu weihen."
 },
 "s38": {
-"content": "In Lima als Sohn eines spanischen Edelmanns und einer freigelassenen schwarzen Frau geboren, erfuhr Martin wegen seiner gemischten Herkunft Ausgrenzung, wurde aber in den Dominikanerorden…"
+"content": "In Lima als Sohn eines spanischen Edelmanns und einer freigelassenen schwarzen Frau geboren, erfuhr Martin wegen seiner gemischten Herkunft Ausgrenzung, wurde aber in den Dominikanerorden aufgenommen, wo er als Laienbruder Kranke, Arme und sogar Tiere pflegte."
 },
 "s39": {
-"content": "Als Tochter eines Mohawk-Vaters und einer christlichen Algonkin-Mutter im heutigen Bundesstaat New York geboren, überlebte Kateri als Kind die Pocken, die sie teilweise erblindet und vernarbt…"
+"content": "Als Tochter eines Mohawk-Vaters und einer christlichen Algonkin-Mutter im heutigen Bundesstaat New York geboren, überlebte Kateri als Kind die Pocken, die sie teilweise erblindet und vernarbt zurückließen."
 },
 "s40": {
-"content": "In der Schrift „einer der ersten Fürsten“ und großer Beschützer genannt, der gegen die Mächte des Bösen kämpft, erscheint Michael im Buch Daniel, im Judasbrief und in der Offenbarung, wo er die…"
+"content": "In der Schrift „einer der ersten Fürsten“ und großer Beschützer genannt, der gegen die Mächte des Bösen kämpft, erscheint Michael im Buch Daniel, im Judasbrief und in der Offenbarung, wo er die himmlischen Heerscharen gegen den Drachen anführt."
 },
 "s41": {
-"content": "Lucia, eine junge Christin aus Syrakus auf Sizilien, hatte ihre Jungfräulichkeit Gott geweiht und ihre Mitgift für die Armen verwendet; eine arrangierte Ehe lehnte sie ab. In der Verfolgung unter…"
+"content": "Lucia, eine junge Christin aus Syrakus auf Sizilien, hatte ihre Jungfräulichkeit Gott geweiht und ihre Mitgift für die Armen verwendet; eine arrangierte Ehe lehnte sie ab. In der Verfolgung unter Diokletian als Christin angezeigt, wurde sie gefoltert und getötet, nachdem sie, wie berichtet wird, allen Versuchen widerstanden hatte, sie fortzuschaffen oder zu entehren."
 },
 "s42": {
-"content": "Ein zwölf- oder dreizehnjähriges Mädchen aus einer vornehmen römischen Familie: Agnes erlitt in der Verfolgung unter Diokletian das Martyrium, weil sie die Ehe ablehnte, um Christus geweiht zu…"
+"content": "Ein zwölf- oder dreizehnjähriges Mädchen aus einer vornehmen römischen Familie: Agnes erlitt in der Verfolgung unter Diokletian das Martyrium, weil sie die Ehe ablehnte, um Christus geweiht zu bleiben."
 },
 "s43": {
-"content": "Cäcilia, eine junge römische Adlige, wird von der Überlieferung als jungfräuliche Märtyrin verehrt, die ihren Mann und ihren Schwager zum Christentum bekehrte, bevor alle drei um ihres Glaubens…"
+"content": "Cäcilia, eine junge römische Adlige, wird von der Überlieferung als jungfräuliche Märtyrin verehrt, die ihren Mann und ihren Schwager zum Christentum bekehrte, bevor alle drei um ihres Glaubens willen getötet wurden."
 },
 "s44": {
-"content": "Über das Leben des Christophorus ist außer einer alten Überlieferung von seinem Martyrium wenig Sicheres bekannt, doch eine beliebte mittelalterliche Legende erzählt von einem Riesen, der Reisende…"
+"content": "Über das Leben des Christophorus ist außer einer alten Überlieferung von seinem Martyrium wenig Sicheres bekannt, doch eine beliebte mittelalterliche Legende erzählt von einem Riesen, der Reisende über einen gefährlichen Fluss trug und eines Tages unwissentlich das Christuskind trug, das unter der Last der Welt unglaublich schwer wurde."
 },
 "s45": {
-"content": "Ein römischer Priester (vielleicht auch Bischof), unter Kaiser Claudius II. gemartert: Über das Leben Valentins ist kaum mehr gesichert als sein Tod für den Glauben. Eine spätere mittelalterliche…"
+"content": "Ein römischer Priester (vielleicht auch Bischof), unter Kaiser Claudius II. gemartert: Über das Leben Valentins ist kaum mehr gesichert als sein Tod für den Glauben."
 },
 "s46": {
-"content": "Ein Arzt, der Bischof von Sebaste in Armenien wurde: Blasius erlitt unter Kaiser Licinius das Martyrium, nachdem man ihn während einer Verfolgung in einer Höhle versteckt gefunden hatte. Der…"
+"content": "Ein Arzt, der Bischof von Sebaste in Armenien wurde: Blasius erlitt unter Kaiser Licinius das Martyrium, nachdem man ihn während einer Verfolgung in einer Höhle versteckt gefunden hatte."
 },
 "s47": {
-"content": "Der Überlieferung nach war Barbara eine junge Frau, die ihr heidnischer Vater in einen Turm sperrte, um sie von Freiern und der Welt fernzuhalten; doch sie wurde heimlich Christin und ließ zu Ehren…"
+"content": "Der Überlieferung nach war Barbara eine junge Frau, die ihr heidnischer Vater in einen Turm sperrte, um sie von Freiern und der Welt fernzuhalten; doch sie wurde heimlich Christin und ließ zu Ehren der Dreifaltigkeit ein drittes Fenster in den Turm brechen."
 },
 "s48": {
-"content": "Oft Vater des Mönchtums genannt, verkaufte Antonius als junger Mann in Ägypten seinen Besitz und zog sich in die Wüste zurück, um in einsamem Gebet und asketischer Zucht zu leben, wobei er der…"
+"content": "Oft Vater des Mönchtums genannt, verkaufte Antonius als junger Mann in Ägypten seinen Besitz und zog sich in die Wüste zurück, um in einsamem Gebet und asketischer Zucht zu leben, wobei er der Überlieferung nach heftige geistliche und dämonische Versuchungen bestand."
 },
 "s49": {
-"content": "Gianna, eine italienische Kinderärztin, Ehefrau und Mutter, entdeckte während ihrer vierten Schwangerschaft einen Tumor an der Gebärmutter und lehnte Behandlungen ab, die das Leben ihres ungeborenen…"
+"content": "Gianna, eine italienische Kinderärztin, Ehefrau und Mutter, entdeckte während ihrer vierten Schwangerschaft einen Tumor an der Gebärmutter und lehnte Behandlungen ab, die das Leben ihres ungeborenen Kindes beendet hätten; stattdessen wählte sie eine Operation, die ihr eigenes Leben gefährdete."
 },
 "s50": {
-"content": "Bruder André, ein schwächlicher, kaum gebildeter Laienbruder der Kongregation vom Heiligen Kreuz in Montreal, diente jahrzehntelang als Pförtner und wies Kranke und Bedrängte stets auf das Gebet zum…"
+"content": "Bruder André, ein schwächlicher, kaum gebildeter Laienbruder der Kongregation vom Heiligen Kreuz in Montreal, diente jahrzehntelang als Pförtner und wies Kranke und Bedrängte stets auf das Gebet zum hl. Josef hin, den er innig verehrte."
 },
 "s51": {
-"content": "Damian, ein belgischer Priester der Kongregation von den Heiligsten Herzen, meldete sich freiwillig für den Dienst in einer Kolonie von Leprakranken, die auf die Insel Molokai auf Hawaii verbannt…"
+"content": "Damian, ein belgischer Priester der Kongregation von den Heiligsten Herzen, meldete sich freiwillig für den Dienst in einer Kolonie von Leprakranken, die auf die Insel Molokai auf Hawaii verbannt worden waren und dort kaum ärztliche oder seelsorgliche Hilfe hatten."
 },
 "s52": {
-"content": "Im Sudan geboren, wurde Bakhita als Kind entführt und in die Sklaverei verkauft; sie ertrug jahrelang brutale Behandlung, bis eine italienische Familie sie nach Europa brachte, wo sie den…"
+"content": "Im Sudan geboren, wurde Bakhita als Kind entführt und in die Sklaverei verkauft; sie ertrug jahrelang brutale Behandlung, bis eine italienische Familie sie nach Europa brachte, wo sie den katholischen Glauben und schließlich nach italienischem Recht die Freiheit fand."
 },
 "s53": {
-"content": "Die italienische Ordensfrau Cabrini, Gründerin der Missionsschwestern vom Heiligsten Herzen, wurde von Papst Leo XIII. zu den italienischen Einwanderern in die Vereinigten Staaten gesandt, statt…"
+"content": "Die italienische Ordensfrau Cabrini, Gründerin der Missionsschwestern vom Heiligsten Herzen, wurde von Papst Leo XIII. zu den italienischen Einwanderern in die Vereinigten Staaten gesandt, statt ihren ursprünglichen Wunsch einer Mission in China zu verwirklichen."
 },
 "s54": {
-"content": "Ein in Armut aufgewachsener italienischer Priester: Johannes Bosco widmete sein Leben der Sorge um arme und gefährdete Jungen im industrialisierten Turin und entwickelte ein „Präventivsystem“ der…"
+"content": "Ein in Armut aufgewachsener italienischer Priester: Johannes Bosco widmete sein Leben der Sorge um arme und gefährdete Jungen im industrialisierten Turin und entwickelte ein „Präventivsystem“ der Erziehung, das auf Vernunft, Religion und Güte statt auf Strafe beruhte."
 },
 "s55": {
-"content": "Birgitta, eine schwedische Adlige, Ehefrau und Mutter von acht Kindern, hatte nach dem Tod ihres Mannes Visionen vom Leiden Christi und gründete den Birgittenorden für Nonnen und Mönche. Einen…"
+"content": "Birgitta, eine schwedische Adlige, Ehefrau und Mutter von acht Kindern, hatte nach dem Tod ihres Mannes Visionen vom Leiden Christi und gründete den Birgittenorden für Nonnen und Mönche."
 },
 "s56": {
-"content": "Die deutsche Benediktineräbtissin Hildegard war zugleich Theologin, Komponistin, Naturkundige und Briefpartnerin von Päpsten und Kaisern – eine für eine mittelalterliche Frau außergewöhnliche…"
+"content": "Die deutsche Benediktineräbtissin Hildegard war zugleich Theologin, Komponistin, Naturkundige und Briefpartnerin von Päpsten und Kaisern – eine für eine mittelalterliche Frau außergewöhnliche Bildung, die sie sich größtenteils selbst in ihrem Kloster erwarb."
 },
 "s57": {
-"content": "Als „Apostel Roms“ bekannt und berühmt für seinen Humor und seine Herzlichkeit, führte Philipp Neri jahrzehntelang verirrte junge Römer durch Freundschaft, zwanglose Gebetstreffen und Werke der…"
+"content": "Als „Apostel Roms“ bekannt und berühmt für seinen Humor und seine Herzlichkeit, führte Philipp Neri jahrzehntelang verirrte junge Römer durch Freundschaft, zwanglose Gebetstreffen und Werke der Nächstenliebe statt durch strenge Predigt zum Glauben zurück."
 },
 "s58": {
-"content": "Ein Neffe Papst Pius’ IV., der schon mit Mitte zwanzig Kardinal und Erzbischof von Mailand wurde: Karl Borromäus wurde einer der wirksamsten Umsetzer der Reformen des Konzils von Trient, gründete…"
+"content": "Ein Neffe Papst Pius’ IV., der schon mit Mitte zwanzig Kardinal und Erzbischof von Mailand wurde: Karl Borromäus wurde einer der wirksamsten Umsetzer der Reformen des Konzils von Trient, gründete Seminare, besuchte die Pfarreien persönlich und pflegte während einer schweren Pest in Mailand unter großer Gefahr die Kranken."
 },
 "s59": {
-"content": "Petrus Claver, ein spanischer Jesuit, wirkte vier Jahrzehnte in der Hafenstadt Cartagena im heutigen Kolumbien und empfing die versklavten Afrikaner, die zu Tausenden aus den furchtbaren…"
+"content": "Petrus Claver, ein spanischer Jesuit, wirkte vier Jahrzehnte in der Hafenstadt Cartagena im heutigen Kolumbien und empfing die versklavten Afrikaner, die zu Tausenden aus den furchtbaren Verhältnissen der Sklavenschiffe ankamen, mit Essen, ärztlicher Hilfe und Glaubensunterweisung; er nannte sich selbst „für immer der Sklave der Sklaven“.\n\nHeute wird er als Patron der versklavten Völker und der Mission unter Menschen in Knechtschaft verehrt."
 },
 "s60": {
-"content": "Ein italienischer Anwalt, der eine glänzende juristische Laufbahn für das Priestertum aufgab: Alfons gründete die Kongregation der Redemptoristen, um der armen Landbevölkerung Volksmissionen zu…"
+"content": "Ein italienischer Anwalt, der eine glänzende juristische Laufbahn für das Priestertum aufgab: Alfons gründete die Kongregation der Redemptoristen, um der armen Landbevölkerung Volksmissionen zu predigen, und schrieb umfangreich über Moraltheologie, auf der Suche nach einem ausgewogenen Weg zwischen übertriebener Strenge und Laxheit im Beichtstuhl."
 },
 "s61": {
-"content": "Ein spanischer Landarbeiter, der sein Leben lang die Felder bei Madrid bestellte: Isidor war dafür bekannt, früh aufzustehen, um vor der Arbeit die Messe zu besuchen, und für seine Großzügigkeit…"
+"content": "Ein spanischer Landarbeiter, der sein Leben lang die Felder bei Madrid bestellte: Isidor war dafür bekannt, früh aufzustehen, um vor der Arbeit die Messe zu besuchen, und für seine Großzügigkeit gegenüber den Armen, selbst wenn er dafür die kargen Vorräte seiner Familie teilen musste."
 },
 "s62": {
-"content": "Zita, eine italienische Laiin, diente fast fünfzig Jahre lang als Magd im selben Haus in Lucca und war bekannt für ihre Demut, ihre Großzügigkeit gegenüber den Armen aus ihrem geringen Lohn und ihr…"
+"content": "Zita, eine italienische Laiin, diente fast fünfzig Jahre lang als Magd im selben Haus in Lucca und war bekannt für ihre Demut, ihre Großzügigkeit gegenüber den Armen aus ihrem geringen Lohn und ihr stilles, beständiges Gebet inmitten anstrengender täglicher Arbeit."
 },
 "s63": {
-"content": "Der Sohn des Zacharias und der Elisabet und ein Verwandter Jesu: Johannes predigte in der Wüste Judäas die Umkehr und taufte große Menschenmengen im Jordan. Er wies auf Jesus als das Lamm Gottes hin…"
+"content": "Der Sohn des Zacharias und der Elisabet und ein Verwandter Jesu: Johannes predigte in der Wüste Judäas die Umkehr und taufte große Menschenmengen im Jordan."
 },
 "s64": {
-"content": "Nach alter Überlieferung, die im Protevangelium des Jakobus aus dem 2. Jahrhundert bewahrt ist, war Joachim der Mann der hl. Anna und der Vater der Jungfrau Maria. Das Paar soll lange kinderlos…"
+"content": "Nach alter Überlieferung, die im Protevangelium des Jakobus aus dem 2. Jahrhundert bewahrt ist, war Joachim der Mann der hl. Anna und der Vater der Jungfrau Maria."
 },
 "s65": {
-"content": "Einer der sieben Diakone, die die Apostel für den Dienst an der Jerusalemer Gemeinde wählten: Stephanus war voll Gnade und Kraft und predigte mutig. Vor dem Hohen Rat der Gotteslästerung angeklagt…"
+"content": "Einer der sieben Diakone, die die Apostel für den Dienst an der Jerusalemer Gemeinde wählten: Stephanus war voll Gnade und Kraft und predigte mutig."
 },
 "s66": {
-"content": "Andreas, ein Fischer aus Betsaida und Bruder des Simon Petrus, war zuerst ein Jünger Johannes’ des Täufers. Er gehörte zu den ersten, die Jesus berief, und führte seinen Bruder zum Herrn. Die…"
+"content": "Andreas, ein Fischer aus Betsaida und Bruder des Simon Petrus, war zuerst ein Jünger Johannes’ des Täufers. Er gehörte zu den ersten, die Jesus berief, und führte seinen Bruder zum Herrn."
 },
 "s67": {
-"content": "Der Sohn des Zebedäus und Bruder des Apostels Johannes: Jakobus war einer der drei Jünger, die Jesus am nächsten standen, und war bei der Verklärung und im Garten Getsemani zugegen. Jesus nannte die…"
+"content": "Der Sohn des Zebedäus und Bruder des Apostels Johannes: Jakobus war einer der drei Jünger, die Jesus am nächsten standen, und war bei der Verklärung und im Garten Getsemani zugegen."
 },
 "s68": {
-"content": "Als „ungläubiger Thomas“ erinnert, weil er nicht an die Auferstehung glauben wollte, bevor er die Wunden Christi berühren konnte, sprach Thomas zugleich eines der klarsten Glaubensbekenntnisse der…"
+"content": "Als „ungläubiger Thomas“ erinnert, weil er nicht an die Auferstehung glauben wollte, bevor er die Wunden Christi berühren konnte, sprach Thomas zugleich eines der klarsten Glaubensbekenntnisse der Evangelien, als er den Auferstandenen sah: „Mein Herr und mein Gott!“\n\nNach alter Überlieferung brachte er das Evangelium nach Indien, wo die Thomaschristen Keralas ihren Ursprung auf seine Predigt zurückführen, und erlitt bei Chennai das Martyrium."
 },
 "s69": {
-"content": "Bartholomäus wird meist mit Natanaël gleichgesetzt, den Jesus als echten Israeliten ohne Falschheit lobte, als Philippus ihn zum Herrn brachte. Viel mehr berichtet die Schrift nicht von ihm.\n\nDie…"
+"content": "Bartholomäus wird meist mit Natanaël gleichgesetzt, den Jesus als echten Israeliten ohne Falschheit lobte, als Philippus ihn zum Herrn brachte. Viel mehr berichtet die Schrift nicht von ihm."
 },
 "s70": {
-"content": "Matthäus, ein Zöllner in Kafarnaum – ein Beruf, den seine Landsleute verachteten –, verließ sofort seine Zollstelle, als Jesus sagte: „Folge mir nach“, und gab dann für Jesus ein Mahl mit anderen…"
+"content": "Matthäus, ein Zöllner in Kafarnaum – ein Beruf, den seine Landsleute verachteten –, verließ sofort seine Zollstelle, als Jesus sagte: „Folge mir nach“, und gab dann für Jesus ein Mahl mit anderen Zöllnern und Sündern."
 },
 "s71": {
-"content": "Markus, auch Johannes Markus genannt, begleitete Paulus und Barnabas auf ihrer ersten Missionsreise und war später ein enger Gefährte des Petrus in Rom. Nach alter Überlieferung bewahrt sein…"
+"content": "Markus, auch Johannes Markus genannt, begleitete Paulus und Barnabas auf ihrer ersten Missionsreise und war später ein enger Gefährte des Petrus in Rom."
 },
 "s72": {
-"content": "Lukas, ein heidenchristlicher Arzt und Gefährte des hl. Paulus, schrieb das nach ihm benannte Evangelium und die Apostelgeschichte. Sein Evangelium bewahrt viele beliebte Stellen, die sich sonst…"
+"content": "Lukas, ein heidenchristlicher Arzt und Gefährte des hl. Paulus, schrieb das nach ihm benannte Evangelium und die Apostelgeschichte."
 },
 "s73": {
-"content": "Barnabas, ein Levit aus Zypern, verkaufte einen Acker und gab den Erlös den Aposteln, die ihn Barnabas, „Sohn des Trostes“, nannten. Er bürgte für den neubekehrten Saulus, als die Christen in…"
+"content": "Barnabas, ein Levit aus Zypern, verkaufte einen Acker und gab den Erlös den Aposteln, die ihn Barnabas, „Sohn des Trostes“, nannten. Er bürgte für den neubekehrten Saulus, als die Christen in Jerusalem ihn fürchteten."
 },
 "s74": {
-"content": "Ignatius, der dritte Bischof von Antiochien, wurde verhaftet und nach Rom gebracht, um im Kolosseum den wilden Tieren vorgeworfen zu werden. Auf der Reise schrieb er sieben Briefe an christliche…"
+"content": "Ignatius, der dritte Bischof von Antiochien, wurde verhaftet und nach Rom gebracht, um im Kolosseum den wilden Tieren vorgeworfen zu werden."
 },
 "s75": {
-"content": "Polykarp, Bischof von Smyrna und Schüler des Apostels Johannes, war ein lebendiges Bindeglied zwischen den Aposteln und den späteren Generationen. Der hl. Irenäus erinnerte sich, ihn von seinen…"
+"content": "Polykarp, Bischof von Smyrna und Schüler des Apostels Johannes, war ein lebendiges Bindeglied zwischen den Aposteln und den späteren Generationen."
 },
 "s76": {
-"content": "Ein Philosoph aus Samarien, der bei den Stoikern, bei Aristoteles und Platon suchte, bevor er im Christentum fand, was er „die einzig sichere und nützliche Philosophie“ nannte. Er eröffnete eine…"
+"content": "Ein Philosoph aus Samarien, der bei den Stoikern, bei Aristoteles und Platon suchte, bevor er im Christentum fand, was er „die einzig sichere und nützliche Philosophie“ nannte."
 },
 "s77": {
-"content": "In Kleinasien geboren, hörte Irenäus als junger Mann die Predigt des hl. Polykarp und wurde später Bischof von Lyon in Gallien. Sein großes Werk Gegen die Häresien widerlegte die gnostischen Gruppen…"
+"content": "In Kleinasien geboren, hörte Irenäus als junger Mann die Predigt des hl. Polykarp und wurde später Bischof von Lyon in Gallien."
 },
 "s78": {
-"content": "Perpetua, eine junge Adlige, die ihren kleinen Sohn stillte, und Felicitas, eine Sklavin, die wenige Tage vor ihrem Tod im Gefängnis ein Kind gebar, waren Katechumenen, die unter Kaiser Septimius…"
+"content": "Perpetua, eine junge Adlige, die ihren kleinen Sohn stillte, und Felicitas, eine Sklavin, die wenige Tage vor ihrem Tod im Gefängnis ein Kind gebar, waren Katechumenen, die unter Kaiser Septimius Severus in Karthago verhaftet wurden."
 },
 "s79": {
-"content": "Agatha, eine junge Sizilianerin aus edlem Haus, die sich Gott geweiht hatte, wies während der Verfolgung unter Decius die Annäherungen eines römischen Beamten zurück. Sie wurde gefoltert, bis hin zum…"
+"content": "Agatha, eine junge Sizilianerin aus edlem Haus, die sich Gott geweiht hatte, wies während der Verfolgung unter Decius die Annäherungen eines römischen Beamten zurück."
 },
 "s80": {
-"content": "Laurentius, einer der sieben Diakone Roms, war für die Kasse der Kirche und ihre Armenfürsorge verantwortlich. Als der Präfekt die Reichtümer der Kirche verlangte, versammelte Laurentius die Armen…"
+"content": "Laurentius, einer der sieben Diakone Roms, war für die Kasse der Kirche und ihre Armenfürsorge verantwortlich."
 },
 "s81": {
-"content": "Cyprian, ein wohlhabender Anwalt und Rhetoriklehrer, der in reifem Alter Christ wurde, wurde bald darauf Bischof von Karthago. Er führte seine Kirche durch die Verfolgung unter Decius und eine…"
+"content": "Cyprian, ein wohlhabender Anwalt und Rhetoriklehrer, der in reifem Alter Christ wurde, wurde bald darauf Bischof von Karthago."
 },
 "s82": {
-"content": "Helena, die Mutter Kaiser Konstantins, wurde erst spät im Leben Christin. Mit fast achtzig Jahren pilgerte sie ins Heilige Land, wo sie Kirchen in Betlehem und auf dem Ölberg gründete.\n\nDie…"
+"content": "Helena, die Mutter Kaiser Konstantins, wurde erst spät im Leben Christin. Mit fast achtzig Jahren pilgerte sie ins Heilige Land, wo sie Kirchen in Betlehem und auf dem Ölberg gründete."
 },
 "s83": {
-"content": "Als junger Diakon nahm Athanasius am Konzil von Nizäa teil und verbrachte als Bischof von Alexandria den Rest seines Lebens damit, dessen Lehre zu verteidigen, dass Christus wahrhaft Gott ist.…"
+"content": "Als junger Diakon nahm Athanasius am Konzil von Nizäa teil und verbrachte als Bischof von Alexandria den Rest seines Lebens damit, dessen Lehre zu verteidigen, dass Christus wahrhaft Gott ist."
 },
 "s84": {
-"content": "Ephräm, ein Diakon aus Nisibis in Mesopotamien, schrieb Hunderte Hymnen und Gedichte, die den Glauben lehrten, und erhielt dafür den Titel „Harfe des Heiligen Geistes“. Er ließ seine Hymnen von…"
+"content": "Ephräm, ein Diakon aus Nisibis in Mesopotamien, schrieb Hunderte Hymnen und Gedichte, die den Glauben lehrten, und erhielt dafür den Titel „Harfe des Heiligen Geistes“. Er ließ seine Hymnen von Frauenchören singen und setzte sie so den damals beliebten häretischen Liedern entgegen."
 },
 "s85": {
-"content": "Martin, ein römischer Soldat aus Pannonien, traf an den Toren von Amiens einen frierenden Bettler, teilte mit dem Schwert seinen Soldatenmantel und gab ihm die Hälfte. In der Nacht sah er im Traum…"
+"content": "Martin, ein römischer Soldat aus Pannonien, traf an den Toren von Amiens einen frierenden Bettler, teilte mit dem Schwert seinen Soldatenmantel und gab ihm die Hälfte."
 },
 "s86": {
-"content": "Basilius, einer der drei kappadokischen Väter, war Bischof von Caesarea und ein führender Verteidiger des nizänischen Glaubens, besonders der Gottheit des Heiligen Geistes. Seine Regel prägte das…"
+"content": "Basilius, einer der drei kappadokischen Väter, war Bischof von Caesarea und ein führender Verteidiger des nizänischen Glaubens, besonders der Gottheit des Heiligen Geistes."
 },
 "s87": {
-"content": "Im Osten „der Theologe“ genannt, war Gregor ein Dichter und Prediger, der die Einsamkeit liebte, aber immer wieder in die Leitung der Kirche gezogen wurde. Als Bischof von Konstantinopel hielt er…"
+"content": "Im Osten „der Theologe“ genannt, war Gregor ein Dichter und Prediger, der die Einsamkeit liebte, aber immer wieder in die Leitung der Kirche gezogen wurde."
 },
 "s88": {
-"content": "Ein so begabter Prediger, dass man ihn später Chrysostomus, „Goldmund“, nannte: Johannes war Priester in Antiochien, bevor er Erzbischof von Konstantinopel wurde. Seine Homilien über die Schrift sind…"
+"content": "Ein so begabter Prediger, dass man ihn später Chrysostomus, „Goldmund“, nannte: Johannes war Priester in Antiochien, bevor er Erzbischof von Konstantinopel wurde."
 },
 "s89": {
-"content": "Kyrill, Patriarch von Alexandria, führte die Verteidigung der Einheit der Person Christi gegen Nestorius, der bestritt, dass Maria zu Recht Theotokos, „Gottesgebärerin“, genannt werden könne. Er…"
+"content": "Kyrill, Patriarch von Alexandria, führte die Verteidigung der Einheit der Person Christi gegen Nestorius, der bestritt, dass Maria zu Recht Theotokos, „Gottesgebärerin“, genannt werden könne."
 },
 "s90": {
-"content": "Papst von 440 bis 461, war Leo einer der bedeutendsten Päpste der Frühzeit. Sein Tomus, ein Brief, der die Lehre von den zwei Naturen Christi in einer Person darlegte, wurde auf dem Konzil von…"
+"content": "Papst von 440 bis 461, war Leo einer der bedeutendsten Päpste der Frühzeit."
 },
 "s91": {
-"content": "Schon als Mädchen Gott geweiht, führte Genoveva in Paris ein Leben des Gebets und Fastens. Als 451 das Heer Attilas heranzog, ermahnte sie das Volk zu beten, statt zu fliehen, und die Stadt blieb…"
+"content": "Schon als Mädchen Gott geweiht, führte Genoveva in Paris ein Leben des Gebets und Fastens. Als 451 das Heer Attilas heranzog, ermahnte sie das Volk zu beten, statt zu fliehen, und die Stadt blieb verschont."
 },
 "s92": {
-"content": "Brigida, eine der drei Schutzheiligen Irlands neben Patrick und Columba, gründete in Kildare ein Doppelkloster, das zu einem großen Zentrum der Bildung und Kunst wurde. Unzählige Geschichten rühmen…"
+"content": "Brigida, eine der drei Schutzheiligen Irlands neben Patrick und Columba, gründete in Kildare ein Doppelkloster, das zu einem großen Zentrum der Bildung und Kunst wurde."
 },
 "s93": {
-"content": "Scholastika, die Zwillingsschwester des hl. Benedikt, leitete eine Gemeinschaft gottgeweihter Frauen bei Montecassino. Der hl. Gregor der Große erzählt, sie habe Benedikt bei ihrem letzten Treffen…"
+"content": "Scholastika, die Zwillingsschwester des hl. Benedikt, leitete eine Gemeinschaft gottgeweihter Frauen bei Montecassino."
 },
 "s94": {
-"content": "Columba (Colmcille), ein irischer Mönch königlicher Abstammung, gründete Klöster in ganz Irland, bevor er um 563 nach Schottland aufbrach, vielleicht als Buße für einen Streit, der in einer Schlacht…"
+"content": "Columba (Colmcille), ein irischer Mönch königlicher Abstammung, gründete Klöster in ganz Irland, bevor er um 563 nach Schottland aufbrach, vielleicht als Buße für einen Streit, der in einer Schlacht endete."
 },
 "s95": {
-"content": "Gregor, ein römischer Stadtpräfekt, der Mönch wurde, wurde 590 inmitten von Pest und Krieg zum Papst gewählt. Er organisierte Hilfe gegen den Hunger, verhandelte mit den Langobarden und sandte 597…"
+"content": "Gregor, ein römischer Stadtpräfekt, der Mönch wurde, wurde 590 inmitten von Pest und Krieg zum Papst gewählt."
 },
 "s96": {
-"content": "Isidor, über dreißig Jahre Erzbischof von Sevilla, bemühte sich, die Westgoten vom Arianismus zu bekehren und die Kirche in Spanien zu stärken. Seine Etymologien, eine Enzyklopädie des Wissens seiner…"
+"content": "Isidor, über dreißig Jahre Erzbischof von Sevilla, bemühte sich, die Westgoten vom Arianismus zu bekehren und die Kirche in Spanien zu stärken."
 },
 "s97": {
-"content": "Der Überlieferung nach war Dymphna die Tochter eines heidnischen irischen Königs und einer christlichen Mutter. Nach dem Tod der Mutter wollte der von Trauer verwirrte Vater sie heiraten; sie floh…"
+"content": "Der Überlieferung nach war Dymphna die Tochter eines heidnischen irischen Königs und einer christlichen Mutter."
 },
 "s98": {
-"content": "Mit sieben Jahren dem Kloster Wearmouth-Jarrow übergeben, verbrachte Beda dort sein ganzes Leben mit Studieren, Lehren und Schreiben. Seine Kirchengeschichte des englischen Volkes trug ihm den Titel…"
+"content": "Mit sieben Jahren dem Kloster Wearmouth-Jarrow übergeben, verbrachte Beda dort sein ganzes Leben mit Studieren, Lehren und Schreiben."
 },
 "s99": {
-"content": "Bonifatius, ein englischer Benediktinermönch namens Winfrid, wurde vom Papst zu den germanischen Völkern gesandt. Einer berühmten Erzählung nach fällte er bei Geismar die heilige Donareiche, und als…"
+"content": "Bonifatius, ein englischer Benediktinermönch namens Winfrid, wurde vom Papst zu den germanischen Völkern gesandt."
 },
 "s100": {
-"content": "Die Brüder Kyrill und Method aus Thessalonich wurden 863 zu den slawischen Völkern Mährens gesandt. Sie schufen eine Schrift für die slawische Sprache, übersetzten die Bibel und die Liturgie und…"
+"content": "Die Brüder Kyrill und Method aus Thessalonich wurden 863 zu den slawischen Völkern Mährens gesandt."
 },
 "s101": {
-"content": "Wenzel, Herzog von Böhmen, wurde von seiner Großmutter, der hl. Ludmila, im christlichen Glauben erzogen. Er regierte gerecht und war für seine Nächstenliebe gegenüber Armen, Witwen und Gefangenen…"
+"content": "Wenzel, Herzog von Böhmen, wurde von seiner Großmutter, der hl. Ludmila, im christlichen Glauben erzogen. Er regierte gerecht und war für seine Nächstenliebe gegenüber Armen, Witwen und Gefangenen bekannt."
 },
 "s102": {
-"content": "Bruno, ein angesehener Lehrer an der Domschule von Reims, gab seine Laufbahn auf und zog sich 1084 mit sechs Gefährten in die Berge bei Grenoble zurück. Dort gründete er die Grande Chartreuse und den…"
+"content": "Bruno, ein angesehener Lehrer an der Domschule von Reims, gab seine Laufbahn auf und zog sich 1084 mit sechs Gefährten in die Berge bei Grenoble zurück."
 },
 "s103": {
-"content": "Margareta, eine englische Prinzessin, die im ungarischen Exil aufwuchs, heiratete König Malcolm III. von Schottland. Sie zog acht Kinder groß, reformierte das kirchliche Leben in Schottland, gründete…"
+"content": "Margareta, eine englische Prinzessin, die im ungarischen Exil aufwuchs, heiratete König Malcolm III. von Schottland."
 },
 "s104": {
-"content": "Anselm, ein Italiener, der Abt von Bec in der Normandie und später Erzbischof von Canterbury wurde, gilt als „Vater der Scholastik“. Er beschrieb die Theologie als „Glauben, der Einsicht…"
+"content": "Anselm, ein Italiener, der Abt von Bec in der Normandie und später Erzbischof von Canterbury wurde, gilt als „Vater der Scholastik“. Er beschrieb die Theologie als „Glauben, der Einsicht sucht“.\n\nSein Proslogion führte den ontologischen Gottesbeweis ein, und sein Werk Warum Gott Mensch geworden prägte das abendländische Denken über die Erlösung."
 },
 "s105": {
-"content": "Norbert, ein weltlich gesinnter Kleriker am Kaiserhof, bekehrte sich, nachdem er bei einem Gewitter vom Pferd geworfen worden war. Er wurde Wanderprediger und gründete 1120 die Regularkanoniker von…"
+"content": "Norbert, ein weltlich gesinnter Kleriker am Kaiserhof, bekehrte sich, nachdem er bei einem Gewitter vom Pferd geworfen worden war."
 },
 "s106": {
-"content": "Bernhard trat mit etwa dreißig Verwandten und Freunden in das neue Kloster Cîteaux ein und wurde mit 25 Jahren ausgesandt, Clairvaux zu gründen. Er wurde der einflussreichste Kirchenmann seiner Zeit…"
+"content": "Bernhard trat mit etwa dreißig Verwandten und Freunden in das neue Kloster Cîteaux ein und wurde mit 25 Jahren ausgesandt, Clairvaux zu gründen."
 },
 "s107": {
-"content": "Thomas, Kanzler Englands und enger Freund König Heinrichs II., wurde 1162 Erzbischof von Canterbury. Zum Verdruss des Königs wurde er ein entschiedener Verteidiger der Rechte der Kirche und lebte…"
+"content": "Thomas, Kanzler Englands und enger Freund König Heinrichs II., wurde 1162 Erzbischof von Canterbury. Zum Verdruss des Königs wurde er ein entschiedener Verteidiger der Rechte der Kirche und lebte streng."
 },
 "s108": {
-"content": "Angeregt durch die Predigt des hl. Franziskus verließ Klara mit achtzehn Jahren ihre adlige Familie, um die Armut zu wählen. Sie gründete in San Damiano den Orden der Armen Frauen, heute die…"
+"content": "Angeregt durch die Predigt des hl. Franziskus verließ Klara mit achtzehn Jahren ihre adlige Familie, um die Armut zu wählen."
 },
 "s109": {
-"content": "Elisabeth, eine ungarische Prinzessin und Gemahlin Ludwigs von Thüringen, nutzte ihre Stellung, um den Armen zu dienen, verteilte Brot und baute ein Spital. Eine berühmte Legende erzählt, das Brot…"
+"content": "Elisabeth, eine ungarische Prinzessin und Gemahlin Ludwigs von Thüringen, nutzte ihre Stellung, um den Armen zu dienen, verteilte Brot und baute ein Spital."
 },
 "s110": {
-"content": "Ludwig, ab 1226 König von Frankreich, war bekannt für seine Gerechtigkeit, seine persönliche Frömmigkeit und seine Sorge um die Armen; oft speiste er Bettler an seinem eigenen Tisch. Er ließ in Paris…"
+"content": "Ludwig, ab 1226 König von Frankreich, war bekannt für seine Gerechtigkeit, seine persönliche Frömmigkeit und seine Sorge um die Armen; oft speiste er Bettler an seinem eigenen Tisch."
 },
 "s111": {
-"content": "Bonaventura, Theologe an der Universität Paris neben seinem Freund Thomas von Aquin, wurde 1257 zum Generalminister der Franziskaner gewählt und führte den Orden durch eine schwierige Zeit. Sein…"
+"content": "Bonaventura, Theologe an der Universität Paris neben seinem Freund Thomas von Aquin, wurde 1257 zum Generalminister der Franziskaner gewählt und führte den Orden durch eine schwierige Zeit."
 },
 "s112": {
-"content": "Albert, ein deutscher Dominikaner, schrieb über fast jedes Wissensgebiet: Theologie, Philosophie, Botanik, Zoologie, Astronomie und Chemie. Er gehörte zu den ersten mittelalterlichen Gelehrten, die…"
+"content": "Albert, ein deutscher Dominikaner, schrieb über fast jedes Wissensgebiet: Theologie, Philosophie, Botanik, Zoologie, Astronomie und Chemie."
 },
 "s113": {
-"content": "Als junger Mann in Forlì schlug Peregrin bei einem politischen Tumult den hl. Philippus Benitius, bereute dann und trat in den Servitenorden ein. Er war dafür bekannt, aus Buße zu stehen, wann immer…"
+"content": "Als junger Mann in Forlì schlug Peregrin bei einem politischen Tumult den hl. Philippus Benitius, bereute dann und trat in den Servitenorden ein. Er war dafür bekannt, aus Buße zu stehen, wann immer es ging."
 },
 "s114": {
-"content": "Franziska, eine römische Adlige, die Nonne werden wollte, aber mit dreizehn Jahren verheiratet wurde, diente Gott vierzig Jahre lang als Ehefrau und Mutter. Sie pflegte Kranke in Pest und Hungersnot…"
+"content": "Franziska, eine römische Adlige, die Nonne werden wollte, aber mit dreizehn Jahren verheiratet wurde, diente Gott vierzig Jahre lang als Ehefrau und Mutter."
 },
 "s115": {
-"content": "Juan Diego Cuauhtlatoatzin, ein bekehrter indigener Mexikaner, sah im Dezember 1531 auf dem Hügel Tepeyac die Jungfrau Maria. Sie bat ihn, dort eine Kirche bauen zu lassen, und als der Bischof ein…"
+"content": "Juan Diego Cuauhtlatoatzin, ein bekehrter indigener Mexikaner, sah im Dezember 1531 auf dem Hügel Tepeyac die Jungfrau Maria."
 },
 "s116": {
-"content": "Thomas More, Jurist, Gelehrter und Verfasser der Utopia, wurde Lordkanzler von England. Er war zugleich ein liebevoller Ehemann und Vater, der seinen Töchtern eine Bildung gab, die der jedes Mannes…"
+"content": "Thomas More, Jurist, Gelehrter und Verfasser der Utopia, wurde Lordkanzler von England. Er war zugleich ein liebevoller Ehemann und Vater, der seinen Töchtern eine Bildung gab, die der jedes Mannes gleichkam."
 },
 "s117": {
-"content": "John Fisher, Bischof von Rochester und Kanzler der Universität Cambridge, war ein angesehener Gelehrter und Prediger. Er widersetzte sich Heinrichs VIII. Versuch, seine Ehe mit Katharina von Aragón…"
+"content": "John Fisher, Bischof von Rochester und Kanzler der Universität Cambridge, war ein angesehener Gelehrter und Prediger. Er widersetzte sich Heinrichs VIII."
 },
 "s118": {
-"content": "Johannes, ein spanischer Karmelit, schloss sich der hl. Teresa von Ávila bei der Reform des Karmelordens an. Gegner der Reform hielten ihn neun Monate in einer winzigen Zelle in Toledo gefangen, wo…"
+"content": "Johannes, ein spanischer Karmelit, schloss sich der hl. Teresa von Ávila bei der Reform des Karmelordens an. Gegner der Reform hielten ihn neun Monate in einer winzigen Zelle in Toledo gefangen, wo er einige der größten Gedichte der spanischen Sprache schuf."
 },
 "s119": {
-"content": "Robert Bellarmin, italienischer Jesuit und Kardinal, war der führende katholische Theologe der Gegenreformation, bekannt für klare und liebevolle Auseinandersetzung. Er schrieb Katechismen, die…"
+"content": "Robert Bellarmin, italienischer Jesuit und Kardinal, war der führende katholische Theologe der Gegenreformation, bekannt für klare und liebevolle Auseinandersetzung."
 },
 "s120": {
-"content": "Kamillus, ein Söldner und zwanghafter Spieler, bekehrte sich mit 25 Jahren und begann, an einer unheilbaren Beinwunde leidend, Kranke in einem römischen Spital zu pflegen. Empört über die…"
+"content": "Kamillus, ein Söldner und zwanghafter Spieler, bekehrte sich mit 25 Jahren und begann, an einer unheilbaren Beinwunde leidend, Kranke in einem römischen Spital zu pflegen."
 },
 "s121": {
-"content": "Aloisius, der älteste Sohn eines italienischen Markgrafen, verzichtete auf sein Erbe, um gegen den heftigen Widerstand seines Vaters Jesuit zu werden. Er war für seine Reinheit und sein inniges Gebet…"
+"content": "Aloisius, der älteste Sohn eines italienischen Markgrafen, verzichtete auf sein Erbe, um gegen den heftigen Widerstand seines Vaters Jesuit zu werden. Er war für seine Reinheit und sein inniges Gebet bekannt."
 },
 "s122": {
-"content": "Franz von Sales, ein Jurist, der Priester wurde, gewann im calvinistischen Chablais Tausende für den katholischen Glauben zurück, unter anderem, indem er Flugblätter unter Türen schob. Als Bischof…"
+"content": "Franz von Sales, ein Jurist, der Priester wurde, gewann im calvinistischen Chablais Tausende für den katholischen Glauben zurück, unter anderem, indem er Flugblätter unter Türen schob."
 },
 "s123": {
-"content": "Johanna, eine französische Baronin, die mit 28 Jahren und vier Kindern Witwe wurde, stellte sich unter die geistliche Führung des hl. Franz von Sales. Gemeinsam gründeten sie 1610 den Orden von der…"
+"content": "Johanna, eine französische Baronin, die mit 28 Jahren und vier Kindern Witwe wurde, stellte sich unter die geistliche Führung des hl. Franz von Sales."
 },
 "s124": {
-"content": "Paul Miki, ein japanischer Jesuit und begabter Prediger, war einer der 26 Katholiken, die 1597 auf Befehl des Herrschers Toyotomi Hideyoshi auf einem Hügel bei Nagasaki gekreuzigt wurden. Zur Gruppe…"
+"content": "Paul Miki, ein japanischer Jesuit und begabter Prediger, war einer der 26 Katholiken, die 1597 auf Befehl des Herrschers Toyotomi Hideyoshi auf einem Hügel bei Nagasaki gekreuzigt wurden."
 },
 "s125": {
-"content": "Lorenzo, ein philippinischer Ehemann und Vater chinesischer Herkunft, arbeitete in Manila als Kalligraf. Fälschlich eines Verbrechens beschuldigt, floh er auf einem Schiff, das Dominikanermissionare…"
+"content": "Lorenzo, ein philippinischer Ehemann und Vater chinesischer Herkunft, arbeitete in Manila als Kalligraf."
 },
 "s126": {
-"content": "Als Jugendlicher für schwer von Begriff und ungeschickt gehalten, wurde Josef von mehreren Orden abgewiesen, bevor die Franziskaner ihn aufnahmen. Seine Prüfungen zur Weihe bestand er nur knapp, weil…"
+"content": "Als Jugendlicher für schwer von Begriff und ungeschickt gehalten, wurde Josef von mehreren Orden abgewiesen, bevor die Franziskaner ihn aufnahmen."
 },
 "s127": {
-"content": "Die nordamerikanischen Märtyrer waren sechs französische Jesuiten und zwei Laienhelfer, die bei ihrer Arbeit unter den Huronen und Irokesen im heutigen Kanada und New York getötet wurden. Isaak…"
+"content": "Die nordamerikanischen Märtyrer waren sechs französische Jesuiten und zwei Laienhelfer, die bei ihrer Arbeit unter den Huronen und Irokesen im heutigen Kanada und New York getötet wurden."
 },
 "s128": {
-"content": "Margareta Maria, eine Salesianerin in Paray-le-Monial in Frankreich, empfing zwischen 1673 und 1675 eine Reihe von Christusvisionen. Er zeigte ihr sein Herz, brennend vor Liebe zu den Menschen, und…"
+"content": "Margareta Maria, eine Salesianerin in Paray-le-Monial in Frankreich, empfing zwischen 1673 und 1675 eine Reihe von Christusvisionen."
 },
 "s129": {
-"content": "Ludwig Maria Grignion von Montfort, ein französischer Priester, der in ganz Westfrankreich Volksmissionen predigte, war für seine Armut, seine feurige Predigt und seine Liebe zum Rosenkranz bekannt.…"
+"content": "Ludwig Maria Grignion von Montfort, ein französischer Priester, der in ganz Westfrankreich Volksmissionen predigte, war für seine Armut, seine feurige Predigt und seine Liebe zum Rosenkranz bekannt."
 },
 "s130": {
-"content": "Gerhard, Sohn eines armen Schneiders aus Süditalien, wurde wegen schwacher Gesundheit von den Kapuzinern abgewiesen, bevor er Laienbruder bei den Redemptoristen wurde. Er arbeitete als Schneider…"
+"content": "Gerhard, Sohn eines armen Schneiders aus Süditalien, wurde wegen schwacher Gesundheit von den Kapuzinern abgewiesen, bevor er Laienbruder bei den Redemptoristen wurde."
 },
 "s131": {
-"content": "Junípero Serra, ein Franziskanerprofessor aus Mallorca, gab eine akademische Laufbahn auf, um in den Missionen Neuspaniens zu dienen. Trotz eines chronisch verletzten Beins legte er Tausende…"
+"content": "Junípero Serra, ein Franziskanerprofessor aus Mallorca, gab eine akademische Laufbahn auf, um in den Missionen Neuspaniens zu dienen."
 },
 "s132": {
-"content": "Von mehreren Klöstern abgewiesen, fühlte sich Benedikt Joseph Labre zu einem Leben als Pilger berufen. Jahrelang wanderte er zu Heiligtümern in ganz Europa, lebte als Bettler und teilte oft die…"
+"content": "Von mehreren Klöstern abgewiesen, fühlte sich Benedikt Joseph Labre zu einem Leben als Pilger berufen. Jahrelang wanderte er zu Heiligtümern in ganz Europa, lebte als Bettler und teilte oft die Almosen, die er erhielt."
 },
 "s133": {
-"content": "Johann Nepomuk Neumann, in Böhmen geboren, kam 1836 nach New York und wurde dort geweiht. Er trat den Redemptoristen bei und betreute deutsche Einwanderer, bevor er 1852 Bischof von Philadelphia…"
+"content": "Johann Nepomuk Neumann, in Böhmen geboren, kam 1836 nach New York und wurde dort geweiht. Er trat den Redemptoristen bei und betreute deutsche Einwanderer, bevor er 1852 Bischof von Philadelphia wurde."
 },
 "s134": {
-"content": "Katharina, eine Bauerntochter, die bei den Vinzentinerinnen eintrat, hatte 1830 in deren Kapelle in der Rue du Bac in Paris Visionen der Jungfrau Maria. Maria bat sie, eine Medaille prägen zu lassen…"
+"content": "Katharina, eine Bauerntochter, die bei den Vinzentinerinnen eintrat, hatte 1830 in deren Kapelle in der Rue du Bac in Paris Visionen der Jungfrau Maria."
 },
 "s135": {
-"content": "Der koreanische Katholizismus entstand in den 1780er-Jahren unter Laiengelehrten, die christliche Bücher lasen, ohne Missionare. Andreas Kim Taegon, Sohn von Konvertiten, studierte in Macau und wurde…"
+"content": "Der koreanische Katholizismus entstand in den 1780er-Jahren unter Laiengelehrten, die christliche Bücher lasen, ohne Missionare."
 },
 "s136": {
-"content": "Karl Lwanga war Vorsteher der königlichen Pagen am Hof von König Mwanga II. von Buganda (im heutigen Uganda). Als der König sich gegen die Christen wandte, taufte Karl heimlich mehrere der jungen…"
+"content": "Karl Lwanga war Vorsteher der königlichen Pagen am Hof von König Mwanga II. von Buganda (im heutigen Uganda)."
 },
 "s137": {
-"content": "Newman, anglikanischer Geistlicher und Oxforder Gelehrter, war einer der Führer der Oxford-Bewegung, bevor ihn sein Studium der frühen Kirche 1845 zur katholischen Kirche führte. Er gründete das…"
+"content": "Newman, anglikanischer Geistlicher und Oxforder Gelehrter, war einer der Führer der Oxford-Bewegung, bevor ihn sein Studium der frühen Kirche 1845 zur katholischen Kirche führte."
 },
 "s138": {
-"content": "Louis, ein Uhrmacher, und Zélie, eine Spitzenklöpplerin, heirateten 1858 in Alençon. Sie bekamen neun Kinder, von denen vier jung starben. Alle fünf überlebenden Töchter wurden Ordensfrauen, darunter…"
+"content": "Louis, ein Uhrmacher, und Zélie, eine Spitzenklöpplerin, heirateten 1858 in Alençon. Sie bekamen neun Kinder, von denen vier jung starben."
 },
 "s139": {
-"content": "Scharbel, ein maronitischer Mönch aus dem Libanon, lebte die letzten 23 Jahre seines Lebens als Einsiedler, hingegeben an Gebet, Fasten und die Feier der Göttlichen Liturgie.\n\nNach seinem Tod wurde…"
+"content": "Scharbel, ein maronitischer Mönch aus dem Libanon, lebte die letzten 23 Jahre seines Lebens als Einsiedler, hingegeben an Gebet, Fasten und die Feier der Göttlichen Liturgie."
 },
 "s140": {
-"content": "Marianne Cope, eine in Deutschland geborene Franziskanerin aus Syracuse im Staat New York, half bei der Gründung zweier Krankenhäuser, bevor sie 1883 dem Ruf folgte, Leprakranken auf Hawaii zu…"
+"content": "Marianne Cope, eine in Deutschland geborene Franziskanerin aus Syracuse im Staat New York, half bei der Gründung zweier Krankenhäuser, bevor sie 1883 dem Ruf folgte, Leprakranken auf Hawaii zu dienen."
 },
 "s141": {
-"content": "Giuseppe Sarto, Sohn eines armen Briefträgers, war Pfarrer, Bischof von Mantua und Patriarch von Venedig, bevor er 1903 zum Papst gewählt wurde. Sein Wahlspruch lautete: „Alles in Christus…"
+"content": "Giuseppe Sarto, Sohn eines armen Briefträgers, war Pfarrer, Bischof von Mantua und Patriarch von Venedig, bevor er 1903 zum Papst gewählt wurde."
 },
 "s142": {
-"content": "Katharine Drexel, Erbin eines Bankvermögens aus Philadelphia, bat Papst Leo XIII., Missionare zu den amerikanischen Ureinwohnern zu senden. Er schlug ihr vor, selbst Missionarin zu werden.\n\n1891…"
+"content": "Katharine Drexel, Erbin eines Bankvermögens aus Philadelphia, bat Papst Leo XIII., Missionare zu den amerikanischen Ureinwohnern zu senden. Er schlug ihr vor, selbst Missionarin zu werden."
 },
 "s143": {
-"content": "Maria Goretti, Tochter armer Landarbeiter bei Rom, war elf Jahre alt, als ein Nachbar, Alessandro Serenelli, versuchte, sie zu vergewaltigen. Sie wehrte sich, und er stach vierzehnmal auf sie ein.…"
+"content": "Maria Goretti, Tochter armer Landarbeiter bei Rom, war elf Jahre alt, als ein Nachbar, Alessandro Serenelli, versuchte, sie zu vergewaltigen. Sie wehrte sich, und er stach vierzehnmal auf sie ein."
 },
 "s144": {
-"content": "Gemma, eine kränkliche italienische Waise, der der Eintritt in einen Orden verwehrt blieb, führte in Lucca ein verborgenes Leben des Gebets. Sie soll die Wundmale empfangen und häufig Ekstasen erlebt…"
+"content": "Gemma, eine kränkliche italienische Waise, der der Eintritt in einen Orden verwehrt blieb, führte in Lucca ein verborgenes Leben des Gebets. Sie soll die Wundmale empfangen und häufig Ekstasen erlebt haben."
 },
 "s145": {
-"content": "Mary MacKillop gründete 1866 mit anderen die Schwestern vom hl. Josef vom Heiligsten Herzen, um arme Kinder im australischen Hinterland zu unterrichten. Ihre Schwestern gingen überallhin, wo Familien…"
+"content": "Mary MacKillop gründete 1866 mit anderen die Schwestern vom hl. Josef vom Heiligsten Herzen, um arme Kinder im australischen Hinterland zu unterrichten."
 },
 "s146": {
-"content": "Giuseppe Moscati, Arzt, Forscher und Professor in Neapel, behandelte Arme unentgeltlich und steckte oft Geld in die Rezepte derer, die sich Medikamente nicht leisten konnten. Er besuchte täglich die…"
+"content": "Giuseppe Moscati, Arzt, Forscher und Professor in Neapel, behandelte Arme unentgeltlich und steckte oft Geld in die Rezepte derer, die sich Medikamente nicht leisten konnten."
 },
 "s147": {
-"content": "Die Geschwister Francisco und Jacinta aus Aljustrel in Portugal sahen mit ihrer Cousine Lúcia 1917 in Fatima sechsmal die Jungfrau Maria. Sie bat sie, den Rosenkranz zu beten und für die Sünder Buße…"
+"content": "Die Geschwister Francisco und Jacinta aus Aljustrel in Portugal sahen mit ihrer Cousine Lúcia 1917 in Fatima sechsmal die Jungfrau Maria. Sie bat sie, den Rosenkranz zu beten und für die Sünder Buße zu tun."
 },
 "s148": {
-"content": "In einer jüdischen Familie in Breslau geboren, wurde Edith Stein Philosophin und Schülerin Edmund Husserls. Nachdem sie in einer Nacht die Autobiographie der hl. Teresa von Ávila gelesen hatte, wurde…"
+"content": "In einer jüdischen Familie in Breslau geboren, wurde Edith Stein Philosophin und Schülerin Edmund Husserls."
 },
 "s149": {
-"content": "Pier Giorgio, Sohn eines reichen Turiner Zeitungsbesitzers, liebte das Bergsteigen, Späße und Freunde und gab sein Taschengeld still für die Armen aus. Er engagierte sich in der Katholischen Aktion…"
+"content": "Pier Giorgio, Sohn eines reichen Turiner Zeitungsbesitzers, liebte das Bergsteigen, Späße und Freunde und gab sein Taschengeld still für die Armen aus."
 },
 "s150": {
-"content": "Angelo Roncalli war eines von dreizehn Kindern einer Bauernfamilie bei Bergamo. Als päpstlicher Diplomat in Bulgarien, der Türkei und Frankreich half er Juden, dem Holocaust zu entkommen.\n\n1958 mit…"
+"content": "Angelo Roncalli war eines von dreizehn Kindern einer Bauernfamilie bei Bergamo. Als päpstlicher Diplomat in Bulgarien, der Türkei und Frankreich half er Juden, dem Holocaust zu entkommen."
 },
 "s151": {
-"content": "Der spanische Priester Josemaría Escrivá gründete 1928 das Opus Dei, um die Botschaft zu verbreiten, dass gewöhnliche Arbeit und Alltag ein Weg zur Heiligkeit sein können.\n\nIm Spanischen Bürgerkrieg…"
+"content": "Der spanische Priester Josemaría Escrivá gründete 1928 das Opus Dei, um die Botschaft zu verbreiten, dass gewöhnliche Arbeit und Alltag ein Weg zur Heiligkeit sein können."
 },
 "s152": {
-"content": "Giovanni Battista Montini diente im vatikanischen Staatssekretariat und war Erzbischof von Mailand, bevor er 1963 gewählt wurde. Er führte das Zweite Vatikanische Konzil zu Ende und setzte seine…"
+"content": "Giovanni Battista Montini diente im vatikanischen Staatssekretariat und war Erzbischof von Mailand, bevor er 1963 gewählt wurde."
 },
 "s153": {
-"content": "Óscar Romero, anfangs als vorsichtiger Konservativer angesehen, wurde 1977 Erzbischof von San Salvador. Die Ermordung seines Freundes, des Jesuiten Rutilio Grande, veränderte ihn, und er begann, die…"
+"content": "Óscar Romero, anfangs als vorsichtiger Konservativer angesehen, wurde 1977 Erzbischof von San Salvador."
 },
 "s154": {
-"content": "Carlo Acutis, ein in London geborener italienischer Jugendlicher, liebte Videospiele, Fußball und Computer und brachte sich selbst das Programmieren bei. Er besuchte täglich die Messe und nannte die…"
+"content": "Carlo Acutis, ein in London geborener italienischer Jugendlicher, liebte Videospiele, Fußball und Computer und brachte sich selbst das Programmieren bei."
 },
 "s155": {
-"content": "Gabriel, dessen Name „Kraft Gottes“ bedeutet, erscheint in der Schrift als Bote Gottes. Er deutete dem Propheten Daniel Visionen, kündigte Zacharias die Geburt Johannes’ des Täufers an und verkündete…"
+"content": "Gabriel, dessen Name „Kraft Gottes“ bedeutet, erscheint in der Schrift als Bote Gottes."
 },
 "s156": {
-"content": "Rafael, dessen Name „Gott heilt“ bedeutet, erscheint im Buch Tobit, wo er den jungen Tobias auf einer Reise führt, ihm hilft, eine Frau zu finden, und die Blindheit seines Vaters heilt. Erst am Ende…"
+"content": "Rafael, dessen Name „Gott heilt“ bedeutet, erscheint im Buch Tobit, wo er den jungen Tobias auf einer Reise führt, ihm hilft, eine Frau zu finden, und die Blindheit seines Vaters heilt."
 },
 "s157": {
-"content": "Nach dem Tod des Judas beteten die elf Apostel und warfen das Los, um einen Nachfolger unter denen zu wählen, die Jesus von seiner Taufe bis zur Himmelfahrt gefolgt waren. Das Los fiel auf Matthias…"
+"content": "Nach dem Tod des Judas beteten die elf Apostel und warfen das Los, um einen Nachfolger unter denen zu wählen, die Jesus von seiner Taufe bis zur Himmelfahrt gefolgt waren."
 },
 "s158": {
-"content": "Philippus aus Betsaida gehörte zu den ersten, die Jesus berief, und brachte sofort seinen Freund Natanaël mit den Worten „Komm und sieh!“. Bei der Brotvermehrung und beim Letzten Abendmahl lösten…"
+"content": "Philippus aus Betsaida gehörte zu den ersten, die Jesus berief, und brachte sofort seinen Freund Natanaël mit den Worten „Komm und sieh!“. Bei der Brotvermehrung und beim Letzten Abendmahl lösten seine ehrlichen Fragen einige der wichtigsten Lehren Jesu aus."
 },
 "s159": {
-"content": "Jakobus, Sohn des Alphäus, war einer der Zwölf. Die Überlieferung setzte ihn lange mit „Jakobus, dem Bruder des Herrn“ gleich, der die Kirche von Jerusalem leitete, auf dem Apostelkonzil sprach und…"
+"content": "Jakobus, Sohn des Alphäus, war einer der Zwölf."
 },
 "s160": {
-"content": "Simon wird in jeder Liste der Zwölf genannt und heißt „der Zelot“, vielleicht wegen seines Eifers für das Gesetz oder wegen früherer Verbindungen zu einer Bewegung, die sich der römischen Herrschaft…"
+"content": "Simon wird in jeder Liste der Zwölf genannt und heißt „der Zelot“, vielleicht wegen seines Eifers für das Gesetz oder wegen früherer Verbindungen zu einer Bewegung, die sich der römischen Herrschaft widersetzte."
 },
 "s161": {
-"content": "Timotheus, Sohn eines griechischen Vaters und einer jüdischen Mutter, lernte den Glauben von seiner Mutter Eunike und seiner Großmutter Loïs. Er wurde der engste Gefährte des hl. Paulus, reiste mit…"
+"content": "Timotheus, Sohn eines griechischen Vaters und einer jüdischen Mutter, lernte den Glauben von seiner Mutter Eunike und seiner Großmutter Loïs."
 },
 "s162": {
-"content": "Marta von Betanien, die Schwester Marias und des Lazarus, nahm Jesus als lieben Freund in ihr Haus auf. Als sie klagte, ihre Schwester lasse sie allein dienen, erinnerte Jesus sie sanft an das „eine…"
+"content": "Marta von Betanien, die Schwester Marias und des Lazarus, nahm Jesus als lieben Freund in ihr Haus auf."
 },
 "s163": {
-"content": "Clemens war einer der ersten Bischöfe Roms, den der hl. Irenäus als dritten Nachfolger des hl. Petrus zählt. Um das Jahr 96 schrieb er einen Brief an die Gemeinde in Korinth und mahnte, einen…"
+"content": "Clemens war einer der ersten Bischöfe Roms, den der hl. Irenäus als dritten Nachfolger des hl. Petrus zählt."
 },
 "s164": {
-"content": "Der Überlieferung nach waren Kosmas und Damian Zwillingsbrüder aus Arabien, die in Syrien als Ärzte wirkten, ohne je Geld von ihren Patienten zu nehmen, und viele durch ihre Freigebigkeit für…"
+"content": "Der Überlieferung nach waren Kosmas und Damian Zwillingsbrüder aus Arabien, die in Syrien als Ärzte wirkten, ohne je Geld von ihren Patienten zu nehmen, und viele durch ihre Freigebigkeit für Christus gewannen."
 },
 "s165": {
-"content": "Der Überlieferung nach war Katharina eine kluge junge Adlige aus Alexandria, die den Kaiser wegen der Christenverfolgung tadelte. Er ließ fünfzig Philosophen gegen sie disputieren, und sie gewann sie…"
+"content": "Der Überlieferung nach war Katharina eine kluge junge Adlige aus Alexandria, die den Kaiser wegen der Christenverfolgung tadelte."
 },
 "s166": {
-"content": "Pankratius war ein Waisenkind aus Phrygien, das mit seinem Onkel nach Rom kam und dort getauft wurde. Als die Verfolgung unter Diokletian begann, weigerte er sich, den Göttern zu opfern, und wurde…"
+"content": "Pankratius war ein Waisenkind aus Phrygien, das mit seinem Onkel nach Rom kam und dort getauft wurde."
 },
 "s167": {
-"content": "Florian war Offizier des römischen Heeres in der Provinz Noricum im heutigen Österreich. Als er in der Verfolgung unter Diokletian Christen festnehmen sollte, bekannte er stattdessen seinen eigenen…"
+"content": "Florian war Offizier des römischen Heeres in der Provinz Noricum im heutigen Österreich. Als er in der Verfolgung unter Diokletian Christen festnehmen sollte, bekannte er stattdessen seinen eigenen Glauben."
 },
 "s168": {
-"content": "Der Überlieferung nach war Mauritius ein ägyptischer Christ und Befehlshaber der Thebäischen Legion, einer in Oberägypten ausgehobenen römischen Einheit. In den Alpen stationiert, weigerte sich die…"
+"content": "Der Überlieferung nach war Mauritius ein ägyptischer Christ und Befehlshaber der Thebäischen Legion, einer in Oberägypten ausgehobenen römischen Einheit."
 },
 "s169": {
-"content": "Januarius (San Gennaro) war Bischof von Benevent in Süditalien. In der Verfolgung unter Diokletian besuchte er gefangene Christen, wurde selbst verhaftet und bei Pozzuoli enthauptet.\n\nEr ist der…"
+"content": "Januarius (San Gennaro) war Bischof von Benevent in Süditalien. In der Verfolgung unter Diokletian besuchte er gefangene Christen, wurde selbst verhaftet und bei Pozzuoli enthauptet."
 },
 "s170": {
-"content": "Apollonia, eine betagte gottgeweihte Jungfrau aus Alexandria, wurde 249 bei einem Aufruhr gegen die Christen getötet. Ihre Geschichte erzählt der Ortsbischof, der hl. Dionysius, in einem Brief, den…"
+"content": "Apollonia, eine betagte gottgeweihte Jungfrau aus Alexandria, wurde 249 bei einem Aufruhr gegen die Christen getötet."
 },
 "s171": {
-"content": "Dionysius wurde von Rom nach Gallien gesandt und wurde der erste Bischof von Paris. Seine Predigt gewann so viele Bekehrte, dass er mit zwei Gefährten, Rusticus und Eleutherius, verhaftet und auf dem…"
+"content": "Dionysius wurde von Rom nach Gallien gesandt und wurde der erste Bischof von Paris."
 },
 "s172": {
-"content": "Hilarius, ein verheirateter heidnischer Gelehrter, fand durch das Lesen der Schrift zum Christentum und wurde später zum Bischof von Poitiers in Gallien gewählt. Er wurde der führende westliche…"
+"content": "Hilarius, ein verheirateter heidnischer Gelehrter, fand durch das Lesen der Schrift zum Christentum und wurde später zum Bischof von Poitiers in Gallien gewählt."
 },
 "s173": {
-"content": "Kyrill war Bischof von Jerusalem in der Zeit heftiger Auseinandersetzungen um den Arianismus und wurde dreimal verbannt. Bekannt ist er vor allem durch seine Katechesen für die Taufbewerber vor…"
+"content": "Kyrill war Bischof von Jerusalem in der Zeit heftiger Auseinandersetzungen um den Arianismus und wurde dreimal verbannt. Bekannt ist er vor allem durch seine Katechesen für die Taufbewerber vor Ostern."
 },
 "s174": {
-"content": "Gregor, jüngerer Bruder des hl. Basilius des Großen und der hl. Makrina, war ein verheirateter Rhetoriklehrer, bevor er Bischof von Nyssa wurde. Er gehörte zu den drei „kappadokischen Vätern“, die…"
+"content": "Gregor, jüngerer Bruder des hl. Basilius des Großen und der hl. Makrina, war ein verheirateter Rhetoriklehrer, bevor er Bischof von Nyssa wurde."
 },
 "s175": {
-"content": "Makrina war das älteste von zehn Kindern einer bemerkenswerten Heiligenfamilie, zu der der hl. Basilius der Große und der hl. Gregor von Nyssa gehörten. Nach dem Tod ihres Verlobten machte sie das…"
+"content": "Makrina war das älteste von zehn Kindern einer bemerkenswerten Heiligenfamilie, zu der der hl. Basilius der Große und der hl. Gregor von Nyssa gehörten."
 },
 "s176": {
-"content": "Mose, ein äthiopischer Sklave in Ägypten, wurde zum gewalttätigen Anführer einer Räuberbande. Als er sich vor der Justiz unter den Mönchen der Sketischen Wüste versteckte, berührten ihn ihr Friede…"
+"content": "Mose, ein äthiopischer Sklave in Ägypten, wurde zum gewalttätigen Anführer einer Räuberbande."
 },
 "s177": {
-"content": "Paula, eine reiche römische Adlige und Mutter von fünf Kindern, widmete sich nach dem Tod ihres Mannes unter der Anleitung des hl. Hieronymus dem Gebet und dem Studium der Schrift; sie lernte so gut…"
+"content": "Paula, eine reiche römische Adlige und Mutter von fünf Kindern, widmete sich nach dem Tod ihres Mannes unter der Anleitung des hl. Hieronymus dem Gebet und dem Studium der Schrift; sie lernte so gut Hebräisch, dass sie die Psalmen im Urtext singen konnte."
 },
 "s178": {
-"content": "Petrus war Erzbischof von Ravenna, damals Hauptstadt des Weströmischen Reiches. Seine kurzen, warmherzigen und bilderreichen Predigten trugen ihm den Namen „Chrysologus“, „Goldwort“, ein.\n\nEtwa 180…"
+"content": "Petrus war Erzbischof von Ravenna, damals Hauptstadt des Weströmischen Reiches. Seine kurzen, warmherzigen und bilderreichen Predigten trugen ihm den Namen „Chrysologus“, „Goldwort“, ein."
 },
 "s179": {
-"content": "Dewi Sant, der Schutzpatron von Wales, gründete in Mynyw (heute St Davids) ein Kloster, dessen Mönche ein strenges Leben der Handarbeit führten, nur Wasser tranken und lange Stunden im Gebet…"
+"content": "Dewi Sant, der Schutzpatron von Wales, gründete in Mynyw (heute St Davids) ein Kloster, dessen Mönche ein strenges Leben der Handarbeit führten, nur Wasser tranken und lange Stunden im Gebet verbrachten."
 },
 "s180": {
-"content": "Augustinus war Prior eines Klosters in Rom, als Papst Gregor der Große ihn mit etwa vierzig Mönchen aussandte, den Angelsachsen das Evangelium zu bringen. Sie landeten 597 in Kent, wo Königin Bertha…"
+"content": "Augustinus war Prior eines Klosters in Rom, als Papst Gregor der Große ihn mit etwa vierzig Mönchen aussandte, den Angelsachsen das Evangelium zu bringen."
 },
 "s181": {
-"content": "Kolumban, ein irischer Mönch, verließ mit etwa fünfundvierzig Jahren seine Heimat, um auf dem Festland ein „Pilger für Christus“ zu werden. Er gründete die Klöster Annegray, Luxeuil und Bobbio, die…"
+"content": "Kolumban, ein irischer Mönch, verließ mit etwa fünfundvierzig Jahren seine Heimat, um auf dem Festland ein „Pilger für Christus“ zu werden."
 },
 "s182": {
-"content": "Hilda, eine northumbrische Prinzessin, wurde mit dreizehn Jahren getauft. Später wurde sie Äbtissin des Doppelklosters Whitby, in dem Mönche und Nonnen nebeneinander lebten und fünf spätere Bischöfe…"
+"content": "Hilda, eine northumbrische Prinzessin, wurde mit dreizehn Jahren getauft. Später wurde sie Äbtissin des Doppelklosters Whitby, in dem Mönche und Nonnen nebeneinander lebten und fünf spätere Bischöfe ausgebildet wurden."
 },
 "s183": {
-"content": "Cuthbert, ein Hirtenjunge, sah eine Engelsvision und trat in das Kloster Melrose ein. Er wurde ein unermüdlicher Missionar der abgelegenen Dörfer Northumbriens und dann Prior von Lindisfarne.\n\nEr…"
+"content": "Cuthbert, ein Hirtenjunge, sah eine Engelsvision und trat in das Kloster Melrose ein. Er wurde ein unermüdlicher Missionar der abgelegenen Dörfer Northumbriens und dann Prior von Lindisfarne."
 },
 "s184": {
-"content": "Johannes wurde in Damaskus unter muslimischer Herrschaft geboren und war hoher Beamter am Hof des Kalifen, bevor er Mönch im Kloster Mar Saba bei Jerusalem wurde.\n\nAls der byzantinische Kaiser die…"
+"content": "Johannes wurde in Damaskus unter muslimischer Herrschaft geboren und war hoher Beamter am Hof des Kalifen, bevor er Mönch im Kloster Mar Saba bei Jerusalem wurde."
 },
 "s185": {
-"content": "Stephan war der erste König Ungarns, im Jahr 1000 mit einer vom Papst gesandten Krone gekrönt. Er arbeitete an der Bekehrung seines Volkes, gründete Bistümer und Klöster und formte aus einem Volk…"
+"content": "Stephan war der erste König Ungarns, im Jahr 1000 mit einer vom Papst gesandten Krone gekrönt."
 },
 "s186": {
-"content": "Eduard war der letzte König aus dem Haus Wessex. Nach Jahren des Exils in der Normandie regierte er vierundzwanzig Jahre lang England, hielt das Reich weitgehend in Frieden und wurde für seine…"
+"content": "Eduard war der letzte König aus dem Haus Wessex."
 },
 "s187": {
-"content": "Als Kind verwaist und misshandelt, wurde Petrus von einem älteren Bruder gerettet, der für seine Bildung sorgte. Er wurde ein berühmter Lehrer und verließ dann alles, um Einsiedlermönch in Fonte…"
+"content": "Als Kind verwaist und misshandelt, wurde Petrus von einem älteren Bruder gerettet, der für seine Bildung sorgte. Er wurde ein berühmter Lehrer und verließ dann alles, um Einsiedlermönch in Fonte Avellana zu werden."
 },
 "s188": {
-"content": "Hedwig, eine bayerische Adlige, wurde mit zwölf Jahren mit Herzog Heinrich von Schlesien verheiratet und bekam mit ihm sieben Kinder. Gemeinsam gründeten sie Spitäler und Klöster, darunter ein…"
+"content": "Hedwig, eine bayerische Adlige, wurde mit zwölf Jahren mit Herzog Heinrich von Schlesien verheiratet und bekam mit ihm sieben Kinder."
 },
 "s189": {
-"content": "Ferdinand vereinte die Königreiche Kastilien und León und galt als gerechter Herrscher, der für sein Volk sorgte und es ungern mit Steuern belastete. Als hingebungsvoller Ehemann und Vater von…"
+"content": "Ferdinand vereinte die Königreiche Kastilien und León und galt als gerechter Herrscher, der für sein Volk sorgte und es ungern mit Steuern belastete."
 },
 "s190": {
-"content": "Raimund war ein katalanischer Priester und glänzender Rechtsgelehrter, der in reifem Alter Dominikaner wurde. Im Auftrag des Papstes stellte er die Dekretalen zusammen, die amtliche Sammlung des…"
+"content": "Raimund war ein katalanischer Priester und glänzender Rechtsgelehrter, der in reifem Alter Dominikaner wurde."
 },
 "s191": {
-"content": "Gertrud kam mit fünf Jahren in das Kloster Helfta in Sachsen und wurde eine begabte Gelehrte. Mit fünfundzwanzig erlebte sie eine tiefe Bekehrung und wandte sich von weltlicher Gelehrsamkeit der…"
+"content": "Gertrud kam mit fünf Jahren in das Kloster Helfta in Sachsen und wurde eine begabte Gelehrte."
 },
 "s192": {
-"content": "Vinzenz, ein spanischer Dominikaner, war einer der berühmtesten Prediger des Mittelalters. Zwanzig Jahre lang zog er durch Spanien, Frankreich, die Schweiz und Italien und predigte oft unter freiem…"
+"content": "Vinzenz, ein spanischer Dominikaner, war einer der berühmtesten Prediger des Mittelalters."
 },
 "s193": {
-"content": "Als junger Mann pflegte Bernhardin in Siena Pestkranke. Er wurde Franziskaner und der größte Prediger Italiens im 15. Jahrhundert, der riesige Menschenmengen anzog, die stundenlang die Plätze…"
+"content": "Als junger Mann pflegte Bernhardin in Siena Pestkranke. Er wurde Franziskaner und der größte Prediger Italiens im 15. Jahrhundert, der riesige Menschenmengen anzog, die stundenlang die Plätze füllten."
 },
 "s194": {
-"content": "Johannes, Jurist und Statthalter von Perugia, bekehrte sich nach einer Kriegsgefangenschaft und trat unter dem hl. Bernhardin von Siena den Franziskanern bei. Er wurde ein berühmter Prediger und…"
+"content": "Johannes, Jurist und Statthalter von Perugia, bekehrte sich nach einer Kriegsgefangenschaft und trat unter dem hl. Bernhardin von Siena den Franziskanern bei."
 },
 "s195": {
-"content": "Kasimir war ein Prinz von Polen und Litauen, Sohn König Kasimirs IV. Mit dreizehn wurde er ausgesandt, den ungarischen Thron zu beanspruchen, zog sich aber bald zurück, weil er einen Krieg, den er…"
+"content": "Kasimir war ein Prinz von Polen und Litauen, Sohn König Kasimirs IV. Mit dreizehn wurde er ausgesandt, den ungarischen Thron zu beanspruchen, zog sich aber bald zurück, weil er einen Krieg, den er für ungerecht hielt, nicht führen wollte."
 },
 "s196": {
-"content": "Nikolaus war ein Schweizer Bauer, Soldat, Richter und Vater von zehn Kindern. Mit fünfzig Jahren verließ er mit Zustimmung seiner Frau Dorothea sein Haus, um als Einsiedler in einer nahen Schlucht zu…"
+"content": "Nikolaus war ein Schweizer Bauer, Soldat, Richter und Vater von zehn Kindern."
 },
 "s197": {
-"content": "Angela, früh verwaist in Norditalien, wurde Franziskanerterziarin. Als sie sah, wie viele Mädchen ohne jede Unterweisung im Glauben aufwuchsen, sammelte sie Frauen, die sie in ihren eigenen Häusern…"
+"content": "Angela, früh verwaist in Norditalien, wurde Franziskanerterziarin. Als sie sah, wie viele Mädchen ohne jede Unterweisung im Glauben aufwuchsen, sammelte sie Frauen, die sie in ihren eigenen Häusern unterrichteten."
 },
 "s198": {
-"content": "Johannes, ein portugiesischer Hirte, Soldat und Buchhändler, erlebte eine dramatische Bekehrung, nachdem er in Granada den hl. Johannes von Ávila predigen gehört hatte. Seine öffentliche Buße war so…"
+"content": "Johannes, ein portugiesischer Hirte, Soldat und Buchhändler, erlebte eine dramatische Bekehrung, nachdem er in Granada den hl. Johannes von Ávila predigen gehört hatte."
 },
 "t1": {
 "content": "Katholiken glauben an einen einzigen Gott, den Schöpfer aller Dinge, der unendlich gut, allwissend, allmächtig und ewig ist. Gott ist nicht ein Seiendes unter anderen, sondern das Sein selbst; Mose offenbarte er seinen Namen: „Ich bin, der ich bin.“\n\nDie Kirche lehrt, dass Gott mit dem natürlichen Licht der menschlichen Vernunft aus der geschaffenen Welt mit Gewissheit erkannt werden kann, schon vor der Offenbarung. Die Offenbarung zeigt uns dann, wer Gott in sich selbst ist: ein Vater, der uns liebt und will, dass wir an seinem Leben teilhaben."

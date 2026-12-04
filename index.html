@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app/style.css?v=7a8b8a7b">
-<link rel="stylesheet" href="app/revamp.css?v=5efb8904">
+<link rel="stylesheet" href="app/style.css?v=0b1050c5">
+<link rel="stylesheet" href="app/revamp.css?v=fc48226c">
 <script>
   try{
     // A language chosen on another address (?lang=es) is remembered; Spanish or Polish loads its words before the page is built
@@ -35,7 +35,7 @@
     var ui = JSON.parse(localStorage.getItem('sanctify.lang') || '"en"');
     if(/^(es|pl|fr|pt|it|de|ru|uk)$/.test(ui) && !/\.translate\.goog$/.test(location.hostname)){
       document.documentElement.lang = ui;
-      document.write('<script src="lang/' + ui + '.js?v=11819ae7"><\/script>');
+      document.write('<script src="lang/' + ui + '.js?v=0b112d58"><\/script>');
     }
     if(JSON.parse(localStorage.getItem('sanctify.motion') || '""') === 'reduced') document.documentElement.setAttribute('data-motion', 'reduced');
     var t = localStorage.getItem('sanctify.theme');
@@ -59,9 +59,9 @@
     if(saved === 'eastern' || saved === 'traditional') document.documentElement.setAttribute('data-rite', saved);
   }catch(e){}
 </script>
-<script src="app/data.js?v=bab39327" defer></script>
+<script src="app/data.js?v=dde768a6" defer></script>
 <meta name="sanctify-games" content="app/games.js?v=42e29e6e">
-<script src="app/app.js?v=a27cd3fb" defer></script>
+<script src="app/app.js?v=f368f35d" defer></script>
 </head>
 <body>
 
@@ -72,20 +72,20 @@
     <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
-    <button class="brand" id="brandHome" aria-label="Sanctify home">
+    <a class="brand" id="brandHome" href="#/home" data-route="home" aria-label="Sanctify home">
       <svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="M28.5 3h7v14h-7zM12 17h40v7H12zM28.5 24h7v37h-7z"/></svg>
       <span>Sanctify</span>
       <small class="brand-rite">Eastern Catholic</small>
-    </button>
+    </a>
     <nav class="topnav" id="topnav" aria-label="Main">
-      <button class="topnav-link" data-route="today">Today</button>
-      <button class="topnav-link" data-route="calendar">Calendar</button>
-      <button class="topnav-link" data-route="pray">Pray</button>
-      <button class="topnav-link" data-route="saints">Saints</button>
-      <button class="topnav-link" data-route="history">History</button>
-      <button class="topnav-link" data-route="library">Library</button>
-      <button class="topnav-link" data-route="learn">Learn</button>
-      <button class="topnav-link" data-route="community">Community</button>
+      <a class="topnav-link" href="#/today" data-route="today">Today</a>
+      <a class="topnav-link" href="#/calendar" data-route="calendar">Calendar</a>
+      <a class="topnav-link" href="#/pray" data-route="pray">Pray</a>
+      <a class="topnav-link" href="#/saints" data-route="saints">Saints</a>
+      <a class="topnav-link" href="#/history" data-route="history">History</a>
+      <a class="topnav-link" href="#/library" data-route="library">Library</a>
+      <a class="topnav-link" href="#/learn" data-route="learn">Learn</a>
+      <a class="topnav-link" href="#/community" data-route="community">Community</a>
     </nav>
     <div class="searchbar" role="search">
       <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
@@ -94,7 +94,7 @@
       <button id="searchClear" aria-label="Clear search">×</button>
     </div>
     <div class="top-actions">
-      <button class="icon-btn top-action" data-route="account" aria-label="Sign in" title="Sign in" id="topAccount"></button>
+      <a class="icon-btn top-action" href="#/account" data-route="account" aria-label="Sign in" title="Sign in" id="topAccount"></a>
       <button class="icon-btn top-action rite-toggle" id="riteToggle" aria-label="Switch to the Eastern Catholic edition" title="Switch to the Eastern Catholic edition"></button>
       <a class="icon-btn top-action discord-top" id="topDiscord" href="/api/discord" target="_blank" rel="noopener" aria-label="Join the Sanctify Discord" title="Join the Sanctify Discord"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.11 13.11 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.009c.12.099.246.198.373.292a.077.077 0 0 1-.006.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg></a>
       <button id="themeToggle" class="theme-toggle icon-btn" aria-label="Appearance" title="Appearance" aria-haspopup="menu" aria-expanded="false"></button>
@@ -107,90 +107,90 @@
 
 <!-- Full menu: a slide-out drawer on phones and tablets -->
 <nav class="sidebar" id="sidebar" aria-label="All sections">
-  <button class="side-brand" data-route="home" aria-label="Sanctify home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="M28.5 3h7v14h-7zM12 17h40v7H12zM28.5 24h7v37h-7z"/></svg><span>Sanctify</span><small>Eastern</small></button>
+  <a class="side-brand" href="#/home" data-route="home" aria-label="Sanctify home"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true" fill="currentColor"><path fill-rule="evenodd" d="M28.5 3h7v14h-7zM12 17h40v7H12zM28.5 24h7v37h-7z"/></svg><span>Sanctify</span><small>Eastern</small></a>
   <div id="navList">
     <div class="nav-group">
-      <button class="group-label group-link" data-route="home">Home ›</button>
+      <a class="group-label group-link" href="#/home" data-route="home">Home ›</a>
       <ul>
-        <li><button class="navlink" data-route="today" data-cat="daily">Today</button></li>
-        <li><button class="navlink" data-route="calendar" data-cat="calendar">Calendar <span class="count" id="count-calendar"></span></button></li>
-        <li><button class="navlink" data-route="mine" data-cat="mine">My Sanctify <span class="count" id="count-mine"></span></button></li>
+        <li><a class="navlink" href="#/today" data-route="today" data-cat="daily">Today</a></li>
+        <li><a class="navlink" href="#/calendar" data-route="calendar" data-cat="calendar">Calendar <span class="count" id="count-calendar"></span></a></li>
+        <li><a class="navlink" href="#/mine" data-route="mine" data-cat="mine">My Sanctify <span class="count" id="count-mine"></span></a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="community">Community ›</button>
+      <a class="group-label group-link" href="#/community" data-route="community">Community ›</a>
       <ul>
-        <li><button class="navlink" data-route="community/forum" data-cat="community">Forum</button></li>
-        <li><button class="navlink" data-route="wiki" data-cat="wiki">Community Wiki</button></li>
-        <li><button class="navlink" data-route="news" data-cat="news">News</button></li>
-        <li id="navModerate" hidden><button class="navlink" data-route="moderate" data-cat="moderate">Moderation</button></li>
+        <li><a class="navlink" href="#/community/forum" data-route="community/forum" data-cat="community">Forum</a></li>
+        <li><a class="navlink" href="#/wiki" data-route="wiki" data-cat="wiki">Community Wiki</a></li>
+        <li><a class="navlink" href="#/news" data-route="news" data-cat="news">News</a></li>
+        <li id="navModerate" hidden><a class="navlink" href="#/moderate" data-route="moderate" data-cat="moderate">Moderation</a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="saints">Saints ›</button>
+      <a class="group-label group-link" href="#/saints" data-route="saints">Saints ›</a>
       <ul>
-        <li><button class="navlink" data-route="saints/all" data-cat="saint">All the Saints <span class="count" id="count-saint"></span></button></li>
-        <li><button class="navlink" data-route="saints/patron-finder" data-cat="patronfinder">Find Your Patron Saint</button></li>
-        <li><button class="navlink" data-route="saints/quotes" data-cat="quotes">Quotes of the Saints</button></li>
+        <li><a class="navlink" href="#/saints/all" data-route="saints/all" data-cat="saint">All the Saints <span class="count" id="count-saint"></span></a></li>
+        <li><a class="navlink" href="#/saints/patron-finder" data-route="saints/patron-finder" data-cat="patronfinder">Find Your Patron Saint</a></li>
+        <li><a class="navlink" href="#/saints/quotes" data-route="saints/quotes" data-cat="quotes">Quotes of the Saints</a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="pray">Pray ›</button>
+      <a class="group-label group-link" href="#/pray" data-route="pray">Pray ›</a>
       <ul>
-        <li><button class="navlink" data-route="pray/prayers" data-cat="prayer">Prayers <span class="count" id="count-prayer"></span></button></li>
-        <li><button class="navlink" data-route="pray/rosary" data-cat="rosary">Rosary</button></li>
-        <li><button class="navlink" data-route="pray/stations" data-cat="stations">Stations of the Cross</button></li>
-        <li><button class="navlink" data-route="pray/chaplet" data-cat="chaplet">Divine Mercy Chaplet</button></li>
-        <li><button class="navlink" data-route="pray/sacred-heart" data-cat="sacredheart">Sacred Heart Chaplet</button></li>
-        <li><button class="navlink" data-route="pray/examination" data-cat="exam">Examination of Conscience</button></li>
-        <li><button class="navlink" data-route="pray/timer" data-cat="timer">Prayer Timer</button></li>
-        <li><button class="navlink" data-route="pray/examen" data-cat="examen">Daily Examen</button></li>
-        <li><button class="navlink" data-route="pray/angelus" data-cat="angelus">Angelus</button></li>
-        <li><button class="navlink" data-route="pray/lectio" data-cat="lectio">Lectio Divina</button></li>
-        <li><button class="navlink" data-route="pray/devotions" data-cat="devotions">Devotions</button></li>
-        <li><button class="navlink" data-route="pray/little-office" data-cat="littleoffice">Little Office</button></li>
-        <li><button class="navlink" data-route="pray/hymns" data-cat="hymns">Hymns & Chant</button></li>
-        <li><button class="navlink" data-route="pray/tracker" data-cat="tracker">Prayer Tracker</button></li>
+        <li><a class="navlink" href="#/pray/prayers" data-route="pray/prayers" data-cat="prayer">Prayers <span class="count" id="count-prayer"></span></a></li>
+        <li><a class="navlink" href="#/pray/rosary" data-route="pray/rosary" data-cat="rosary">Rosary</a></li>
+        <li><a class="navlink" href="#/pray/stations" data-route="pray/stations" data-cat="stations">Stations of the Cross</a></li>
+        <li><a class="navlink" href="#/pray/chaplet" data-route="pray/chaplet" data-cat="chaplet">Divine Mercy Chaplet</a></li>
+        <li><a class="navlink" href="#/pray/sacred-heart" data-route="pray/sacred-heart" data-cat="sacredheart">Sacred Heart Chaplet</a></li>
+        <li><a class="navlink" href="#/pray/examination" data-route="pray/examination" data-cat="exam">Examination of Conscience</a></li>
+        <li><a class="navlink" href="#/pray/timer" data-route="pray/timer" data-cat="timer">Prayer Timer</a></li>
+        <li><a class="navlink" href="#/pray/examen" data-route="pray/examen" data-cat="examen">Daily Examen</a></li>
+        <li><a class="navlink" href="#/pray/angelus" data-route="pray/angelus" data-cat="angelus">Angelus</a></li>
+        <li><a class="navlink" href="#/pray/lectio" data-route="pray/lectio" data-cat="lectio">Lectio Divina</a></li>
+        <li><a class="navlink" href="#/pray/devotions" data-route="pray/devotions" data-cat="devotions">Devotions</a></li>
+        <li><a class="navlink" href="#/pray/little-office" data-route="pray/little-office" data-cat="littleoffice">Little Office</a></li>
+        <li><a class="navlink" href="#/pray/hymns" data-route="pray/hymns" data-cat="hymns">Hymns & Chant</a></li>
+        <li><a class="navlink" href="#/pray/tracker" data-route="pray/tracker" data-cat="tracker">Prayer Tracker</a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="history">History ›</button>
+      <a class="group-label group-link" href="#/history" data-route="history">History ›</a>
       <ul>
-        <li><button class="navlink" data-route="history/timeline" data-cat="history">Church History <span class="count" id="count-history"></span></button></li>
-        <li><button class="navlink" data-route="history/popes" data-cat="popes">The Popes</button></li>
-        <li><button class="navlink" data-route="history/councils" data-cat="councils">The Ecumenical Councils</button></li>
-        <li><button class="navlink" data-route="history/icons" data-cat="icons">Famous Icons</button></li>
-        <li><button class="navlink" data-route="history/orders" data-cat="orders">Religious Orders</button></li>
-        <li><button class="navlink" data-route="history/eastern-churches" data-cat="easternchurches">The Eastern Catholic Churches</button></li>
+        <li><a class="navlink" href="#/history/timeline" data-route="history/timeline" data-cat="history">Church History <span class="count" id="count-history"></span></a></li>
+        <li><a class="navlink" href="#/history/popes" data-route="history/popes" data-cat="popes">The Popes</a></li>
+        <li><a class="navlink" href="#/history/councils" data-route="history/councils" data-cat="councils">The Ecumenical Councils</a></li>
+        <li><a class="navlink" href="#/history/icons" data-route="history/icons" data-cat="icons">Famous Icons</a></li>
+        <li><a class="navlink" href="#/history/orders" data-route="history/orders" data-cat="orders">Religious Orders</a></li>
+        <li><a class="navlink" href="#/history/eastern-churches" data-route="history/eastern-churches" data-cat="easternchurches">The Eastern Catholic Churches</a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="library">Library ›</button>
+      <a class="group-label group-link" href="#/library" data-route="library">Library ›</a>
       <ul>
-        <li><button class="navlink" data-route="library/bible" data-cat="bible">The Bible <span class="count" id="count-bible"></span></button></li>
-        <li><button class="navlink" data-route="library/books" data-cat="book">Books <span class="count" id="count-book"></span></button></li>
-        <li><button class="navlink" data-route="library/plans" data-cat="plan">Bible Reading Plans</button></li>
-        <li><button class="navlink" data-route="library/resources" data-cat="resources">Learning Resources</button></li>
-        <li><button class="navlink" data-route="library/shop" data-cat="shop">Shop</button></li>
-        <li><button class="navlink" data-route="library/all" data-cat="all">Browse everything <span class="count" id="count-all"></span></button></li>
+        <li><a class="navlink" href="#/library/bible" data-route="library/bible" data-cat="bible">The Bible <span class="count" id="count-bible"></span></a></li>
+        <li><a class="navlink" href="#/library/books" data-route="library/books" data-cat="book">Books <span class="count" id="count-book"></span></a></li>
+        <li><a class="navlink" href="#/library/plans" data-route="library/plans" data-cat="plan">Bible Reading Plans</a></li>
+        <li><a class="navlink" href="#/library/resources" data-route="library/resources" data-cat="resources">Learning Resources</a></li>
+        <li><a class="navlink" href="#/library/shop" data-route="library/shop" data-cat="shop">Shop</a></li>
+        <li><a class="navlink" href="#/library/all" data-route="library/all" data-cat="all">Browse everything <span class="count" id="count-all"></span></a></li>
       </ul>
     </div>
     <div class="nav-group">
-      <button class="group-label group-link" data-route="learn">Learn ›</button>
+      <a class="group-label group-link" href="#/learn" data-route="learn">Learn ›</a>
       <ul>
-        <li><button class="navlink" data-route="learn/theology" data-cat="theology">Theology <span class="count" id="count-theology"></span></button></li>
-        <li><button class="navlink" data-route="learn/mass" data-cat="mass">The Mass Explained</button></li>
-        <li><button class="navlink" data-route="learn/living-the-faith" data-cat="vocations">Living the Faith</button></li>
-        <li><button class="navlink" data-route="learn/lists" data-cat="lists">Catholic Lists</button></li>
-        <li><button class="navlink" data-route="learn/church" data-cat="church">Inside a Church</button></li>
-        <li><button class="navlink" data-route="learn/glossary" data-cat="glossary">Catholic Glossary</button></li>
-        <li><button class="navlink" data-route="learn/quiz" data-cat="quiz">Quiz</button></li>
+        <li><a class="navlink" href="#/learn/theology" data-route="learn/theology" data-cat="theology">Theology <span class="count" id="count-theology"></span></a></li>
+        <li><a class="navlink" href="#/learn/mass" data-route="learn/mass" data-cat="mass">The Mass Explained</a></li>
+        <li><a class="navlink" href="#/learn/living-the-faith" data-route="learn/living-the-faith" data-cat="vocations">Living the Faith</a></li>
+        <li><a class="navlink" href="#/learn/lists" data-route="learn/lists" data-cat="lists">Catholic Lists</a></li>
+        <li><a class="navlink" href="#/learn/church" data-route="learn/church" data-cat="church">Inside a Church</a></li>
+        <li><a class="navlink" href="#/learn/glossary" data-route="learn/glossary" data-cat="glossary">Catholic Glossary</a></li>
+        <li><a class="navlink" href="#/learn/quiz" data-route="learn/quiz" data-cat="quiz">Quiz</a></li>
       </ul>
     </div>
     <div class="nav-group nav-utility">
       <ul>
-        <li><button class="navlink" data-route="settings" data-cat="settings">Settings</button></li>
-        <li><button class="navlink" data-route="credits" data-cat="credits">Credits</button></li>
+        <li><a class="navlink" href="#/settings" data-route="settings" data-cat="settings">Settings</a></li>
+        <li><a class="navlink" href="#/credits" data-route="credits" data-cat="credits">Credits</a></li>
       </ul>
     </div>
     <div class="nav-group">
@@ -225,29 +225,29 @@
     </div>
     <div class="footer-cols">
       <div><h4>Pray</h4>
-        <button data-route="pray/prayers">Prayers</button><button data-route="pray/rosary">Rosary</button><button data-route="pray/stations">Stations of the Cross</button>
-        <button data-route="pray/chaplet">Divine Mercy Chaplet</button><button data-route="pray/sacred-heart">Sacred Heart Chaplet</button><button data-route="pray/examination">Examination of Conscience</button><button data-route="pray/timer">Prayer Timer</button><button data-route="pray/examen">Daily Examen</button><button data-route="pray/angelus">Angelus</button><button data-route="pray/lectio">Lectio Divina</button><button data-route="pray/devotions">Devotions</button><button data-route="pray/little-office">Little Office</button><button data-route="pray/hymns">Hymns & Chant</button><button data-route="pray/tracker">Prayer Tracker</button></div>
+        <a href="#/pray/prayers" data-route="pray/prayers">Prayers</a><a href="#/pray/rosary" data-route="pray/rosary">Rosary</a><a href="#/pray/stations" data-route="pray/stations">Stations of the Cross</a>
+        <a href="#/pray/chaplet" data-route="pray/chaplet">Divine Mercy Chaplet</a><a href="#/pray/sacred-heart" data-route="pray/sacred-heart">Sacred Heart Chaplet</a><a href="#/pray/examination" data-route="pray/examination">Examination of Conscience</a><a href="#/pray/timer" data-route="pray/timer">Prayer Timer</a><a href="#/pray/examen" data-route="pray/examen">Daily Examen</a><a href="#/pray/angelus" data-route="pray/angelus">Angelus</a><a href="#/pray/lectio" data-route="pray/lectio">Lectio Divina</a><a href="#/pray/devotions" data-route="pray/devotions">Devotions</a><a href="#/pray/little-office" data-route="pray/little-office">Little Office</a><a href="#/pray/hymns" data-route="pray/hymns">Hymns & Chant</a><a href="#/pray/tracker" data-route="pray/tracker">Prayer Tracker</a></div>
       <div><h4>Saints</h4>
-        <button data-route="saints/all">All the Saints</button><button data-route="saints/patron-finder">Find Your Patron Saint</button><button data-route="saints/quotes">Quotes of the Saints</button><button data-route="mine">Novenas</button></div>
+        <a href="#/saints/all" data-route="saints/all">All the Saints</a><a href="#/saints/patron-finder" data-route="saints/patron-finder">Find Your Patron Saint</a><a href="#/saints/quotes" data-route="saints/quotes">Quotes of the Saints</a><a href="#/mine" data-route="mine">Novenas</a></div>
       <div><h4>History</h4>
-        <button data-route="history/timeline">Church History</button><button data-route="history/timeline/apparitions">Marian Apparitions</button><button data-route="history/timeline/crusades">The Crusades</button><button data-route="history/popes">The Popes</button><button data-route="history/councils">The Councils</button><button data-route="history/icons">Famous Icons</button><button data-route="history/orders">Religious Orders</button><button data-route="history/eastern-churches">Eastern Catholic Churches</button></div>
+        <a href="#/history/timeline" data-route="history/timeline">Church History</a><a href="#/history/timeline/apparitions" data-route="history/timeline/apparitions">Marian Apparitions</a><a href="#/history/timeline/crusades" data-route="history/timeline/crusades">The Crusades</a><a href="#/history/popes" data-route="history/popes">The Popes</a><a href="#/history/councils" data-route="history/councils">The Councils</a><a href="#/history/icons" data-route="history/icons">Famous Icons</a><a href="#/history/orders" data-route="history/orders">Religious Orders</a><a href="#/history/eastern-churches" data-route="history/eastern-churches">Eastern Catholic Churches</a></div>
       <div><h4>Library</h4>
-        <button data-route="library/bible">The Bible</button><button data-route="library/books">Books</button><button data-route="library/plans">Reading Plans</button><button data-route="library/shop">Shop</button><button data-route="library/all">Browse everything</button></div>
+        <a href="#/library/bible" data-route="library/bible">The Bible</a><a href="#/library/books" data-route="library/books">Books</a><a href="#/library/plans" data-route="library/plans">Reading Plans</a><a href="#/library/shop" data-route="library/shop">Shop</a><a href="#/library/all" data-route="library/all">Browse everything</a></div>
       <div><h4>Learn</h4>
-        <button data-route="learn/theology">Theology</button><button data-route="learn/theology/fathers">The Faith of the Fathers</button><button data-route="learn/theology/apologetics">Defending the Faith</button><button data-route="learn/mass">The Mass Explained</button><button data-route="learn/living-the-faith">Living the Faith</button><button data-route="learn/lists">Catholic Lists</button><button data-route="learn/church">Inside a Church</button><button data-route="learn/glossary">Glossary</button><button data-route="learn/quiz">Quiz</button></div>
+        <a href="#/learn/theology" data-route="learn/theology">Theology</a><a href="#/learn/theology/fathers" data-route="learn/theology/fathers">The Faith of the Fathers</a><a href="#/learn/theology/apologetics" data-route="learn/theology/apologetics">Defending the Faith</a><a href="#/learn/mass" data-route="learn/mass">The Mass Explained</a><a href="#/learn/living-the-faith" data-route="learn/living-the-faith">Living the Faith</a><a href="#/learn/lists" data-route="learn/lists">Catholic Lists</a><a href="#/learn/church" data-route="learn/church">Inside a Church</a><a href="#/learn/glossary" data-route="learn/glossary">Glossary</a><a href="#/learn/quiz" data-route="learn/quiz">Quiz</a></div>
       <div><h4>Sanctify</h4>
-        <button data-route="today">Today</button><button data-route="calendar">Calendar</button><button data-route="community">Community</button><button data-route="community/forum">Forum</button><button data-route="wiki">Community Wiki</button><button data-route="news">News</button><button data-route="mine">My Sanctify</button><button data-route="account/badges">Badges</button><button data-route="settings">Settings</button><button data-route="library/resources">Resources</button><button data-route="credits">Credits</button><button data-route="privacy">Privacy</button><button data-route="terms">Terms of Use</button><button data-feedback>Report a problem</button></div>
+        <a href="#/today" data-route="today">Today</a><a href="#/calendar" data-route="calendar">Calendar</a><a href="#/community" data-route="community">Community</a><a href="#/community/forum" data-route="community/forum">Forum</a><a href="#/wiki" data-route="wiki">Community Wiki</a><a href="#/news" data-route="news">News</a><a href="#/mine" data-route="mine">My Sanctify</a><a href="#/account/badges" data-route="account/badges">Badges</a><a href="#/settings" data-route="settings">Settings</a><a href="#/library/resources" data-route="library/resources">Resources</a><a href="#/credits" data-route="credits">Credits</a><a href="#/privacy" data-route="privacy">Privacy</a><a href="#/terms" data-route="terms">Terms of Use</a><button data-feedback>Report a problem</button></div>
     </div>
   </div>
-  <p class="footer-note">Ad maiorem Dei gloriam. Scripture quotations are from the Revised Standard Version of the Bible: Catholic Edition, copyright © 1965, 1966 the Division of Christian Education of the National Council of the Churches of Christ in the United States of America. Used by permission. All rights reserved. Saint and book images come from Wikipedia and Wikimedia Commons.</p>
+  <p class="footer-note">Ad maiorem Dei gloriam. Scripture quotations are from the Revised Standard Version of the Bible: Catholic Edition, copyright © 1965, 1966 the Division of Christian Education of the National Council of the Churches of Christ in the United States of America. Used by permission. All rights reserved. Saint and book images come from Wikipedia and Wikimedia Commons. <span>That notice covers the verses quoted on Sanctify’s own pages. The Bible reader, and the verses members choose for their profiles, use the Douay-Rheims Bible, which is in the public domain.</span></p>
 </footer>
 <nav class="tabbar" aria-label="Sections">
-  <button class="tab-link" data-route="today" data-icon="daily"><span>Today</span></button>
-  <button class="tab-link" data-route="pray" data-icon="prayer"><span>Pray</span></button>
-  <button class="tab-link" data-route="community" data-icon="community"><span>Community</span></button>
-  <button class="tab-link" data-route="library" data-icon="book"><span>Library</span></button>
-  <button class="tab-link" data-route="learn" data-icon="theology"><span>Learn</span></button>
-  <button class="tab-link" data-route="history" data-icon="history"><span>History</span></button>
+  <a class="tab-link" href="#/today" data-route="today" data-icon="daily"><span>Today</span></a>
+  <a class="tab-link" href="#/pray" data-route="pray" data-icon="prayer"><span>Pray</span></a>
+  <a class="tab-link" href="#/saints" data-route="saints" data-icon="saint"><span>Saints</span></a>
+  <a class="tab-link" href="#/library" data-route="library" data-icon="book"><span>Library</span></a>
+  <a class="tab-link" href="#/learn" data-route="learn" data-icon="theology"><span>Learn</span></a>
+  <a class="tab-link" href="#/community" data-route="community" data-icon="community"><span>Community</span></a>
 </nav>
 
 <!-- Reading modal -->

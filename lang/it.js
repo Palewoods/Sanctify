@@ -278,6 +278,9 @@ window.SANCTIFY_I18N = {
 "Time after Pentecost · green": "Tempo dopo Pentecoste · verde",
 "Season after Pentecost": "Tempo dopo Pentecoste",
 "Saint": "Santo",
+"Blessed": "Beato",
+"Venerable": "Venerabile",
+"Servant of God": "Servo di Dio",
 "Read the Mass readings for this day (USCCB) ↗": "Leggi le letture della Messa di oggi (USCCB, in inglese) ↗",
 "Pray the Liturgy of the Hours (Universalis) ↗": "Prega la Liturgia delle Ore (Universalis) ↗",
 "Find Mass and Confession times near you ↗": "Trova gli orari di Messa e Confessione vicino a te ↗",
@@ -439,8 +442,6 @@ window.SANCTIFY_I18N = {
 "TODAY": "OGGI",
 "Today’s mysteries": "Misteri di oggi",
 "Save": "Salva",
-"Saved": "Salvati",
-"Save": "Salva",
 "Saved": "Salvato",
 "Share": "Condividi",
 "Print": "Stampa",
@@ -493,7 +494,6 @@ window.SANCTIFY_I18N = {
 "The Byzantine tradition: the Divine Liturgy, the Jesus Prayer, Byzantine prayers, and the Byzantine calendar.": "La tradizione bizantina: la Divina Liturgia, la preghiera di Gesù, le preghiere bizantine e il calendario bizantino.",
 "English": "English",
 "Discuss": "Commenta",
-"Listen": "Ascolta",
 "Novena in progress": "Novena in corso",
 "Saved to My Sanctify": "Salvato nel mio Sanctify",
 "Removed from My Sanctify": "Rimosso dal mio Sanctify",
@@ -714,7 +714,7 @@ window.SANCTIFY_I18N = {
 "For an increase of charity": "Per l’aumento della carità",
 "← Back": "← Indietro",
 "Next →": "Avanti →",
-"Read aloud": "Leggi ad alta voce",
+"Read aloud": "Lettura ad alta voce",
 "Tip: the ← and → keys move between prayers": "Suggerimento: i tasti ← e → passano da una preghiera all’altra",
 "Choose different mysteries": "Scegli altri misteri",
 "Fruit of the mystery": "Frutto del mistero",
@@ -1286,7 +1286,6 @@ window.SANCTIFY_I18N = {
 "Share quote as image": "Condividi la citazione come immagine",
 "Making the image…": "Creazione dell’immagine…",
 "Image saved": "Immagine salvata",
-"Read aloud": "Lettura ad alta voce",
 "The voice that reads prayers and pages when you press Listen. Sanctify picks the most natural voice your device has, or you can choose one.": "La voce che legge preghiere e pagine quando premi Ascolta. Sanctify sceglie la voce più naturale del tuo dispositivo, oppure puoi sceglierne una tu.",
 "Voice": "Voce",
 "Automatic (the most natural voice)": "Automatica (la voce più naturale)",
@@ -4618,7 +4617,7 @@ window.SANCTIFY_I18N = {
 "A simpler menu, and a Credits page.": "Un menu più semplice e una pagina dei Riconoscimenti.",
 "What Sanctify keeps, where it keeps it, and the choices you have.": "Che cosa conserva Sanctify, dove lo conserva e quali scelte hai.",
 "The short version": "In breve",
-"Sanctify is free, has no ads, and doesn’t track you. You can use all of it without an account, and it never asks for your email address, your real name, or your phone number.": "Sanctify è gratuito, senza pubblicità e non ti traccia. Puoi usarlo tutto senza account, e non ti chiede mai l’indirizzo e-mail, il tuo vero nome o il numero di telefono.",
+"Sanctify is free, has no ads, and doesn’t track you. Read and pray without an account. Sign in to participate in the community. Sanctify never asks for your email address, your real name, or your phone number.": "Sanctify è gratuito, senza pubblicità e non ti traccia. Leggi e prega senza account. Accedi per partecipare alla comunità. Sanctify non ti chiede mai l’indirizzo e-mail, il tuo vero nome o il numero di telefono.",
 "Kept on your device": "Conservato sul tuo dispositivo",
 "Your saved entries, novenas, intentions, prayer record, reading progress, badges, and settings (language, edition, theme, text size, and read-aloud voice) are kept only in this browser. They don’t leave your device unless you choose to move them.": "Le voci salvate, le novene, le intenzioni, il registro di preghiera, i progressi di lettura, i badge e le impostazioni (lingua, edizione, tema, dimensione del testo e voce di lettura) restano solo in questo browser. Non lasciano il dispositivo a meno che tu non decida di spostarli.",
 "You can download a backup of them, or erase them, in Settings.": "Puoi scaricarne un backup, o cancellarli, nelle Impostazioni.",
@@ -9322,745 +9321,745 @@ window.SANCTIFY_I18N = {
 },
 "entries": {
 "b1": {
-"content": "Pietra miliare della letteratura occidentale, le Confessioni sono il racconto autobiografico della giovinezza inquieta di Agostino, dei suoi anni tra i manichei e della sua conversione al…"
+"content": "Pietra miliare della letteratura occidentale, le Confessioni sono il racconto autobiografico della giovinezza inquieta di Agostino, dei suoi anni tra i manichei e della sua conversione al cristianesimo, concepito da cima a fondo come una preghiera rivolta direttamente a Dio."
 },
 "b2": {
-"content": "Un manuale di devozione che insiste sull’umiltà, sul distacco dalle preoccupazioni mondane e sull’unione interiore con Cristo. Composto da quattro libri di brevi capitoli di meditazione, è stato…"
+"content": "Un manuale di devozione che insiste sull’umiltà, sul distacco dalle preoccupazioni mondane e sull’unione interiore con Cristo."
 },
 "b3": {
-"content": "Scritta per i laici più che per il clero o i religiosi, quest’opera sostiene che una vita devota è possibile nelle circostanze ordinarie del mondo: nel matrimonio, nel lavoro e nella vita quotidiana.…"
+"content": "Scritta per i laici più che per il clero o i religiosi, quest’opera sostiene che una vita devota è possibile nelle circostanze ordinarie del mondo: nel matrimonio, nel lavoro e nella vita quotidiana."
 },
 "b4": {
-"content": "L’autobiografia spirituale di santa Teresa di Lisieux, composta da manoscritti scritti su richiesta delle sue superiore carmelitane e pubblicata dopo la sua morte. Presenta la sua «piccola via» di…"
+"content": "L’autobiografia spirituale di santa Teresa di Lisieux, composta da manoscritti scritti su richiesta delle sue superiore carmelitane e pubblicata dopo la sua morte."
 },
 "b5": {
-"content": "Una sintesi incompiuta ma monumentale della teologia cattolica, strutturata come una serie di questioni e articoli su Dio, la creazione, la morale, Cristo e i sacramenti, in cui ogni obiezione è…"
+"content": "Una sintesi incompiuta ma monumentale della teologia cattolica, strutturata come una serie di questioni e articoli su Dio, la creazione, la morale, Cristo e i sacramenti, in cui ogni obiezione è soppesata di fronte a una risposta ragionata."
 },
 "b6": {
-"content": "Una guida breve e pratica per la vita monastica in comunità, che equilibra la preghiera comune, il lavoro manuale e il silenzio sotto il motto ora et labora, «prega e lavora». La sua moderazione e il…"
+"content": "Una guida breve e pratica per la vita monastica in comunità, che equilibra la preghiera comune, il lavoro manuale e il silenzio sotto il motto ora et labora, «prega e lavora»."
 },
 "b7": {
-"content": "Il capolavoro della maturità di Teresa sulla vita di preghiera, che raffigura l’anima come un castello di cristallo con sette «dimore» attraverso cui si cammina verso l’unione con Dio. Scritto per le…"
+"content": "Il capolavoro della maturità di Teresa sulla vita di preghiera, che raffigura l’anima come un castello di cristallo con sette «dimore» attraverso cui si cammina verso l’unione con Dio."
 },
 "b8": {
-"content": "Un commento al poema mistico dello stesso Giovanni, che descrive il passaggio doloroso ma purificante attraverso l’aridità e l’oscurità spirituali verso un’unione più profonda con Dio. L’espressione…"
+"content": "Un commento al poema mistico dello stesso Giovanni, che descrive il passaggio doloroso ma purificante attraverso l’aridità e l’oscurità spirituali verso un’unione più profonda con Dio."
 },
 "b9": {
-"content": "Scritta dopo il sacco di Roma del 410, la vasta opera di Agostino risponde ai critici pagani che incolpavano il cristianesimo del disastro, sviluppando al tempo stesso una visione della storia come…"
+"content": "Scritta dopo il sacco di Roma del 410, la vasta opera di Agostino risponde ai critici pagani che incolpavano il cristianesimo del disastro, sviluppando al tempo stesso una visione della storia come lo svolgersi di due amori: la città terrena, costruita sull’amore di sé, e la Città di Dio, costruita sull’amore di Dio."
 },
 "b10": {
-"content": "Un trattato che raccomanda la consacrazione totale a Gesù per mezzo di Maria come via sicura ed efficace verso la santità. Perduto per oltre un secolo dopo la morte dell’autore prima di essere…"
+"content": "Un trattato che raccomanda la consacrazione totale a Gesù per mezzo di Maria come via sicura ed efficace verso la santità."
 },
 "b11": {
-"content": "Una breve raccolta di lettere e conversazioni di un fratello laico carmelitano che lavorava nella cucina del suo monastero, in cui descrive come mantenesse una continua consapevolezza di Dio in mezzo…"
+"content": "Una breve raccolta di lettere e conversazioni di un fratello laico carmelitano che lavorava nella cucina del suo monastero, in cui descrive come mantenesse una continua consapevolezza di Dio in mezzo alle faccende più ordinarie."
 },
 "b12": {
-"content": "Una raccolta incompiuta di appunti per una difesa della fede cristiana che Pascal progettava, pubblicata dopo la sua morte. I suoi frammenti spaziano sulla ragione, sul dubbio e sulla condizione…"
+"content": "Una raccolta incompiuta di appunti per una difesa della fede cristiana che Pascal progettava, pubblicata dopo la sua morte."
 },
 "b13": {
-"content": "Il diario spirituale che Faustina tenne per indicazione del suo confessore, annotando le sue visioni di Gesù e il suo messaggio della Divina Misericordia. È diventato il fondamento della devozione…"
+"content": "Il diario spirituale che Faustina tenne per indicazione del suo confessore, annotando le sue visioni di Gesù e il suo messaggio della Divina Misericordia."
 },
 "b14": {
-"content": "Una difesa arguta e piena di paradossi della fede cristiana, che descrive il cammino intellettuale di Chesterton verso il cristianesimo ortodosso come un’avventura e non come una ritirata. Il suo…"
+"content": "Una difesa arguta e piena di paradossi della fede cristiana, che descrive il cammino intellettuale di Chesterton verso il cristianesimo ortodosso come un’avventura e non come una ritirata."
 },
 "b15": {
-"content": "L’autobiografia di un giovane intellettuale inquieto che si convertì al cattolicesimo ed entrò in un austero monastero trappista, diventando uno degli scrittori spirituali più influenti del…"
+"content": "L’autobiografia di un giovane intellettuale inquieto che si convertì al cattolicesimo ed entrò in un austero monastero trappista, diventando uno degli scrittori spirituali più influenti del Novecento."
 },
 "b16": {
-"content": "Chiamata anche Insegnamento dei dodici apostoli, la Didaché è un breve manuale di vita cristiana del I secolo o dell’inizio del II, riscoperto nel 1873. Descrive le «due vie» della vita e della morte…"
+"content": "Chiamata anche Insegnamento dei dodici apostoli, la Didaché è un breve manuale di vita cristiana del I secolo o dell’inizio del II, riscoperto nel 1873."
 },
 "b17": {
-"content": "Sette lettere scritte dal vescovo di Antiochia mentre veniva condotto a Roma per il martirio. Esorta le Chiese a restare unite attorno ai loro vescovi, mette in guardia da chi nega che Cristo abbia…"
+"content": "Sette lettere scritte dal vescovo di Antiochia mentre veniva condotto a Roma per il martirio."
 },
 "b18": {
-"content": "Scritto quando Atanasio era ancora giovane, questo trattato spiega perché il Verbo di Dio si è fatto uomo: per restaurare l’immagine di Dio nell’umanità e vincere la morte dall’interno, morendo e…"
+"content": "Scritto quando Atanasio era ancora giovane, questo trattato spiega perché il Verbo di Dio si è fatto uomo: per restaurare l’immagine di Dio nell’umanità e vincere la morte dall’interno, morendo e risorgendo."
 },
 "b19": {
-"content": "La biografia di sant’Antonio d’Egitto scritta da Atanasio: l’eremita che si ritirò nel deserto e combatté la tentazione con la preghiera e il digiuno. Divenne uno dei libri più letti del mondo…"
+"content": "La biografia di sant’Antonio d’Egitto scritta da Atanasio: l’eremita che si ritirò nel deserto e combatté la tentazione con la preghiera e il digiuno. Divenne uno dei libri più letti del mondo antico."
 },
 "b20": {
-"content": "Nota anche come Apophthegmata Patrum, questa raccolta riunisce brevi detti e storie degli eremiti e monaci del deserto egiziano, tra cui abba Antonio, abba Mosè e amma Sinclética.\n\nI suoi brevi…"
+"content": "Nota anche come Apophthegmata Patrum, questa raccolta riunisce brevi detti e storie degli eremiti e monaci del deserto egiziano, tra cui abba Antonio, abba Mosè e amma Sinclética."
 },
 "b21": {
-"content": "Scritto in carcere mentre Boezio attendeva l’esecuzione, questo dialogo tra l’autore e la Dama Filosofia si chiede come un Dio buono possa permettere che i buoni soffrano e i malvagi prosperino.…"
+"content": "Scritto in carcere mentre Boezio attendeva l’esecuzione, questo dialogo tra l’autore e la Dama Filosofia si chiede come un Dio buono possa permettere che i buoni soffrano e i malvagi prosperino. Alterna prosa e poesia."
 },
 "b22": {
-"content": "La storia di Beda ripercorre il cristianesimo in Britannia dall’epoca romana, attraverso la missione di sant’Agostino di Canterbury e dei monaci irlandesi, fino ai suoi giorni. Citò con cura le sue…"
+"content": "La storia di Beda ripercorre il cristianesimo in Britannia dall’epoca romana, attraverso la missione di sant’Agostino di Canterbury e dei monaci irlandesi, fino ai suoi giorni."
 },
 "b23": {
-"content": "Una raccolta di vite di santi ordinata secondo le feste dell’anno liturgico, compilata da un arcivescovo domenicano di Genova. Fu, dopo la Bibbia, il libro più copiato del tardo Medioevo.\n\nI suoi…"
+"content": "Una raccolta di vite di santi ordinata secondo le feste dell’anno liturgico, compilata da un arcivescovo domenicano di Genova. Fu, dopo la Bibbia, il libro più copiato del tardo Medioevo."
 },
 "b24": {
-"content": "Un’amata raccolta di racconti su san Francesco d’Assisi e i suoi primi compagni, tra cui la predica agli uccelli e il lupo di Gubbio ammansito. Risale al secolo successivo alla morte di…"
+"content": "Un’amata raccolta di racconti su san Francesco d’Assisi e i suoi primi compagni, tra cui la predica agli uccelli e il lupo di Gubbio ammansito. Risale al secolo successivo alla morte di Francesco."
 },
 "b25": {
-"content": "Il poema epico di Dante segue il viaggio del poeta attraverso l’Inferno, il Purgatorio e il Paradiso, guidato prima dal poeta latino Virgilio e poi da Beatrice. Lungo il cammino incontra santi…"
+"content": "Il poema epico di Dante segue il viaggio del poeta attraverso l’Inferno, il Purgatorio e il Paradiso, guidato prima dal poeta latino Virgilio e poi da Beatrice."
 },
 "b26": {
-"content": "Una guida pratica alla preghiera contemplativa scritta da un sacerdote inglese sconosciuto. Insegna che Dio non può essere afferrato dal pensiero, ma può essere raggiunto dall’amore, ponendo tutte le…"
+"content": "Una guida pratica alla preghiera contemplativa scritta da un sacerdote inglese sconosciuto."
 },
 "b27": {
-"content": "Dettato da Caterina in estasi, il Dialogo è una conversazione tra l’anima e Dio Padre. Sviluppa l’immagine di Cristo come ponte tra cielo e terra e tratta del discernimento, della preghiera…"
+"content": "Dettato da Caterina in estasi, il Dialogo è una conversazione tra l’anima e Dio Padre."
 },
 "b28": {
-"content": "Giuliana, un’anacoreta che viveva in una cella annessa a una chiesa di Norwich, ricevette sedici visioni nel 1373 durante una grave malattia. Trascorse decenni a meditarle, scrivendo una versione…"
+"content": "Giuliana, un’anacoreta che viveva in una cella annessa a una chiesa di Norwich, ricevette sedici visioni nel 1373 durante una grave malattia."
 },
 "b29": {
-"content": "Non è un libro da leggere tutto di seguito, ma un manuale per guidare un ritiro di circa quattro settimane: gli Esercizi spirituali conducono l’esercitante attraverso meditazioni sul peccato, sulla…"
+"content": "Non è un libro da leggere tutto di seguito, ma un manuale per guidare un ritiro di circa quattro settimane: gli Esercizi spirituali conducono l’esercitante attraverso meditazioni sul peccato, sulla vita di Cristo, sulla sua Passione e sulla sua Risurrezione."
 },
 "b30": {
-"content": "Scritto per le monache del suo primo monastero riformato, questo libro insegna i fondamenti della preghiera: l’amore vicendevole, il distacco e l’umiltà. La seconda metà è un ampio commento al Padre…"
+"content": "Scritto per le monache del suo primo monastero riformato, questo libro insegna i fondamenti della preghiera: l’amore vicendevole, il distacco e l’umiltà."
 },
 "b31": {
-"content": "Un manuale compatto di un sacerdote teatino italiano su come combattere la tentazione e crescere nella virtù. Insegna la diffidenza di sé, la fiducia in Dio, il retto uso delle nostre facoltà e la…"
+"content": "Un manuale compatto di un sacerdote teatino italiano su come combattere la tentazione e crescere nella virtù."
 },
 "b32": {
-"content": "L’opera più ampia di Francesco di Sales ripercorre la nascita, la crescita e la perfezione dell’amore divino nell’anima. Mentre la Filotea è pratica e breve, il Trattato è una profonda riflessione…"
+"content": "L’opera più ampia di Francesco di Sales ripercorre la nascita, la crescita e la perfezione dell’amore divino nell’anima."
 },
 "b33": {
-"content": "Il sacerdote inglese Alban Butler dedicò circa trent’anni a raccogliere questa vastissima collezione di vite dei santi, ordinata giorno per giorno lungo l’anno e basata su ricerche…"
+"content": "Il sacerdote inglese Alban Butler dedicò circa trent’anni a raccogliere questa vastissima collezione di vite dei santi, ordinata giorno per giorno lungo l’anno e basata su ricerche accurate."
 },
 "b34": {
-"content": "Un commento alla Salve Regina, seguito da riflessioni sulle feste, i dolori e le virtù di Maria, con racconti della sua intercessione. Alfonso lo scrisse per i fedeli semplici.\n\nÈ stato ristampato…"
+"content": "Un commento alla Salve Regina, seguito da riflessioni sulle feste, i dolori e le virtù di Maria, con racconti della sua intercessione. Alfonso lo scrisse per i fedeli semplici."
 },
 "b35": {
-"content": "Compilato da lettere e appunti di un direttore spirituale gesuita francese del Settecento, questo libro insegna che la volontà di Dio ci raggiunge in ogni momento e circostanza della vita…"
+"content": "Compilato da lettere e appunti di un direttore spirituale gesuita francese del Settecento, questo libro insegna che la volontà di Dio ci raggiunge in ogni momento e circostanza della vita ordinaria."
 },
 "b36": {
-"content": "Ambientato nella Lombardia degli anni Venti del Seicento, il romanzo di Manzoni segue due giovani contadini, Renzo e Lucia, il cui matrimonio è impedito da un signorotto locale. La loro storia si…"
+"content": "Ambientato nella Lombardia degli anni Venti del Seicento, il romanzo di Manzoni segue due giovani contadini, Renzo e Lucia, il cui matrimonio è impedito da un signorotto locale."
 },
 "b37": {
-"content": "Un romanzo storico del primo arcivescovo di Westminster, ambientato a Roma durante la persecuzione di Diocleziano. Una nobile pagana, Fabiola, incontra la fede di cristiani come sant’Agnese, san…"
+"content": "Un romanzo storico del primo arcivescovo di Westminster, ambientato a Roma durante la persecuzione di Diocleziano."
 },
 "b38": {
-"content": "Scritta in risposta a un attacco del romanziere Charles Kingsley, la «difesa della propria vita» di Newman ripercorre lo sviluppo delle sue opinioni religiose dalla giovinezza evangelica, attraverso…"
+"content": "Scritta in risposta a un attacco del romanziere Charles Kingsley, la «difesa della propria vita» di Newman ripercorre lo sviluppo delle sue opinioni religiose dalla giovinezza evangelica, attraverso il Movimento di Oxford, fino all’ingresso nella Chiesa cattolica nel 1845."
 },
 "b39": {
-"content": "L’enciclica di Leone XIII sul capitale e il lavoro, scritta in risposta alla rivoluzione industriale. Difende la proprietà privata e respinge il socialismo, insistendo al tempo stesso sul giusto…"
+"content": "L’enciclica di Leone XIII sul capitale e il lavoro, scritta in risposta alla rivoluzione industriale."
 },
 "b40": {
-"content": "Una raccolta di saggi in cui Chesterton affronta i principali pensatori del suo tempo, tra cui George Bernard Shaw, H. G. Wells e Rudyard Kipling, sostenendo che le loro visioni del mondo sono…"
+"content": "Una raccolta di saggi in cui Chesterton affronta i principali pensatori del suo tempo, tra cui George Bernard Shaw, H. G. Wells e Rudyard Kipling, sostenendo che le loro visioni del mondo sono incomplete."
 },
 "b41": {
-"content": "Scritto dal figlio di un ecclesiastico anglicano divenuto sacerdote cattolico, questo precoce romanzo distopico immagina un governo mondiale secolare e un capo carismatico che conquista la fedeltà…"
+"content": "Scritto dal figlio di un ecclesiastico anglicano divenuto sacerdote cattolico, questo precoce romanzo distopico immagina un governo mondiale secolare e un capo carismatico che conquista la fedeltà del mondo, mentre una Chiesa perseguitata si riduce attorno al papa."
 },
 "b42": {
-"content": "L’avvertimento di un abate trappista francese: il ministero attivo senza una vita interiore di preghiera diventa vuoto. Sostiene che ogni lavoro apostolico fecondo deve scaturire dall’unione con…"
+"content": "L’avvertimento di un abate trappista francese: il ministero attivo senza una vita interiore di preghiera diventa vuoto. Sostiene che ogni lavoro apostolico fecondo deve scaturire dall’unione con Cristo."
 },
 "b43": {
-"content": "L’ampio racconto della storia umana di Chesterton, scritto in parte in risposta a H. G. Wells, sostiene che l’uomo è unico tra le creature e che Cristo è unico tra le figure religiose.\n\nC. S. Lewis…"
+"content": "L’ampio racconto della storia umana di Chesterton, scritto in parte in risposta a H. G. Wells, sostiene che l’uomo è unico tra le creature e che Cristo è unico tra le figure religiose."
 },
 "b44": {
-"content": "Raccontato attraverso il diario di un giovane prete malaticcio in una parrocchia rurale francese, il romanzo ritrae le sue lotte con parrocchiani ostili e indifferenti e il suo stesso senso di…"
+"content": "Raccontato attraverso il diario di un giovane prete malaticcio in una parrocchia rurale francese, il romanzo ritrae le sue lotte con parrocchiani ostili e indifferenti e il suo stesso senso di fallimento."
 },
 "b45": {
-"content": "Ambientato durante la persecuzione anticattolica nel Messico degli anni Trenta, il romanzo di Greene segue un anonimo «prete del whisky», profondamente imperfetto, che continua ad amministrare i…"
+"content": "Ambientato durante la persecuzione anticattolica nel Messico degli anni Trenta, il romanzo di Greene segue un anonimo «prete del whisky», profondamente imperfetto, che continua ad amministrare i sacramenti mentre fugge da un tenente di polizia deciso a estirpare la religione."
 },
 "b46": {
-"content": "Charles Ryder ricorda il suo legame con i Flyte, un’aristocratica famiglia cattolica, dall’amicizia a Oxford con Sebastian Flyte fino al declino della loro grande dimora. Waugh descrisse il suo tema…"
+"content": "Charles Ryder ricorda il suo legame con i Flyte, un’aristocratica famiglia cattolica, dall’amicizia a Oxford con Sebastian Flyte fino al declino della loro grande dimora."
 },
 "b47": {
-"content": "Il filosofo tomista tedesco sostiene che il vero ozio non è pigrizia, ma un atteggiamento ricettivo e contemplativo verso la realtà, radicato nel culto.\n\nSenza la celebrazione del culto divino…"
+"content": "Il filosofo tomista tedesco sostiene che il vero ozio non è pigrizia, ma un atteggiamento ricettivo e contemplativo verso la realtà, radicato nel culto."
 },
 "b48": {
-"content": "L’autobiografia della giornalista e attivista che fondò con Peter Maurin il movimento Catholic Worker. Day racconta la sua giovinezza radicale, la nascita della figlia, la conversione e la sua vita…"
+"content": "L’autobiografia della giornalista e attivista che fondò con Peter Maurin il movimento Catholic Worker."
 },
 "b49": {
-"content": "La lunga meditazione di Sheen sulla vita di Gesù sottolinea che Cristo, a differenza di ogni altra persona, venne al mondo per morire. Riflette sugli eventi del Vangelo con profondità teologica e una…"
+"content": "La lunga meditazione di Sheen sulla vita di Gesù sottolinea che Cristo, a differenza di ogni altra persona, venne al mondo per morire."
 },
 "b50": {
-"content": "La prima raccolta di racconti di O’Connor, ambientata nel Sud degli Stati Uniti, è nota per il suo umorismo nero e la sua violenza improvvisa. I suoi personaggi incontrano spesso la grazia in forme…"
+"content": "La prima raccolta di racconti di O’Connor, ambientata nel Sud degli Stati Uniti, è nota per il suo umorismo nero e la sua violenza improvvisa. I suoi personaggi incontrano spesso la grazia in forme scioccanti e sgradite."
 },
 "b51": {
-"content": "I sedici documenti del Vaticano II comprendono quattro costituzioni: sulla liturgia (Sacrosanctum Concilium), sulla Chiesa (Lumen Gentium), sulla divina rivelazione (Dei Verbum) e sulla Chiesa nel…"
+"content": "I sedici documenti del Vaticano II comprendono quattro costituzioni: sulla liturgia (Sacrosanctum Concilium), sulla Chiesa (Lumen Gentium), sulla divina rivelazione (Dei Verbum) e sulla Chiesa nel mondo contemporaneo (Gaudium et Spes)."
 },
 "b52": {
-"content": "Basato sulle lezioni che il giovane teologo tenne a Tubinga, questo libro percorre il Simbolo degli Apostoli per spiegare che cosa significhi credere in un’epoca moderna scettica.\n\nResta una delle…"
+"content": "Basato sulle lezioni che il giovane teologo tenne a Tubinga, questo libro percorre il Simbolo degli Apostoli per spiegare che cosa significhi credere in un’epoca moderna scettica."
 },
 "b53": {
-"content": "Gesuita americano entrato clandestinamente nell’Unione Sovietica, Ciszek trascorse ventitré anni nelle prigioni sovietiche e nei campi di lavoro siberiani. Questo libro riflette sulle lezioni…"
+"content": "Gesuita americano entrato clandestinamente nell’Unione Sovietica, Ciszek trascorse ventitré anni nelle prigioni sovietiche e nei campi di lavoro siberiani. Questo libro riflette sulle lezioni spirituali di quegli anni."
 },
 "b54": {
-"content": "Una serie di 129 catechesi tenute durante le udienze generali settimanali. Giovanni Paolo II riflette sul significato del corpo umano, della sessualità e del matrimonio alla luce della creazione…"
+"content": "Una serie di 129 catechesi tenute durante le udienze generali settimanali."
 },
 "b55": {
-"content": "La sintesi ufficiale della fede e della pratica cattolica, organizzata in quattro parti: la professione della fede, la celebrazione del mistero cristiano (i sacramenti), la vita in Cristo (la morale)…"
+"content": "La sintesi ufficiale della fede e della pratica cattolica, organizzata in quattro parti: la professione della fede, la celebrazione del mistero cristiano (i sacramenti), la vita in Cristo (la morale) e la preghiera cristiana."
 },
 "b56": {
-"content": "Un’enciclica sul rapporto tra fede e ragione, che si apre paragonandole a due ali con cui lo spirito umano si innalza verso la contemplazione della verità.\n\nChiede ai filosofi di ritrovare fiducia…"
+"content": "Un’enciclica sul rapporto tra fede e ragione, che si apre paragonandole a due ali con cui lo spirito umano si innalza verso la contemplazione della verità."
 },
 "b57": {
-"content": "Un sacerdote francese contemporaneo spiega che la vera libertà non sta nel controllare le circostanze, ma nella fede, nella speranza e nell’amore, che ci permettono di accettare ciò che non possiamo…"
+"content": "Un sacerdote francese contemporaneo spiega che la vera libertà non sta nel controllare le circostanze, ma nella fede, nella speranza e nell’amore, che ci permettono di accettare ciò che non possiamo cambiare e di vivere pienamente il presente."
 },
 "b58": {
-"content": "Uno studio in tre volumi sulla vita di Gesù, dai racconti dell’infanzia attraverso il Battesimo e il ministero pubblico fino alla Passione e alla Risurrezione. Benedetto lo scrisse come opera…"
+"content": "Uno studio in tre volumi sulla vita di Gesù, dai racconti dell’infanzia attraverso il Battesimo e il ministero pubblico fino alla Passione e alla Risurrezione."
 },
 "b59": {
-"content": "La prima esortazione apostolica di papa Francesco chiama a una Chiesa missionaria in uscita verso le periferie, segnata dalla gioia del Vangelo. Tratta della predicazione, dei poveri e della…"
+"content": "La prima esortazione apostolica di papa Francesco chiama a una Chiesa missionaria in uscita verso le periferie, segnata dalla gioia del Vangelo."
 },
 "b60": {
-"content": "Un’enciclica «sulla cura della casa comune», il cui nome viene dal ritornello del Cantico delle creature di san Francesco. Collega la cura dell’ambiente alla cura dei poveri e critica il consumismo e…"
+"content": "Un’enciclica «sulla cura della casa comune», il cui nome viene dal ritornello del Cantico delle creature di san Francesco."
 },
 "b61": {
-"content": "Scritto come meditazione orante, il Proslogion cerca un unico argomento che mostri che Dio esiste. Anselmo lo trova nell’idea di Dio come ciò di cui non si può pensare nulla di più grande: il celebre…"
+"content": "Scritto come meditazione orante, il Proslogion cerca un unico argomento che mostri che Dio esiste."
 },
 "b62": {
-"content": "Un breve trattato che risponde a due domande: perché si deve amare Dio e in che misura. Bernardo descrive quattro gradi dell’amore, dall’amare sé stessi per sé stessi all’amare sé stessi solo per…"
+"content": "Un breve trattato che risponde a due domande: perché si deve amare Dio e in che misura. Bernardo descrive quattro gradi dell’amore, dall’amare sé stessi per sé stessi all’amare sé stessi solo per Dio."
 },
 "b63": {
-"content": "Scritta sul monte della Verna, dove san Francesco ricevette le stimmate, questa breve opera descrive sei tappe con cui l’anima sale a Dio: attraverso il mondo creato, attraverso le proprie facoltà e…"
+"content": "Scritta sul monte della Verna, dove san Francesco ricevette le stimmate, questa breve opera descrive sei tappe con cui l’anima sale a Dio: attraverso il mondo creato, attraverso le proprie facoltà e infine, al di là di ogni comprensione, fino all’unione d’amore."
 },
 "b64": {
-"content": "La guida alla vita contemplativa di un canonico agostiniano inglese, scritta per un’anacoreta. Hilton descrive la riforma dell’anima dal peccato all’immagine di Dio restaurata e mette in guardia…"
+"content": "La guida alla vita contemplativa di un canonico agostiniano inglese, scritta per un’anacoreta."
 },
 "b65": {
-"content": "Il brillante dialogo di Moro riporta il racconto di un viaggiatore su una repubblica insulare senza proprietà privata, con tolleranza religiosa e vita comunitaria. Ha dato alla lingua inglese la…"
+"content": "Il brillante dialogo di Moro riporta il racconto di un viaggiatore su una repubblica insulare senza proprietà privata, con tolleranza religiosa e vita comunitaria."
 },
 "b66": {
-"content": "Scritto nella Torre di Londra mentre Moro attendeva l’esecuzione, questo dialogo tra un anziano ungherese e suo nipote, di fronte a un’invasione turca, riflette su come un cristiano debba affrontare…"
+"content": "Scritto nella Torre di Londra mentre Moro attendeva l’esecuzione, questo dialogo tra un anziano ungherese e suo nipote, di fronte a un’invasione turca, riflette su come un cristiano debba affrontare la persecuzione e la morte."
 },
 "b67": {
-"content": "L’autobiografia di Teresa, scritta per ordine dei suoi confessori, racconta i suoi tiepidi primi anni in monastero, la conversione e le grazie mistiche che seguirono. Al centro c’è un trattato sulla…"
+"content": "L’autobiografia di Teresa, scritta per ordine dei suoi confessori, racconta i suoi tiepidi primi anni in monastero, la conversione e le grazie mistiche che seguirono."
 },
 "b68": {
-"content": "Compagna della Notte oscura, la Salita è una guida esigente alla purificazione «attiva» dei sensi e dello spirito mediante il distacco da tutto ciò che non è Dio.\n\nIl suo disegno del monte, con la…"
+"content": "Compagna della Notte oscura, la Salita è una guida esigente alla purificazione «attiva» dei sensi e dello spirito mediante il distacco da tutto ciò che non è Dio."
 },
 "b69": {
-"content": "Verso la fine della vita, Ignazio dettò a un confratello gesuita questo racconto della sua conversione. Comprende la ferita a Pamplona, la conversione durante la convalescenza, il soggiorno a Manresa…"
+"content": "Verso la fine della vita, Ignazio dettò a un confratello gesuita questo racconto della sua conversione."
 },
 "b70": {
-"content": "Voluto dal Concilio di Trento e pubblicato sotto san Pio V, questo catechismo fu scritto perché i parroci lo usassero nell’insegnamento. Tratta del Credo, dei sacramenti, dei Dieci Comandamenti e del…"
+"content": "Voluto dal Concilio di Trento e pubblicato sotto san Pio V, questo catechismo fu scritto perché i parroci lo usassero nell’insegnamento. Tratta del Credo, dei sacramenti, dei Dieci Comandamenti e del Padre nostro."
 },
 "b71": {
-"content": "Una raccolta di cinquantadue brevi capitoli, o «rose», che spiegano la storia, la forza e il metodo del Rosario, con racconti dei suoi frutti e consigli pratici per pregarlo bene.\n\nResta uno dei…"
+"content": "Una raccolta di cinquantadue brevi capitoli, o «rose», che spiegano la storia, la forza e il metodo del Rosario, con racconti dei suoi frutti e consigli pratici per pregarlo bene."
 },
 "b72": {
-"content": "Un libro di meditazioni sulla morte, il giudizio e l’eternità. Alfonso lo scrisse per muovere i peccatori alla conversione e aiutare i fedeli a vivere ogni giorno alla luce dell’eternità.\n\nIl suo…"
+"content": "Un libro di meditazioni sulla morte, il giudizio e l’eternità. Alfonso lo scrisse per muovere i peccatori alla conversione e aiutare i fedeli a vivere ogni giorno alla luce dell’eternità."
 },
 "b73": {
-"content": "Scritto mentre Newman decideva se diventare cattolico, questo saggio sostiene che la dottrina cristiana cresce nel tempo come un’idea viva, sviluppando le sue implicazioni senza mutare la sua…"
+"content": "Scritto mentre Newman decideva se diventare cattolico, questo saggio sostiene che la dottrina cristiana cresce nel tempo come un’idea viva, sviluppando le sue implicazioni senza mutare la sua essenza."
 },
 "b74": {
-"content": "Conferenze che Newman tenne come rettore fondatore dell’Università Cattolica d’Irlanda. Sostiene che l’università debba coltivare un’«educazione liberale» di tutta la mente, con la teologia tra le…"
+"content": "Conferenze che Newman tenne come rettore fondatore dell’Università Cattolica d’Irlanda."
 },
 "b75": {
-"content": "Un lungo poema drammatico che segue l’anima di un vecchio morente, Geronzio, dal letto di morte attraverso il giudizio fino al purgatorio, accompagnata dal suo angelo custode. Comprende l’inno…"
+"content": "Un lungo poema drammatico che segue l’anima di un vecchio morente, Geronzio, dal letto di morte attraverso il giudizio fino al purgatorio, accompagnata dal suo angelo custode."
 },
 "b76": {
-"content": "Scritta da un poeta che aveva vissuto nella miseria e nella dipendenza dall’oppio per le strade di Londra, questa ode descrive un’anima in fuga da Dio, che la insegue senza sosta come un segugio.\n\nÈ…"
+"content": "Scritta da un poeta che aveva vissuto nella miseria e nella dipendenza dall’oppio per le strade di Londra, questa ode descrive un’anima in fuga da Dio, che la insegue senza sosta come un segugio."
 },
 "b77": {
-"content": "Ambientato nella Roma di Nerone, questo romanzo storico segue l’amore di un ufficiale romano, Marco Vinicio, per Licia, una giovane cristiana, tra il grande incendio e la persecuzione che ne seguì.…"
+"content": "Ambientato nella Roma di Nerone, questo romanzo storico segue l’amore di un ufficiale romano, Marco Vinicio, per Licia, una giovane cristiana, tra il grande incendio e la persecuzione che ne seguì."
 },
 "b78": {
-"content": "La prima raccolta di racconti polizieschi con protagonista padre Brown, un piccolo e modesto prete cattolico che risolve i delitti grazie alla sua profonda conoscenza della natura umana e del…"
+"content": "La prima raccolta di racconti polizieschi con protagonista padre Brown, un piccolo e modesto prete cattolico che risolve i delitti grazie alla sua profonda conoscenza della natura umana e del peccato, appresa in confessionale."
 },
 "b79": {
-"content": "Un libro breve e influente del sacerdote italo-tedesco Romano Guardini sulla natura del culto cattolico. Guardini descrive la liturgia come un «gioco» davanti a Dio: compiuta non per uno scopo, ma…"
+"content": "Un libro breve e influente del sacerdote italo-tedesco Romano Guardini sulla natura del culto cattolico."
 },
 "b80": {
-"content": "Hopkins, sacerdote gesuita inglese, scrisse poesie di sorprendente originalità sulla gloria di Dio nella natura, come «God’s Grandeur», «Pied Beauty» e «The Windhover». Le pubblicò l’amico Robert…"
+"content": "Hopkins, sacerdote gesuita inglese, scrisse poesie di sorprendente originalità sulla gloria di Dio nella natura, come «God’s Grandeur», «Pied Beauty» e «The Windhover»."
 },
 "b81": {
-"content": "Una trilogia che segue la vita di una donna caparbia nella Norvegia cattolica del Trecento, dall’infanzia attraverso un matrimonio appassionato e difficile fino alla vecchiaia e a un abbandono finale…"
+"content": "Una trilogia che segue la vita di una donna caparbia nella Norvegia cattolica del Trecento, dall’infanzia attraverso un matrimonio appassionato e difficile fino alla vecchiaia e a un abbandono finale in Dio."
 },
 "b82": {
-"content": "La vivace biografia di Chesterton presenta Francesco come un innamorato e un «trovatore» di Dio, e cerca di spiegare ai lettori moderni un santo che appare insieme affascinante e sconcertante.\n\nÈ…"
+"content": "La vivace biografia di Chesterton presenta Francesco come un innamorato e un «trovatore» di Dio, e cerca di spiegare ai lettori moderni un santo che appare insieme affascinante e sconcertante."
 },
 "b83": {
-"content": "Una serie di meditazioni sulla persona e la vita di Gesù Cristo, tratte da prediche che Guardini tenne per diversi anni. Percorre i Vangeli con profondità teologica e riverenza.\n\nÈ diventato uno dei…"
+"content": "Una serie di meditazioni sulla persona e la vita di Gesù Cristo, tratte da prediche che Guardini tenne per diversi anni. Percorre i Vangeli con profondità teologica e riverenza."
 },
 "b84": {
-"content": "Il ritratto che Chesterton fa di san Tommaso d’Aquino, il frate grande e silenzioso che i compagni soprannominavano «il bue muto». Presenta la vita di Tommaso e la sua filosofia del senso comune e…"
+"content": "Il ritratto che Chesterton fa di san Tommaso d’Aquino, il frate grande e silenzioso che i compagni soprannominavano «il bue muto»."
 },
 "b85": {
-"content": "Un apologeta laico ed editore nato in Australia espone le dottrine centrali della fede, dalla Trinità alla Chiesa, sostenendo che per vedere la realtà com’è davvero bisogna vederla alla luce di…"
+"content": "Un apologeta laico ed editore nato in Australia espone le dottrine centrali della fede, dalla Trinità alla Chiesa, sostenendo che per vedere la realtà com’è davvero bisogna vederla alla luce di Dio."
 },
 "b86": {
-"content": "L’epopea di Tolkien segue lo hobbit Frodo Baggins nella sua missione per distruggere l’Unico Anello. Tolkien, cattolico devoto, la descrisse in una lettera come un’opera fondamentalmente religiosa e…"
+"content": "L’epopea di Tolkien segue lo hobbit Frodo Baggins nella sua missione per distruggere l’Unico Anello. Tolkien, cattolico devoto, la descrisse in una lettera come un’opera fondamentalmente religiosa e cattolica."
 },
 "b87": {
-"content": "Un romanziere cattolico giapponese racconta la storia di un gesuita portoghese del Seicento che si reca in Giappone durante la persecuzione dei cristiani. Egli lotta con l’apparente silenzio di Dio…"
+"content": "Un romanziere cattolico giapponese racconta la storia di un gesuita portoghese del Seicento che si reca in Giappone durante la persecuzione dei cristiani."
 },
 "b88": {
-"content": "L’enciclica di Paolo VI sulla vita umana riafferma l’insegnamento della Chiesa sul matrimonio e sulla trasmissione della vita, compreso il suo insegnamento contro la contraccezione artificiale. Mette…"
+"content": "L’enciclica di Paolo VI sulla vita umana riafferma l’insegnamento della Chiesa sul matrimonio e sulla trasmissione della vita, compreso il suo insegnamento contro la contraccezione artificiale."
 },
 "b89": {
-"content": "Scritto come risposte alle domande del giornalista italiano Vittorio Messori, questo libro tratta temi che vanno dall’esistenza di Dio e dal problema del male alle altre religioni e al senso della…"
+"content": "Scritto come risposte alle domande del giornalista italiano Vittorio Messori, questo libro tratta temi che vanno dall’esistenza di Dio e dal problema del male alle altre religioni e al senso della salvezza."
 },
 "b90": {
-"content": "La prima enciclica di Benedetto XVI, «Dio è amore», riflette sul rapporto tra eros e agape, tra amore umano e divino, e sull’opera caritativa della Chiesa come espressione essenziale della sua…"
+"content": "La prima enciclica di Benedetto XVI, «Dio è amore», riflette sul rapporto tra eros e agape, tra amore umano e divino, e sull’opera caritativa della Chiesa come espressione essenziale della sua natura."
 },
 "b91": {
-"content": "Un’enciclica sulla speranza cristiana, che prende il titolo da Romani 8,24: nella speranza siamo stati salvati. Benedetto riflette sulla differenza tra la speranza nata dalla fede e la fede moderna…"
+"content": "Un’enciclica sulla speranza cristiana, che prende il titolo da Romani 8,24: nella speranza siamo stati salvati. Benedetto riflette sulla differenza tra la speranza nata dalla fede e la fede moderna nel progresso."
 },
 "b92": {
-"content": "Una raccolta di lettere private di Madre Teresa, pubblicata dopo la sua morte. Rivelò che per quasi cinquant’anni ella provò un doloroso senso dell’assenza di Dio, pur servendo con gioia i più poveri…"
+"content": "Una raccolta di lettere private di Madre Teresa, pubblicata dopo la sua morte. Rivelò che per quasi cinquant’anni ella provò un doloroso senso dell’assenza di Dio, pur servendo con gioia i più poveri tra i poveri."
 },
 "b93": {
-"content": "La quarta e ultima enciclica di papa Francesco, sull’amore umano e divino del Cuore di Gesù Cristo. Fu pubblicata durante il 350º anniversario delle apparizioni del Sacro Cuore a santa Margherita…"
+"content": "La quarta e ultima enciclica di papa Francesco, sull’amore umano e divino del Cuore di Gesù Cristo. Fu pubblicata durante il 350º anniversario delle apparizioni del Sacro Cuore a santa Margherita Maria Alacoque."
 },
 "b94": {
-"content": "Ireneo, che da ragazzo aveva ascoltato san Policarpo, discepolo di san Giovanni, scrisse quest’opera in cinque libri per confutare le sette gnostiche che pretendevano di possedere una conoscenza…"
+"content": "Ireneo, che da ragazzo aveva ascoltato san Policarpo, discepolo di san Giovanni, scrisse quest’opera in cinque libri per confutare le sette gnostiche che pretendevano di possedere una conoscenza segreta nascosta ai cristiani comuni."
 },
 "b95": {
-"content": "Indirizzata all’imperatore Antonino Pio, l’Apologia di Giustino difende i cristiani dalle accuse di ateismo e immoralità e presenta la fede come compimento sia della filosofia sia dei profeti…"
+"content": "Indirizzata all’imperatore Antonino Pio, l’Apologia di Giustino difende i cristiani dalle accuse di ateismo e immoralità e presenta la fede come compimento sia della filosofia sia dei profeti ebraici."
 },
 "b96": {
-"content": "Quando la Chiesa di Corinto depose i suoi presbiteri, la Chiesa di Roma scrisse per ristabilire la pace. La tradizione attribuisce la lettera a Clemente, uno dei primi vescovi di Roma.\n\nEsorta…"
+"content": "Quando la Chiesa di Corinto depose i suoi presbiteri, la Chiesa di Roma scrisse per ristabilire la pace. La tradizione attribuisce la lettera a Clemente, uno dei primi vescovi di Roma."
 },
 "b97": {
-"content": "Basilio scrisse questo trattato per difendere la piena divinità dello Spirito Santo contro quanti negavano che lo Spirito debba essere adorato con il Padre e il Figlio.\n\nArgomenta a partire dalla…"
+"content": "Basilio scrisse questo trattato per difendere la piena divinità dello Spirito Santo contro quanti negavano che lo Spirito debba essere adorato con il Padre e il Figlio."
 },
 "b98": {
-"content": "Scritto come dialogo tra Giovanni e l’amico Basilio, che egli aveva indotto con un espediente ad accettare l’ordinazione sottraendovisi lui stesso, questo trattato spiega perché Giovanni si sentisse…"
+"content": "Scritto come dialogo tra Giovanni e l’amico Basilio, che egli aveva indotto con un espediente ad accettare l’ordinazione sottraendovisi lui stesso, questo trattato spiega perché Giovanni si sentisse indegno di un così alto ufficio."
 },
 "b99": {
-"content": "Noto anche con il titolo latino De doctrina christiana, questo manuale insegna a comprendere e spiegare le Scritture. Agostino tratta dei segni e delle cose, della regola della carità come chiave…"
+"content": "Noto anche con il titolo latino De doctrina christiana, questo manuale insegna a comprendere e spiegare le Scritture."
 },
 "b100": {
-"content": "Scritta poco dopo l’elezione di Gregorio a papa, questa guida per vescovi e pastori spiega chi debba assumere la cura delle anime, come debba vivere e come insegnare a diversi tipi di persone, dai…"
+"content": "Scritta poco dopo l’elezione di Gregorio a papa, questa guida per vescovi e pastori spiega chi debba assumere la cura delle anime, come debba vivere e come insegnare a diversi tipi di persone, dai ricchi e dai poveri ai superbi e ai timidi."
 },
 "b101": {
-"content": "Conversando con il suo diacono Pietro, Gregorio narra le storie dei santi uomini e donne d’Italia, i loro miracoli e la loro morte. Il secondo dei quattro libri è l’unica vita antica di san Benedetto…"
+"content": "Conversando con il suo diacono Pietro, Gregorio narra le storie dei santi uomini e donne d’Italia, i loro miracoli e la loro morte. Il secondo dei quattro libri è l’unica vita antica di san Benedetto da Norcia."
 },
 "b102": {
-"content": "In questo dialogo con il discepolo Bosone, Anselmo si chiede perché Dio dovesse farsi uomo per salvare il mondo. La sua risposta, che solo chi è insieme Dio e uomo poteva soddisfare per il peccato…"
+"content": "In questo dialogo con il discepolo Bosone, Anselmo si chiede perché Dio dovesse farsi uomo per salvare il mondo."
 },
 "b103": {
-"content": "Scivias, abbreviazione di «Conosci le vie del Signore», raccoglie ventisei visioni ricevute da Ildegarda e le spiegazioni che le furono date, sulla creazione, la caduta, la redenzione, la Chiesa e la…"
+"content": "Scivias, abbreviazione di «Conosci le vie del Signore», raccoglie ventisei visioni ricevute da Ildegarda e le spiegazioni che le furono date, sulla creazione, la caduta, la redenzione, la Chiesa e la fine dei tempi."
 },
 "b104": {
-"content": "Tommaso scrisse quest’opera, secondo la tradizione su richiesta di san Raimondo di Peñafort, per presentare la fede cristiana a chi non accetta l’autorità della Scrittura, come i pensatori musulmani…"
+"content": "Tommaso scrisse quest’opera, secondo la tradizione su richiesta di san Raimondo di Peñafort, per presentare la fede cristiana a chi non accetta l’autorità della Scrittura, come i pensatori musulmani ed ebrei."
 },
 "b105": {
-"content": "Commissionata dall’ordine francescano, la vita di san Francesco scritta da Bonaventura fu per secoli la biografia ufficiale. Ripercorre la conversione di Francesco, il suo amore per la povertà, la…"
+"content": "Commissionata dall’ordine francescano, la vita di san Francesco scritta da Bonaventura fu per secoli la biografia ufficiale."
 },
 "b106": {
-"content": "Caterina fu una laica sposata di Genova che lavorò per decenni nell’ospedale della città. Il suo breve trattato descrive il purgatorio dall’interno, come un fuoco dell’amore di Dio che purifica…"
+"content": "Caterina fu una laica sposata di Genova che lavorò per decenni nell’ospedale della città. Il suo breve trattato descrive il purgatorio dall’interno, come un fuoco dell’amore di Dio che purifica l’anima."
 },
 "b107": {
-"content": "Luigi di Granata fu un domenicano spagnolo e uno dei grandi autori spirituali del Cinquecento. La guida dei peccatori espone le ragioni per cui dobbiamo amare e servire Dio e un cammino pratico per…"
+"content": "Luigi di Granata fu un domenicano spagnolo e uno dei grandi autori spirituali del Cinquecento."
 },
 "b108": {
-"content": "Giovanni iniziò questo poema mentre era rinchiuso in una minuscola cella a Toledo. Ispirato al Cantico dei Cantici, narra la sposa che cerca il suo Amato tra monti e prati finché non si unisce a…"
+"content": "Giovanni iniziò questo poema mentre era rinchiuso in una minuscola cella a Toledo. Ispirato al Cantico dei Cantici, narra la sposa che cerca il suo Amato tra monti e prati finché non si unisce a lui."
 },
 "b109": {
-"content": "In quattro brevi strofe e un commento, Giovanni descrive lo stato più alto di unione con Dio possibile in questa vita, in cui lo Spirito Santo arde nell’anima come una fiamma dolce e viva.\n\nScritta…"
+"content": "In quattro brevi strofe e un commento, Giovanni descrive lo stato più alto di unione con Dio possibile in questa vita, in cui lo Spirito Santo arde nell’anima come una fiamma dolce e viva."
 },
 "b110": {
-"content": "Scritto durante un ritiro negli ultimi anni di Bellarmino, questo libretto sale quindici «gradini» dal mondo visibile al suo Creatore, considerando la terra, le acque, i cieli, l’anima umana e gli…"
+"content": "Scritto durante un ritiro negli ultimi anni di Bellarmino, questo libretto sale quindici «gradini» dal mondo visibile al suo Creatore, considerando la terra, le acque, i cieli, l’anima umana e gli angeli."
 },
 "b111": {
-"content": "Da giovane sacerdote nel Chiablese, in Savoia, divenuto calvinista, Francesco scriveva fogli che spiegavano la fede cattolica e li infilava sotto le porte quando la gente si rifiutava di ascoltare le…"
+"content": "Da giovane sacerdote nel Chiablese, in Savoia, divenuto calvinista, Francesco scriveva fogli che spiegavano la fede cattolica e li infilava sotto le porte quando la gente si rifiutava di ascoltare le sue prediche."
 },
 "b112": {
-"content": "Questo piccolo libro offre trentuno brevi meditazioni, una per ogni giorno del mese, per accompagnare una visita a Gesù nel Santissimo Sacramento, insieme a preghiere di comunione spirituale e visite…"
+"content": "Questo piccolo libro offre trentuno brevi meditazioni, una per ogni giorno del mese, per accompagnare una visita a Gesù nel Santissimo Sacramento, insieme a preghiere di comunione spirituale e visite alla Madonna."
 },
 "b113": {
-"content": "Alfonso considerava quest’opera la sua più utile. Costruita attorno all’inno di san Paolo alla carità in 1 Corinzi 13, mostra come ogni qualità della carità, dalla pazienza e benevolenza all’umiltà e…"
+"content": "Alfonso considerava quest’opera la sua più utile."
 },
 "b114": {
-"content": "L’opera più filosofica di Newman si chiede come la gente comune possa essere legittimamente certa di cose che non può provare in senso stretto, comprese le verità della religione.\n\nDistingue…"
+"content": "L’opera più filosofica di Newman si chiede come la gente comune possa essere legittimamente certa di cose che non può provare in senso stretto, comprese le verità della religione."
 },
 "b115": {
-"content": "Voluto dai vescovi degli Stati Uniti, il Catechismo di Baltimora insegnò la fede a generazioni di cattolici americani con brevi domande e risposte da imparare a memoria, come «Chi ci ha creati? Dio…"
+"content": "Voluto dai vescovi degli Stati Uniti, il Catechismo di Baltimora insegnò la fede a generazioni di cattolici americani con brevi domande e risposte da imparare a memoria, come «Chi ci ha creati? Dio ci ha creati»."
 },
 "b116": {
-"content": "L’enciclica di Leone XIII sulla filosofia cristiana chiese di restaurare la filosofia di san Tommaso d’Aquino nelle scuole e nei seminari cattolici.\n\nSostiene che fede e ragione, rettamente intese…"
+"content": "L’enciclica di Leone XIII sulla filosofia cristiana chiese di restaurare la filosofia di san Tommaso d’Aquino nelle scuole e nei seminari cattolici."
 },
 "b117": {
-"content": "Scritta quarant’anni dopo la Rerum Novarum, nel pieno della Grande Depressione, questa enciclica sulla ricostruzione dell’ordine sociale critica sia il capitalismo sfrenato sia il comunismo.\n\nÈ…"
+"content": "Scritta quarant’anni dopo la Rerum Novarum, nel pieno della Grande Depressione, questa enciclica sulla ricostruzione dell’ordine sociale critica sia il capitalismo sfrenato sia il comunismo."
 },
 "b118": {
-"content": "Pubblicata nel pieno della Seconda guerra mondiale, questa enciclica insegna che la Chiesa è il Corpo mistico di Cristo, con Cristo come Capo e lo Spirito Santo come anima.\n\nSpiega come i membri…"
+"content": "Pubblicata nel pieno della Seconda guerra mondiale, questa enciclica insegna che la Chiesa è il Corpo mistico di Cristo, con Cristo come Capo e lo Spirito Santo come anima."
 },
 "b119": {
-"content": "In questa esortazione apostolica sull’evangelizzazione nel mondo contemporaneo, Paolo VI dichiara che la Chiesa esiste per evangelizzare.\n\nSottolinea la testimonianza di vita, l’annuncio esplicito di…"
+"content": "In questa esortazione apostolica sull’evangelizzazione nel mondo contemporaneo, Paolo VI dichiara che la Chiesa esiste per evangelizzare."
 },
 "b120": {
-"content": "La prima enciclica di Giovanni Paolo II, «Il Redentore dell’uomo», espone la visione di tutto il suo pontificato: Cristo rivela l’uomo a sé stesso e l’uomo è la via della Chiesa.\n\nDifende la dignità…"
+"content": "La prima enciclica di Giovanni Paolo II, «Il Redentore dell’uomo», espone la visione di tutto il suo pontificato: Cristo rivela l’uomo a sé stesso e l’uomo è la via della Chiesa."
 },
 "b121": {
-"content": "In questa lettera apostolica sul senso cristiano della sofferenza umana, Giovanni Paolo II si chiede perché soffriamo e trova la risposta nella Croce di Cristo, che dà alla sofferenza un valore…"
+"content": "In questa lettera apostolica sul senso cristiano della sofferenza umana, Giovanni Paolo II si chiede perché soffriamo e trova la risposta nella Croce di Cristo, che dà alla sofferenza un valore redentivo."
 },
 "b122": {
-"content": "«Lo splendore della verità» comincia con il giovane ricco che chiede a Gesù quale bene debba fare, e da lì espone i fondamenti dell’insegnamento morale cattolico.\n\nInsegna che la libertà si compie…"
+"content": "«Lo splendore della verità» comincia con il giovane ricco che chiede a Gesù quale bene debba fare, e da lì espone i fondamenti dell’insegnamento morale cattolico."
 },
 "b123": {
-"content": "«Il Vangelo della vita» difende il valore e l’inviolabilità di ogni vita umana, dal concepimento alla morte naturale, contro l’aborto, l’eutanasia e una diffusa «cultura della morte».\n\nChiama a…"
+"content": "«Il Vangelo della vita» difende il valore e l’inviolabilità di ogni vita umana, dal concepimento alla morte naturale, contro l’aborto, l’eutanasia e una diffusa «cultura della morte»."
 },
 "b124": {
-"content": "Pubblicata dopo la crisi finanziaria del 2008, «La carità nella verità» applica la dottrina sociale cattolica alla globalizzazione, all’economia, alla tecnologia e all’ambiente.\n\nBenedetto sostiene…"
+"content": "Pubblicata dopo la crisi finanziaria del 2008, «La carità nella verità» applica la dottrina sociale cattolica alla globalizzazione, all’economia, alla tecnologia e all’ambiente."
 },
 "b125": {
-"content": "«La luce della fede» fu iniziata da papa Benedetto XVI e completata da papa Francesco, chiudendo una trilogia con le encicliche di Benedetto sull’amore e sulla speranza.\n\nPresenta la fede come una…"
+"content": "«La luce della fede» fu iniziata da papa Benedetto XVI e completata da papa Francesco, chiudendo una trilogia con le encicliche di Benedetto sull’amore e sulla speranza."
 },
 "b126": {
-"content": "In questa esortazione apostolica sulla chiamata alla santità nel mondo contemporaneo, Francesco insiste che la santità è per tutti, non solo per il clero e i religiosi. Parla dei «santi della porta…"
+"content": "In questa esortazione apostolica sulla chiamata alla santità nel mondo contemporaneo, Francesco insiste che la santità è per tutti, non solo per il clero e i religiosi."
 },
 "b127": {
-"content": "Con un titolo tratto da san Francesco d’Assisi, questa enciclica sulla fraternità e l’amicizia sociale fu pubblicata durante la pandemia di COVID-19.\n\nPartendo dalla parabola del buon samaritano…"
+"content": "Con un titolo tratto da san Francesco d’Assisi, questa enciclica sulla fraternità e l’amicizia sociale fu pubblicata durante la pandemia di COVID-19.\n\nPartendo dalla parabola del buon samaritano, chiama a un amore che oltrepassa ogni confine e affronta la migrazione, la polarizzazione, la guerra, la pena di morte e la necessità del dialogo nella vita pubblica."
 },
 "b128": {
-"content": "Una sintesi concisa del Catechismo della Chiesa Cattolica in 598 domande e risposte, preparata sotto la guida del cardinale Ratzinger e pubblicata poco dopo che egli divenne papa Benedetto…"
+"content": "Una sintesi concisa del Catechismo della Chiesa Cattolica in 598 domande e risposte, preparata sotto la guida del cardinale Ratzinger e pubblicata poco dopo che egli divenne papa Benedetto XVI."
 },
 "b129": {
-"content": "Il Catechismo dei giovani della Chiesa Cattolica fu scritto per i giovani e presentato alla Giornata Mondiale della Gioventù di Madrid nel 2011, con una prefazione di papa Benedetto XVI.\n\nIn 527…"
+"content": "Il Catechismo dei giovani della Chiesa Cattolica fu scritto per i giovani e presentato alla Giornata Mondiale della Gioventù di Madrid nel 2011, con una prefazione di papa Benedetto XVI."
 },
 "b130": {
-"content": "Dom Columba Marmion fu un abate benedettino di origine irlandese a Maredsous, in Belgio. Le sue conferenze, raccolte in questo libro, presentano la vita cristiana come partecipazione alla vita di…"
+"content": "Dom Columba Marmion fu un abate benedettino di origine irlandese a Maredsous, in Belgio."
 },
 "b131": {
-"content": "Antonin-Dalmace Sertillanges, domenicano francese, scrisse questa guida pratica per chiunque sia chiamato a una vita di studio. Ispirandosi a san Tommaso d’Aquino, tratta il lavoro intellettuale come…"
+"content": "Antonin-Dalmace Sertillanges, domenicano francese, scrisse questa guida pratica per chiunque sia chiamato a una vita di studio."
 },
 "b132": {
-"content": "Il teologo tedesco Karl Adam scrisse questo ritratto della Chiesa cattolica come Corpo vivo di Cristo, comunità di fede, culto e amore, più che semplice istituzione.\n\nFu molto letto nei decenni…"
+"content": "Il teologo tedesco Karl Adam scrisse questo ritratto della Chiesa cattolica come Corpo vivo di Cristo, comunità di fede, culto e amore, più che semplice istituzione."
 },
 "b133": {
-"content": "Lo scrittore anglo-francese Hilaire Belloc sostiene in questa storia provocatoria che la fede cattolica ha creato la civiltà europea e che l’Impero romano non fu distrutto, ma passò nella Chiesa.\n\nLa…"
+"content": "Lo scrittore anglo-francese Hilaire Belloc sostiene in questa storia provocatoria che la fede cattolica ha creato la civiltà europea e che l’Impero romano non fu distrutto, ma passò nella Chiesa."
 },
 "b134": {
-"content": "Belloc passa in rassegna cinque grandi sfide alla Chiesa: l’arianesimo, l’islam, gli albigesi, la Riforma e ciò che chiamò l’«attacco moderno», un materialismo che rifiuta ogni religione.\n\nScritto…"
+"content": "Belloc passa in rassegna cinque grandi sfide alla Chiesa: l’arianesimo, l’islam, gli albigesi, la Riforma e ciò che chiamò l’«attacco moderno», un materialismo che rifiuta ogni religione."
 },
 "b135": {
-"content": "Questa vasta opera di un eminente teologo domenicano a Roma (che ebbe tra i suoi allievi il futuro papa Giovanni Paolo II) descrive la vita spirituale in tre tappe: la via purgativa dei principianti…"
+"content": "Questa vasta opera di un eminente teologo domenicano a Roma (che ebbe tra i suoi allievi il futuro papa Giovanni Paolo II) descrive la vita spirituale in tre tappe: la via purgativa dei principianti, la via illuminativa dei proficienti e la via unitiva dei perfetti."
 },
 "b136": {
-"content": "Il gesuita francese Henri de Lubac attinse ai Padri della Chiesa per mostrare che la fede cattolica è sociale per sua stessa natura: la salvezza non è solo individuale, ma è il radunarsi di tutta…"
+"content": "Il gesuita francese Henri de Lubac attinse ai Padri della Chiesa per mostrare che la fede cattolica è sociale per sua stessa natura: la salvezza non è solo individuale, ma è il radunarsi di tutta l’umanità nell’unico Corpo di Cristo."
 },
 "b137": {
-"content": "Il filosofo tedesco Dietrich von Hildebrand, aperto oppositore del nazismo fuggito dall’Europa negli Stati Uniti, descrive gli atteggiamenti interiori che permettono a una persona di essere…"
+"content": "Il filosofo tedesco Dietrich von Hildebrand, aperto oppositore del nazismo fuggito dall’Europa negli Stati Uniti, descrive gli atteggiamenti interiori che permettono a una persona di essere trasformata da Cristo."
 },
 "b138": {
-"content": "Caryll Houselander, mistica laica e artista inglese, medita sulla Vergine Maria come una canna vuota attraverso cui risuona la musica di Dio.\n\nMostra come il vuoto, l’attesa e la vita nascosta di…"
+"content": "Caryll Houselander, mistica laica e artista inglese, medita sulla Vergine Maria come una canna vuota attraverso cui risuona la musica di Dio."
 },
 "b139": {
-"content": "In uno dei suoi libri più venduti, Fulton Sheen affronta l’ansia e la frustrazione dell’uomo moderno, confrontando le intuizioni della psicologia con la comprensione cristiana del peccato, della…"
+"content": "In uno dei suoi libri più venduti, Fulton Sheen affronta l’ansia e la frustrazione dell’uomo moderno, confrontando le intuizioni della psicologia con la comprensione cristiana del peccato, della colpa e della grazia."
 },
 "b140": {
-"content": "Il classico di Sheen sul matrimonio sostiene che servono tre persone per un matrimonio duraturo: un marito, una moglie e Dio. Con il suo tipico spirito, esplora la differenza tra l’amore e la…"
+"content": "Il classico di Sheen sul matrimonio sostiene che servono tre persone per un matrimonio duraturo: un marito, una moglie e Dio."
 },
 "b141": {
-"content": "Il monaco trappista Thomas Merton offre brevi riflessioni sulla preghiera contemplativa, sul vero e sul falso io e sull’incontro con Dio nel silenzio.\n\nVersione rivista e ampliata dei suoi Semi di…"
+"content": "Il monaco trappista Thomas Merton offre brevi riflessioni sulla preghiera contemplativa, sul vero e sul falso io e sull’incontro con Dio nel silenzio."
 },
 "b142": {
-"content": "Scritto quando era un giovane vescovo a Cracovia e fondato su anni di conversazioni con giovani coppie, lo studio filosofico di Wojtyła sull’amore e la sessualità poggia sulla «norma personalistica»…"
+"content": "Scritto quando era un giovane vescovo a Cracovia e fondato su anni di conversazioni con giovani coppie, lo studio filosofico di Wojtyła sull’amore e la sessualità poggia sulla «norma personalistica»: la persona non deve mai essere trattata solo come mezzo, ma soltanto amata."
 },
 "b143": {
-"content": "In questo libro breve ma impegnativo, il teologo svizzero Hans Urs von Balthasar sostiene che la fede cristiana è credibile non tanto per prove storiche o argomenti filosofici, quanto per la gloria…"
+"content": "In questo libro breve ma impegnativo, il teologo svizzero Hans Urs von Balthasar sostiene che la fede cristiana è credibile non tanto per prove storiche o argomenti filosofici, quanto per la gloria dell’amore di Dio che si dona, rivelato in Cristo."
 },
 "b144": {
-"content": "Edith Stein stava scrivendo questo studio su san Giovanni della Croce per il quarto centenario della sua nascita quando fu arrestata dalla Gestapo nel 1942. Morì ad Auschwitz pochi giorni dopo e il…"
+"content": "Edith Stein stava scrivendo questo studio su san Giovanni della Croce per il quarto centenario della sua nascita quando fu arrestata dalla Gestapo nel 1942."
 },
 "b145": {
-"content": "Il fondatore dell’Opus Dei raccolse 999 brevi punti di meditazione, scritti per aiutare la gente comune a cercare la santità nel lavoro e nella vita quotidiana.\n\nLe sue massime brevi e dirette sulla…"
+"content": "Il fondatore dell’Opus Dei raccolse 999 brevi punti di meditazione, scritti per aiutare la gente comune a cercare la santità nel lavoro e nella vita quotidiana."
 },
 "b146": {
-"content": "Il romanzo di Willa Cather segue un vescovo missionario francese, Jean Marie Latour, e il suo amico padre Joseph Vaillant mentre edificano la Chiesa nel vasto territorio del Nuovo Messico…"
+"content": "Il romanzo di Willa Cather segue un vescovo missionario francese, Jean Marie Latour, e il suo amico padre Joseph Vaillant mentre edificano la Chiesa nel vasto territorio del Nuovo Messico nell’Ottocento."
 },
 "b147": {
-"content": "Evelyn Waugh, convertito da poco, scrisse questa vivace biografia del martire gesuita elisabettiano sant’Edmondo Campion e ne donò i proventi a Campion Hall, a Oxford.\n\nCon mestiere di romanziere…"
+"content": "Evelyn Waugh, convertito da poco, scrisse questa vivace biografia del martire gesuita elisabettiano sant’Edmondo Campion e ne donò i proventi a Campion Hall, a Oxford."
 },
 "b148": {
-"content": "Ambientato a Londra durante e dopo il Blitz, il romanzo di Greene è narrato da uno scrittore la cui amante, Sarah, interrompe improvvisamente la loro relazione. Cercandone il motivo, scopre che lei…"
+"content": "Ambientato a Londra durante e dopo il Blitz, il romanzo di Greene è narrato da uno scrittore la cui amante, Sarah, interrompe improvvisamente la loro relazione."
 },
 "b149": {
-"content": "Binx Bolling, un agente di borsa di New Orleans che si perde nei film, intraprende una «ricerca» di senso nella settimana che precede il Mardi Gras.\n\nWalker Percy, convertito e medico divenuto…"
+"content": "Binx Bolling, un agente di borsa di New Orleans che si perde nei film, intraprende una «ricerca» di senso nella settimana che precede il Mardi Gras."
 },
 "b150": {
-"content": "Il primo romanzo di Flannery O’Connor segue Hazel Motes, un giovane reduce che fonda la «Chiesa senza Cristo» per sfuggire al Gesù che lo ossessiona.\n\nComico in modo cupo e violento, mostra la grazia…"
+"content": "Il primo romanzo di Flannery O’Connor segue Hazel Motes, un giovane reduce che fonda la «Chiesa senza Cristo» per sfuggire al Gesù che lo ossessiona."
 },
 "b151": {
-"content": "Padre Elia Schäfer, sopravvissuto alla Shoah e divenuto monaco carmelitano, viene inviato dal Papa in una missione segreta per affrontare un carismatico leader politico che potrebbe essere…"
+"content": "Padre Elia Schäfer, sopravvissuto alla Shoah e divenuto monaco carmelitano, viene inviato dal Papa in una missione segreta per affrontare un carismatico leader politico che potrebbe essere l’Anticristo."
 },
 "b152": {
-"content": "Scritto in omaggio al libro omonimo di Romano Guardini, lo studio del cardinale Ratzinger esplora il senso del culto cristiano: le sue radici nell’Antico Testamento, il suo orientamento verso Dio e…"
+"content": "Scritto in omaggio al libro omonimo di Romano Guardini, lo studio del cardinale Ratzinger esplora il senso del culto cristiano: le sue radici nell’Antico Testamento, il suo orientamento verso Dio e il posto del tempo e dello spazio sacri, dell’arte, della musica e dei gesti."
 },
 "b153": {
-"content": "Due filosofi del Boston College presentano argomenti chiari e concisi a favore dell’esistenza di Dio, della divinità di Cristo, della Risurrezione, della vita dopo la morte e dell’attendibilità della…"
+"content": "Due filosofi del Boston College presentano argomenti chiari e concisi a favore dell’esistenza di Dio, della divinità di Cristo, della Risurrezione, della vita dopo la morte e dell’attendibilità della Scrittura, e rispondono a obiezioni comuni come il problema del male."
 },
 "b154": {
-"content": "Scott Hahn, ex pastore presbiteriano divenuto cattolico, mostra come l’Apocalisse descriva la liturgia celeste che ogni Messa rende presente sulla terra.\n\nPercorrendo le parti della Messa, le collega…"
+"content": "Scott Hahn, ex pastore presbiteriano divenuto cattolico, mostra come l’Apocalisse descriva la liturgia celeste che ogni Messa rende presente sulla terra."
 },
 "b155": {
-"content": "Scott e Kimberly Hahn raccontano, in capitoli alternati, il loro cammino dal protestantesimo evangelicale alla Chiesa cattolica, compresa la tensione che le loro convinzioni causarono nel matrimonio…"
+"content": "Scott e Kimberly Hahn raccontano, in capitoli alternati, il loro cammino dal protestantesimo evangelicale alla Chiesa cattolica, compresa la tensione che le loro convinzioni causarono nel matrimonio quando Scott si convertì anni prima di Kimberly."
 },
 "b156": {
-"content": "Il biblista Brant Pitre esplora le speranze ebraiche di una nuova Pasqua, di una nuova manna e del pane della Presenza nel Tempio, e mostra come Gesù le abbia compiute nell’Ultima Cena.\n\nIl libro…"
+"content": "Il biblista Brant Pitre esplora le speranze ebraiche di una nuova Pasqua, di una nuova manna e del pane della Presenza nel Tempio, e mostra come Gesù le abbia compiute nell’Ultima Cena."
 },
 "b157": {
-"content": "Questo piccolo e amato libro spiega perché la pace del cuore è essenziale per la vita spirituale e come la perdiamo a causa della paura, degli scrupoli e del desiderio di controllare tutto.\n\nPadre…"
+"content": "Questo piccolo e amato libro spiega perché la pace del cuore è essenziale per la vita spirituale e come la perdiamo a causa della paura, degli scrupoli e del desiderio di controllare tutto."
 },
 "b158": {
-"content": "Questo ritiro personale prepara i lettori alla consacrazione mariana in trentatré giorni, attingendo all’insegnamento di quattro grandi santi mariani: san Luigi Maria Grignion de Montfort, san…"
+"content": "Questo ritiro personale prepara i lettori alla consacrazione mariana in trentatré giorni, attingendo all’insegnamento di quattro grandi santi mariani: san Luigi Maria Grignion de Montfort, san Massimiliano Kolbe, santa Teresa di Calcutta e san Giovanni Paolo II.\n\nLe sue brevi letture quotidiane lo hanno reso popolare nelle parrocchie e nei piccoli gruppi."
 },
 "b159": {
-"content": "In questa lunga intervista, il cardinale guineano Robert Sarah riflette sulla necessità del silenzio in un mondo dipendente dal rumore. Sostiene che Dio parla nel silenzio e che possiamo udirlo solo…"
+"content": "In questa lunga intervista, il cardinale guineano Robert Sarah riflette sulla necessità del silenzio in un mondo dipendente dal rumore."
 },
 "b160": {
-"content": "Padre Walter Ciszek, gesuita americano, entrò clandestinamente nell’Unione Sovietica nel 1940 e trascorse ventitré anni in prigione, alla Lubjanka e nei campi di lavoro della Siberia prima di essere…"
+"content": "Padre Walter Ciszek, gesuita americano, entrò clandestinamente nell’Unione Sovietica nel 1940 e trascorse ventitré anni in prigione, alla Lubjanka e nei campi di lavoro della Siberia prima di essere liberato in uno scambio di prigionieri."
 },
 "b161": {
-"content": "Un devoto cattolico delle Highlands e un focoso ateo decidono di battersi in duello sulla religione, ma la polizia, la stampa e tutto il mondo moderno continuano a interromperli.\n\nMentre fuggono…"
+"content": "Un devoto cattolico delle Highlands e un focoso ateo decidono di battersi in duello sulla religione, ma la polizia, la stampa e tutto il mondo moderno continuano a interromperli."
 },
 "b162": {
-"content": "Scritto pochi anni dopo il suo ingresso nella Chiesa nel 1922, il breve libro di Chesterton descrive le tappe che una persona attraversa avvicinandosi alla fede cattolica: prima la guarda con…"
+"content": "Scritto pochi anni dopo il suo ingresso nella Chiesa nel 1922, il breve libro di Chesterton descrive le tappe che una persona attraversa avvicinandosi alla fede cattolica: prima la guarda con sufficienza, poi la scopre e infine ne fugge, prima di arrendersi."
 },
 "b163": {
-"content": "Ronald Knox, ecclesiastico anglicano divenuto sacerdote cattolico, spiega con chiarezza e arguzia perché crede ciò che insegna la Chiesa cattolica, dall’esistenza di Dio all’autorità della…"
+"content": "Ronald Knox, ecclesiastico anglicano divenuto sacerdote cattolico, spiega con chiarezza e arguzia perché crede ciò che insegna la Chiesa cattolica, dall’esistenza di Dio all’autorità della Chiesa."
 },
 "b164": {
-"content": "Il sacerdote italo-tedesco Romano Guardini analizza come l’epoca moderna, con la sua fiducia nella natura, nell’individuo autonomo e nella cultura, stia lasciando il posto a qualcosa di nuovo…"
+"content": "Il sacerdote italo-tedesco Romano Guardini analizza come l’epoca moderna, con la sua fiducia nella natura, nell’individuo autonomo e nella cultura, stia lasciando il posto a qualcosa di nuovo: un’epoca di società di massa e di immenso potere tecnico senza una corrispondente crescita della coscienza."
 },
 "b165": {
-"content": "Josefa Menéndez fu una suora coadiutrice spagnola della Società del Sacro Cuore, morta a trentatré anni nel 1923. Le sue superiore annotarono i messaggi che diceva di ricevere da Cristo sul suo Sacro…"
+"content": "Josefa Menéndez fu una suora coadiutrice spagnola della Società del Sacro Cuore, morta a trentatré anni nel 1923."
 },
 "b166": {
-"content": "Le lettere di Teresa alle sorelle, alle cugine e a due sacerdoti missionari che adottò come fratelli spirituali mostrano la piccola via in atto, con le sue stesse parole e senza i ritocchi…"
+"content": "Le lettere di Teresa alle sorelle, alle cugine e a due sacerdoti missionari che adottò come fratelli spirituali mostrano la piccola via in atto, con le sue stesse parole e senza i ritocchi dell’autobiografia."
 },
 "b167": {
-"content": "Uno dei libri più letti della Chiesa primitiva, il Pastore raccoglie le visioni ricevute da Erma, ex schiavo a Roma, da una donna che rappresenta la Chiesa e da un angelo in forma di pastore.\n\nIl suo…"
+"content": "Uno dei libri più letti della Chiesa primitiva, il Pastore raccoglie le visioni ricevute da Erma, ex schiavo a Roma, da una donna che rappresenta la Chiesa e da un angelo in forma di pastore."
 },
 "b168": {
-"content": "Una lettera breve ed elegante di un cristiano sconosciuto a un pagano curioso di nome Diogneto, che spiega perché i cristiani rifiutano gli idoli e i sacrifici ebraici e perché si amano gli uni gli…"
+"content": "Una lettera breve ed elegante di un cristiano sconosciuto a un pagano curioso di nome Diogneto, che spiega perché i cristiani rifiutano gli idoli e i sacrifici ebraici e perché si amano gli uni gli altri."
 },
 "b169": {
-"content": "Una lettera della Chiesa di Smirne che descrive l’arresto e la morte del suo anziano vescovo, san Policarpo, discepolo dell’apostolo Giovanni. Esortato a maledire Cristo, rispose che lo serviva da…"
+"content": "Una lettera della Chiesa di Smirne che descrive l’arresto e la morte del suo anziano vescovo, san Policarpo, discepolo dell’apostolo Giovanni."
 },
 "b170": {
-"content": "Policarpo scrisse alla Chiesa di Filippi, che gli aveva chiesto le lettere di sant’Ignazio di Antiochia. La esorta alla fede, alla giustizia e alla pazienza, e la mette in guardia contro l’avidità e…"
+"content": "Policarpo scrisse alla Chiesa di Filippi, che gli aveva chiesto le lettere di sant’Ignazio di Antiochia. La esorta alla fede, alla giustizia e alla pazienza, e la mette in guardia contro l’avidità e le false dottrine."
 },
 "b171": {
-"content": "Giustino racconta la sua conversione dalla filosofia a Cristo e un lungo dibattito con un maestro ebreo di nome Trifone a Efeso.\n\nArgomenta a partire dall’Antico Testamento che Gesù è il Messia…"
+"content": "Giustino racconta la sua conversione dalla filosofia a Cristo e un lungo dibattito con un maestro ebreo di nome Trifone a Efeso."
 },
 "b172": {
-"content": "Tre libri indirizzati dal vescovo di Antiochia a un amico pagano, che spiegano la fede cristiana in un unico Creatore e difendono le Scritture contro i miti pagani.\n\nTeofilo è il primo autore noto a…"
+"content": "Tre libri indirizzati dal vescovo di Antiochia a un amico pagano, che spiegano la fede cristiana in un unico Creatore e difendono le Scritture contro i miti pagani."
 },
 "b173": {
-"content": "Gran parte di questo racconto fu scritta dalla stessa Perpetua, giovane nobile e madre che allattava, di Cartagine, in carcere, mentre attendeva il martirio con la sua schiava Felicita e altri…"
+"content": "Gran parte di questo racconto fu scritta dalla stessa Perpetua, giovane nobile e madre che allattava, di Cartagine, in carcere, mentre attendeva il martirio con la sua schiava Felicita e altri catecumeni."
 },
 "b174": {
-"content": "Clemente, a capo della scuola catechetica di Alessandria, presenta Cristo come il divino Maestro che educa i suoi figli a una vita virtuosa.\n\nL’opera offre consigli dettagliati e spesso sorprendenti…"
+"content": "Clemente, a capo della scuola catechetica di Alessandria, presenta Cristo come il divino Maestro che educa i suoi figli a una vita virtuosa."
 },
 "b175": {
-"content": "Un’omelia sul giovane ricco di Marco 10. Clemente sostiene che la ricchezza in sé non è condannata; ciò che conta è il distacco del cuore e l’uso generoso dei beni per gli altri.\n\nSi chiude con la…"
+"content": "Un’omelia sul giovane ricco di Marco 10. Clemente sostiene che la ricchezza in sé non è condannata; ciò che conta è il distacco del cuore e l’uso generoso dei beni per gli altri."
 },
 "b176": {
-"content": "Il primo tentativo di una teologia cristiana sistematica, che tratta di Dio, della Trinità, della creazione, degli esseri razionali, del libero arbitrio e dell’interpretazione della…"
+"content": "Il primo tentativo di una teologia cristiana sistematica, che tratta di Dio, della Trinità, della creazione, degli esseri razionali, del libero arbitrio e dell’interpretazione della Scrittura."
 },
 "b177": {
-"content": "Una risposta punto per punto al Discorso vero, un attacco al cristianesimo del filosofo pagano Celso.\n\nOrigene risponde alle accuse secondo cui i cristiani erano ignoranti e creduloni, difende i…"
+"content": "Una risposta punto per punto al Discorso vero, un attacco al cristianesimo del filosofo pagano Celso."
 },
 "b178": {
-"content": "Scritto durante uno scisma a Roma e a Cartagine dopo la persecuzione di Decio, questo trattato insiste che c’è una sola Chiesa, fondata su Pietro, e che nessuno può separarsene senza lasciare…"
+"content": "Scritto durante uno scisma a Roma e a Cartagine dopo la persecuzione di Decio, questo trattato insiste che c’è una sola Chiesa, fondata su Pietro, e che nessuno può separarsene senza lasciare Cristo."
 },
 "b179": {
-"content": "Un bel commento al Padre nostro, frase per frase, scritto per i cristiani di Cartagine.\n\nCipriano spiega che preghiamo al plurale perché siamo un solo popolo, e che il «pane quotidiano» indica sia il…"
+"content": "Un bel commento al Padre nostro, frase per frase, scritto per i cristiani di Cartagine."
 },
 "b180": {
-"content": "Lo scrittore africano Tertulliano sostiene che gli eretici non hanno nemmeno il diritto di usare le Scritture, perché esse appartengono alla Chiesa che le ha ricevute dagli apostoli.\n\nLa vera fede si…"
+"content": "Lo scrittore africano Tertulliano sostiene che gli eretici non hanno nemmeno il diritto di usare le Scritture, perché esse appartengono alla Chiesa che le ha ricevute dagli apostoli."
 },
 "b181": {
-"content": "Il più antico trattato conservato su uno qualsiasi dei sacramenti. Tertulliano spiega perché per il battesimo fu scelta l’acqua, descrive il rito con l’unzione e l’imposizione delle mani e risponde a…"
+"content": "Il più antico trattato conservato su uno qualsiasi dei sacramenti."
 },
 "b182": {
-"content": "Un elegante dialogo latino ambientato sulla spiaggia di Ostia, in cui il cristiano Ottavio risponde all’amico pagano Cecilio, che ha mandato un bacio a una statua di Serapide.\n\nOttavio confuta le…"
+"content": "Un elegante dialogo latino ambientato sulla spiaggia di Ostia, in cui il cristiano Ottavio risponde all’amico pagano Cecilio, che ha mandato un bacio a una statua di Serapide."
 },
 "b183": {
-"content": "Lattanzio, celebre maestro di retorica, scrisse questa prima sintesi latina della fede cristiana durante la Grande Persecuzione, per mostrare ai pagani colti che il cristianesimo è la vera sapienza e…"
+"content": "Lattanzio, celebre maestro di retorica, scrisse questa prima sintesi latina della fede cristiana durante la Grande Persecuzione, per mostrare ai pagani colti che il cristianesimo è la vera sapienza e la vera religione."
 },
 "b184": {
-"content": "La prima storia della Chiesa, dagli apostoli alla vittoria di Costantino. Eusebio elenca i vescovi delle grandi Chiese, descrive i martiri e cita molti scritti antichi che altrimenti sarebbero andati…"
+"content": "La prima storia della Chiesa, dagli apostoli alla vittoria di Costantino. Eusebio elenca i vescovi delle grandi Chiese, descrive i martiri e cita molti scritti antichi che altrimenti sarebbero andati perduti."
 },
 "b185": {
-"content": "La grande difesa di Atanasio dell’insegnamento del Concilio di Nicea secondo cui il Figlio è «consustanziale» al Padre.\n\nRisponde uno per uno ai testi prediletti degli ariani e mostra che, se il…"
+"content": "La grande difesa di Atanasio dell’insegnamento del Concilio di Nicea secondo cui il Figlio è «consustanziale» al Padre."
 },
 "b186": {
-"content": "Un prologo e ventitré catechesi tenute nella chiesa del Santo Sepolcro per chi si preparava al battesimo a Pasqua e per i neobattezzati.\n\nLe prime diciotto spiegano il Credo di Gerusalemme. Le ultime…"
+"content": "Un prologo e ventitré catechesi tenute nella chiesa del Santo Sepolcro per chi si preparava al battesimo a Pasqua e per i neobattezzati.\n\nLe prime diciotto spiegano il Credo di Gerusalemme."
 },
 "b187": {
-"content": "Cinque discorsi predicati a Costantinopoli, che valsero a Gregorio il titolo di «Teologo». Difende la divinità del Figlio e dello Spirito Santo e spiega come Dio possa essere uno e trino.\n\nFurono…"
+"content": "Cinque discorsi predicati a Costantinopoli, che valsero a Gregorio il titolo di «Teologo». Difende la divinità del Figlio e dello Spirito Santo e spiega come Dio possa essere uno e trino."
 },
 "b188": {
-"content": "Nove omelie quaresimali sui sei giorni della creazione nella Genesi, predicate da Basilio alla gente lavoratrice di Cesarea.\n\nBasilio si diletta della bellezza e dell’ordine della natura, dai pesci e…"
+"content": "Nove omelie quaresimali sui sei giorni della creazione nella Genesi, predicate da Basilio alla gente lavoratrice di Cesarea."
 },
 "b189": {
-"content": "Un manuale per chi insegna la fede, che spiega la Trinità, l’Incarnazione, il battesimo e l’Eucaristia e risponde alle obiezioni di pagani ed ebrei.\n\nGregorio spiega perché Dio si è fatto uomo e come…"
+"content": "Un manuale per chi insegna la fede, che spiega la Trinità, l’Incarnazione, il battesimo e l’Eucaristia e risponde alle obiezioni di pagani ed ebrei."
 },
 "b190": {
-"content": "Scritto per completare l’Esamerone del fratello Basilio, questo trattato riflette sulla creazione dell’essere umano a immagine di Dio.\n\nGregorio esplora la dignità della persona umana come creatura…"
+"content": "Scritto per completare l’Esamerone del fratello Basilio, questo trattato riflette sulla creazione dell’essere umano a immagine di Dio."
 },
 "b191": {
-"content": "Gregorio racconta una conversazione con la sorella morente, santa Macrina, che chiama «la Maestra». Addolorato per la morte del fratello Basilio, la interroga sulla morte, sull’anima e sulla…"
+"content": "Gregorio racconta una conversazione con la sorella morente, santa Macrina, che chiama «la Maestra». Addolorato per la morte del fratello Basilio, la interroga sulla morte, sull’anima e sulla risurrezione del corpo."
 },
 "b192": {
-"content": "Gregorio prima racconta di nuovo la storia di Mosè e poi la legge come allegoria del cammino dell’anima verso Dio: dalla luce del roveto ardente, attraverso la nube, fino alla tenebra del monte…"
+"content": "Gregorio prima racconta di nuovo la storia di Mosè e poi la legge come allegoria del cammino dell’anima verso Dio: dalla luce del roveto ardente, attraverso la nube, fino alla tenebra del monte Sinai, dove Dio si trova al di là di ogni concetto."
 },
 "b193": {
-"content": "Ambrogio spiega ai neobattezzati il senso dei riti appena ricevuti nella Veglia pasquale: l’apertura degli orecchi, il battesimo, l’unzione e l’Eucaristia.\n\nInsegna chiaramente che le parole di…"
+"content": "Ambrogio spiega ai neobattezzati il senso dei riti appena ricevuti nella Veglia pasquale: l’apertura degli orecchi, il battesimo, l’unzione e l’Eucaristia."
 },
 "b194": {
-"content": "Modellata sul De officiis di Cicerone, quest’opera fu scritta per i sacerdoti di Milano, ma divenne il primo manuale cristiano di etica.\n\nAmbrogio tratta della prudenza, della giustizia, della…"
+"content": "Modellata sul De officiis di Cicerone, quest’opera fu scritta per i sacerdoti di Milano, ma divenne il primo manuale cristiano di etica."
 },
 "b195": {
-"content": "Ambrogio scrisse quest’opera per la sorella Marcellina, che aveva ricevuto il velo di vergine consacrata da papa Liberio.\n\nElogia la verginità consacrata e propone come modello la Vergine Maria…"
+"content": "Ambrogio scrisse quest’opera per la sorella Marcellina, che aveva ricevuto il velo di vergine consacrata da papa Liberio."
 },
 "b196": {
-"content": "Scritta mentre Ilario era esiliato in Asia Minore per essersi opposto all’arianesimo, fu la prima grande opera latina sulla Trinità.\n\nIlario difende la vera divinità del Figlio e conclude con una…"
+"content": "Scritta mentre Ilario era esiliato in Asia Minore per essersi opposto all’arianesimo, fu la prima grande opera latina sulla Trinità."
 },
 "b197": {
-"content": "Efrem, l’«Arpa dello Spirito», scrisse questi inni siriaci per la festa della nascita di Cristo. Si stupiscono del paradosso dell’Incarnazione: il Creatore allattato dalla madre, l’Antico dei giorni…"
+"content": "Efrem, l’«Arpa dello Spirito», scrisse questi inni siriaci per la festa della nascita di Cristo. Si stupiscono del paradosso dell’Incarnazione: il Creatore allattato dalla madre, l’Antico dei giorni fatto bambino."
 },
 "b198": {
-"content": "Ventitré brevi trattati scritti in siriaco da un monaco-vescovo dell’Impero persiano, fuori dal mondo romano.\n\nAfraate scrive sulla fede, l’amore, il digiuno, la preghiera, l’umiltà e i «figli del…"
+"content": "Ventitré brevi trattati scritti in siriaco da un monaco-vescovo dell’Impero persiano, fuori dal mondo romano."
 },
 "b199": {
-"content": "Novanta omelie predicate ad Antiochia, tra i più grandi commenti a Matteo della Chiesa antica.\n\nCrisostomo, «bocca d’oro», passa con disinvoltura dalla spiegazione del testo all’interpellare la sua…"
+"content": "Novanta omelie predicate ad Antiochia, tra i più grandi commenti a Matteo della Chiesa antica."
 },
 "b200": {
-"content": "Quando ad Antiochia scoppiarono dei tumulti e il popolo abbatté le statue dell’imperatore e della sua famiglia, tutta la città temette un castigo terribile.\n\nDurante le angosciose settimane di…"
+"content": "Quando ad Antiochia scoppiarono dei tumulti e il popolo abbatté le statue dell’imperatore e della sua famiglia, tutta la città temette un castigo terribile."
 },
 "b201": {
-"content": "La risposta di Girolamo a Elvidio, che sosteneva che Maria avesse avuto altri figli dopo Gesù.\n\nGirolamo mostra dalla Scrittura che «primogenito» non implica figli successivi e che i «fratelli del…"
+"content": "La risposta di Girolamo a Elvidio, che sosteneva che Maria avesse avuto altri figli dopo Gesù."
 },
 "b202": {
-"content": "Il breve e incantevole racconto di Girolamo su san Paolo di Tebe, che fuggì la persecuzione di Decio e visse solo nel deserto d’Egitto per circa novant’anni.\n\nNarra la visita di sant’Antonio, il…"
+"content": "Il breve e incantevole racconto di Girolamo su san Paolo di Tebe, che fuggì la persecuzione di Decio e visse solo nel deserto d’Egitto per circa novant’anni."
 },
 "b203": {
-"content": "Più di cento lettere del grande traduttore della Bibbia, scritte ad amici, papi, monaci e nobildonne romane che egli guidava nello studio della Scrittura.\n\nSpaziano dalla direzione spirituale e dai…"
+"content": "Più di cento lettere del grande traduttore della Bibbia, scritte ad amici, papi, monaci e nobildonne romane che egli guidava nello studio della Scrittura."
 },
 "b204": {
-"content": "Quindici libri in cui Agostino espone prima, a partire dalla Scrittura, la fede della Chiesa nella Trinità e poi ne cerca una qualche comprensione.\n\nTrova immagini della Trinità nell’anima umana…"
+"content": "Quindici libri in cui Agostino espone prima, a partire dalla Scrittura, la fede della Chiesa nella Trinità e poi ne cerca una qualche comprensione."
 },
 "b205": {
-"content": "Un «manuale» sulla fede, la speranza e la carità, scritto su richiesta di un laico di nome Lorenzo.\n\nSeguendo il Credo per la fede e il Padre nostro per la speranza, Agostino offre una sintesi…"
+"content": "Un «manuale» sulla fede, la speranza e la carità, scritto su richiesta di un laico di nome Lorenzo."
 },
 "b206": {
-"content": "Centoventiquattro omelie sul Vangelo di Giovanni, predicate alla gente semplice di Ippona.\n\nAgostino riflette su Cristo, il Verbo fatto carne, sui sacramenti che sgorgano dal suo fianco e sull’amore…"
+"content": "Centoventiquattro omelie sul Vangelo di Giovanni, predicate alla gente semplice di Ippona."
 },
 "b207": {
-"content": "Dieci omelie della settimana di Pasqua sulla Prima Lettera di Giovanni, la lettera dell’amore.\n\nAgostino insegna che l’amore è il segno del vero cristiano e della Chiesa, e che l’amore di Dio e del…"
+"content": "Dieci omelie della settimana di Pasqua sulla Prima Lettera di Giovanni, la lettera dell’amore."
 },
 "b208": {
-"content": "Il commento di Agostino a tutti i centocinquanta salmi, molti dei quali sono omelie predicate al suo popolo.\n\nNei salmi ascolta la voce del «Cristo totale», capo e corpo: talvolta prega Cristo…"
+"content": "Il commento di Agostino a tutti i centocinquanta salmi, molti dei quali sono omelie predicate al suo popolo."
 },
 "b209": {
-"content": "Scritto poco dopo che Agostino fu ordinato sacerdote, questo commento presenta il Discorso della montagna come il modello perfetto della vita cristiana.\n\nCollega le Beatitudini ai sette doni dello…"
+"content": "Scritto poco dopo che Agostino fu ordinato sacerdote, questo commento presenta il Discorso della montagna come il modello perfetto della vita cristiana."
 },
 "b210": {
-"content": "Scritti a Cassiciaco poco prima del battesimo, i Soliloqui sono un dialogo tra Agostino e la sua stessa Ragione su come conoscere Dio e l’anima.\n\nSi aprono con una lunga e commovente preghiera e…"
+"content": "Scritti a Cassiciaco poco prima del battesimo, i Soliloqui sono un dialogo tra Agostino e la sua stessa Ragione su come conoscere Dio e l’anima."
 },
 "b211": {
-"content": "San Paolino di Nola chiese ad Agostino se giovasse ai defunti essere sepolti vicino alla tomba di un martire.\n\nAgostino risponde che il luogo della sepoltura conta meno delle preghiere, delle Messe e…"
+"content": "San Paolino di Nola chiese ad Agostino se giovasse ai defunti essere sepolti vicino alla tomba di un martire."
 },
 "b212": {
-"content": "Cassiano percorse da giovane monaco i deserti d’Egitto e in seguito mise per iscritto ventiquattro conversazioni con i grandi abati incontrati, sulla preghiera, il discernimento, la castità…"
+"content": "Cassiano percorse da giovane monaco i deserti d’Egitto e in seguito mise per iscritto ventiquattro conversazioni con i grandi abati incontrati, sulla preghiera, il discernimento, la castità, l’amicizia e la perfezione."
 },
 "b213": {
-"content": "Scritte per i monaci della Gallia, le Istituzioni descrivono l’abito, la preghiera e la vita quotidiana dei monaci egiziani.\n\nLa seconda metà tratta degli otto vizi principali, dalla gola alla…"
+"content": "Scritte per i monaci della Gallia, le Istituzioni descrivono l’abito, la preghiera e la vita quotidiana dei monaci egiziani."
 },
 "b214": {
-"content": "Una breve guida per distinguere la vera dottrina cattolica dall’eresia. Vincenzo insegna che dobbiamo tenere ciò che è stato creduto ovunque, sempre e da tutti.\n\nSpiega anche che la dottrina si…"
+"content": "Una breve guida per distinguere la vera dottrina cattolica dall’eresia. Vincenzo insegna che dobbiamo tenere ciò che è stato creduto ovunque, sempre e da tutti."
 },
 "b215": {
-"content": "Novantasei sermoni predicati da papa Leone a Roma nelle feste e nei tempi dell’anno liturgico: Natale, Epifania, Quaresima, Passione, Pasqua, Pentecoste e la festa dei santi Pietro e Paolo.\n\nIn un…"
+"content": "Novantasei sermoni predicati da papa Leone a Roma nelle feste e nei tempi dell’anno liturgico: Natale, Epifania, Quaresima, Passione, Pasqua, Pentecoste e la festa dei santi Pietro e Paolo."
 },
 "b216": {
-"content": "Una lettera di papa Leone a Flaviano, patriarca di Costantinopoli, che spiega che Cristo è una sola persona in due nature, divina e umana, ciascuna delle quali opera in comunione con l’altra.\n\nQuando…"
+"content": "Una lettera di papa Leone a Flaviano, patriarca di Costantinopoli, che spiega che Cristo è una sola persona in due nature, divina e umana, ciascuna delle quali opera in comunione con l’altra."
 },
 "b217": {
-"content": "Una biografia di san Martino di Tours scritta da un amico che lo conobbe personalmente, quando Martino era ancora in vita.\n\nRacconta come il soldato Martino divise il mantello con un mendicante…"
+"content": "Una biografia di san Martino di Tours scritta da un amico che lo conobbe personalmente, quando Martino era ancora in vita."
 },
 "b218": {
-"content": "Un vasto commento al libro di Giobbe, iniziato come conferenze a monaci a Costantinopoli quando Gregorio vi era apocrisario papale.\n\nGregorio legge Giobbe in senso storico, allegorico e morale, e ne…"
+"content": "Un vasto commento al libro di Giobbe, iniziato come conferenze a monaci a Costantinopoli quando Gregorio vi era apocrisario papale."
 },
 "b219": {
-"content": "Isidoro raccolse il sapere del mondo antico in venti libri che spiegano l’origine delle parole e delle cose: grammatica, medicina, diritto, teologia, animali, pietre, città, navi e molto altro.\n\nFu…"
+"content": "Isidoro raccolse il sapere del mondo antico in venti libri che spiegano l’origine delle parole e delle cose: grammatica, medicina, diritto, teologia, animali, pietre, città, navi e molto altro."
 },
 "b220": {
-"content": "Scritta dall’abate del monte Sinai, la Scala descrive la vita spirituale in trenta gradini, dalla rinuncia al mondo, attraverso l’obbedienza, il pentimento, il ricordo della morte e l’umiltà, fino…"
+"content": "Scritta dall’abate del monte Sinai, la Scala descrive la vita spirituale in trenta gradini, dalla rinuncia al mondo, attraverso l’obbedienza, il pentimento, il ricordo della morte e l’umiltà, fino alle virtù della fede, della speranza e della carità."
 },
 "b221": {
-"content": "Quattro gruppi di cento brevi sentenze sull’amore di Dio e del prossimo, scritte per un monaco di nome Elpidio.\n\nMassimo insegna che l’amore nasce dal distacco e che chi ama Dio non può non amare…"
+"content": "Quattro gruppi di cento brevi sentenze sull’amore di Dio e del prossimo, scritte per un monaco di nome Elpidio.\n\nMassimo insegna che l’amore nasce dal distacco e che chi ama Dio non può non amare ogni persona."
 },
 "b222": {
-"content": "Terza parte della Fonte della conoscenza di Giovanni Damasceno, è una sintesi dell’insegnamento dei Padri greci su Dio, la creazione, Cristo, i sacramenti, Maria, i santi e le icone.\n\nFu il manuale…"
+"content": "Terza parte della Fonte della conoscenza di Giovanni Damasceno, è una sintesi dell’insegnamento dei Padri greci su Dio, la creazione, Cristo, i sacramenti, Maria, i santi e le icone."
 },
 "b223": {
-"content": "Tre trattati scritti in difesa delle sante icone quando l’imperatore bizantino cominciò a distruggerle.\n\nGiovanni sostiene che il Dio invisibile non può essere raffigurato, ma poiché Dio si è reso…"
+"content": "Tre trattati scritti in difesa delle sante icone quando l’imperatore bizantino cominciò a distruggerle."
 },
 "b224": {
-"content": "Palladio trascorse anni tra i monaci d’Egitto e di Palestina e scrisse poi questi ritratti degli uomini e delle donne conosciuti, dedicati a Lauso, funzionario della corte imperiale.\n\nComprende molte…"
+"content": "Palladio trascorse anni tra i monaci d’Egitto e di Palestina e scrisse poi questi ritratti degli uomini e delle donne conosciuti, dedicati a Lauso, funzionario della corte imperiale."
 },
 "b225": {
-"content": "Una raccolta di centinaia di brevi racconti e detti raccolti dal monaco Giovanni Mosco nei suoi viaggi tra i monasteri di Palestina, Egitto, Siria e Sinai.\n\nOffre un quadro vivace della vita…"
+"content": "Una raccolta di centinaia di brevi racconti e detti raccolti dal monaco Giovanni Mosco nei suoi viaggi tra i monasteri di Palestina, Egitto, Siria e Sinai."
 },
 "b226": {
-"content": "Novantacinque preghiere, ciascuna intitolata «Parlare con Dio dal profondo del cuore», scritte dal monaco armeno Gregorio di Narek verso la fine della vita.\n\nIn esse il poeta confessa il suo peccato…"
+"content": "Novantacinque preghiere, ciascuna intitolata «Parlare con Dio dal profondo del cuore», scritte dal monaco armeno Gregorio di Narek verso la fine della vita."
 },
 "b227": {
-"content": "Filocalia significa «amore del bello». Questa antologia raccoglie scritti di maestri spirituali orientali dal IV al XV secolo sulla vigilanza, la purezza del cuore e la preghiera del cuore.\n\nÈ il…"
+"content": "Filocalia significa «amore del bello». Questa antologia raccoglie scritti di maestri spirituali orientali dal IV al XV secolo sulla vigilanza, la purezza del cuore e la preghiera del cuore."
 },
 "b228": {
-"content": "Un pellegrino russo errante ascolta in chiesa il comando di san Paolo di «pregare incessantemente» e si mette in cammino per imparare come. Un padre spirituale gli insegna la preghiera di Gesù e gli…"
+"content": "Un pellegrino russo errante ascolta in chiesa il comando di san Paolo di «pregare incessantemente» e si mette in cammino per imparare come. Un padre spirituale gli insegna la preghiera di Gesù e gli dà la Filocalia."
 },
 "b229": {
-"content": "Una lettera cristiana antica, attribuita dalla tradizione, ma senza certezza, a san Barnaba, che legge l’Antico Testamento come annuncio di Cristo.\n\nSi conclude con le «due vie», la via della luce e…"
+"content": "Una lettera cristiana antica, attribuita dalla tradizione, ma senza certezza, a san Barnaba, che legge l’Antico Testamento come annuncio di Cristo."
 },
 "b230": {
-"content": "L’antica liturgia eucaristica della Chiesa di Gerusalemme, attribuita dalla tradizione a san Giacomo, primo vescovo della città.\n\nÈ ancora celebrata in alcuni giorni in certe Chiese orientali, e il…"
+"content": "L’antica liturgia eucaristica della Chiesa di Gerusalemme, attribuita dalla tradizione a san Giacomo, primo vescovo della città."
 },
 "b231": {
-"content": "La liturgia eucaristica celebrata nella maggior parte dei giorni dell’anno nelle Chiese bizantine, cattoliche e ortodosse, e intitolata al grande arcivescovo di Costantinopoli.\n\nLe sue preghiere…"
+"content": "La liturgia eucaristica celebrata nella maggior parte dei giorni dell’anno nelle Chiese bizantine, cattoliche e ortodosse, e intitolata al grande arcivescovo di Costantinopoli."
 },
 "b232": {
-"content": "Un amato racconto cristiano in cui il principe indiano Ioasaf, tenuto dal padre lontano da ogni conoscenza della sofferenza, viene convertito dall’eremita Barlaam attraverso una serie di parabole. La…"
+"content": "Un amato racconto cristiano in cui il principe indiano Ioasaf, tenuto dal padre lontano da ogni conoscenza della sofferenza, viene convertito dall’eremita Barlaam attraverso una serie di parabole."
 },
 "b233": {
-"content": "Tre trattati scritti contro gli iconoclasti, che distruggevano le icone nell’Impero bizantino. San Giovanni spiega perché i cristiani possono onorare le immagini: poiché il Dio invisibile si è reso…"
+"content": "Tre trattati scritti contro gli iconoclasti, che distruggevano le icone nell’Impero bizantino."
 },
 "b234": {
 "content": "Una breve vita devozionale di san Columba (Colmcille), l’abate irlandese che fondò il monastero di Iona e portò il Vangelo ai Pitti di Scozia, basata sugli antichi racconti delle sue profezie, miracoli e visioni."
 },
 "b235": {
-"content": "Le lettere del grande vescovo di Milano, scritte a imperatori, vescovi e amici. Comprendono la sua ferma presa di posizione verso l’imperatore Teodosio dopo il massacro di Tessalonica, la difesa…"
+"content": "Le lettere del grande vescovo di Milano, scritte a imperatori, vescovi e amici."
 },
 "b236": {
 "content": "Una scelta di omelie e lettere dell’arcivescovo «bocca d’oro» di Costantinopoli, preceduta da un profilo della sua vita e del suo esilio. Traduzione inglese di Mary H. Allies (1889)."
 },
 "b237": {
-"content": "Le opere del grande maestro della scuola catechetica di Alessandria: il Protrettico, che invita i pagani a Cristo, il vero Verbo; il Pedagogo, guida alla condotta cristiana; e gli Stromati, o…"
+"content": "Le opere del grande maestro della scuola catechetica di Alessandria: il Protrettico, che invita i pagani a Cristo, il vero Verbo; il Pedagogo, guida alla condotta cristiana; e gli Stromati, o Miscellanee, sulla fede e la vera conoscenza."
 },
 "b238": {
 "content": "La vita che san Bernardo scrisse dell’amico san Malachia, arcivescovo di Armagh, che riformò la Chiesa in Irlanda e morì tra le braccia di Bernardo a Chiaravalle nel 1148. Traduzione inglese con note di H. J. Lawlor (1920)."
 },
 "b239": {
-"content": "Un breve trattato sul distacco, il raccoglimento e il riposo della mente in Dio solo. Fu a lungo stampato sotto il nome di sant’Alberto Magno, ma gli studiosi pensano oggi che sia più tardo…"
+"content": "Un breve trattato sul distacco, il raccoglimento e il riposo della mente in Dio solo."
 },
 "b240": {
-"content": "Le questioni della Somma teologica sulla religione, la devozione, la preghiera e le vite attiva e contemplativa, raccolte in un solo libro. San Tommaso spiega che cos’è la preghiera, perché preghiamo…"
+"content": "Le questioni della Somma teologica sulla religione, la devozione, la preghiera e le vite attiva e contemplativa, raccolte in un solo libro."
 },
 "b241": {
-"content": "Lettere dettate da santa Caterina a papi, governanti, soldati, prigionieri e alla sua famiglia spirituale, ardenti d’amore per Cristo e per la Chiesa, in cui esorta papa Gregorio XI a tornare da…"
+"content": "Lettere dettate da santa Caterina a papi, governanti, soldati, prigionieri e alla sua famiglia spirituale, ardenti d’amore per Cristo e per la Chiesa, in cui esorta papa Gregorio XI a tornare da Avignone a Roma."
 },
 "b242": {
-"content": "La sfida del martire gesuita agli studiosi protestanti d’Inghilterra, stampata in una tipografia clandestina e lasciata sui banchi della chiesa universitaria di Oxford il giorno della cerimonia…"
+"content": "La sfida del martire gesuita agli studiosi protestanti d’Inghilterra, stampata in una tipografia clandestina e lasciata sui banchi della chiesa universitaria di Oxford il giorno della cerimonia accademica del 1581."
 },
 "b243": {
-"content": "Una spiegazione semplice e cordiale della fede cattolica scritta per i protestanti americani dall’arcivescovo di Baltimora. Tratta della Chiesa, del papato, dei santi, dei sacramenti e del…"
+"content": "Una spiegazione semplice e cordiale della fede cattolica scritta per i protestanti americani dall’arcivescovo di Baltimora."
 },
 "b244": {
 "content": "Brevi meditazioni sulle apparenti contraddizioni della Chiesa, insieme umana e divina, ricca e povera, in pace e in guerra, che mostrano come i paradossi di Cristo stesso siano vissuti nel suo Corpo."
 },
 "b245": {
-"content": "Un romanzo storico della persecuzione elisabettiana nel Derbyshire, dove i giovani Robin Audrey e Marjorie Manners rinunciano alle speranze di matrimonio perché Robin possa diventare sacerdote in una…"
+"content": "Un romanzo storico della persecuzione elisabettiana nel Derbyshire, dove i giovani Robin Audrey e Marjorie Manners rinunciano alle speranze di matrimonio perché Robin possa diventare sacerdote in una terra in cui dire Messa è punito con la morte."
 },
 "b246": {
 "content": "Un romanzo sulla soppressione dei monasteri sotto Enrico VIII, che segue due fratelli, uno al servizio di Thomas Cromwell e l’altro monaco di Lewes, con san Tommaso Moro tra i personaggi."
 },
 "b247": {
-"content": "Compagno di Il padrone del mondo. Se quel romanzo immaginava il mondo che si allontana da Cristo, questo immagina un futuro in cui la Chiesa ha riconquistato la fedeltà delle nazioni, e si chiede che…"
+"content": "Compagno di Il padrone del mondo."
 },
 "b248": {
 "content": "Il romanzo di Newman su Charles Reding, studente di Oxford che, tra i dibattiti del Movimento di Oxford, trova lentamente la strada verso la Chiesa cattolica a caro prezzo personale. Scritto poco dopo la conversione dello stesso Newman."
@@ -10093,7 +10092,7 @@ window.SANCTIFY_I18N = {
 "content": "Meditazioni sulla vita e i misteri della Vergine Maria, dall’Immacolata Concezione all’Assunzione, per la preghiera lungo l’anno."
 },
 "b258": {
-"content": "Un vivido racconto della Passione di Cristo tratto dalle visioni della beata Anna Katharina Emmerick, come le mise per iscritto il poeta Clemens Brentano. Ha nutrito la devozione di molti lettori…"
+"content": "Un vivido racconto della Passione di Cristo tratto dalle visioni della beata Anna Katharina Emmerick, come le mise per iscritto il poeta Clemens Brentano."
 },
 "b259": {
 "content": "La storia delle apparizioni della Madonna a santa Caterina Labouré a Parigi nel 1830 e della diffusione della Medaglia miracolosa, scritta dal sacerdote vincenziano che fu suo confessore."
@@ -10123,22 +10122,22 @@ window.SANCTIFY_I18N = {
 "content": "Un classico libro di preghiere cattolico di fine Settecento e dell’Ottocento, con preghiere quotidiane, devozioni per la Messa e i sacramenti, litanie e preghiere per le feste dell’anno."
 },
 "b268": {
-"content": "Sette brevi trattati devozionali stampati per la prima volta da Henry Pepwell nel 1521, con passi di santa Caterina da Siena, Walter Hilton, l’autore della Nube della non conoscenza e Margery Kempe.…"
+"content": "Sette brevi trattati devozionali stampati per la prima volta da Henry Pepwell nel 1521, con passi di santa Caterina da Siena, Walter Hilton, l’autore della Nube della non conoscenza e Margery Kempe."
 },
 "b269": {
 "content": "La seconda raccolta di racconti sul prete detective di Chesterton, che risolve i delitti grazie alla sua conoscenza della natura umana e del peccato, acquisita in anni di confessionale."
 },
 "b270": {
-"content": "Il gesuita tedesco Joseph Deharbe scrisse uno dei catechismi più diffusi dell’Ottocento, insegnato per generazioni in Germania e tra i cattolici di lingua tedesca in America.\n\nQuesta edizione più…"
+"content": "Il gesuita tedesco Joseph Deharbe scrisse uno dei catechismi più diffusi dell’Ottocento, insegnato per generazioni in Germania e tra i cattolici di lingua tedesca in America."
 },
 "b271": {
-"content": "Il più breve dei catechismi di Baltimora, preparato per i bambini che si preparano alla Prima Comunione. In 33 brevi lezioni di domande e risposte tratta di Dio e della creazione, del peccato e della…"
+"content": "Il più breve dei catechismi di Baltimora, preparato per i bambini che si preparano alla Prima Comunione."
 },
 "b272": {
-"content": "Il catechismo di Baltimora avanzato, scritto come corso biennale per gli studenti dopo la cresima. Comprende le domande del n. 2 e ne aggiunge molte altre che le spiegano, definendo i termini e dando…"
+"content": "Il catechismo di Baltimora avanzato, scritto come corso biennale per gli studenti dopo la cresima."
 },
 "b273": {
-"content": "Scritta per catechisti e studenti più grandi, e spesso chiamata Catechismo di Baltimora n. 4. Percorre il catechismo domanda per domanda, spiegando ogni risposta con parole semplici ed esempi della…"
+"content": "Scritta per catechisti e studenti più grandi, e spesso chiamata Catechismo di Baltimora n. 4. Percorre il catechismo domanda per domanda, spiegando ogni risposta con parole semplici ed esempi della vita quotidiana."
 },
 "bib1": {
 "content": "Narra le origini del mondo, la caduta dell’umanità e l’alleanza di Dio con i patriarchi Abramo, Isacco e Giacobbe, e si chiude con la famiglia di Giuseppe stabilita in Egitto."
@@ -10360,976 +10359,976 @@ window.SANCTIFY_I18N = {
 "content": "Visioni apocalittiche di una lotta cosmica e della vittoria finale di Dio, che offrono speranza e perseveranza a una Chiesa perseguitata."
 },
 "h1": {
-"content": "Convocato dall’imperatore Costantino, il Primo Concilio di Nicea fu il primo concilio ecumenico della Chiesa. Fu riunito soprattutto per affrontare la controversia ariana, che metteva in dubbio la…"
+"content": "Convocato dall’imperatore Costantino, il Primo Concilio di Nicea fu il primo concilio ecumenico della Chiesa."
 },
 "h2": {
-"content": "San Benedetto da Norcia fondò il monastero di Montecassino e scrisse una Regola di vita monastica che equilibra preghiera, lavoro manuale e vita comunitaria sotto il motto ora et labora, «prega e…"
+"content": "San Benedetto da Norcia fondò il monastero di Montecassino e scrisse una Regola di vita monastica che equilibra preghiera, lavoro manuale e vita comunitaria sotto il motto ora et labora, «prega e lavora»."
 },
 "h3": {
-"content": "Le tensioni accumulate tra la Chiesa di lingua latina, centrata su Roma, e quella di lingua greca, centrata su Costantinopoli, esplosero nel 1054, quando il legato di papa Leone IX e il patriarca…"
+"content": "Le tensioni accumulate tra la Chiesa di lingua latina, centrata su Roma, e quella di lingua greca, centrata su Costantinopoli, esplosero nel 1054, quando il legato di papa Leone IX e il patriarca Michele Cerulario si scomunicarono a vicenda."
 },
 "h4": {
-"content": "Convocato in risposta alla Riforma protestante, il Concilio di Trento si riunì a più riprese nell’arco di diciotto anni per chiarire la dottrina cattolica e riformare la disciplina della Chiesa.…"
+"content": "Convocato in risposta alla Riforma protestante, il Concilio di Trento si riunì a più riprese nell’arco di diciotto anni per chiarire la dottrina cattolica e riformare la disciplina della Chiesa."
 },
 "h5": {
-"content": "Convocato da papa Giovanni XXIII e concluso sotto Paolo VI, il Concilio Vaticano II fu indetto per rinnovare il rapporto della Chiesa con il mondo moderno. Produsse sedici documenti sulla liturgia…"
+"content": "Convocato da papa Giovanni XXIII e concluso sotto Paolo VI, il Concilio Vaticano II fu indetto per rinnovare il rapporto della Chiesa con il mondo moderno."
 },
 "h6": {
-"content": "Cinquanta giorni dopo la Risurrezione, lo Spirito Santo discese sugli apostoli riuniti con Maria a Gerusalemme. Secondo il capitolo 2 degli Atti, Pietro predicò a folle di pellegrini venuti da tutto…"
+"content": "Cinquanta giorni dopo la Risurrezione, lo Spirito Santo discese sugli apostoli riuniti con Maria a Gerusalemme."
 },
 "h7": {
-"content": "Quando i pagani cominciarono a entrare nella Chiesa, sorse la questione se dovessero essere circoncisi e osservare tutta la Legge di Mosè. Paolo e Barnaba salirono a Gerusalemme, dove gli apostoli e…"
+"content": "Quando i pagani cominciarono a entrare nella Chiesa, sorse la questione se dovessero essere circoncisi e osservare tutta la Legge di Mosè."
 },
 "h8": {
-"content": "Per circa un decennio Paolo percorse migliaia di chilometri attraverso l’Asia Minore, la Macedonia e la Grecia, fondando comunità in città come Filippi, Tessalonica, Corinto ed Efeso.\n\nLe sue lettere…"
+"content": "Per circa un decennio Paolo percorse migliaia di chilometri attraverso l’Asia Minore, la Macedonia e la Grecia, fondando comunità in città come Filippi, Tessalonica, Corinto ed Efeso."
 },
 "h9": {
-"content": "Dopo che un grande incendio ebbe devastato Roma nel 64, l’imperatore Nerone diede la colpa ai cristiani e scatenò la prima persecuzione imperiale. Lo storico Tacito racconta di cristiani sbranati dai…"
+"content": "Dopo che un grande incendio ebbe devastato Roma nel 64, l’imperatore Nerone diede la colpa ai cristiani e scatenò la prima persecuzione imperiale."
 },
 "h10": {
-"content": "Durante la rivolta ebraica contro Roma, le legioni di Tito assediarono Gerusalemme e distrussero il Secondo Tempio nell’anno 70, compiendo la profezia di Gesù che non sarebbe rimasta pietra su…"
+"content": "Durante la rivolta ebraica contro Roma, le legioni di Tito assediarono Gerusalemme e distrussero il Secondo Tempio nell’anno 70, compiendo la profezia di Gesù che non sarebbe rimasta pietra su pietra."
 },
 "h11": {
-"content": "I 27 libri del Nuovo Testamento furono scritti tra il 50 e il 100 circa. Vennero prima le lettere di Paolo, poi i Vangeli di Marco, Matteo e Luca, e infine il Vangelo di Giovanni e l’Apocalisse.\n\nLa…"
+"content": "I 27 libri del Nuovo Testamento furono scritti tra il 50 e il 100 circa. Vennero prima le lettere di Paolo, poi i Vangeli di Marco, Matteo e Luca, e infine il Vangelo di Giovanni e l’Apocalisse."
 },
 "h12": {
-"content": "Per due secoli e mezzo il cristianesimo fu una religione illegale nell’Impero romano. La persecuzione fu dapprima sporadica e locale, ma divenne generale sotto Decio (250) e Valeriano (257-258), e…"
+"content": "Per due secoli e mezzo il cristianesimo fu una religione illegale nell’Impero romano."
 },
 "h13": {
-"content": "Verso il 270 sant’Antonio d’Egitto donò i suoi beni e si ritirò nel deserto. Migliaia lo seguirono, vivendo come eremiti o in comunità organizzate da san Pacomio.\n\nI detti di questi Padri e Madri del…"
+"content": "Verso il 270 sant’Antonio d’Egitto donò i suoi beni e si ritirò nel deserto. Migliaia lo seguirono, vivendo come eremiti o in comunità organizzate da san Pacomio."
 },
 "h14": {
-"content": "Dopo la vittoria a ponte Milvio nel 312, che attribuì al Dio dei cristiani, l’imperatore Costantino si accordò con il coimperatore Licinio per concedere la tolleranza religiosa in tutto l’impero.\n\nI…"
+"content": "Dopo la vittoria a ponte Milvio nel 312, che attribuì al Dio dei cristiani, l’imperatore Costantino si accordò con il coimperatore Licinio per concedere la tolleranza religiosa in tutto l’impero."
 },
 "h15": {
-"content": "Il secondo concilio ecumenico, convocato dall’imperatore Teodosio I, riaffermò la fede di Nicea dopo decenni di controversia ariana. Rifacendosi alla teologia dei Padri cappadoci, proclamò la piena…"
+"content": "Il secondo concilio ecumenico, convocato dall’imperatore Teodosio I, riaffermò la fede di Nicea dopo decenni di controversia ariana."
 },
 "h16": {
-"content": "Su incarico di papa Damaso I, san Girolamo cominciò nel 382 a rivedere i Vangeli latini, poi trascorse anni a Betlemme traducendo l’Antico Testamento direttamente dall’ebraico.\n\nLa sua Vulgata fu la…"
+"content": "Su incarico di papa Damaso I, san Girolamo cominciò nel 382 a rivedere i Vangeli latini, poi trascorse anni a Betlemme traducendo l’Antico Testamento direttamente dall’ebraico."
 },
 "h17": {
-"content": "Il Concilio di Efeso (431) respinse l’insegnamento di Nestorio e affermò che Maria è Theotokos, «Madre di Dio», perché il bambino che ha partorito è veramente Dio.\n\nIl Concilio di Calcedonia (451)…"
+"content": "Il Concilio di Efeso (431) respinse l’insegnamento di Nestorio e affermò che Maria è Theotokos, «Madre di Dio», perché il bambino che ha partorito è veramente Dio."
 },
 "h18": {
-"content": "Nel V secolo popoli germanici si stabilirono in tutto l’Impero d’Occidente. Roma fu saccheggiata dai Visigoti nel 410, il che spinse Agostino a scrivere La città di Dio, e di nuovo dai Vandali nel…"
+"content": "Nel V secolo popoli germanici si stabilirono in tutto l’Impero d’Occidente. Roma fu saccheggiata dai Visigoti nel 410, il che spinse Agostino a scrivere La città di Dio, e di nuovo dai Vandali nel 455."
 },
 "h19": {
-"content": "Clodoveo, re dei Franchi, fu battezzato da san Remigio a Reims, probabilmente verso il 496, incoraggiato dalla moglie cristiana, santa Clotilde. A differenza della maggior parte dei sovrani…"
+"content": "Clodoveo, re dei Franchi, fu battezzato da san Remigio a Reims, probabilmente verso il 496, incoraggiato dalla moglie cristiana, santa Clotilde."
 },
 "h20": {
-"content": "Eletto papa nel 590, in tempo di peste e di invasioni, Gregorio riorganizzò la carità e l’amministrazione della Chiesa. Nel 597 inviò sant’Agostino di Canterbury con un gruppo di monaci presso gli…"
+"content": "Eletto papa nel 590, in tempo di peste e di invasioni, Gregorio riorganizzò la carità e l’amministrazione della Chiesa. Nel 597 inviò sant’Agostino di Canterbury con un gruppo di monaci presso gli Anglosassoni."
 },
 "h21": {
-"content": "Nel secolo successivo alla morte di Maometto nel 632, gli eserciti arabi conquistarono la Terra Santa, la Siria, l’Egitto, il Nordafrica e gran parte della Spagna, terre che erano tra i più antichi…"
+"content": "Nel secolo successivo alla morte di Maometto nel 632, gli eserciti arabi conquistarono la Terra Santa, la Siria, l’Egitto, il Nordafrica e gran parte della Spagna, terre che erano tra i più antichi centri del cristianesimo."
 },
 "h22": {
-"content": "Nel 726 l’imperatore bizantino Leone III avviò una campagna contro le immagini religiose, che alcuni consideravano idolatria. Furono distrutte icone e perseguitati i loro difensori.\n\nIl II Concilio…"
+"content": "Nel 726 l’imperatore bizantino Leone III avviò una campagna contro le immagini religiose, che alcuni consideravano idolatria. Furono distrutte icone e perseguitati i loro difensori."
 },
 "h23": {
-"content": "Il giorno di Natale dell’800 papa Leone III incoronò imperatore Carlo Magno, re dei Franchi, nella basilica di San Pietro. L’atto diede vita a un impero d’Occidente alleato del papato.\n\nCarlo Magno…"
+"content": "Il giorno di Natale dell’800 papa Leone III incoronò imperatore Carlo Magno, re dei Franchi, nella basilica di San Pietro. L’atto diede vita a un impero d’Occidente alleato del papato."
 },
 "h24": {
-"content": "Il duca Guglielmo d’Aquitania fondò l’abbazia benedettina di Cluny, in Borgogna, nel 910, ponendola direttamente sotto la protezione del papa, fuori dal controllo dei signori e dei vescovi…"
+"content": "Il duca Guglielmo d’Aquitania fondò l’abbazia benedettina di Cluny, in Borgogna, nel 910, ponendola direttamente sotto la protezione del papa, fuori dal controllo dei signori e dei vescovi locali."
 },
 "h25": {
-"content": "Il principe Vladimir di Kiev fu battezzato nel 988 e ordinò il battesimo in massa del suo popolo nel fiume Dnepr. Secondo la cronaca, i suoi inviati a Santa Sofia di Costantinopoli riferirono di non…"
+"content": "Il principe Vladimir di Kiev fu battezzato nel 988 e ordinò il battesimo in massa del suo popolo nel fiume Dnepr."
 },
 "h26": {
-"content": "Papa Gregorio VII lavorò per liberare la Chiesa dal controllo dei laici, combattere la compravendita delle cariche ecclesiastiche e imporre il celibato del clero. La sua affermazione che solo la…"
+"content": "Papa Gregorio VII lavorò per liberare la Chiesa dal controllo dei laici, combattere la compravendita delle cariche ecclesiastiche e imporre il celibato del clero."
 },
 "h27": {
-"content": "Nel 1095 papa Urbano II chiamò i cavalieri d’Occidente ad aiutare l’Impero bizantino e a riconquistare Gerusalemme. La prima crociata prese la città nel 1099, con terribili massacri. Le crociate…"
+"content": "Nel 1095 papa Urbano II chiamò i cavalieri d’Occidente ad aiutare l’Impero bizantino e a riconquistare Gerusalemme. La prima crociata prese la città nel 1099, con terribili massacri."
 },
 "h28": {
-"content": "Dalle scuole cattedrali nacquero le prime università, a Bologna, Parigi e Oxford. Studiosi come Anselmo, Pietro Lombardo, Alberto Magno, Tommaso d’Aquino e Bonaventura usarono la logica e le opere…"
+"content": "Dalle scuole cattedrali nacquero le prime università, a Bologna, Parigi e Oxford."
 },
 "h29": {
-"content": "La fraternità di san Francesco d’Assisi fu approvata nel 1209, e l’Ordine dei Predicatori di san Domenico nel 1216. A differenza dei monaci legati a un monastero, questi frati vivevano in povertà…"
+"content": "La fraternità di san Francesco d’Assisi fu approvata nel 1209, e l’Ordine dei Predicatori di san Domenico nel 1216."
 },
 "h30": {
-"content": "Convocato da papa Innocenzo III, il IV Concilio Lateranense fu il più grande concilio del Medioevo. Definì la Presenza reale usando la parola «transustanziazione».\n\nObbligò inoltre i cattolici a…"
+"content": "Convocato da papa Innocenzo III, il IV Concilio Lateranense fu il più grande concilio del Medioevo. Definì la Presenza reale usando la parola «transustanziazione»."
 },
 "h31": {
-"content": "Tra le violenze in Italia e le pressioni della corona francese, papa Clemente V si stabilì ad Avignone nel 1309. Sette papi, tutti francesi, regnarono da lì per quasi settant’anni.\n\nI critici lo…"
+"content": "Tra le violenze in Italia e le pressioni della corona francese, papa Clemente V si stabilì ad Avignone nel 1309. Sette papi, tutti francesi, regnarono da lì per quasi settant’anni."
 },
 "h32": {
-"content": "Dopo la morte di Gregorio XI, un’elezione contestata produsse due papi rivali, uno a Roma e uno ad Avignone. Un tentativo di risolvere la crisi a Pisa nel 1409 diede origine a un terzo…"
+"content": "Dopo la morte di Gregorio XI, un’elezione contestata produsse due papi rivali, uno a Roma e uno ad Avignone. Un tentativo di risolvere la crisi a Pisa nel 1409 diede origine a un terzo pretendente."
 },
 "h33": {
-"content": "Con l’Impero bizantino minacciato dai turchi ottomani, vescovi greci e latini si riunirono a Ferrara e Firenze e nel 1439 firmarono un decreto di riunione. Seguirono accordi con gli armeni, i copti e…"
+"content": "Con l’Impero bizantino minacciato dai turchi ottomani, vescovi greci e latini si riunirono a Ferrara e Firenze e nel 1439 firmarono un decreto di riunione."
 },
 "h34": {
-"content": "Dopo il viaggio di Colombo nel 1492, missionari spagnoli e portoghesi portarono la fede nelle Americhe. Frati come Bartolomé de las Casas denunciarono il trattamento brutale dei popoli indigeni, e…"
+"content": "Dopo il viaggio di Colombo nel 1492, missionari spagnoli e portoghesi portarono la fede nelle Americhe."
 },
 "h35": {
-"content": "Il 31 ottobre 1517 Martin Lutero, frate agostiniano, diffuse le sue 95 tesi che criticavano la vendita delle indulgenze. La disputa sfociò in una rottura con Roma sull’autorità, sulla giustificazione…"
+"content": "Il 31 ottobre 1517 Martin Lutero, frate agostiniano, diffuse le sue 95 tesi che criticavano la vendita delle indulgenze. La disputa sfociò in una rottura con Roma sull’autorità, sulla giustificazione e sui sacramenti."
 },
 "h36": {
-"content": "Quando papa Clemente VII rifiutò di annullare il matrimonio di Enrico VIII con Caterina d’Aragona, il Parlamento approvò nel 1534 l’Atto di supremazia, che faceva del re il capo della Chiesa in…"
+"content": "Quando papa Clemente VII rifiutò di annullare il matrimonio di Enrico VIII con Caterina d’Aragona, il Parlamento approvò nel 1534 l’Atto di supremazia, che faceva del re il capo della Chiesa in Inghilterra."
 },
 "h37": {
-"content": "Papa Paolo III approvò nel 1540 la Compagnia di Gesù di sant’Ignazio di Loyola. I gesuiti fondarono scuole e università in tutta Europa e inviarono missionari come san Francesco Saverio in India e…"
+"content": "Papa Paolo III approvò nel 1540 la Compagnia di Gesù di sant’Ignazio di Loyola."
 },
 "h38": {
-"content": "Il 7 ottobre 1571 la flotta della Lega Santa, organizzata da papa Pio V, sconfisse la marina ottomana al largo della Grecia, fermando l’espansione navale ottomana nel Mediterraneo.\n\nPio V aveva…"
+"content": "Il 7 ottobre 1571 la flotta della Lega Santa, organizzata da papa Pio V, sconfisse la marina ottomana al largo della Grecia, fermando l’espansione navale ottomana nel Mediterraneo."
 },
 "h39": {
-"content": "La Rivoluzione confiscò i beni della Chiesa, sciolse gli ordini religiosi e nel 1790 impose ai sacerdoti un giuramento allo Stato. Migliaia di sacerdoti, religiosi e laici che si rifiutarono furono…"
+"content": "La Rivoluzione confiscò i beni della Chiesa, sciolse gli ordini religiosi e nel 1790 impose ai sacerdoti un giuramento allo Stato."
 },
 "h40": {
-"content": "L’8 dicembre 1854 papa Pio IX definì solennemente che la Vergine Maria fu preservata immune dal peccato originale fin dal primo istante del suo concepimento.\n\nQuattro anni dopo, a Lourdes, Maria…"
+"content": "L’8 dicembre 1854 papa Pio IX definì solennemente che la Vergine Maria fu preservata immune dal peccato originale fin dal primo istante del suo concepimento."
 },
 "h41": {
-"content": "Papa Pio IX convocò nel 1869 il ventesimo concilio ecumenico. La sua costituzione Dei Filius insegnò l’armonia tra fede e ragione, e la Pastor Aeternus definì il primato del papa e la sua…"
+"content": "Papa Pio IX convocò nel 1869 il ventesimo concilio ecumenico."
 },
 "h42": {
-"content": "Di fronte ai disagi della rivoluzione industriale, papa Leone XIII pubblicò la Rerum Novarum, «sulla condizione degli operai». Difese la proprietà privata e respinse il socialismo, ma insistette…"
+"content": "Di fronte ai disagi della rivoluzione industriale, papa Leone XIII pubblicò la Rerum Novarum, «sulla condizione degli operai»."
 },
 "h43": {
-"content": "Da maggio a ottobre 1917 la Vergine Maria apparve sei volte a tre pastorelli, Lúcia dos Santos e i cugini Francesco e Giacinta Marto, a Fatima, in Portogallo. Chiese la recita quotidiana del Rosario…"
+"content": "Da maggio a ottobre 1917 la Vergine Maria apparve sei volte a tre pastorelli, Lúcia dos Santos e i cugini Francesco e Giacinta Marto, a Fatima, in Portogallo."
 },
 "h44": {
-"content": "Dal 1870 i papi si consideravano prigionieri in Vaticano. Nel 1929 la Santa Sede e l’Italia firmarono i Patti Lateranensi, che riconoscevano la Città del Vaticano come Stato sovrano e…"
+"content": "Dal 1870 i papi si consideravano prigionieri in Vaticano. Nel 1929 la Santa Sede e l’Italia firmarono i Patti Lateranensi, che riconoscevano la Città del Vaticano come Stato sovrano e indipendente."
 },
 "h45": {
-"content": "L’enciclica di Pio XI Mit brennender Sorge (1937), introdotta clandestinamente in Germania e letta dai pulpiti, condannò l’ideologia nazista. Durante la guerra la Chiesa nascose molti ebrei in…"
+"content": "L’enciclica di Pio XI Mit brennender Sorge (1937), introdotta clandestinamente in Germania e letta dai pulpiti, condannò l’ideologia nazista."
 },
 "h46": {
-"content": "Il 1° novembre 1950 papa Pio XII definì solennemente che la Vergine Maria, terminato il corso della vita terrena, fu assunta in anima e corpo alla gloria celeste.\n\nFu l’esercizio più recente…"
+"content": "Il 1° novembre 1950 papa Pio XII definì solennemente che la Vergine Maria, terminato il corso della vita terrena, fu assunta in anima e corpo alla gloria celeste.\n\nFu l’esercizio più recente dell’infallibilità papale."
 },
 "h47": {
-"content": "Karol Wojtyła, di Cracovia, fu eletto nel 1978 come primo papa non italiano dopo 455 anni. La sua prima visita nella Polonia comunista nel 1979 ispirò il movimento di Solidarność, che contribuì alla…"
+"content": "Karol Wojtyła, di Cracovia, fu eletto nel 1978 come primo papa non italiano dopo 455 anni."
 },
 "h48": {
-"content": "Chiesto dal Sinodo dei vescovi del 1985 e preparato sotto la direzione del cardinale Joseph Ratzinger, il Catechismo fu promulgato da Giovanni Paolo II nel 1992, e l’edizione tipica latina uscì nel…"
+"content": "Chiesto dal Sinodo dei vescovi del 1985 e preparato sotto la direzione del cardinale Joseph Ratzinger, il Catechismo fu promulgato da Giovanni Paolo II nel 1992, e l’edizione tipica latina uscì nel 1997."
 },
 "h49": {
-"content": "Il cardinale Joseph Ratzinger fu eletto come Benedetto XVI nel 2005. Nel 2013 divenne il primo papa in quasi 600 anni a rinunciare. Il suo successore, Jorge Mario Bergoglio di Buenos Aires, prese il…"
+"content": "Il cardinale Joseph Ratzinger fu eletto come Benedetto XVI nel 2005. Nel 2013 divenne il primo papa in quasi 600 anni a rinunciare."
 },
 "h50": {
-"content": "Secondo un’antica tradizione spagnola, la Vergine Maria apparve a san Giacomo il Maggiore mentre era scoraggiato per i lenti progressi della sua predicazione in Spagna. Si dice che stesse in piedi su…"
+"content": "Secondo un’antica tradizione spagnola, la Vergine Maria apparve a san Giacomo il Maggiore mentre era scoraggiato per i lenti progressi della sua predicazione in Spagna."
 },
 "h51": {
-"content": "Secondo la tradizione, la nobildonna sassone Richeldis de Faverches ebbe nel 1061 una visione della Vergine Maria a Walsingham, nel Norfolk. Le fu mostrata la casa di Nazaret dove avvenne…"
+"content": "Secondo la tradizione, la nobildonna sassone Richeldis de Faverches ebbe nel 1061 una visione della Vergine Maria a Walsingham, nel Norfolk."
 },
 "h52": {
-"content": "La tradizione carmelitana vuole che nel 1251 la Vergine Maria sia apparsa a san Simone Stock, priore generale dei carmelitani, a Cambridge, in Inghilterra. Gli avrebbe dato lo scapolare marrone come…"
+"content": "La tradizione carmelitana vuole che nel 1251 la Vergine Maria sia apparsa a san Simone Stock, priore generale dei carmelitani, a Cambridge, in Inghilterra."
 },
 "h53": {
-"content": "Nel dicembre 1531 la Vergine Maria apparve quattro volte a san Juan Diego, un indigeno convertito, sulla collina del Tepeyac, alle porte di Città del Messico. Gli parlò nella sua lingua nahuatl e…"
+"content": "Nel dicembre 1531 la Vergine Maria apparve quattro volte a san Juan Diego, un indigeno convertito, sulla collina del Tepeyac, alle porte di Città del Messico. Gli parlò nella sua lingua nahuatl e chiese una chiesa."
 },
 "h54": {
-"content": "Nelle Alpi francesi la Vergine Maria apparve a Benoîte Rencurel, una pastorella povera e senza istruzione, a partire dal 1664 e, secondo il suo racconto, per oltre cinquant’anni. Maria le chiese di…"
+"content": "Nelle Alpi francesi la Vergine Maria apparve a Benoîte Rencurel, una pastorella povera e senza istruzione, a partire dal 1664 e, secondo il suo racconto, per oltre cinquant’anni."
 },
 "h55": {
-"content": "Nel 1830 santa Caterina Labouré, novizia delle Figlie della Carità, vide più volte la Vergine Maria nella cappella del suo convento in Rue du Bac, a Parigi. Maria le mostrò il disegno di una medaglia…"
+"content": "Nel 1830 santa Caterina Labouré, novizia delle Figlie della Carità, vide più volte la Vergine Maria nella cappella del suo convento in Rue du Bac, a Parigi."
 },
 "h56": {
-"content": "Il 19 settembre 1846 due giovani pastori, Maximin Giraud e Mélanie Calvat, videro una donna in lacrime seduta su una pietra in alto sulle Alpi francesi. Parlò del suo dolore per l’abbandono della…"
+"content": "Il 19 settembre 1846 due giovani pastori, Maximin Giraud e Mélanie Calvat, videro una donna in lacrime seduta su una pietra in alto sulle Alpi francesi."
 },
 "h57": {
-"content": "Tra l’11 febbraio e il 16 luglio 1858 santa Bernadette Soubirous, di quattordici anni, vide diciotto volte una giovane signora nella grotta di Massabielle, presso Lourdes. La signora chiese preghiera…"
+"content": "Tra l’11 febbraio e il 16 luglio 1858 santa Bernadette Soubirous, di quattordici anni, vide diciotto volte una giovane signora nella grotta di Massabielle, presso Lourdes."
 },
 "h58": {
-"content": "Nell’ottobre 1859 una giovane immigrata belga, Adele Brise, vide una signora vestita di bianco vicino a Green Bay, nel Wisconsin. La signora le chiese di pregare per i peccatori e di radunare i…"
+"content": "Nell’ottobre 1859 una giovane immigrata belga, Adele Brise, vide una signora vestita di bianco vicino a Green Bay, nel Wisconsin."
 },
 "h59": {
-"content": "La sera del 17 gennaio 1871, durante la guerra franco-prussiana, mentre le truppe prussiane si avvicinavano al villaggio di Pontmain, alcuni bambini videro la Vergine Maria nel cielo notturno. Era…"
+"content": "La sera del 17 gennaio 1871, durante la guerra franco-prussiana, mentre le truppe prussiane si avvicinavano al villaggio di Pontmain, alcuni bambini videro la Vergine Maria nel cielo notturno."
 },
 "h60": {
-"content": "La sera piovosa del 21 agosto 1879, quindici abitanti di Knock, nella contea di Mayo, videro un’apparizione silenziosa presso il muro del timpano della loro chiesa parrocchiale. Mostrava la Vergine…"
+"content": "La sera piovosa del 21 agosto 1879, quindici abitanti di Knock, nella contea di Mayo, videro un’apparizione silenziosa presso il muro del timpano della loro chiesa parrocchiale."
 },
 "h61": {
-"content": "Tra il novembre 1932 e il gennaio 1933 cinque bambini di Beauraing, in Belgio, riferirono 33 apparizioni della Vergine Maria vicino al giardino di un collegio di suore. Mostrò loro un cuore d’oro e…"
+"content": "Tra il novembre 1932 e il gennaio 1933 cinque bambini di Beauraing, in Belgio, riferirono 33 apparizioni della Vergine Maria vicino al giardino di un collegio di suore."
 },
 "h62": {
-"content": "Poche settimane dopo Beauraing, l’undicenne Mariette Beco vide otto volte una signora vestita di bianco vicino alla casa di famiglia a Banneux, in Belgio. La signora si definì la «Vergine dei…"
+"content": "Poche settimane dopo Beauraing, l’undicenne Mariette Beco vide otto volte una signora vestita di bianco vicino alla casa di famiglia a Banneux, in Belgio."
 },
 "h63": {
-"content": "Nel 1973 suor Agnes Katsuko Sasagawa, una religiosa sorda di Akita, in Giappone, riferì messaggi della Vergine Maria che chiamavano alla preghiera, alla penitenza e alla riparazione, con il Rosario.…"
+"content": "Nel 1973 suor Agnes Katsuko Sasagawa, una religiosa sorda di Akita, in Giappone, riferì messaggi della Vergine Maria che chiamavano alla preghiera, alla penitenza e alla riparazione, con il Rosario."
 },
 "h64": {
-"content": "A partire dal novembre 1981 alcune studentesse di una scuola femminile di Kibeho, in Ruanda, riferirono apparizioni della Vergine Maria, che si presentò come «Madre del Verbo». Chiese conversione…"
+"content": "A partire dal novembre 1981 alcune studentesse di una scuola femminile di Kibeho, in Ruanda, riferirono apparizioni della Vergine Maria, che si presentò come «Madre del Verbo»."
 },
 "h65": {
-"content": "Dal giugno 1981 alcuni veggenti del villaggio di Medjugorje, in Bosnia ed Erzegovina, riferiscono messaggi continui della Vergine Maria con il titolo di «Regina della Pace». Milioni di pellegrini…"
+"content": "Dal giugno 1981 alcuni veggenti del villaggio di Medjugorje, in Bosnia ed Erzegovina, riferiscono messaggi continui della Vergine Maria con il titolo di «Regina della Pace»."
 },
 "h66": {
-"content": "Le segnalazioni di apparizioni sono esaminate anzitutto dal vescovo del luogo. Si valutano la correttezza dottrinale, il carattere dei veggenti, i frutti spirituali duraturi e le eventuali…"
+"content": "Le segnalazioni di apparizioni sono esaminate anzitutto dal vescovo del luogo. Si valutano la correttezza dottrinale, il carattere dei veggenti, i frutti spirituali duraturi e le eventuali guarigioni."
 },
 "h67": {
-"content": "Catturato da ragazzo da predoni e reso schiavo in Irlanda, Patrizio fuggì in Britannia e più tardi tornò come vescovo, secondo la tradizione nel 432. Predicò in tutta l’isola e ordinò il clero. La…"
+"content": "Catturato da ragazzo da predoni e reso schiavo in Irlanda, Patrizio fuggì in Britannia e più tardi tornò come vescovo, secondo la tradizione nel 432. Predicò in tutta l’isola e ordinò il clero."
 },
 "h68": {
-"content": "Le scoperte di Galileo Galilei con il telescopio sostenevano la tesi di Copernico che la Terra ruota attorno al Sole. Dopo anni di controversie, l’Inquisizione romana lo condannò nel 1633 per aver…"
+"content": "Le scoperte di Galileo Galilei con il telescopio sostenevano la tesi di Copernico che la Terra ruota attorno al Sole."
 },
 "h69": {
-"content": "Sotto la pressione delle monarchie cattoliche di Portogallo, Francia e Spagna, che avevano già espulso i gesuiti dai loro territori, papa Clemente XIV soppresse la Compagnia di Gesù nel 1773.…"
+"content": "Sotto la pressione delle monarchie cattoliche di Portogallo, Francia e Spagna, che avevano già espulso i gesuiti dai loro territori, papa Clemente XIV soppresse la Compagnia di Gesù nel 1773."
 },
 "h70": {
-"content": "Un gruppo di ecclesiastici anglicani di Oxford, tra cui John Henry Newman, John Keble ed Edward Pusey, cercò di recuperare l’eredità cattolica della Chiesa d’Inghilterra: la successione apostolica, i…"
+"content": "Un gruppo di ecclesiastici anglicani di Oxford, tra cui John Henry Newman, John Keble ed Edward Pusey, cercò di recuperare l’eredità cattolica della Chiesa d’Inghilterra: la successione apostolica, i sacramenti e i Padri della Chiesa."
 },
 "h71": {
-"content": "Dopo la messa al bando del cristianesimo in Giappone all’inizio del Seicento, migliaia di credenti custodirono la fede in segreto per più di due secoli, senza sacerdoti. Battezzavano i figli…"
+"content": "Dopo la messa al bando del cristianesimo in Giappone all’inizio del Seicento, migliaia di credenti custodirono la fede in segreto per più di due secoli, senza sacerdoti."
 },
 "h72": {
-"content": "Quando il governo del Messico applicò rigidamente le leggi anticlericali, espulse i sacerdoti stranieri, chiuse le chiese e proibì il culto pubblico. In risposta, i cattolici insorsero in armi al…"
+"content": "Quando il governo del Messico applicò rigidamente le leggi anticlericali, espulse i sacerdoti stranieri, chiuse le chiese e proibì il culto pubblico."
 },
 "h73": {
-"content": "Dopo anni di ricerca nella filosofia e nella setta manichea, il brillante maestro Agostino piangeva seduto in un giardino di Milano quando sentì la voce di un bambino che cantilenava: «Prendi e…"
+"content": "Dopo anni di ricerca nella filosofia e nella setta manichea, il brillante maestro Agostino piangeva seduto in un giardino di Milano quando sentì la voce di un bambino che cantilenava: «Prendi e leggi»."
 },
 "h74": {
-"content": "Concili regionali del Nordafrica, a Ippona nel 393 e a Cartagine nel 397, stilarono un elenco dei libri della Scrittura che corrisponde all’odierna Bibbia cattolica, compresi i libri deuterocanonici…"
+"content": "Concili regionali del Nordafrica, a Ippona nel 393 e a Cartagine nel 397, stilarono un elenco dei libri della Scrittura che corrisponde all’odierna Bibbia cattolica, compresi i libri deuterocanonici dell’Antico Testamento."
 },
 "h75": {
-"content": "Il II Concilio di Orange, nella Gallia meridionale, chiuse un lungo dibattito sul «semipelagianesimo», l’idea che il primo passo verso Dio venga dal solo sforzo umano. Rifacendosi all’insegnamento di…"
+"content": "Il II Concilio di Orange, nella Gallia meridionale, chiuse un lungo dibattito sul «semipelagianesimo», l’idea che il primo passo verso Dio venga dal solo sforzo umano."
 },
 "h76": {
-"content": "Minacciato dai Longobardi, papa Stefano II attraversò le Alpi per chiedere aiuto a Pipino il Breve, re dei Franchi. Pipino sconfisse i Longobardi e concesse al papa le terre conquistate nell’Italia…"
+"content": "Minacciato dai Longobardi, papa Stefano II attraversò le Alpi per chiedere aiuto a Pipino il Breve, re dei Franchi. Pipino sconfisse i Longobardi e concesse al papa le terre conquistate nell’Italia centrale."
 },
 "h77": {
-"content": "Cercando un’osservanza più rigorosa della Regola di san Benedetto, san Roberto di Molesme, sant’Alberico e santo Stefano Harding fondarono un nuovo monastero a Cîteaux, in Borgogna. I cistercensi…"
+"content": "Cercando un’osservanza più rigorosa della Regola di san Benedetto, san Roberto di Molesme, sant’Alberico e santo Stefano Harding fondarono un nuovo monastero a Cîteaux, in Borgogna."
 },
 "h78": {
-"content": "Il 29 dicembre 1170 quattro cavalieri del re Enrico II assassinarono l’arcivescovo Tommaso Becket nella cattedrale di Canterbury, dopo un lungo conflitto sulla libertà della Chiesa dal controllo…"
+"content": "Il 29 dicembre 1170 quattro cavalieri del re Enrico II assassinarono l’arcivescovo Tommaso Becket nella cattedrale di Canterbury, dopo un lungo conflitto sulla libertà della Chiesa dal controllo regio."
 },
 "h79": {
-"content": "Nel Natale del 1223 san Francesco d’Assisi volle vedere con i propri occhi la povertà in cui nacque Cristo. In una grotta di Greccio preparò una mangiatoia con il fieno, un bue e un asino, e lì si…"
+"content": "Nel Natale del 1223 san Francesco d’Assisi volle vedere con i propri occhi la povertà in cui nacque Cristo."
 },
 "h80": {
-"content": "Ispirato dalle visioni di santa Giuliana di Liegi, che desiderava una festa in onore dell’Eucaristia, papa Urbano IV istituì nel 1264 per tutta la Chiesa la solennità del Santissimo Corpo e Sangue di…"
+"content": "Ispirato dalle visioni di santa Giuliana di Liegi, che desiderava una festa in onore dell’Eucaristia, papa Urbano IV istituì nel 1264 per tutta la Chiesa la solennità del Santissimo Corpo e Sangue di Cristo."
 },
 "h81": {
-"content": "Papa Bonifacio VIII proclamò il primo Giubileo, o Anno Santo, nel 1300, concedendo un’indulgenza speciale ai pellegrini che visitavano le basiliche di San Pietro e San Paolo a Roma. Giunsero folle…"
+"content": "Papa Bonifacio VIII proclamò il primo Giubileo, o Anno Santo, nel 1300, concedendo un’indulgenza speciale ai pellegrini che visitavano le basiliche di San Pietro e San Paolo a Roma. Giunsero folle enormi da tutta Europa."
 },
 "h82": {
-"content": "La peste bubbonica dilagò in Europa e uccise forse da un terzo alla metà della popolazione in pochi anni. Molti sacerdoti, frati e suore morirono assistendo i malati e seppellendo i morti.\n\nQuando la…"
+"content": "La peste bubbonica dilagò in Europa e uccise forse da un terzo alla metà della popolazione in pochi anni. Molti sacerdoti, frati e suore morirono assistendo i malati e seppellendo i morti."
 },
 "h83": {
-"content": "Giovane contadina che diceva di essere guidata dalle voci di san Michele, santa Caterina e santa Margherita, Giovanna condusse le truppe francesi a liberare Orléans dall’assedio nel 1429 e vide Carlo…"
+"content": "Giovane contadina che diceva di essere guidata dalle voci di san Michele, santa Caterina e santa Margherita, Giovanna condusse le truppe francesi a liberare Orléans dall’assedio nel 1429 e vide Carlo VII incoronato a Reims."
 },
 "h84": {
-"content": "Il 29 maggio 1453, dopo un lungo assedio, il sultano ottomano Maometto II conquistò Costantinopoli, ponendo fine all’Impero bizantino dopo oltre mille anni. La grande chiesa di Santa Sofia fu…"
+"content": "Il 29 maggio 1453, dopo un lungo assedio, il sultano ottomano Maometto II conquistò Costantinopoli, ponendo fine all’Impero bizantino dopo oltre mille anni. La grande chiesa di Santa Sofia fu trasformata in moschea."
 },
 "h85": {
-"content": "La stamperia di Johannes Gutenberg a Magonza produsse il primo grande libro stampato a caratteri mobili in Europa: una Bibbia latina della Vulgata in due volumi. Ne furono realizzate circa 180 copie…"
+"content": "La stamperia di Johannes Gutenberg a Magonza produsse il primo grande libro stampato a caratteri mobili in Europa: una Bibbia latina della Vulgata in due volumi."
 },
 "h86": {
-"content": "Uno dei primi gesuiti, san Francesco Saverio giunse a Goa, in India, nel 1542. Nel decennio successivo predicò in India, nella penisola malese e nelle Molucche, e nel 1549 fu uno dei primi missionari…"
+"content": "Uno dei primi gesuiti, san Francesco Saverio giunse a Goa, in India, nel 1542."
 },
 "h87": {
-"content": "Eseguendo una decisione del Concilio di Trento, papa san Pio V pubblicò nel 1570 con la bolla Quo Primum un Messale Romano riveduto. Uniformò la celebrazione della Messa in gran parte della Chiesa…"
+"content": "Eseguendo una decisione del Concilio di Trento, papa san Pio V pubblicò nel 1570 con la bolla Quo Primum un Messale Romano riveduto. Uniformò la celebrazione della Messa in gran parte della Chiesa latina."
 },
 "h88": {
-"content": "Il calendario giuliano si era sfasato di dieci giorni rispetto alle stagioni, con conseguenze sulla data della Pasqua. Papa Gregorio XIII, basandosi sul lavoro di Luigi Lilio e dell’astronomo gesuita…"
+"content": "Il calendario giuliano si era sfasato di dieci giorni rispetto alle stagioni, con conseguenze sulla data della Pasqua."
 },
 "h89": {
-"content": "Il gesuita italiano Matteo Ricci giunse a Macao nel 1582 e trascorse quasi tre decenni in Cina. Padroneggiò il cinese, vestì come un letterato, condivise la matematica e l’astronomia europee e…"
+"content": "Il gesuita italiano Matteo Ricci giunse a Macao nel 1582 e trascorse quasi tre decenni in Cina."
 },
 "h90": {
-"content": "A partire dal 1609 i missionari gesuiti organizzarono il popolo guaraní in villaggi missionari autonomi, o «riduzioni», negli odierni Paraguay, Argentina e Brasile. I villaggi proteggevano i guaraní…"
+"content": "A partire dal 1609 i missionari gesuiti organizzarono il popolo guaraní in villaggi missionari autonomi, o «riduzioni», negli odierni Paraguay, Argentina e Brasile."
 },
 "h91": {
-"content": "Papa Gregorio XV fondò la Sacra Congregazione per la Propagazione della Fede (Propaganda Fide) per coordinare le missioni della Chiesa nel mondo. Formò clero locale, inviò missionari e liberò le…"
+"content": "Papa Gregorio XV fondò la Sacra Congregazione per la Propagazione della Fede (Propaganda Fide) per coordinare le missioni della Chiesa nel mondo."
 },
 "h92": {
-"content": "Dopo l’unificazione tedesca, il cancelliere Otto von Bismarck lanciò una «lotta per la civiltà» contro la Chiesa cattolica. Le leggi espulsero i gesuiti, posero seminari e clero sotto il controllo…"
+"content": "Dopo l’unificazione tedesca, il cancelliere Otto von Bismarck lanciò una «lotta per la civiltà» contro la Chiesa cattolica."
 },
 "h93": {
-"content": "Durante la guerra civile spagnola migliaia di cattolici furono uccisi in odio alla fede. Tra loro 13 vescovi, oltre 4000 sacerdoti diocesani, più di 2000 religiosi e quasi 300 religiose, oltre a…"
+"content": "Durante la guerra civile spagnola migliaia di cattolici furono uccisi in odio alla fede. Tra loro 13 vescovi, oltre 4000 sacerdoti diocesani, più di 2000 religiosi e quasi 300 religiose, oltre a molti laici."
 },
 "h94": {
-"content": "Nel gennaio 1964 papa san Paolo VI e il patriarca ecumenico Atenagora si incontrarono a Gerusalemme, primo incontro tra un papa e un patriarca di Costantinopoli dopo oltre cinque secoli. Il 7…"
+"content": "Nel gennaio 1964 papa san Paolo VI e il patriarca ecumenico Atenagora si incontrarono a Gerusalemme, primo incontro tra un papa e un patriarca di Costantinopoli dopo oltre cinque secoli."
 },
 "h95": {
-"content": "Papa san Giovanni Paolo II invitò i giovani a Roma per la Domenica delle Palme dell’Anno Santo 1984 e dell’Anno internazionale della gioventù nel 1985. La prima Giornata mondiale della gioventù fu…"
+"content": "Papa san Giovanni Paolo II invitò i giovani a Roma per la Domenica delle Palme dell’Anno Santo 1984 e dell’Anno internazionale della gioventù nel 1985."
 },
 "h96": {
-"content": "Papa san Giovanni Paolo II aprì la Porta Santa di San Pietro la vigilia di Natale del 1999, iniziando il Grande Giubileo per i duemila anni dalla nascita di Cristo. Milioni di pellegrini giunsero a…"
+"content": "Papa san Giovanni Paolo II aprì la Porta Santa di San Pietro la vigilia di Natale del 1999, iniziando il Grande Giubileo per i duemila anni dalla nascita di Cristo. Milioni di pellegrini giunsero a Roma."
 },
 "h97": {
-"content": "Nella domenica della Divina Misericordia, 27 aprile 2014, papa Francesco canonizzò due suoi predecessori, papa san Giovanni XXIII e papa san Giovanni Paolo II, in piazza San Pietro. Era presente il…"
+"content": "Nella domenica della Divina Misericordia, 27 aprile 2014, papa Francesco canonizzò due suoi predecessori, papa san Giovanni XXIII e papa san Giovanni Paolo II, in piazza San Pietro."
 },
 "h98": {
-"content": "Il 15 aprile 2019, lunedì della Settimana Santa, scoppiò un incendio nel tetto di Notre-Dame di Parigi. La guglia crollò mentre la folla guardava e pregava, ma i vigili del fuoco salvarono la…"
+"content": "Il 15 aprile 2019, lunedì della Settimana Santa, scoppiò un incendio nel tetto di Notre-Dame di Parigi."
 },
 "h99": {
-"content": "Papa Francesco aprì nell’ottobre 2021 un Sinodo mondiale dei vescovi sul tema «Per una Chiesa sinodale: comunione, partecipazione e missione». Iniziò con consultazioni nelle parrocchie e nelle…"
+"content": "Papa Francesco aprì nell’ottobre 2021 un Sinodo mondiale dei vescovi sul tema «Per una Chiesa sinodale: comunione, partecipazione e missione»."
 },
 "h100": {
-"content": "Papa Francesco aprì la Porta Santa di San Pietro la vigilia di Natale del 2024, iniziando un anno giubilare con il motto «Pellegrini di speranza». Milioni di pellegrini raggiunsero Roma.\n\nPapa…"
+"content": "Papa Francesco aprì la Porta Santa di San Pietro la vigilia di Natale del 2024, iniziando un anno giubilare con il motto «Pellegrini di speranza». Milioni di pellegrini raggiunsero Roma."
 },
 "h101": {
-"content": "Dopo la sconfitta bizantina di Manzikert nel 1071, i turchi selgiuchidi invasero gran parte dell’Asia Minore, e l’imperatore Alessio I Comneno chiese aiuto all’Occidente. Nel novembre 1095, al…"
+"content": "Dopo la sconfitta bizantina di Manzikert nel 1071, i turchi selgiuchidi invasero gran parte dell’Asia Minore, e l’imperatore Alessio I Comneno chiese aiuto all’Occidente."
 },
 "h102": {
-"content": "Le crociate diedero vita a una nuova forma di vita religiosa: cavalieri che facevano voto di povertà, castità e obbedienza. Gli Ospitalieri nacquero da un ospedale per pellegrini a Gerusalemme e…"
+"content": "Le crociate diedero vita a una nuova forma di vita religiosa: cavalieri che facevano voto di povertà, castità e obbedienza."
 },
 "h103": {
-"content": "Quando nel 1144 cadde la contea crociata di Edessa, papa Eugenio III indisse una nuova crociata, e san Bernardo di Chiaravalle la predicò con straordinaria forza in Francia e in Germania. Il re Luigi…"
+"content": "Quando nel 1144 cadde la contea crociata di Edessa, papa Eugenio III indisse una nuova crociata, e san Bernardo di Chiaravalle la predicò con straordinaria forza in Francia e in Germania."
 },
 "h104": {
-"content": "Nel 1187 il sultano musulmano Saladino distrusse l’esercito del Regno di Gerusalemme ai Corni di Hattin e in ottobre conquistò la Città Santa. L’Occidente rispose con la terza crociata, guidata…"
+"content": "Nel 1187 il sultano musulmano Saladino distrusse l’esercito del Regno di Gerusalemme ai Corni di Hattin e in ottobre conquistò la Città Santa."
 },
 "h105": {
-"content": "La quarta crociata non raggiunse mai la Terra Santa. Gravemente indebitati con Venezia, i crociati attaccarono prima la città cattolica di Zara e furono scomunicati da papa Innocenzo III. Poi…"
+"content": "La quarta crociata non raggiunse mai la Terra Santa. Gravemente indebitati con Venezia, i crociati attaccarono prima la città cattolica di Zara e furono scomunicati da papa Innocenzo III."
 },
 "h106": {
-"content": "Nella Francia meridionale i catari insegnavano che il mondo materiale era malvagio e rifiutavano i sacramenti e la Chiesa. San Domenico predicò tra loro in povertà, ma dopo l’assassinio di un legato…"
+"content": "Nella Francia meridionale i catari insegnavano che il mondo materiale era malvagio e rifiutavano i sacramenti e la Chiesa."
 },
 "h107": {
-"content": "Durante la quinta crociata, mentre l’esercito crociato assediava Damietta, in Egitto, san Francesco d’Assisi attraversò le linee di battaglia con frate Illuminato per predicare il Vangelo al sultano…"
+"content": "Durante la quinta crociata, mentre l’esercito crociato assediava Damietta, in Egitto, san Francesco d’Assisi attraversò le linee di battaglia con frate Illuminato per predicare il Vangelo al sultano al-Kamil."
 },
 "h108": {
-"content": "L’imperatore Federico II aveva fatto voto di partire per la crociata, ma rimandò così a lungo che papa Gregorio IX lo scomunicò. Partì comunque, ancora scomunicato, e invece di combattere negoziò con…"
+"content": "L’imperatore Federico II aveva fatto voto di partire per la crociata, ma rimandò così a lungo che papa Gregorio IX lo scomunicò. Partì comunque, ancora scomunicato, e invece di combattere negoziò con il sultano al-Kamil."
 },
 "h109": {
-"content": "Il re Luigi IX di Francia, uomo di profonda santità personale, guidò la settima crociata in Egitto nel 1248. Dopo un primo successo a Damietta, il suo esercito fu sconfitto a Mansura e il re stesso…"
+"content": "Il re Luigi IX di Francia, uomo di profonda santità personale, guidò la settima crociata in Egitto nel 1248."
 },
 "h110": {
-"content": "Dopo quasi due secoli l’ultima grande roccaforte crociata, Acri, cadde nel maggio 1291 davanti al sultano mamelucco al-Ashraf Khalil dopo un assedio di sei settimane. Templari e Ospitalieri…"
+"content": "Dopo quasi due secoli l’ultima grande roccaforte crociata, Acri, cadde nel maggio 1291 davanti al sultano mamelucco al-Ashraf Khalil dopo un assedio di sei settimane."
 },
 "h111": {
-"content": "Per quasi otto secoli dopo la conquista musulmana del 711, i regni cristiani della Spagna settentrionale avanzarono lentamente verso sud. I papi concessero alla lotta lo status di crociata, e vi…"
+"content": "Per quasi otto secoli dopo la conquista musulmana del 711, i regni cristiani della Spagna settentrionale avanzarono lentamente verso sud."
 },
 "h112": {
-"content": "Venerdì 13 ottobre 1307 il re Filippo IV di Francia, che doveva grandi somme ai templari, fece arrestare tutti i templari di Francia con l’accusa di eresia e blasfemia. Molti confessarono sotto…"
+"content": "Venerdì 13 ottobre 1307 il re Filippo IV di Francia, che doveva grandi somme ai templari, fece arrestare tutti i templari di Francia con l’accusa di eresia e blasfemia."
 },
 "h113": {
-"content": "Nel XIII secolo i papi autorizzarono crociate contro i popoli pagani del Baltico. L’Ordine Teutonico conquistò la Prussia e, con l’Ordine di Livonia, gran parte delle attuali Lettonia ed Estonia…"
+"content": "Nel XIII secolo i papi autorizzarono crociate contro i popoli pagani del Baltico."
 },
 "h114": {
-"content": "Nel 1565 il sultano ottomano Solimano il Magnifico inviò una grande flotta e un esercito contro Malta, tenuta dai cavalieri Ospitalieri sotto il gran maestro Jean de la Valette. Per quasi quattro…"
+"content": "Nel 1565 il sultano ottomano Solimano il Magnifico inviò una grande flotta e un esercito contro Malta, tenuta dai cavalieri Ospitalieri sotto il gran maestro Jean de la Valette."
 },
 "h115": {
-"content": "Nel 1683 un enorme esercito ottomano assediò Vienna, capitale del Sacro Romano Impero. Papa beato Innocenzo XI lavorò instancabilmente per unire i principi cristiani, e il re Giovanni III Sobieski di…"
+"content": "Nel 1683 un enorme esercito ottomano assediò Vienna, capitale del Sacro Romano Impero."
 },
 "h116": {
-"content": "La prima domenica di Quaresima del Grande Giubileo del 2000, papa san Giovanni Paolo II presiedette nella basilica di San Pietro una solenne liturgia per chiedere a Dio perdono dei peccati commessi…"
+"content": "La prima domenica di Quaresima del Grande Giubileo del 2000, papa san Giovanni Paolo II presiedette nella basilica di San Pietro una solenne liturgia per chiedere a Dio perdono dei peccati commessi dai membri della Chiesa nel corso dei secoli."
 },
 "h117": {
-"content": "Nella Northumbria del VII secolo i cristiani formati dai monaci irlandesi e quelli formati nella tradizione romana celebravano la Pasqua in date diverse, tanto che il re e la regina a volte la…"
+"content": "Nella Northumbria del VII secolo i cristiani formati dai monaci irlandesi e quelli formati nella tradizione romana celebravano la Pasqua in date diverse, tanto che il re e la regina a volte la festeggiavano in settimane differenti."
 },
 "h118": {
-"content": "Un secolo dopo la morte di Maometto, gli eserciti omayyadi avevano conquistato il Nordafrica e la Spagna e superato i Pirenei verso la Gallia. Nell’ottobre 732 il capo franco Carlo Martello li…"
+"content": "Un secolo dopo la morte di Maometto, gli eserciti omayyadi avevano conquistato il Nordafrica e la Spagna e superato i Pirenei verso la Gallia."
 },
 "h119": {
-"content": "Nel 966 il duca Mieszko I, sovrano dei Polani, ricevette il battesimo, portando il suo popolo nell’Occidente cristiano. Il suo matrimonio con la principessa cristiana Dobrava di Boemia aiutò a…"
+"content": "Nel 966 il duca Mieszko I, sovrano dei Polani, ricevette il battesimo, portando il suo popolo nell’Occidente cristiano. Il suo matrimonio con la principessa cristiana Dobrava di Boemia aiutò a preparare la strada."
 },
 "h120": {
-"content": "Nel 1595 la maggior parte dei vescovi ortodossi della metropolia di Kiev, nella Confederazione polacco-lituana, inviò rappresentanti a Roma ed entrò in piena comunione con il papa, conservando la…"
+"content": "Nel 1595 la maggior parte dei vescovi ortodossi della metropolia di Kiev, nella Confederazione polacco-lituana, inviò rappresentanti a Roma ed entrò in piena comunione con il papa, conservando la liturgia bizantina, il calendario e il clero sposato."
 },
 "h121": {
-"content": "Il 24 aprile 1646 sessantatré sacerdoti ortodossi della regione dei Carpazi si riunirono nella cappella del castello di Užhorod e professarono la loro fede in comunione con il papa di Roma…"
+"content": "Il 24 aprile 1646 sessantatré sacerdoti ortodossi della regione dei Carpazi si riunirono nella cappella del castello di Užhorod e professarono la loro fede in comunione con il papa di Roma, conservando il rito e le consuetudini bizantine."
 },
 "h122": {
-"content": "Papa Giulio II commissionò a Michelangelo, che si considerava uno scultore, di dipingere la volta della Cappella Sistina. Lavorando sui ponteggi per quattro anni, dipinse più di trecento figure: la…"
+"content": "Papa Giulio II commissionò a Michelangelo, che si considerava uno scultore, di dipingere la volta della Cappella Sistina."
 },
 "h123": {
-"content": "Durante il Terrore della Rivoluzione francese, le sedici carmelitane scalze di Compiègne rifiutarono di abbandonare la vita religiosa. Furono condannate come «fanatiche» e ghigliottinate a Parigi il…"
+"content": "Durante il Terrore della Rivoluzione francese, le sedici carmelitane scalze di Compiègne rifiutarono di abbandonare la vita religiosa. Furono condannate come «fanatiche» e ghigliottinate a Parigi il 17 luglio 1794."
 },
 "h124": {
-"content": "Papa Pio VII aveva stipulato un concordato con Napoleone nel 1801 e aveva perfino assistito alla sua incoronazione nel 1804. Ma quando rifiutò di aderire al blocco di Napoleone contro la Gran…"
+"content": "Papa Pio VII aveva stipulato un concordato con Napoleone nel 1801 e aveva perfino assistito alla sua incoronazione nel 1804."
 },
 "h125": {
-"content": "Il 20 settembre 1870 le truppe italiane aprirono una breccia nelle mura di Roma a Porta Pia, e lo Stato Pontificio, che esisteva da oltre mille anni, ebbe fine. Papa beato Pio IX rifiutò di accettare…"
+"content": "Il 20 settembre 1870 le truppe italiane aprirono una breccia nelle mura di Roma a Porta Pia, e lo Stato Pontificio, che esisteva da oltre mille anni, ebbe fine."
 },
 "h126": {
-"content": "Per secoli le leggi della Chiesa furono disperse in molte raccolte. Papa san Pio X avviò il lavoro di riunirle in un unico codice, e papa Benedetto XV promulgò il primo Codice di Diritto Canonico nel…"
+"content": "Per secoli le leggi della Chiesa furono disperse in molte raccolte. Papa san Pio X avviò il lavoro di riunirle in un unico codice, e papa Benedetto XV promulgò il primo Codice di Diritto Canonico nel 1917."
 },
 "s1": {
-"content": "Figlio di un ricco mercante di stoffe di Assisi, Francesco abbandonò una vita agiata dopo una serie di conversioni, abbracciò la povertà radicale e fondò l’ordine francescano. Predicò ai poveri…"
+"content": "Figlio di un ricco mercante di stoffe di Assisi, Francesco abbandonò una vita agiata dopo una serie di conversioni, abbracciò la povertà radicale e fondò l’ordine francescano."
 },
 "s2": {
-"content": "Monaca carmelitana francese morta di tubercolosi a ventiquattro anni, Teresa è nota per la sua «piccola via»: la convinzione che la santità non sta nelle grandi imprese ma nei piccoli atti d’amore…"
+"content": "Monaca carmelitana francese morta di tubercolosi a ventiquattro anni, Teresa è nota per la sua «piccola via»: la convinzione che la santità non sta nelle grandi imprese ma nei piccoli atti d’amore compiuti con grande fedeltà."
 },
 "s3": {
-"content": "Nato nel Nordafrica, Agostino trascorse la giovinezza inseguendo l’ambizione mondana e la filosofia manichea prima della sua drammatica conversione al cristianesimo nel 386, raccontata nelle…"
+"content": "Nato nel Nordafrica, Agostino trascorse la giovinezza inseguendo l’ambizione mondana e la filosofia manichea prima della sua drammatica conversione al cristianesimo nel 386, raccontata nelle Confessioni."
 },
 "s4": {
-"content": "Frate domenicano italiano e uno dei maggiori filosofi e teologi del Medioevo, Tommaso d’Aquino cercò di conciliare la fede con la filosofia di Aristotele, allora riscoperta. Il suo capolavoro, la…"
+"content": "Frate domenicano italiano e uno dei maggiori filosofi e teologi del Medioevo, Tommaso d’Aquino cercò di conciliare la fede con la filosofia di Aristotele, allora riscoperta."
 },
 "s5": {
-"content": "Monaca carmelitana e mistica spagnola, Teresa riformò il suo ordine per riportarlo a un’osservanza contemplativa più rigorosa, fondando i Carmelitani Scalzi insieme a san Giovanni della Croce. I suoi…"
+"content": "Monaca carmelitana e mistica spagnola, Teresa riformò il suo ordine per riportarlo a un’osservanza contemplativa più rigorosa, fondando i Carmelitani Scalzi insieme a san Giovanni della Croce."
 },
 "s6": {
-"content": "Giovane contadina di Domrémy, Giovanna credette di ricevere visioni che le chiedevano di sostenere Carlo VII e di guidare le truppe francesi durante la guerra dei Cent’anni. Condusse l’esercito a una…"
+"content": "Giovane contadina di Domrémy, Giovanna credette di ricevere visioni che le chiedevano di sostenere Carlo VII e di guidare le truppe francesi durante la guerra dei Cent’anni."
 },
 "s7": {
-"content": "Pescatore di Galilea chiamato da Cristo a essere la «roccia» su cui sarebbe stata edificata la Chiesa, Pietro fu il capo dei dodici apostoli e, secondo la tradizione, il primo vescovo di Roma. Pur…"
+"content": "Pescatore di Galilea chiamato da Cristo a essere la «roccia» su cui sarebbe stata edificata la Chiesa, Pietro fu il capo dei dodici apostoli e, secondo la tradizione, il primo vescovo di Roma."
 },
 "s8": {
-"content": "Un tempo zelante persecutore dei cristiani, noto come Saulo, Paolo fu trasformato dall’incontro con Cristo risorto sulla via di Damasco. Divenne il più grande missionario della Chiesa, fondò comunità…"
+"content": "Un tempo zelante persecutore dei cristiani, noto come Saulo, Paolo fu trasformato dall’incontro con Cristo risorto sulla via di Damasco."
 },
 "s9": {
-"content": "Indicato nel suo Vangelo come «il discepolo che Gesù amava», Giovanni fu tra i primi apostoli chiamati e fu presente alla Trasfigurazione e alla Crocifissione, dove Cristo gli affidò sua madre…"
+"content": "Indicato nel suo Vangelo come «il discepolo che Gesù amava», Giovanni fu tra i primi apostoli chiamati e fu presente alla Trasfigurazione e alla Crocifissione, dove Cristo gli affidò sua madre, Maria."
 },
 "s10": {
-"content": "Liberata da Cristo da una grave afflizione, Maria Maddalena divenne una delle sue seguaci più devote e fu presente alla crocifissione quando molti altri erano fuggiti. Fu la prima testimone della…"
+"content": "Liberata da Cristo da una grave afflizione, Maria Maddalena divenne una delle sue seguaci più devote e fu presente alla crocifissione quando molti altri erano fuggiti."
 },
 "s11": {
-"content": "Sposo di Maria e padre putativo di Gesù, Giuseppe compare nella Scrittura solo attraverso le sue azioni: obbedisce ai messaggi dell’angelo in sogno, protegge la Santa Famiglia nella fuga in Egitto e…"
+"content": "Sposo di Maria e padre putativo di Gesù, Giuseppe compare nella Scrittura solo attraverso le sue azioni: obbedisce ai messaggi dell’angelo in sogno, protegge la Santa Famiglia nella fuga in Egitto e insegna a Gesù il mestiere di falegname."
 },
 "s12": {
-"content": "Pur non essendo nominata nella Scrittura, sant’Anna è onorata fin dalla Chiesa antica, secondo la tradizione, come madre della Vergine Maria e nonna di Gesù. La sua devozione si diffuse ampiamente…"
+"content": "Pur non essendo nominata nella Scrittura, sant’Anna è onorata fin dalla Chiesa antica, secondo la tradizione, come madre della Vergine Maria e nonna di Gesù."
 },
 "s13": {
-"content": "Nato a Norcia, in Italia, Benedetto si ritirò dal mondo da giovane per vivere da eremita prima di fondare il monastero di Montecassino e scrivere la sua celebre Regola, che equilibrava preghiera…"
+"content": "Nato a Norcia, in Italia, Benedetto si ritirò dal mondo da giovane per vivere da eremita prima di fondare il monastero di Montecassino e scrivere la sua celebre Regola, che equilibrava preghiera, lavoro manuale e vita comunitaria sotto il motto ora et labora."
 },
 "s14": {
-"content": "Catturato adolescente nella Britannia romana e ridotto in schiavitù in Irlanda, Patrizio fuggì dopo sei anni, ma tornò in seguito come vescovo missionario, sentendosi chiamato in una visione. Gli si…"
+"content": "Catturato adolescente nella Britannia romana e ridotto in schiavitù in Irlanda, Patrizio fuggì dopo sei anni, ma tornò in seguito come vescovo missionario, sentendosi chiamato in una visione."
 },
 "s15": {
-"content": "Frate francescano nato in Portogallo, celebre per la sua predicazione e la profonda conoscenza della Scrittura, Antonio fu proclamato Dottore della Chiesa per la chiarezza e la forza delle sue…"
+"content": "Frate francescano nato in Portogallo, celebre per la sua predicazione e la profonda conoscenza della Scrittura, Antonio fu proclamato Dottore della Chiesa per la chiarezza e la forza delle sue prediche."
 },
 "s16": {
-"content": "Uno dei dodici apostoli, Giuda Taddeo è tradizionalmente identificato come autore della lettera del Nuovo Testamento che porta il suo nome, e si dice che abbia predicato il Vangelo in Mesopotamia e…"
+"content": "Uno dei dodici apostoli, Giuda Taddeo è tradizionalmente identificato come autore della lettera del Nuovo Testamento che porta il suo nome, e si dice che abbia predicato il Vangelo in Mesopotamia e in Persia prima di esservi martirizzato."
 },
 "s17": {
-"content": "Vescovo in Asia Minore all’inizio del IV secolo, Nicola divenne famoso per la sua generosità segreta, soprattutto per aver procurato la dote a tre sorelle povere gettando oro dalla loro finestra col…"
+"content": "Vescovo in Asia Minore all’inizio del IV secolo, Nicola divenne famoso per la sua generosità segreta, soprattutto per aver procurato la dote a tre sorelle povere gettando oro dalla loro finestra col favore della notte, perché non cadessero nella miseria."
 },
 "s18": {
-"content": "Soldato dell’esercito romano, Giorgio fu martirizzato sotto l’imperatore Diocleziano per essersi rifiutato di rinnegare la fede cristiana; si racconta che sopportò lunghe torture con fermo coraggio…"
+"content": "Soldato dell’esercito romano, Giorgio fu martirizzato sotto l’imperatore Diocleziano per essersi rifiutato di rinnegare la fede cristiana; si racconta che sopportò lunghe torture con fermo coraggio prima di essere giustiziato."
 },
 "s19": {
-"content": "Capitano della guardia imperiale romana, Sebastiano fu scoperto cristiano in segreto e, secondo la tradizione, condannato a essere trafitto dalle frecce e lasciato per morto. Sopravvisse, fu curato…"
+"content": "Capitano della guardia imperiale romana, Sebastiano fu scoperto cristiano in segreto e, secondo la tradizione, condannato a essere trafitto dalle frecce e lasciato per morto."
 },
 "s20": {
-"content": "Madre di sant’Agostino, Monica trascorse decenni a pregare per la conversione del figlio negli anni in cui egli si smarrì nell’ambizione mondana e in credenze eterodosse. La sua pazienza e le sue…"
+"content": "Madre di sant’Agostino, Monica trascorse decenni a pregare per la conversione del figlio negli anni in cui egli si smarrì nell’ambizione mondana e in credenze eterodosse."
 },
 "s21": {
-"content": "Studioso brillante e notoriamente irascibile, Girolamo dedicò gran parte della vita a tradurre la Bibbia dall’ebraico e dal greco in latino, producendo la Vulgata, che rimase il testo biblico di…"
+"content": "Studioso brillante e notoriamente irascibile, Girolamo dedicò gran parte della vita a tradurre la Bibbia dall’ebraico e dal greco in latino, producendo la Vulgata, che rimase il testo biblico di riferimento della Chiesa per oltre mille anni."
 },
 "s22": {
-"content": "Governatore romano acclamato inaspettatamente vescovo di Milano dal popolo quando era ancora un catecumeno non battezzato, Ambrogio divenne uno degli uomini di Chiesa più influenti del suo tempo…"
+"content": "Governatore romano acclamato inaspettatamente vescovo di Milano dal popolo quando era ancora un catecumeno non battezzato, Ambrogio divenne uno degli uomini di Chiesa più influenti del suo tempo, istruendo Agostino e opponendosi con fermezza agli imperatori sulle questioni di autorità della Chiesa."
 },
 "s23": {
-"content": "Soldato spagnolo ferito in battaglia, Ignazio visse una profonda conversione durante una lunga convalescenza e fondò poi la Compagnia di Gesù (i gesuiti) per servire la Chiesa con l’educazione, le…"
+"content": "Soldato spagnolo ferito in battaglia, Ignazio visse una profonda conversione durante una lunga convalescenza e fondò poi la Compagnia di Gesù (i gesuiti) per servire la Chiesa con l’educazione, le missioni e la direzione spirituale."
 },
 "s24": {
-"content": "Compagno vicino a sant’Ignazio di Loyola e uno dei primi gesuiti, Francesco Saverio divenne uno dei missionari cristiani più instancabili della storia, percorrendo l’India, il Sud-Est asiatico e il…"
+"content": "Compagno vicino a sant’Ignazio di Loyola e uno dei primi gesuiti, Francesco Saverio divenne uno dei missionari cristiani più instancabili della storia, percorrendo l’India, il Sud-Est asiatico e il Giappone per predicare il Vangelo e battezzando, si racconta, decine di migliaia di convertiti."
 },
 "s25": {
-"content": "Noto come il Curato d’Ars, dalla piccola parrocchia francese che servì per oltre quarant’anni, Giovanni Maria Vianney ebbe grandi difficoltà negli studi in seminario, eppure divenne uno dei…"
+"content": "Noto come il Curato d’Ars, dalla piccola parrocchia francese che servì per oltre quarant’anni, Giovanni Maria Vianney ebbe grandi difficoltà negli studi in seminario, eppure divenne uno dei confessori più ricercati della storia: si dice che passasse fino a sedici ore al giorno a confessare, mentre pellegrini da tutta Europa accorrevano a vederlo."
 },
 "s26": {
-"content": "Frate cappuccino italiano che portò le piaghe visibili delle stimmate di Cristo per circa cinquant’anni, Padre Pio divenne una delle figure spirituali più ricercate del Novecento, attirando folle…"
+"content": "Frate cappuccino italiano che portò le piaghe visibili delle stimmate di Cristo per circa cinquant’anni, Padre Pio divenne una delle figure spirituali più ricercate del Novecento, attirando folle immense al suo convento di San Giovanni Rotondo."
 },
 "s27": {
-"content": "Frate francescano polacco prigioniero ad Auschwitz, Kolbe si offrì di morire al posto di un compagno di prigionia, marito e padre, scelto per morire di fame come punizione per la fuga di un altro…"
+"content": "Frate francescano polacco prigioniero ad Auschwitz, Kolbe si offrì di morire al posto di un compagno di prigionia, marito e padre, scelto per morire di fame come punizione per la fuga di un altro detenuto."
 },
 "s28": {
-"content": "Religiosa polacca di umili origini e scarsa istruzione, Faustina riferì visioni di Gesù che le chiedeva di diffondere la devozione alla sua Divina Misericordia. Il suo diario spirituale, scritto per…"
+"content": "Religiosa polacca di umili origini e scarsa istruzione, Faustina riferì visioni di Gesù che le chiedeva di diffondere la devozione alla sua Divina Misericordia."
 },
 "s29": {
-"content": "Nato Karol Wojtyła in Polonia, sopravvisse all’occupazione nazista e al regime comunista prima di essere eletto papa nel 1978, il primo papa non italiano da oltre quattro secoli. Il suo pontificato…"
+"content": "Nato Karol Wojtyła in Polonia, sopravvisse all’occupazione nazista e al regime comunista prima di essere eletto papa nel 1978, il primo papa non italiano da oltre quattro secoli."
 },
 "s30": {
-"content": "Nata Anjezë Gonxhe Bojaxhiu nell’attuale Macedonia del Nord, Madre Teresa insegnò per quasi vent’anni prima di sentirsi chiamata a servire «i più poveri tra i poveri» per le strade di Calcutta. Fondò…"
+"content": "Nata Anjezë Gonxhe Bojaxhiu nell’attuale Macedonia del Nord, Madre Teresa insegnò per quasi vent’anni prima di sentirsi chiamata a servire «i più poveri tra i poveri» per le strade di Calcutta."
 },
 "s31": {
-"content": "Sposata giovane a un marito violento e infedele, Rita sopportò diciotto anni di matrimonio fino alla morte di lui, e in seguito perse anche entrambi i figli. Entrò allora in un monastero agostiniano…"
+"content": "Sposata giovane a un marito violento e infedele, Rita sopportò diciotto anni di matrimonio fino alla morte di lui, e in seguito perse anche entrambi i figli."
 },
 "s32": {
-"content": "Bernadette, una ragazza povera e malaticcia di quattordici anni di Lourdes, in Francia, riferì diciotto apparizioni di una «bella signora» che si presentò come l’Immacolata Concezione e le indicò una…"
+"content": "Bernadette, una ragazza povera e malaticcia di quattordici anni di Lourdes, in Francia, riferì diciotto apparizioni di una «bella signora» che si presentò come l’Immacolata Concezione e le indicò una sorgente divenuta famosa per le guarigioni attribuite."
 },
 "s33": {
-"content": "Laica italiana e terziaria domenicana, Caterina visse fin da giovane una profonda unione mistica con Cristo e divenne una voce influente negli affari della Chiesa, celebre soprattutto per aver…"
+"content": "Laica italiana e terziaria domenicana, Caterina visse fin da giovane una profonda unione mistica con Cristo e divenne una voce influente negli affari della Chiesa, celebre soprattutto per aver convinto papa Gregorio XI a riportare il papato da Avignone a Roma."
 },
 "s34": {
-"content": "Ricca vedova episcopaliana con cinque figli, Elizabeth Ann Seton si convertì al cattolicesimo dopo aver conosciuto la fede in Italia, scelta che le costò gran parte della sua posizione sociale e del…"
+"content": "Ricca vedova episcopaliana con cinque figli, Elizabeth Ann Seton si convertì al cattolicesimo dopo aver conosciuto la fede in Italia, scelta che le costò gran parte della sua posizione sociale e del sostegno della famiglia."
 },
 "s35": {
-"content": "Sacerdote spagnolo preoccupato per la diffusione dell’eresia nel sud della Francia, Domenico fondò l’Ordine dei Predicatori, i domenicani, dedito allo studio rigoroso e alla predicazione pubblica in…"
+"content": "Sacerdote spagnolo preoccupato per la diffusione dell’eresia nel sud della Francia, Domenico fondò l’Ordine dei Predicatori, i domenicani, dedito allo studio rigoroso e alla predicazione pubblica in difesa della dottrina cattolica."
 },
 "s36": {
-"content": "Sacerdote francese che aveva conosciuto egli stesso la schiavitù prima dell’ordinazione, Vincenzo de’ Paoli dedicò la vita a organizzare un’assistenza sistematica ai poveri, ai malati e ai bambini…"
+"content": "Sacerdote francese che aveva conosciuto egli stesso la schiavitù prima dell’ordinazione, Vincenzo de’ Paoli dedicò la vita a organizzare un’assistenza sistematica ai poveri, ai malati e ai bambini abbandonati, fondando la Congregazione della Missione e, con santa Luisa de Marillac, le Figlie della Carità."
 },
 "s37": {
-"content": "Nata Isabel Flores de Oliva a Lima, in Perù, Rosa visse una vita di intensa penitenza e preghiera mantenendo la famiglia con il ricamo e il giardinaggio, resistendo alle pressioni per sposarsi per…"
+"content": "Nata Isabel Flores de Oliva a Lima, in Perù, Rosa visse una vita di intensa penitenza e preghiera mantenendo la famiglia con il ricamo e il giardinaggio, resistendo alle pressioni per sposarsi per consacrare la vita a Cristo."
 },
 "s38": {
-"content": "Nato a Lima da un nobile spagnolo e da una donna nera liberata, Martino subì discriminazioni per le sue origini miste, ma fu ammesso nell’ordine domenicano, dove servì come fratello laico curando i…"
+"content": "Nato a Lima da un nobile spagnolo e da una donna nera liberata, Martino subì discriminazioni per le sue origini miste, ma fu ammesso nell’ordine domenicano, dove servì come fratello laico curando i malati, i poveri e persino gli animali."
 },
 "s39": {
-"content": "Nata da padre mohawk e madre algonchina cristiana in quello che oggi è lo Stato di New York, Kateri sopravvisse da bambina al vaiolo, che la lasciò parzialmente cieca e segnata da cicatrici. Si…"
+"content": "Nata da padre mohawk e madre algonchina cristiana in quello che oggi è lo Stato di New York, Kateri sopravvisse da bambina al vaiolo, che la lasciò parzialmente cieca e segnata da cicatrici."
 },
 "s40": {
-"content": "Chiamato nella Scrittura «uno dei primi principi» e grande protettore che combatte le forze del male, Michele compare nel libro di Daniele, nella lettera di Giuda e nell’Apocalisse, dove guida le…"
+"content": "Chiamato nella Scrittura «uno dei primi principi» e grande protettore che combatte le forze del male, Michele compare nel libro di Daniele, nella lettera di Giuda e nell’Apocalisse, dove guida le schiere celesti contro il drago."
 },
 "s41": {
-"content": "Giovane cristiana di Siracusa, in Sicilia, Lucia aveva consacrato la sua verginità a Dio e usò la dote per aiutare i poveri, rifiutando un matrimonio combinato. Denunciata come cristiana durante la…"
+"content": "Giovane cristiana di Siracusa, in Sicilia, Lucia aveva consacrato la sua verginità a Dio e usò la dote per aiutare i poveri, rifiutando un matrimonio combinato."
 },
 "s42": {
-"content": "Ragazza di dodici o tredici anni di una famiglia nobile romana, Agnese fu martirizzata durante la persecuzione di Diocleziano per aver rifiutato il matrimonio e restare consacrata a Cristo. I…"
+"content": "Ragazza di dodici o tredici anni di una famiglia nobile romana, Agnese fu martirizzata durante la persecuzione di Diocleziano per aver rifiutato il matrimonio e restare consacrata a Cristo."
 },
 "s43": {
-"content": "Giovane nobile romana, Cecilia è onorata dalla tradizione come vergine martire che convertì al cristianesimo il marito e il cognato prima che tutti e tre fossero messi a morte per la fede. Una…"
+"content": "Giovane nobile romana, Cecilia è onorata dalla tradizione come vergine martire che convertì al cristianesimo il marito e il cognato prima che tutti e tre fossero messi a morte per la fede."
 },
 "s44": {
-"content": "Poco si sa con certezza della vita di Cristoforo oltre a un’antica tradizione sul suo martirio, ma un’amata leggenda medievale parla di un gigante che portava i viaggiatori attraverso un fiume…"
+"content": "Poco si sa con certezza della vita di Cristoforo oltre a un’antica tradizione sul suo martirio, ma un’amata leggenda medievale parla di un gigante che portava i viaggiatori attraverso un fiume pericoloso e un giorno portò senza saperlo il Bambino Gesù, divenuto incredibilmente pesante del peso del mondo."
 },
 "s45": {
-"content": "Sacerdote romano (o forse vescovo) martirizzato sotto l’imperatore Claudio II, di Valentino si sa con certezza poco oltre la sua morte per la fede. Una leggenda medievale successiva lo associò alla…"
+"content": "Sacerdote romano (o forse vescovo) martirizzato sotto l’imperatore Claudio II, di Valentino si sa con certezza poco oltre la sua morte per la fede."
 },
 "s46": {
-"content": "Medico divenuto vescovo di Sebaste, in Armenia, Biagio fu martirizzato sotto l’imperatore Licinio dopo essere stato scoperto nascosto in una grotta durante una persecuzione. La tradizione narra che…"
+"content": "Medico divenuto vescovo di Sebaste, in Armenia, Biagio fu martirizzato sotto l’imperatore Licinio dopo essere stato scoperto nascosto in una grotta durante una persecuzione."
 },
 "s47": {
-"content": "Secondo la tradizione, Barbara era una giovane rinchiusa dal padre pagano in una torre per tenerla lontana dai pretendenti e dal mondo, ma si convertì segretamente al cristianesimo e fece aprire…"
+"content": "Secondo la tradizione, Barbara era una giovane rinchiusa dal padre pagano in una torre per tenerla lontana dai pretendenti e dal mondo, ma si convertì segretamente al cristianesimo e fece aprire nella torre una terza finestra in onore della Trinità."
 },
 "s48": {
-"content": "Spesso chiamato padre del monachesimo, Antonio vendette i suoi beni da giovane in Egitto e si ritirò nel deserto per vivere di preghiera solitaria e disciplina ascetica, affrontando, secondo la…"
+"content": "Spesso chiamato padre del monachesimo, Antonio vendette i suoi beni da giovane in Egitto e si ritirò nel deserto per vivere di preghiera solitaria e disciplina ascetica, affrontando, secondo la tradizione, feroci tentazioni spirituali e demoniache."
 },
 "s49": {
-"content": "Pediatra, moglie e madre italiana, Gianna scoprì un tumore all’utero durante la quarta gravidanza e rifiutò le cure che avrebbero posto fine alla vita del figlio non ancora nato, scegliendo invece un…"
+"content": "Pediatra, moglie e madre italiana, Gianna scoprì un tumore all’utero durante la quarta gravidanza e rifiutò le cure che avrebbero posto fine alla vita del figlio non ancora nato, scegliendo invece un intervento che metteva a rischio la sua."
 },
 "s50": {
-"content": "Fratello laico gracile e poco istruito della Congregazione di Santa Croce a Montréal, fratel André servì per decenni come portinaio, indirizzando sempre i malati e gli afflitti alla preghiera a san…"
+"content": "Fratello laico gracile e poco istruito della Congregazione di Santa Croce a Montréal, fratel André servì per decenni come portinaio, indirizzando sempre i malati e gli afflitti alla preghiera a san Giuseppe, di cui era profondamente devoto."
 },
 "s51": {
-"content": "Sacerdote belga della congregazione dei Sacri Cuori, Damiano si offrì per servire una colonia di lebbrosi esiliati sull’isola di Molokai, nelle Hawaii, dove i malati erano lasciati quasi senza cure…"
+"content": "Sacerdote belga della congregazione dei Sacri Cuori, Damiano si offrì per servire una colonia di lebbrosi esiliati sull’isola di Molokai, nelle Hawaii, dove i malati erano lasciati quasi senza cure mediche né sostegno spirituale."
 },
 "s52": {
-"content": "Nata in Sudan, Bakhita fu rapita da bambina e venduta come schiava, subendo anni di trattamenti brutali finché una famiglia italiana la portò in Europa, dove conobbe la fede cattolica e, infine, la…"
+"content": "Nata in Sudan, Bakhita fu rapita da bambina e venduta come schiava, subendo anni di trattamenti brutali finché una famiglia italiana la portò in Europa, dove conobbe la fede cattolica e, infine, la libertà secondo la legge italiana."
 },
 "s53": {
-"content": "Religiosa italiana fondatrice delle Missionarie del Sacro Cuore, la Cabrini fu inviata da papa Leone XIII a servire gli emigrati italiani negli Stati Uniti invece di realizzare il suo desiderio…"
+"content": "Religiosa italiana fondatrice delle Missionarie del Sacro Cuore, la Cabrini fu inviata da papa Leone XIII a servire gli emigrati italiani negli Stati Uniti invece di realizzare il suo desiderio originario di missione in Cina."
 },
 "s54": {
-"content": "Sacerdote italiano cresciuto nella povertà, Giovanni Bosco dedicò la vita alla cura e all’educazione dei ragazzi poveri e a rischio nella Torino industriale, sviluppando un «sistema preventivo» di…"
+"content": "Sacerdote italiano cresciuto nella povertà, Giovanni Bosco dedicò la vita alla cura e all’educazione dei ragazzi poveri e a rischio nella Torino industriale, sviluppando un «sistema preventivo» di educazione fondato su ragione, religione e amorevolezza anziché sulla punizione."
 },
 "s55": {
-"content": "Nobile svedese, moglie e madre di otto figli, Brigida ebbe visioni della Passione di Cristo dopo la morte del marito e fondò poi l’ordine delle brigidine, di monache e monaci. Trascorse gran parte…"
+"content": "Nobile svedese, moglie e madre di otto figli, Brigida ebbe visioni della Passione di Cristo dopo la morte del marito e fondò poi l’ordine delle brigidine, di monache e monaci."
 },
 "s56": {
-"content": "Badessa benedettina tedesca, Ildegarda fu anche teologa, compositrice, naturalista e corrispondente di papi e imperatori, una vastità di sapere straordinaria per una donna medievale, in gran parte…"
+"content": "Badessa benedettina tedesca, Ildegarda fu anche teologa, compositrice, naturalista e corrispondente di papi e imperatori, una vastità di sapere straordinaria per una donna medievale, in gran parte autodidatta nel suo monastero."
 },
 "s57": {
-"content": "Conosciuto come l’«apostolo di Roma» e celebre per il suo umorismo e il suo calore, Filippo Neri passò decenni a riportare alla fede giovani romani smarriti attraverso l’amicizia, incontri di…"
+"content": "Conosciuto come l’«apostolo di Roma» e celebre per il suo umorismo e il suo calore, Filippo Neri passò decenni a riportare alla fede giovani romani smarriti attraverso l’amicizia, incontri di preghiera informali e opere di carità piuttosto che con una predicazione severa."
 },
 "s58": {
-"content": "Nipote di papa Pio IV, creato cardinale e arcivescovo di Milano quando aveva poco più di vent’anni, Carlo Borromeo divenne uno degli attuatori più efficaci delle riforme del Concilio di Trento: fondò…"
+"content": "Nipote di papa Pio IV, creato cardinale e arcivescovo di Milano quando aveva poco più di vent’anni, Carlo Borromeo divenne uno degli attuatori più efficaci delle riforme del Concilio di Trento: fondò seminari, visitò personalmente le parrocchie e assistette i malati durante una grave peste a Milano a grande rischio personale."
 },
 "s59": {
-"content": "Gesuita spagnolo che esercitò il ministero per quattro decenni nella città portuale di Cartagena, nell’attuale Colombia, Pietro Claver andava incontro agli africani ridotti in schiavitù che…"
+"content": "Gesuita spagnolo che esercitò il ministero per quattro decenni nella città portuale di Cartagena, nell’attuale Colombia, Pietro Claver andava incontro agli africani ridotti in schiavitù che arrivavano a migliaia dalle orribili condizioni delle navi negriere, offrendo loro cibo, cure mediche e istruzione nella fede, e definendosi «schiavo degli schiavi per sempre»."
 },
 "s60": {
-"content": "Avvocato italiano che lasciò una brillante carriera forense per il sacerdozio, Alfonso fondò la congregazione dei redentoristi per predicare missioni ai poveri delle campagne e scrisse ampiamente di…"
+"content": "Avvocato italiano che lasciò una brillante carriera forense per il sacerdozio, Alfonso fondò la congregazione dei redentoristi per predicare missioni ai poveri delle campagne e scrisse ampiamente di teologia morale, cercando una via equilibrata tra l’eccessiva severità e il lassismo in confessionale."
 },
 "s61": {
-"content": "Contadino spagnolo che lavorò per tutta la vita i campi vicino a Madrid, Isidoro era noto per alzarsi presto per andare a Messa prima del lavoro e per la sua generosità verso i poveri, anche quando…"
+"content": "Contadino spagnolo che lavorò per tutta la vita i campi vicino a Madrid, Isidoro era noto per alzarsi presto per andare a Messa prima del lavoro e per la sua generosità verso i poveri, anche quando significava condividere le scarse provviste della propria famiglia."
 },
 "s62": {
-"content": "Laica italiana che lavorò come domestica nella stessa casa di Lucca per quasi cinquant’anni, Zita era nota per la sua umiltà, per la generosità verso i poveri con il suo piccolo salario e per la sua…"
+"content": "Laica italiana che lavorò come domestica nella stessa casa di Lucca per quasi cinquant’anni, Zita era nota per la sua umiltà, per la generosità verso i poveri con il suo piccolo salario e per la sua preghiera silenziosa e costante in mezzo a un lavoro quotidiano impegnativo."
 },
 "s63": {
-"content": "Figlio di Zaccaria ed Elisabetta e parente di Gesù, Giovanni predicò la conversione nel deserto della Giudea e battezzò folle nel fiume Giordano. Indicò Gesù come l’Agnello di Dio che toglie il…"
+"content": "Figlio di Zaccaria ed Elisabetta e parente di Gesù, Giovanni predicò la conversione nel deserto della Giudea e battezzò folle nel fiume Giordano."
 },
 "s64": {
-"content": "Secondo un’antica tradizione conservata nel Protovangelo di Giacomo, del II secolo, Gioacchino fu lo sposo di sant’Anna e il padre della Vergine Maria. Si dice che la coppia rimase a lungo senza…"
+"content": "Secondo un’antica tradizione conservata nel Protovangelo di Giacomo, del II secolo, Gioacchino fu lo sposo di sant’Anna e il padre della Vergine Maria."
 },
 "s65": {
-"content": "Uno dei sette diaconi scelti dagli apostoli per servire la comunità di Gerusalemme, Stefano era pieno di grazia e di potenza e predicava con coraggio. Accusato di bestemmia davanti al Sinedrio…"
+"content": "Uno dei sette diaconi scelti dagli apostoli per servire la comunità di Gerusalemme, Stefano era pieno di grazia e di potenza e predicava con coraggio."
 },
 "s66": {
-"content": "Pescatore di Betsaida e fratello di Simon Pietro, Andrea fu dapprima discepolo di Giovanni Battista. Fu tra i primi chiamati da Gesù e condusse il fratello a incontrare il Signore. I cristiani…"
+"content": "Pescatore di Betsaida e fratello di Simon Pietro, Andrea fu dapprima discepolo di Giovanni Battista. Fu tra i primi chiamati da Gesù e condusse il fratello a incontrare il Signore."
 },
 "s67": {
-"content": "Figlio di Zebedeo e fratello dell’apostolo Giovanni, Giacomo fu uno dei tre discepoli più vicini a Gesù, presente alla Trasfigurazione e nell’orto del Getsemani. Gesù soprannominò i due fratelli…"
+"content": "Figlio di Zebedeo e fratello dell’apostolo Giovanni, Giacomo fu uno dei tre discepoli più vicini a Gesù, presente alla Trasfigurazione e nell’orto del Getsemani. Gesù soprannominò i due fratelli «figli del tuono»."
 },
 "s68": {
-"content": "Ricordato come «Tommaso l’incredulo» per essersi rifiutato di credere nella Risurrezione finché non avesse toccato le piaghe di Cristo, Tommaso fece anche una delle più chiare professioni di fede dei…"
+"content": "Ricordato come «Tommaso l’incredulo» per essersi rifiutato di credere nella Risurrezione finché non avesse toccato le piaghe di Cristo, Tommaso fece anche una delle più chiare professioni di fede dei Vangeli vedendo il Signore risorto: «Mio Signore e mio Dio!»."
 },
 "s69": {
-"content": "Bartolomeo è di solito identificato con Natanaele, che Gesù lodò come un israelita senza falsità quando Filippo lo condusse dal Signore. Poco altro dice di lui la Scrittura.\n\nLa tradizione narra che…"
+"content": "Bartolomeo è di solito identificato con Natanaele, che Gesù lodò come un israelita senza falsità quando Filippo lo condusse dal Signore. Poco altro dice di lui la Scrittura."
 },
 "s70": {
-"content": "Esattore delle tasse a Cafarnao, mestiere disprezzato dai suoi connazionali, Matteo lasciò subito il banco delle imposte quando Gesù gli disse «Seguimi», e poi offrì un banchetto a Gesù con altri…"
+"content": "Esattore delle tasse a Cafarnao, mestiere disprezzato dai suoi connazionali, Matteo lasciò subito il banco delle imposte quando Gesù gli disse «Seguimi», e poi offrì un banchetto a Gesù con altri pubblicani e peccatori."
 },
 "s71": {
-"content": "Marco, chiamato anche Giovanni Marco, accompagnò Paolo e Barnaba nel primo viaggio missionario e fu poi un compagno vicino di Pietro a Roma. Un’antica tradizione afferma che il suo Vangelo, il più…"
+"content": "Marco, chiamato anche Giovanni Marco, accompagnò Paolo e Barnaba nel primo viaggio missionario e fu poi un compagno vicino di Pietro a Roma."
 },
 "s72": {
-"content": "Medico pagano di origine e compagno di san Paolo, Luca scrisse il Vangelo che porta il suo nome e gli Atti degli Apostoli. Il suo Vangelo conserva molti passi amati che non si trovano altrove, come…"
+"content": "Medico pagano di origine e compagno di san Paolo, Luca scrisse il Vangelo che porta il suo nome e gli Atti degli Apostoli."
 },
 "s73": {
-"content": "Levita di Cipro, Barnaba vendette un campo e ne consegnò il ricavato agli apostoli, che lo chiamarono Barnaba, «figlio dell’esortazione». Si fece garante del neoconvertito Saulo quando i cristiani di…"
+"content": "Levita di Cipro, Barnaba vendette un campo e ne consegnò il ricavato agli apostoli, che lo chiamarono Barnaba, «figlio dell’esortazione»."
 },
 "s74": {
-"content": "Terzo vescovo di Antiochia, Ignazio fu arrestato e condotto a Roma per essere gettato alle belve nel Colosseo. Durante il viaggio scrisse sette lettere a comunità cristiane che sono tra le fonti più…"
+"content": "Terzo vescovo di Antiochia, Ignazio fu arrestato e condotto a Roma per essere gettato alle belve nel Colosseo."
 },
 "s75": {
-"content": "Vescovo di Smirne e discepolo di san Giovanni apostolo, Policarpo fu un legame vivente tra gli apostoli e le generazioni successive. Sant’Ireneo ricordava di averlo sentito raccontare i suoi colloqui…"
+"content": "Vescovo di Smirne e discepolo di san Giovanni apostolo, Policarpo fu un legame vivente tra gli apostoli e le generazioni successive. Sant’Ireneo ricordava di averlo sentito raccontare i suoi colloqui con Giovanni."
 },
 "s76": {
-"content": "Filosofo della Samaria che cercò nello stoicismo, in Aristotele e in Platone prima di trovare nel cristianesimo quella che chiamò «l’unica filosofia sicura e utile». Aprì una scuola a Roma e scrisse…"
+"content": "Filosofo della Samaria che cercò nello stoicismo, in Aristotele e in Platone prima di trovare nel cristianesimo quella che chiamò «l’unica filosofia sicura e utile»."
 },
 "s77": {
-"content": "Nato in Asia Minore, Ireneo ascoltò da giovane la predicazione di san Policarpo e divenne poi vescovo di Lione, in Gallia. La sua grande opera Contro le eresie confutò le sette gnostiche appellandosi…"
+"content": "Nato in Asia Minore, Ireneo ascoltò da giovane la predicazione di san Policarpo e divenne poi vescovo di Lione, in Gallia."
 },
 "s78": {
-"content": "Perpetua, giovane nobile che allattava il figlioletto, e Felicita, una schiava che partorì in carcere pochi giorni prima di morire, erano catecumene arrestate a Cartagine sotto l’imperatore Settimio…"
+"content": "Perpetua, giovane nobile che allattava il figlioletto, e Felicita, una schiava che partorì in carcere pochi giorni prima di morire, erano catecumene arrestate a Cartagine sotto l’imperatore Settimio Severo."
 },
 "s79": {
-"content": "Giovane siciliana di nobile nascita consacrata a Dio, Agata respinse le avances di un funzionario romano durante la persecuzione di Decio. Fu torturata, anche con l’asportazione dei seni, e morì in…"
+"content": "Giovane siciliana di nobile nascita consacrata a Dio, Agata respinse le avances di un funzionario romano durante la persecuzione di Decio. Fu torturata, anche con l’asportazione dei seni, e morì in carcere a Catania."
 },
 "s80": {
-"content": "Uno dei sette diaconi di Roma, Lorenzo era responsabile del tesoro della Chiesa e della cura dei poveri. Quando il prefetto pretese le ricchezze della Chiesa, Lorenzo radunò i poveri, i malati e le…"
+"content": "Uno dei sette diaconi di Roma, Lorenzo era responsabile del tesoro della Chiesa e della cura dei poveri."
 },
 "s81": {
-"content": "Ricco avvocato e maestro di retorica convertitosi in età matura, Cipriano divenne poco dopo vescovo di Cartagine. Guidò la sua Chiesa nella persecuzione di Decio e in una peste devastante, e scrisse…"
+"content": "Ricco avvocato e maestro di retorica convertitosi in età matura, Cipriano divenne poco dopo vescovo di Cartagine."
 },
 "s82": {
-"content": "Madre dell’imperatore Costantino, Elena divenne cristiana in età avanzata. Ormai quasi ottantenne fece un pellegrinaggio in Terra Santa, dove fondò chiese a Betlemme e sul Monte degli Ulivi.\n\nLa…"
+"content": "Madre dell’imperatore Costantino, Elena divenne cristiana in età avanzata. Ormai quasi ottantenne fece un pellegrinaggio in Terra Santa, dove fondò chiese a Betlemme e sul Monte degli Ulivi."
 },
 "s83": {
-"content": "Da giovane diacono Atanasio partecipò al Concilio di Nicea e, come vescovo di Alessandria, passò il resto della vita a difenderne l’insegnamento che Cristo è veramente Dio. Fu esiliato cinque volte…"
+"content": "Da giovane diacono Atanasio partecipò al Concilio di Nicea e, come vescovo di Alessandria, passò il resto della vita a difenderne l’insegnamento che Cristo è veramente Dio."
 },
 "s84": {
-"content": "Diacono di Nisibi, in Mesopotamia, Efrem scrisse centinaia di inni e poemi per insegnare la fede, guadagnandosi il titolo di «Arpa dello Spirito Santo». Si servì di cori femminili per cantare i suoi…"
+"content": "Diacono di Nisibi, in Mesopotamia, Efrem scrisse centinaia di inni e poemi per insegnare la fede, guadagnandosi il titolo di «Arpa dello Spirito Santo»."
 },
 "s85": {
-"content": "Soldato romano della Pannonia, Martino incontrò alle porte di Amiens un mendicante intirizzito, tagliò in due con la spada il suo mantello militare e gliene diede metà. Quella notte sognò Cristo che…"
+"content": "Soldato romano della Pannonia, Martino incontrò alle porte di Amiens un mendicante intirizzito, tagliò in due con la spada il suo mantello militare e gliene diede metà."
 },
 "s86": {
-"content": "Uno dei tre Padri cappadoci, Basilio fu vescovo di Cesarea e grande difensore della fede di Nicea, specialmente della divinità dello Spirito Santo. La sua Regola plasmò il monachesimo orientale, e…"
+"content": "Uno dei tre Padri cappadoci, Basilio fu vescovo di Cesarea e grande difensore della fede di Nicea, specialmente della divinità dello Spirito Santo."
 },
 "s87": {
-"content": "Chiamato in Oriente «il Teologo», Gregorio fu un poeta e predicatore che amava la solitudine ma fu più volte trascinato nel governo della Chiesa. Come vescovo di Costantinopoli predicò cinque…"
+"content": "Chiamato in Oriente «il Teologo», Gregorio fu un poeta e predicatore che amava la solitudine ma fu più volte trascinato nel governo della Chiesa."
 },
 "s88": {
-"content": "Predicatore così dotato da essere chiamato più tardi Crisostomo, «bocca d’oro», Giovanni fu sacerdote ad Antiochia prima di diventare arcivescovo di Costantinopoli. Le sue omelie sulla Scrittura…"
+"content": "Predicatore così dotato da essere chiamato più tardi Crisostomo, «bocca d’oro», Giovanni fu sacerdote ad Antiochia prima di diventare arcivescovo di Costantinopoli."
 },
 "s89": {
-"content": "Patriarca di Alessandria, Cirillo guidò la difesa dell’unità della persona di Cristo contro Nestorio, che negava che Maria potesse essere chiamata a ragione Theotokos, «Madre di Dio». Presiedette il…"
+"content": "Patriarca di Alessandria, Cirillo guidò la difesa dell’unità della persona di Cristo contro Nestorio, che negava che Maria potesse essere chiamata a ragione Theotokos, «Madre di Dio»."
 },
 "s90": {
-"content": "Papa dal 440 al 461, Leone fu uno dei papi più importanti dell’antichità. Il suo Tomo, lettera che esponeva la dottrina delle due nature di Cristo in una sola persona, fu acclamato al Concilio di…"
+"content": "Papa dal 440 al 461, Leone fu uno dei papi più importanti dell’antichità."
 },
 "s91": {
-"content": "Consacrata a Dio fin da bambina, Genoveffa visse a Parigi una vita di preghiera e digiuno. Quando nel 451 l’esercito di Attila si avvicinava, esortò il popolo a pregare anziché fuggire, e la città fu…"
+"content": "Consacrata a Dio fin da bambina, Genoveffa visse a Parigi una vita di preghiera e digiuno. Quando nel 451 l’esercito di Attila si avvicinava, esortò il popolo a pregare anziché fuggire, e la città fu risparmiata."
 },
 "s92": {
-"content": "Una dei tre patroni d’Irlanda insieme a Patrizio e Columba, Brigida fondò a Kildare un monastero doppio che divenne un grande centro di sapere e di arte. Innumerevoli racconti celebrano la sua…"
+"content": "Una dei tre patroni d’Irlanda insieme a Patrizio e Columba, Brigida fondò a Kildare un monastero doppio che divenne un grande centro di sapere e di arte."
 },
 "s93": {
-"content": "Sorella gemella di san Benedetto, Scolastica guidava una comunità di donne consacrate vicino a Montecassino. San Gregorio Magno racconta che, nel loro ultimo incontro, chiese a Benedetto di restare a…"
+"content": "Sorella gemella di san Benedetto, Scolastica guidava una comunità di donne consacrate vicino a Montecassino."
 },
 "s94": {
-"content": "Monaco irlandese di stirpe regale, Columba (Colmcille) fondò monasteri in tutta l’Irlanda prima di partire per la Scozia verso il 563, forse in penitenza per una contesa finita in battaglia. Fondò il…"
+"content": "Monaco irlandese di stirpe regale, Columba (Colmcille) fondò monasteri in tutta l’Irlanda prima di partire per la Scozia verso il 563, forse in penitenza per una contesa finita in battaglia."
 },
 "s95": {
-"content": "Prefetto romano divenuto monaco, Gregorio fu eletto papa nel 590 in piena peste e guerra. Organizzò i soccorsi contro la fame, negoziò con i Longobardi e nel 597 inviò sant’Agostino di Canterbury e…"
+"content": "Prefetto romano divenuto monaco, Gregorio fu eletto papa nel 590 in piena peste e guerra."
 },
 "s96": {
-"content": "Arcivescovo di Siviglia per oltre trent’anni, Isidoro si adoperò per convertire i Visigoti dall’arianesimo e rafforzare la Chiesa in Spagna. Le sue Etimologie, enciclopedia del sapere del suo tempo…"
+"content": "Arcivescovo di Siviglia per oltre trent’anni, Isidoro si adoperò per convertire i Visigoti dall’arianesimo e rafforzare la Chiesa in Spagna."
 },
 "s97": {
-"content": "Secondo la tradizione, Dinfna era figlia di un re irlandese pagano e di una madre cristiana. Dopo la morte della madre, il padre, sconvolto dal dolore, volle sposarla, ed ella fuggì a Geel…"
+"content": "Secondo la tradizione, Dinfna era figlia di un re irlandese pagano e di una madre cristiana."
 },
 "s98": {
-"content": "Affidato al monastero di Wearmouth-Jarrow a sette anni, Beda vi trascorse tutta la vita studiando, insegnando e scrivendo. La sua Storia ecclesiastica del popolo inglese gli valse il titolo di «padre…"
+"content": "Affidato al monastero di Wearmouth-Jarrow a sette anni, Beda vi trascorse tutta la vita studiando, insegnando e scrivendo."
 },
 "s99": {
-"content": "Monaco benedettino inglese di nome Winfrid, Bonifacio fu inviato dal papa a evangelizzare i popoli germanici. Secondo un celebre racconto, abbatté la quercia sacra di Thor a Geismar, e poiché non gli…"
+"content": "Monaco benedettino inglese di nome Winfrid, Bonifacio fu inviato dal papa a evangelizzare i popoli germanici."
 },
 "s100": {
-"content": "Fratelli di Tessalonica, Cirillo e Metodio furono inviati nell’863 a evangelizzare i popoli slavi della Moravia. Crearono un alfabeto per la lingua slava, tradussero la Scrittura e la liturgia e…"
+"content": "Fratelli di Tessalonica, Cirillo e Metodio furono inviati nell’863 a evangelizzare i popoli slavi della Moravia."
 },
 "s101": {
-"content": "Duca di Boemia, Venceslao fu educato nella fede cristiana dalla nonna santa Ludmilla. Governò con giustizia e fu noto per la sua carità verso i poveri, le vedove e i prigionieri.\n\nFu assassinato dal…"
+"content": "Duca di Boemia, Venceslao fu educato nella fede cristiana dalla nonna santa Ludmilla. Governò con giustizia e fu noto per la sua carità verso i poveri, le vedove e i prigionieri."
 },
 "s102": {
-"content": "Rinomato maestro della scuola cattedrale di Reims, Bruno lasciò la carriera e nel 1084, con sei compagni, si ritirò sulle montagne vicino a Grenoble. Lì fondò la Grande Certosa e l’ordine dei…"
+"content": "Rinomato maestro della scuola cattedrale di Reims, Bruno lasciò la carriera e nel 1084, con sei compagni, si ritirò sulle montagne vicino a Grenoble."
 },
 "s103": {
-"content": "Principessa inglese cresciuta in esilio in Ungheria, Margherita sposò il re Malcolm III di Scozia. Allevò otto figli, riformò le pratiche della Chiesa in Scozia, fondò chiese e restaurò il monastero…"
+"content": "Principessa inglese cresciuta in esilio in Ungheria, Margherita sposò il re Malcolm III di Scozia. Allevò otto figli, riformò le pratiche della Chiesa in Scozia, fondò chiese e restaurò il monastero di Iona."
 },
 "s104": {
-"content": "Italiano divenuto abate del Bec, in Normandia, e poi arcivescovo di Canterbury, Anselmo è chiamato «padre della scolastica». Descriveva la teologia come «la fede che cerca di comprendere».\n\nIl suo…"
+"content": "Italiano divenuto abate del Bec, in Normandia, e poi arcivescovo di Canterbury, Anselmo è chiamato «padre della scolastica». Descriveva la teologia come «la fede che cerca di comprendere»."
 },
 "s105": {
-"content": "Chierico mondano della corte imperiale, Norberto si convertì dopo essere stato disarcionato durante un temporale. Divenne predicatore itinerante e nel 1120 fondò i Canonici regolari di Prémontré (i…"
+"content": "Chierico mondano della corte imperiale, Norberto si convertì dopo essere stato disarcionato durante un temporale."
 },
 "s106": {
-"content": "Bernardo entrò nel nuovo monastero di Cîteaux con una trentina di parenti e amici, e a 25 anni fu mandato a fondare Chiaravalle. Divenne l’uomo di Chiesa più influente del suo tempo, consigliere di…"
+"content": "Bernardo entrò nel nuovo monastero di Cîteaux con una trentina di parenti e amici, e a 25 anni fu mandato a fondare Chiaravalle."
 },
 "s107": {
-"content": "Cancelliere d’Inghilterra e amico intimo del re Enrico II, Tommaso fu nominato arcivescovo di Canterbury nel 1162. Con grande disappunto del re, divenne un fermo difensore dei diritti della Chiesa e…"
+"content": "Cancelliere d’Inghilterra e amico intimo del re Enrico II, Tommaso fu nominato arcivescovo di Canterbury nel 1162. Con grande disappunto del re, divenne un fermo difensore dei diritti della Chiesa e visse austeramente."
 },
 "s108": {
-"content": "Ispirata dalla predicazione di san Francesco, Chiara lasciò a diciotto anni la sua nobile famiglia per abbracciare la povertà. Fondò l’Ordine delle Povere Dame, oggi le clarisse, a San Damiano, e lo…"
+"content": "Ispirata dalla predicazione di san Francesco, Chiara lasciò a diciotto anni la sua nobile famiglia per abbracciare la povertà."
 },
 "s109": {
-"content": "Principessa ungherese sposata a Ludovico di Turingia, Elisabetta usò la sua posizione per servire i poveri, distribuendo pane e costruendo un ospedale. Una celebre leggenda narra che il pane che…"
+"content": "Principessa ungherese sposata a Ludovico di Turingia, Elisabetta usò la sua posizione per servire i poveri, distribuendo pane e costruendo un ospedale."
 },
 "s110": {
-"content": "Re di Francia dal 1226, Luigi fu noto per la sua giustizia, la sua pietà personale e la cura dei poveri, spesso sfamando mendicanti alla propria tavola. Fece costruire la Sainte-Chapelle a Parigi per…"
+"content": "Re di Francia dal 1226, Luigi fu noto per la sua giustizia, la sua pietà personale e la cura dei poveri, spesso sfamando mendicanti alla propria tavola."
 },
 "s111": {
-"content": "Teologo dell’Università di Parigi accanto all’amico Tommaso d’Aquino, Bonaventura fu eletto ministro generale dei francescani nel 1257 e guidò l’ordine in un periodo difficile. Il suo Itinerario…"
+"content": "Teologo dell’Università di Parigi accanto all’amico Tommaso d’Aquino, Bonaventura fu eletto ministro generale dei francescani nel 1257 e guidò l’ordine in un periodo difficile."
 },
 "s112": {
-"content": "Domenicano tedesco, Alberto scrisse su quasi ogni campo del sapere: teologia, filosofia, botanica, zoologia, astronomia e chimica. Fu tra i primi studiosi medievali a padroneggiare Aristotele e fu…"
+"content": "Domenicano tedesco, Alberto scrisse su quasi ogni campo del sapere: teologia, filosofia, botanica, zoologia, astronomia e chimica."
 },
 "s113": {
-"content": "Da giovane, a Forlì, Pellegrino colpì san Filippo Benizi durante un tumulto politico; poi si pentì ed entrò nell’ordine dei Servi di Maria. Era noto per restare in piedi il più possibile come…"
+"content": "Da giovane, a Forlì, Pellegrino colpì san Filippo Benizi durante un tumulto politico; poi si pentì ed entrò nell’ordine dei Servi di Maria. Era noto per restare in piedi il più possibile come penitenza."
 },
 "s114": {
-"content": "Nobile romana che desiderava farsi monaca ma fu sposata a tredici anni, Francesca servì Dio come moglie e madre per quarant’anni. Curò i malati durante la peste e la carestia, e si diceva che fosse…"
+"content": "Nobile romana che desiderava farsi monaca ma fu sposata a tredici anni, Francesca servì Dio come moglie e madre per quarant’anni."
 },
 "s115": {
-"content": "Indigeno messicano convertito, Juan Diego Cuauhtlatoatzin vide la Vergine Maria sulla collina del Tepeyac nel dicembre 1531. Ella gli chiese di farvi costruire una chiesa, e quando il vescovo chiese…"
+"content": "Indigeno messicano convertito, Juan Diego Cuauhtlatoatzin vide la Vergine Maria sulla collina del Tepeyac nel dicembre 1531."
 },
 "s116": {
-"content": "Giurista, umanista e autore di Utopia, Tommaso Moro divenne lord cancelliere d’Inghilterra. Fu anche un marito e padre devoto che diede alle figlie un’istruzione pari a quella di qualsiasi…"
+"content": "Giurista, umanista e autore di Utopia, Tommaso Moro divenne lord cancelliere d’Inghilterra. Fu anche un marito e padre devoto che diede alle figlie un’istruzione pari a quella di qualsiasi uomo."
 },
 "s117": {
-"content": "Vescovo di Rochester e cancelliere dell’Università di Cambridge, Giovanni Fisher fu uno studioso e predicatore di grande fama. Si oppose al tentativo di Enrico VIII di annullare il matrimonio con…"
+"content": "Vescovo di Rochester e cancelliere dell’Università di Cambridge, Giovanni Fisher fu uno studioso e predicatore di grande fama."
 },
 "s118": {
-"content": "Frate carmelitano spagnolo, Giovanni si unì a santa Teresa d’Avila nella riforma dell’ordine carmelitano. Gli oppositori della riforma lo imprigionarono per nove mesi in una minuscola cella a Toledo…"
+"content": "Frate carmelitano spagnolo, Giovanni si unì a santa Teresa d’Avila nella riforma dell’ordine carmelitano."
 },
 "s119": {
-"content": "Gesuita e cardinale italiano, Roberto Bellarmino fu il principale teologo cattolico della Controriforma, noto per un dibattito chiaro e caritatevole. Scrisse catechismi usati per secoli.\n\nViveva…"
+"content": "Gesuita e cardinale italiano, Roberto Bellarmino fu il principale teologo cattolico della Controriforma, noto per un dibattito chiaro e caritatevole. Scrisse catechismi usati per secoli."
 },
 "s120": {
-"content": "Soldato mercenario e giocatore incallito, Camillo si convertì a 25 anni e, affetto da una piaga incurabile alla gamba, cominciò a curare i malati in un ospedale di Roma. Indignato per l’abbandono dei…"
+"content": "Soldato mercenario e giocatore incallito, Camillo si convertì a 25 anni e, affetto da una piaga incurabile alla gamba, cominciò a curare i malati in un ospedale di Roma."
 },
 "s121": {
-"content": "Figlio primogenito di un marchese italiano, Luigi rinunciò all’eredità per entrare nei gesuiti, vincendo la forte opposizione del padre. Era noto per la sua purezza e per la sua intensa…"
+"content": "Figlio primogenito di un marchese italiano, Luigi rinunciò all’eredità per entrare nei gesuiti, vincendo la forte opposizione del padre. Era noto per la sua purezza e per la sua intensa preghiera."
 },
 "s122": {
-"content": "Avvocato divenuto sacerdote, Francesco di Sales riportò migliaia di persone alla fede cattolica nel Chiablese calvinista, anche infilando opuscoli sotto le porte. Come vescovo di Ginevra era noto per…"
+"content": "Avvocato divenuto sacerdote, Francesco di Sales riportò migliaia di persone alla fede cattolica nel Chiablese calvinista, anche infilando opuscoli sotto le porte. Come vescovo di Ginevra era noto per la sua mitezza."
 },
 "s123": {
-"content": "Baronessa francese rimasta vedova a 28 anni con quattro figli, Giovanna si pose sotto la direzione spirituale di san Francesco di Sales. Insieme fondarono nel 1610 l’Ordine della Visitazione di Santa…"
+"content": "Baronessa francese rimasta vedova a 28 anni con quattro figli, Giovanna si pose sotto la direzione spirituale di san Francesco di Sales."
 },
 "s124": {
-"content": "Paolo Miki, gesuita giapponese e predicatore dotato, fu uno dei 26 cattolici crocifissi su una collina di Nagasaki nel 1597 per ordine del sovrano Toyotomi Hideyoshi. Il gruppo comprendeva sacerdoti…"
+"content": "Paolo Miki, gesuita giapponese e predicatore dotato, fu uno dei 26 cattolici crocifissi su una collina di Nagasaki nel 1597 per ordine del sovrano Toyotomi Hideyoshi."
 },
 "s125": {
-"content": "Marito e padre filippino di origine cinese, Lorenzo lavorava come calligrafo a Manila. Accusato ingiustamente di un delitto, fuggì a bordo di una nave che portava missionari domenicani in Giappone…"
+"content": "Marito e padre filippino di origine cinese, Lorenzo lavorava come calligrafo a Manila."
 },
 "s126": {
-"content": "Ritenuto da giovane tardo e goffo, Giuseppe fu respinto da diversi ordini religiosi prima che i francescani lo accettassero. Superò a stento gli esami per l’ordinazione, interrogato proprio sulle…"
+"content": "Ritenuto da giovane tardo e goffo, Giuseppe fu respinto da diversi ordini religiosi prima che i francescani lo accettassero."
 },
 "s127": {
-"content": "I martiri del Nord America furono sei gesuiti francesi e due collaboratori laici uccisi mentre lavoravano tra gli Uroni e gli Irochesi in quello che oggi è il Canada e lo Stato di New York. Isaac…"
+"content": "I martiri del Nord America furono sei gesuiti francesi e due collaboratori laici uccisi mentre lavoravano tra gli Uroni e gli Irochesi in quello che oggi è il Canada e lo Stato di New York."
 },
 "s128": {
-"content": "Monaca visitandina a Paray-le-Monial, in Francia, Margherita Maria ricevette tra il 1673 e il 1675 una serie di visioni di Cristo. Egli le mostrò il suo Cuore, ardente d’amore per l’umanità, e chiese…"
+"content": "Monaca visitandina a Paray-le-Monial, in Francia, Margherita Maria ricevette tra il 1673 e il 1675 una serie di visioni di Cristo."
 },
 "s129": {
-"content": "Sacerdote francese che predicò missioni in tutta la Francia occidentale, Luigi Maria Grignion de Montfort era noto per la sua povertà, la sua predicazione infuocata e il suo amore per il Rosario.…"
+"content": "Sacerdote francese che predicò missioni in tutta la Francia occidentale, Luigi Maria Grignion de Montfort era noto per la sua povertà, la sua predicazione infuocata e il suo amore per il Rosario."
 },
 "s130": {
-"content": "Figlio di un povero sarto dell’Italia meridionale, Gerardo fu respinto dai cappuccini per la salute cagionevole prima di diventare fratello laico redentorista. Lavorò come sarto, sacrestano e…"
+"content": "Figlio di un povero sarto dell’Italia meridionale, Gerardo fu respinto dai cappuccini per la salute cagionevole prima di diventare fratello laico redentorista."
 },
 "s131": {
-"content": "Professore francescano di Maiorca, Junípero Serra lasciò la carriera accademica per servire nelle missioni della Nuova Spagna. Nonostante una gamba ferita in modo cronico, percorse a piedi migliaia…"
+"content": "Professore francescano di Maiorca, Junípero Serra lasciò la carriera accademica per servire nelle missioni della Nuova Spagna."
 },
 "s132": {
-"content": "Respinto da diversi monasteri, Benedetto Giuseppe Labre si sentì chiamato a una vita di pellegrinaggio. Per anni camminò verso santuari in tutta Europa vivendo da mendicante e spesso condividendo le…"
+"content": "Respinto da diversi monasteri, Benedetto Giuseppe Labre si sentì chiamato a una vita di pellegrinaggio."
 },
 "s133": {
-"content": "Nato in Boemia, Giovanni Neumann arrivò a New York nel 1836 e vi fu ordinato. Entrò nei redentoristi e servì gli immigrati tedeschi prima di diventare vescovo di Filadelfia nel 1852.\n\nCostruì decine…"
+"content": "Nato in Boemia, Giovanni Neumann arrivò a New York nel 1836 e vi fu ordinato. Entrò nei redentoristi e servì gli immigrati tedeschi prima di diventare vescovo di Filadelfia nel 1852."
 },
 "s134": {
-"content": "Figlia di contadini entrata nelle Figlie della Carità, Caterina ricevette nel 1830 visioni della Vergine Maria nella loro cappella di rue du Bac, a Parigi. Maria le chiese di far coniare una medaglia…"
+"content": "Figlia di contadini entrata nelle Figlie della Carità, Caterina ricevette nel 1830 visioni della Vergine Maria nella loro cappella di rue du Bac, a Parigi."
 },
 "s135": {
-"content": "Il cattolicesimo coreano nacque negli anni Ottanta del Settecento tra studiosi laici che leggevano libri cristiani, senza missionari. Andrea Kim Taegon, figlio di convertiti, studiò a Macao e nel…"
+"content": "Il cattolicesimo coreano nacque negli anni Ottanta del Settecento tra studiosi laici che leggevano libri cristiani, senza missionari."
 },
 "s136": {
-"content": "Carlo Lwanga era il capo dei paggi reali alla corte del re Mwanga II del Buganda (nell’attuale Uganda). Quando il re si rivoltò contro i cristiani, Carlo battezzò in segreto diversi giovani paggi a…"
+"content": "Carlo Lwanga era il capo dei paggi reali alla corte del re Mwanga II del Buganda (nell’attuale Uganda)."
 },
 "s137": {
-"content": "Sacerdote anglicano e studioso di Oxford, Newman fu uno dei capi del Movimento di Oxford prima che lo studio della Chiesa antica lo conducesse al cattolicesimo nel 1845. Fondò l’Oratorio in…"
+"content": "Sacerdote anglicano e studioso di Oxford, Newman fu uno dei capi del Movimento di Oxford prima che lo studio della Chiesa antica lo conducesse al cattolicesimo nel 1845."
 },
 "s138": {
-"content": "Luigi, orologiaio, e Zelia, merlettaia, si sposarono ad Alençon nel 1858. Ebbero nove figli, quattro dei quali morirono piccoli. Tutte e cinque le figlie sopravvissute divennero suore, tra cui santa…"
+"content": "Luigi, orologiaio, e Zelia, merlettaia, si sposarono ad Alençon nel 1858. Ebbero nove figli, quattro dei quali morirono piccoli. Tutte e cinque le figlie sopravvissute divennero suore, tra cui santa Teresa di Lisieux."
 },
 "s139": {
-"content": "Monaco maronita del Libano, Charbel visse gli ultimi 23 anni della sua vita da eremita, dedito alla preghiera, al digiuno e alla celebrazione della Divina Liturgia.\n\nDopo la sua morte si parlò di una…"
+"content": "Monaco maronita del Libano, Charbel visse gli ultimi 23 anni della sua vita da eremita, dedito alla preghiera, al digiuno e alla celebrazione della Divina Liturgia."
 },
 "s140": {
-"content": "Suora francescana nata in Germania e proveniente da Syracuse, New York, Marianne Cope contribuì a fondare due ospedali prima di rispondere nel 1883 alla chiamata a servire i lebbrosi delle…"
+"content": "Suora francescana nata in Germania e proveniente da Syracuse, New York, Marianne Cope contribuì a fondare due ospedali prima di rispondere nel 1883 alla chiamata a servire i lebbrosi delle Hawaii."
 },
 "s141": {
-"content": "Figlio di un povero postino, Giuseppe Sarto fu parroco, vescovo di Mantova e patriarca di Venezia prima di essere eletto papa nel 1903. Il suo motto era «instaurare ogni cosa in Cristo».\n\nIncoraggiò…"
+"content": "Figlio di un povero postino, Giuseppe Sarto fu parroco, vescovo di Mantova e patriarca di Venezia prima di essere eletto papa nel 1903. Il suo motto era «instaurare ogni cosa in Cristo»."
 },
 "s142": {
-"content": "Erede di una fortuna bancaria di Filadelfia, Katharine Drexel chiese a papa Leone XIII di inviare missionari tra i nativi americani. Egli le suggerì di diventare missionaria lei stessa.\n\nNel 1891…"
+"content": "Erede di una fortuna bancaria di Filadelfia, Katharine Drexel chiese a papa Leone XIII di inviare missionari tra i nativi americani. Egli le suggerì di diventare missionaria lei stessa."
 },
 "s143": {
-"content": "Figlia di poveri braccianti vicino a Roma, Maria Goretti aveva undici anni quando un vicino, Alessandro Serenelli, tentò di violentarla. Ella resistette ed egli la colpì quattordici volte con un…"
+"content": "Figlia di poveri braccianti vicino a Roma, Maria Goretti aveva undici anni quando un vicino, Alessandro Serenelli, tentò di violentarla. Ella resistette ed egli la colpì quattordici volte con un punteruolo."
 },
 "s144": {
-"content": "Orfana italiana di salute cagionevole a cui fu impedito di entrare nella vita religiosa, Gemma visse a Lucca una vita nascosta di preghiera. Si dice che abbia ricevuto le stimmate e avuto frequenti…"
+"content": "Orfana italiana di salute cagionevole a cui fu impedito di entrare nella vita religiosa, Gemma visse a Lucca una vita nascosta di preghiera. Si dice che abbia ricevuto le stimmate e avuto frequenti estasi."
 },
 "s145": {
-"content": "Mary MacKillop cofondò nel 1866 le Suore di San Giuseppe del Sacro Cuore per educare i bambini poveri delle campagne australiane. Le sue suore andavano ovunque vivessero famiglie, anche nelle zone…"
+"content": "Mary MacKillop cofondò nel 1866 le Suore di San Giuseppe del Sacro Cuore per educare i bambini poveri delle campagne australiane. Le sue suore andavano ovunque vivessero famiglie, anche nelle zone più remote."
 },
 "s146": {
-"content": "Medico, ricercatore e professore a Napoli, Giuseppe Moscati curava gratis i poveri e spesso infilava denaro nelle ricette di chi non poteva permettersi le medicine. Andava a Messa ogni giorno e…"
+"content": "Medico, ricercatore e professore a Napoli, Giuseppe Moscati curava gratis i poveri e spesso infilava denaro nelle ricette di chi non poteva permettersi le medicine."
 },
 "s147": {
-"content": "Fratelli di Aljustrel, in Portogallo, Francesco e Giacinta con la cugina Lucia videro la Vergine Maria sei volte a Fatima nel 1917. Ella chiese loro di pregare il Rosario e di fare penitenza per i…"
+"content": "Fratelli di Aljustrel, in Portogallo, Francesco e Giacinta con la cugina Lucia videro la Vergine Maria sei volte a Fatima nel 1917. Ella chiese loro di pregare il Rosario e di fare penitenza per i peccatori."
 },
 "s148": {
-"content": "Nata in una famiglia ebrea di Breslavia, Edith Stein divenne filosofa e allieva di Edmund Husserl. Dopo aver letto in una sola notte l’autobiografia di santa Teresa d’Avila, si fece cattolica nel…"
+"content": "Nata in una famiglia ebrea di Breslavia, Edith Stein divenne filosofa e allieva di Edmund Husserl."
 },
 "s149": {
-"content": "Figlio del ricco proprietario di un giornale torinese, Pier Giorgio amava l’alpinismo, gli scherzi e gli amici, e spendeva in silenzio la sua paghetta per i poveri. Era attivo nell’Azione Cattolica e…"
+"content": "Figlio del ricco proprietario di un giornale torinese, Pier Giorgio amava l’alpinismo, gli scherzi e gli amici, e spendeva in silenzio la sua paghetta per i poveri."
 },
 "s150": {
-"content": "Angelo Roncalli era uno dei tredici figli di una famiglia contadina vicino a Bergamo. Come diplomatico pontificio in Bulgaria, Turchia e Francia aiutò degli ebrei a sfuggire alla Shoah.\n\nEletto papa…"
+"content": "Angelo Roncalli era uno dei tredici figli di una famiglia contadina vicino a Bergamo. Come diplomatico pontificio in Bulgaria, Turchia e Francia aiutò degli ebrei a sfuggire alla Shoah."
 },
 "s151": {
-"content": "Sacerdote spagnolo, Josemaría Escrivá fondò l’Opus Dei nel 1928 per diffondere il messaggio che il lavoro ordinario e la vita quotidiana possono essere via di santità.\n\nDurante la guerra civile…"
+"content": "Sacerdote spagnolo, Josemaría Escrivá fondò l’Opus Dei nel 1928 per diffondere il messaggio che il lavoro ordinario e la vita quotidiana possono essere via di santità."
 },
 "s152": {
-"content": "Giovanni Battista Montini lavorò nella Segreteria di Stato vaticana e fu arcivescovo di Milano prima dell’elezione nel 1963. Portò a conclusione il Concilio Vaticano II e ne attuò le riforme.\n\nFu il…"
+"content": "Giovanni Battista Montini lavorò nella Segreteria di Stato vaticana e fu arcivescovo di Milano prima dell’elezione nel 1963. Portò a conclusione il Concilio Vaticano II e ne attuò le riforme."
 },
 "s153": {
-"content": "Inizialmente visto come un conservatore prudente, Óscar Romero divenne arcivescovo di San Salvador nel 1977. L’assassinio dell’amico, il gesuita Rutilio Grande, lo trasformò, e cominciò a denunciare…"
+"content": "Inizialmente visto come un conservatore prudente, Óscar Romero divenne arcivescovo di San Salvador nel 1977."
 },
 "s154": {
-"content": "Adolescente italiano nato a Londra, Carlo Acutis amava i videogiochi, il calcio e i computer, e imparò da solo a programmare. Andava a Messa ogni giorno e chiamava l’Eucaristia «la mia autostrada per…"
+"content": "Adolescente italiano nato a Londra, Carlo Acutis amava i videogiochi, il calcio e i computer, e imparò da solo a programmare. Andava a Messa ogni giorno e chiamava l’Eucaristia «la mia autostrada per il cielo»."
 },
 "s155": {
-"content": "Gabriele, il cui nome significa «forza di Dio», compare nella Scrittura come messaggero di Dio. Spiegò visioni al profeta Daniele, annunciò a Zaccaria la nascita di Giovanni Battista e annunciò a…"
+"content": "Gabriele, il cui nome significa «forza di Dio», compare nella Scrittura come messaggero di Dio."
 },
 "s156": {
-"content": "Raffaele, il cui nome significa «Dio guarisce», compare nel libro di Tobia, dove guida il giovane Tobia in viaggio, lo aiuta a trovare moglie e guarisce la cecità del padre. Solo alla fine si rivela…"
+"content": "Raffaele, il cui nome significa «Dio guarisce», compare nel libro di Tobia, dove guida il giovane Tobia in viaggio, lo aiuta a trovare moglie e guarisce la cecità del padre."
 },
 "s157": {
-"content": "Dopo la morte di Giuda, gli undici apostoli pregarono e tirarono a sorte per scegliere un sostituto tra coloro che avevano seguito Gesù dal battesimo all’Ascensione. La sorte cadde su Mattia, che fu…"
+"content": "Dopo la morte di Giuda, gli undici apostoli pregarono e tirarono a sorte per scegliere un sostituto tra coloro che avevano seguito Gesù dal battesimo all’Ascensione."
 },
 "s158": {
-"content": "Filippo di Betsaida fu tra i primi chiamati da Gesù e subito condusse da lui l’amico Natanaele con le parole «Vieni e vedi». Alla moltiplicazione dei pani e nell’Ultima Cena, le sue domande sincere…"
+"content": "Filippo di Betsaida fu tra i primi chiamati da Gesù e subito condusse da lui l’amico Natanaele con le parole «Vieni e vedi»."
 },
 "s159": {
-"content": "Giacomo, figlio di Alfeo, fu uno dei Dodici. La tradizione lo identificò a lungo con «Giacomo, il fratello del Signore», che guidò la Chiesa di Gerusalemme, parlò al Concilio di Gerusalemme ed è…"
+"content": "Giacomo, figlio di Alfeo, fu uno dei Dodici."
 },
 "s160": {
-"content": "Simone compare in tutti gli elenchi dei Dodici, chiamato «lo Zelota», forse per il suo zelo per la Legge o per i suoi legami passati con un movimento che resisteva al dominio romano. I Vangeli non…"
+"content": "Simone compare in tutti gli elenchi dei Dodici, chiamato «lo Zelota», forse per il suo zelo per la Legge o per i suoi legami passati con un movimento che resisteva al dominio romano."
 },
 "s161": {
-"content": "Timoteo, figlio di padre greco e madre ebrea, imparò la fede dalla madre Eunice e dalla nonna Loide. Divenne il compagno più vicino di san Paolo, viaggiò con lui nelle missioni e ricevette incarichi…"
+"content": "Timoteo, figlio di padre greco e madre ebrea, imparò la fede dalla madre Eunice e dalla nonna Loide."
 },
 "s162": {
-"content": "Marta di Betania, sorella di Maria e di Lazzaro, accolse Gesù nella sua casa come un amico caro. Quando si lamentò che la sorella la lasciava a servire da sola, Gesù le ricordò con dolcezza l’«unica…"
+"content": "Marta di Betania, sorella di Maria e di Lazzaro, accolse Gesù nella sua casa come un amico caro. Quando si lamentò che la sorella la lasciava a servire da sola, Gesù le ricordò con dolcezza l’«unica cosa» necessaria."
 },
 "s163": {
-"content": "Clemente fu uno dei primi vescovi di Roma, contato da sant’Ireneo come il terzo successore di san Pietro. Verso l’anno 96 scrisse una lettera alla Chiesa di Corinto, esortandola a porre fine a una…"
+"content": "Clemente fu uno dei primi vescovi di Roma, contato da sant’Ireneo come il terzo successore di san Pietro."
 },
 "s164": {
-"content": "Secondo la tradizione, Cosma e Damiano erano fratelli gemelli d’Arabia che esercitavano la medicina in Siria senza mai farsi pagare dai pazienti, e con la loro generosità guadagnarono molti a Cristo.…"
+"content": "Secondo la tradizione, Cosma e Damiano erano fratelli gemelli d’Arabia che esercitavano la medicina in Siria senza mai farsi pagare dai pazienti, e con la loro generosità guadagnarono molti a Cristo."
 },
 "s165": {
-"content": "Secondo la tradizione, Caterina era una giovane nobile e brillante di Alessandria che rimproverò l’imperatore per la persecuzione dei cristiani. Egli convocò cinquanta filosofi per disputare con lei…"
+"content": "Secondo la tradizione, Caterina era una giovane nobile e brillante di Alessandria che rimproverò l’imperatore per la persecuzione dei cristiani."
 },
 "s166": {
-"content": "Pancrazio era un orfano della Frigia giunto a Roma con lo zio e lì battezzato. Quando iniziò la persecuzione di Diocleziano, rifiutò di sacrificare agli dèi e fu decapitato a circa quattordici…"
+"content": "Pancrazio era un orfano della Frigia giunto a Roma con lo zio e lì battezzato. Quando iniziò la persecuzione di Diocleziano, rifiutò di sacrificare agli dèi e fu decapitato a circa quattordici anni."
 },
 "s167": {
-"content": "Floriano era un ufficiale dell’esercito romano nella provincia del Norico, nell’attuale Austria. Quando gli fu ordinato di arrestare i cristiani durante la persecuzione di Diocleziano, dichiarò…"
+"content": "Floriano era un ufficiale dell’esercito romano nella provincia del Norico, nell’attuale Austria. Quando gli fu ordinato di arrestare i cristiani durante la persecuzione di Diocleziano, dichiarò invece la propria fede."
 },
 "s168": {
-"content": "Secondo la tradizione, Maurizio era un cristiano egiziano che comandava la Legione Tebea, un’unità romana reclutata nell’Alto Egitto. Di stanza nelle Alpi, la legione si rifiutò di uccidere cristiani…"
+"content": "Secondo la tradizione, Maurizio era un cristiano egiziano che comandava la Legione Tebea, un’unità romana reclutata nell’Alto Egitto."
 },
 "s169": {
-"content": "Gennaro fu vescovo di Benevento, nell’Italia meridionale. Durante la persecuzione di Diocleziano visitò i cristiani imprigionati, fu arrestato egli stesso e decapitato presso Pozzuoli.\n\nÈ il patrono…"
+"content": "Gennaro fu vescovo di Benevento, nell’Italia meridionale. Durante la persecuzione di Diocleziano visitò i cristiani imprigionati, fu arrestato egli stesso e decapitato presso Pozzuoli."
 },
 "s170": {
-"content": "Apollonia era un’anziana vergine consacrata di Alessandria, uccisa durante una sommossa contro i cristiani nel 249. La sua storia è narrata in una lettera del vescovo del luogo, san Dionigi, citata…"
+"content": "Apollonia era un’anziana vergine consacrata di Alessandria, uccisa durante una sommossa contro i cristiani nel 249. La sua storia è narrata in una lettera del vescovo del luogo, san Dionigi, citata dallo storico Eusebio."
 },
 "s171": {
-"content": "Dionigi fu inviato da Roma a evangelizzare la Gallia e divenne il primo vescovo di Parigi. La sua predicazione conquistò tanti convertiti che fu arrestato con due compagni, Rustico ed Eleuterio, e…"
+"content": "Dionigi fu inviato da Roma a evangelizzare la Gallia e divenne il primo vescovo di Parigi."
 },
 "s172": {
-"content": "Ilario era un erudito pagano sposato che giunse al cristianesimo leggendo la Scrittura e fu poi scelto come vescovo di Poitiers, in Gallia. Divenne il principale difensore occidentale della divinità…"
+"content": "Ilario era un erudito pagano sposato che giunse al cristianesimo leggendo la Scrittura e fu poi scelto come vescovo di Poitiers, in Gallia."
 },
 "s173": {
-"content": "Cirillo fu vescovo di Gerusalemme durante le feroci controversie ariane e fu esiliato tre volte. È ricordato soprattutto per le sue Catechesi, tenute a chi si preparava al battesimo a Pasqua.\n\nLe…"
+"content": "Cirillo fu vescovo di Gerusalemme durante le feroci controversie ariane e fu esiliato tre volte. È ricordato soprattutto per le sue Catechesi, tenute a chi si preparava al battesimo a Pasqua."
 },
 "s174": {
-"content": "Fratello minore di san Basilio Magno e di santa Macrina, Gregorio fu un insegnante di retorica sposato prima di diventare vescovo di Nissa. Fu uno dei tre «Padri cappadoci» che plasmarono il…"
+"content": "Fratello minore di san Basilio Magno e di santa Macrina, Gregorio fu un insegnante di retorica sposato prima di diventare vescovo di Nissa."
 },
 "s175": {
-"content": "Macrina era la maggiore di dieci figli di una straordinaria famiglia di santi che comprendeva san Basilio Magno e san Gregorio di Nissa. Dopo la morte del fidanzato, trasformò la tenuta di famiglia…"
+"content": "Macrina era la maggiore di dieci figli di una straordinaria famiglia di santi che comprendeva san Basilio Magno e san Gregorio di Nissa."
 },
 "s176": {
-"content": "Mosè era uno schiavo etiope in Egitto divenuto capo violento di una banda di briganti. Mentre si nascondeva dalla giustizia tra i monaci del deserto di Scete, fu toccato dalla loro pace e umiltà e…"
+"content": "Mosè era uno schiavo etiope in Egitto divenuto capo violento di una banda di briganti."
 },
 "s177": {
-"content": "Paola era una ricca nobildonna romana e madre di cinque figli. Dopo la morte del marito si dedicò alla preghiera e allo studio della Scrittura sotto la guida di san Girolamo, imparando l’ebraico così…"
+"content": "Paola era una ricca nobildonna romana e madre di cinque figli."
 },
 "s178": {
-"content": "Pietro fu arcivescovo di Ravenna, allora capitale dell’Impero romano d’Occidente. I suoi sermoni, brevi, caldi e pieni di immagini, gli valsero il nome di «Crisologo», cioè «parola d’oro».\n\nNe…"
+"content": "Pietro fu arcivescovo di Ravenna, allora capitale dell’Impero romano d’Occidente. I suoi sermoni, brevi, caldi e pieni di immagini, gli valsero il nome di «Crisologo», cioè «parola d’oro»."
 },
 "s179": {
-"content": "Dewi Sant, patrono del Galles, fondò un monastero a Mynyw (oggi St Davids) dove i suoi monaci conducevano una vita austera di lavoro manuale, bevendo solo acqua e dedicando lunghe ore alla…"
+"content": "Dewi Sant, patrono del Galles, fondò un monastero a Mynyw (oggi St Davids) dove i suoi monaci conducevano una vita austera di lavoro manuale, bevendo solo acqua e dedicando lunghe ore alla preghiera."
 },
 "s180": {
-"content": "Agostino era priore di un monastero a Roma quando papa san Gregorio Magno lo inviò con una quarantina di monaci a portare il Vangelo agli anglosassoni. Sbarcarono nel Kent nel 597, dove la regina…"
+"content": "Agostino era priore di un monastero a Roma quando papa san Gregorio Magno lo inviò con una quarantina di monaci a portare il Vangelo agli anglosassoni."
 },
 "s181": {
-"content": "Colombano fu un monaco irlandese che lasciò la patria verso i quarantacinque anni per diventare «pellegrino per Cristo» sul continente. Fondò i monasteri di Annegray, Luxeuil e Bobbio, che per secoli…"
+"content": "Colombano fu un monaco irlandese che lasciò la patria verso i quarantacinque anni per diventare «pellegrino per Cristo» sul continente."
 },
 "s182": {
-"content": "Hilda era una principessa della Northumbria battezzata a tredici anni. Divenne poi badessa del monastero doppio di Whitby, dove monaci e monache vivevano fianco a fianco e dove si formarono cinque…"
+"content": "Hilda era una principessa della Northumbria battezzata a tredici anni. Divenne poi badessa del monastero doppio di Whitby, dove monaci e monache vivevano fianco a fianco e dove si formarono cinque futuri vescovi."
 },
 "s183": {
-"content": "Cutberto era un giovane pastore che ebbe una visione di angeli ed entrò nel monastero di Melrose. Divenne un instancabile missionario dei villaggi remoti della Northumbria, poi priore di…"
+"content": "Cutberto era un giovane pastore che ebbe una visione di angeli ed entrò nel monastero di Melrose. Divenne un instancabile missionario dei villaggi remoti della Northumbria, poi priore di Lindisfarne."
 },
 "s184": {
-"content": "Giovanni nacque a Damasco sotto il dominio musulmano e fu alto funzionario alla corte del califfo prima di farsi monaco nel monastero di Mar Saba, vicino a Gerusalemme.\n\nQuando l’imperatore bizantino…"
+"content": "Giovanni nacque a Damasco sotto il dominio musulmano e fu alto funzionario alla corte del califfo prima di farsi monaco nel monastero di Mar Saba, vicino a Gerusalemme."
 },
 "s185": {
-"content": "Stefano fu il primo re d’Ungheria, incoronato nell’anno 1000 con una corona inviata dal papa. Si adoperò per convertire il suo popolo, fondò diocesi e monasteri e costruì un regno cristiano da una…"
+"content": "Stefano fu il primo re d’Ungheria, incoronato nell’anno 1000 con una corona inviata dal papa."
 },
 "s186": {
-"content": "Edoardo fu l’ultimo re della casa di Wessex. Dopo anni di esilio in Normandia, regnò sull’Inghilterra per ventiquattro anni, durante i quali mantenne il regno in gran parte in pace e divenne noto per…"
+"content": "Edoardo fu l’ultimo re della casa di Wessex."
 },
 "s187": {
-"content": "Orfano e maltrattato da bambino, Pietro fu salvato da un fratello maggiore che si occupò della sua istruzione. Divenne un maestro famoso, poi lasciò tutto per farsi monaco eremita a Fonte…"
+"content": "Orfano e maltrattato da bambino, Pietro fu salvato da un fratello maggiore che si occupò della sua istruzione. Divenne un maestro famoso, poi lasciò tutto per farsi monaco eremita a Fonte Avellana."
 },
 "s188": {
-"content": "Edvige era una nobile bavarese sposata a dodici anni al duca Enrico di Slesia, da cui ebbe sette figli. Insieme fondarono ospedali e monasteri, tra cui un convento cistercense a Trebnitz.\n\nViveva…"
+"content": "Edvige era una nobile bavarese sposata a dodici anni al duca Enrico di Slesia, da cui ebbe sette figli. Insieme fondarono ospedali e monasteri, tra cui un convento cistercense a Trebnitz."
 },
 "s189": {
-"content": "Ferdinando unì i regni di Castiglia e León e fu noto come un sovrano giusto che si prendeva cura del suo popolo ed era restio a gravarlo di tasse. Sposo devoto e padre di tredici figli, fu anche…"
+"content": "Ferdinando unì i regni di Castiglia e León e fu noto come un sovrano giusto che si prendeva cura del suo popolo ed era restio a gravarlo di tasse. Sposo devoto e padre di tredici figli, fu anche terziario francescano."
 },
 "s190": {
-"content": "Raimondo fu un sacerdote catalano e brillante giurista che entrò nei domenicani in età matura. Su richiesta del papa compilò le Decretali, la raccolta ufficiale del diritto della Chiesa usata per…"
+"content": "Raimondo fu un sacerdote catalano e brillante giurista che entrò nei domenicani in età matura. Su richiesta del papa compilò le Decretali, la raccolta ufficiale del diritto della Chiesa usata per quasi sette secoli."
 },
 "s191": {
-"content": "Geltrude fu affidata al monastero di Helfta, in Sassonia, a cinque anni e divenne una studiosa di talento. A venticinque anni visse una profonda conversione, passando dal sapere profano alla…"
+"content": "Geltrude fu affidata al monastero di Helfta, in Sassonia, a cinque anni e divenne una studiosa di talento."
 },
 "s192": {
-"content": "Vincenzo fu un domenicano spagnolo e uno dei predicatori più famosi del Medioevo. Per vent’anni percorse Spagna, Francia, Svizzera e Italia, predicando spesso all’aperto a migliaia di persone sulla…"
+"content": "Vincenzo fu un domenicano spagnolo e uno dei predicatori più famosi del Medioevo."
 },
 "s193": {
-"content": "Da giovane Bernardino assistette le vittime della peste a Siena. Divenne frate francescano e il più grande predicatore dell’Italia del Quattrocento, attirando folle immense che riempivano le piazze…"
+"content": "Da giovane Bernardino assistette le vittime della peste a Siena. Divenne frate francescano e il più grande predicatore dell’Italia del Quattrocento, attirando folle immense che riempivano le piazze per ore."
 },
 "s194": {
-"content": "Giovanni era avvocato e governatore di Perugia quando, dopo essere stato imprigionato in una guerra, si convertì ed entrò nei francescani sotto san Bernardino da Siena. Divenne un predicatore famoso…"
+"content": "Giovanni era avvocato e governatore di Perugia quando, dopo essere stato imprigionato in una guerra, si convertì ed entrò nei francescani sotto san Bernardino da Siena."
 },
 "s195": {
-"content": "Casimiro era principe di Polonia e Lituania, figlio del re Casimiro IV. A tredici anni fu inviato a reclamare il trono d’Ungheria, ma presto si ritirò, rifiutando di combattere una guerra che…"
+"content": "Casimiro era principe di Polonia e Lituania, figlio del re Casimiro IV. A tredici anni fu inviato a reclamare il trono d’Ungheria, ma presto si ritirò, rifiutando di combattere una guerra che riteneva ingiusta."
 },
 "s196": {
-"content": "Nicola fu un contadino, soldato, giudice e padre di dieci figli svizzero. A cinquant’anni, con il consenso della moglie Dorotea, lasciò la casa per vivere da eremita in una gola vicina, dove si dice…"
+"content": "Nicola fu un contadino, soldato, giudice e padre di dieci figli svizzero."
 },
 "s197": {
-"content": "Rimasta orfana giovanissima nell’Italia settentrionale, Angela divenne terziaria francescana. Vedendo quante ragazze crescevano senza alcuna istruzione nella fede, radunò delle donne per insegnare…"
+"content": "Rimasta orfana giovanissima nell’Italia settentrionale, Angela divenne terziaria francescana."
 },
 "s198": {
-"content": "Giovanni fu un pastore, soldato e libraio portoghese che visse una conversione drammatica dopo aver udito predicare san Giovanni d’Avila a Granada. La sua penitenza pubblica fu così estrema che fu…"
+"content": "Giovanni fu un pastore, soldato e libraio portoghese che visse una conversione drammatica dopo aver udito predicare san Giovanni d’Avila a Granada."
 },
 "t1": {
 "content": "I cattolici credono in un solo Dio, Creatore di tutte le cose, infinitamente buono, onnisciente, onnipotente ed eterno. Dio non è un essere tra gli altri, ma l’Essere stesso; rivelò a Mosè il suo nome: «Io sono colui che sono».\n\nLa Chiesa insegna che Dio può essere conosciuto con certezza dalla luce naturale della ragione umana a partire dal mondo creato, anche prima della rivelazione. La rivelazione ci mostra poi chi è Dio in se stesso: un Padre che ci ama e vuole che partecipiamo alla sua vita."

@@ -278,6 +278,9 @@ window.SANCTIFY_I18N = {
 "Time after Pentecost · green": "Temps après la Pentecôte · vert",
 "Season after Pentecost": "Temps après la Pentecôte",
 "Saint": "Saint",
+"Blessed": "Bienheureux",
+"Venerable": "Vénérable",
+"Servant of God": "Serviteur de Dieu",
 "Read the Mass readings for this day (USCCB) ↗": "Lire les lectures de la messe du jour (USCCB, en anglais) ↗",
 "Pray the Liturgy of the Hours (Universalis) ↗": "Prier la Liturgie des Heures (Universalis) ↗",
 "Find Mass and Confession times near you ↗": "Trouver les horaires de messe et de confession près de chez vous ↗",
@@ -439,8 +442,6 @@ window.SANCTIFY_I18N = {
 "TODAY": "AUJOURD’HUI",
 "Today’s mysteries": "Mystères du jour",
 "Save": "Enregistrer",
-"Saved": "Enregistrés",
-"Save": "Enregistrer",
 "Saved": "Enregistré",
 "Share": "Partager",
 "Print": "Imprimer",
@@ -493,7 +494,6 @@ window.SANCTIFY_I18N = {
 "The Byzantine tradition: the Divine Liturgy, the Jesus Prayer, Byzantine prayers, and the Byzantine calendar.": "La tradition byzantine : la Divine Liturgie, la prière de Jésus, les prières byzantines et le calendrier byzantin.",
 "English": "English",
 "Discuss": "Commenter",
-"Listen": "Écouter",
 "Novena in progress": "Neuvaine en cours",
 "Saved to My Sanctify": "Enregistré dans Mon Sanctify",
 "Removed from My Sanctify": "Retiré de Mon Sanctify",
@@ -714,7 +714,7 @@ window.SANCTIFY_I18N = {
 "For an increase of charity": "Pour que grandisse la charité",
 "← Back": "← Retour",
 "Next →": "Suivant →",
-"Read aloud": "Lire à voix haute",
+"Read aloud": "Lecture à voix haute",
 "Tip: the ← and → keys move between prayers": "Astuce : les touches ← et → passent d’une prière à l’autre",
 "Choose different mysteries": "Choisir d’autres mystères",
 "Fruit of the mystery": "Fruit du mystère",
@@ -1286,7 +1286,6 @@ window.SANCTIFY_I18N = {
 "Share quote as image": "Partager la citation en image",
 "Making the image…": "Création de l’image…",
 "Image saved": "Image enregistrée",
-"Read aloud": "Lecture à voix haute",
 "The voice that reads prayers and pages when you press Listen. Sanctify picks the most natural voice your device has, or you can choose one.": "La voix qui lit les prières et les pages quand vous appuyez sur Écouter. Sanctify choisit la voix la plus naturelle de votre appareil, ou vous pouvez en choisir une.",
 "Voice": "Voix",
 "Automatic (the most natural voice)": "Automatique (la voix la plus naturelle)",
@@ -4618,7 +4617,7 @@ window.SANCTIFY_I18N = {
 "A simpler menu, and a Credits page.": "Un menu plus simple et une page « Crédits ».",
 "What Sanctify keeps, where it keeps it, and the choices you have.": "Ce que Sanctify conserve, où il le conserve et les choix qui s’offrent à vous.",
 "The short version": "En bref",
-"Sanctify is free, has no ads, and doesn’t track you. You can use all of it without an account, and it never asks for your email address, your real name, or your phone number.": "Sanctify est gratuit, sans publicité, et ne vous suit pas. Vous pouvez tout utiliser sans compte, et il ne vous demande jamais votre adresse e-mail, votre vrai nom ni votre numéro de téléphone.",
+"Sanctify is free, has no ads, and doesn’t track you. Read and pray without an account. Sign in to participate in the community. Sanctify never asks for your email address, your real name, or your phone number.": "Sanctify est gratuit, sans publicité, et ne vous suit pas. Lisez et priez sans compte. Connectez-vous pour participer à la communauté. Sanctify ne vous demande jamais votre adresse e-mail, votre vrai nom ni votre numéro de téléphone.",
 "Kept on your device": "Conservé sur votre appareil",
 "Your saved entries, novenas, intentions, prayer record, reading progress, badges, and settings (language, edition, theme, text size, and read-aloud voice) are kept only in this browser. They don’t leave your device unless you choose to move them.": "Vos entrées enregistrées, neuvaines, intentions, journal de prière, progression de lecture, badges et réglages (langue, édition, thème, taille du texte et voix de lecture) sont conservés uniquement dans ce navigateur. Ils ne quittent votre appareil que si vous choisissez de les déplacer.",
 "You can download a backup of them, or erase them, in Settings.": "Vous pouvez en télécharger une sauvegarde, ou les effacer, dans les Réglages.",
@@ -9322,745 +9321,745 @@ window.SANCTIFY_I18N = {
 },
 "entries": {
 "b1": {
-"content": "Monument de la littérature occidentale, les Confessions sont le récit autobiographique de la jeunesse agitée d’Augustin, de ses années chez les manichéens et de sa conversion au christianisme, conçu…"
+"content": "Monument de la littérature occidentale, les Confessions sont le récit autobiographique de la jeunesse agitée d’Augustin, de ses années chez les manichéens et de sa conversion au christianisme, conçu tout entier comme une prière adressée directement à Dieu."
 },
 "b2": {
-"content": "Un manuel de dévotion qui insiste sur l’humilité, le détachement des soucis du monde et l’union intérieure au Christ. Composé de quatre livres de courts chapitres de méditation, il est, après la…"
+"content": "Un manuel de dévotion qui insiste sur l’humilité, le détachement des soucis du monde et l’union intérieure au Christ."
 },
 "b3": {
-"content": "Écrite pour les laïcs plutôt que pour les clercs ou les religieux, cette œuvre soutient qu’une vie dévote est possible dans les conditions ordinaires du monde : dans le mariage, le travail et le…"
+"content": "Écrite pour les laïcs plutôt que pour les clercs ou les religieux, cette œuvre soutient qu’une vie dévote est possible dans les conditions ordinaires du monde : dans le mariage, le travail et le quotidien."
 },
 "b4": {
-"content": "L’autobiographie spirituelle de sainte Thérèse de Lisieux, composée à partir de manuscrits écrits à la demande de ses supérieures carmélites et publiée après sa mort. Elle présente sa « petite voie »…"
+"content": "L’autobiographie spirituelle de sainte Thérèse de Lisieux, composée à partir de manuscrits écrits à la demande de ses supérieures carmélites et publiée après sa mort."
 },
 "b5": {
-"content": "Une synthèse inachevée mais monumentale de la théologie catholique, construite comme une série de questions et d’articles sur Dieu, la création, la morale, le Christ et les sacrements, où chaque…"
+"content": "Une synthèse inachevée mais monumentale de la théologie catholique, construite comme une série de questions et d’articles sur Dieu, la création, la morale, le Christ et les sacrements, où chaque objection est confrontée à une réponse raisonnée."
 },
 "b6": {
-"content": "Un guide bref et pratique de la vie monastique en communauté, qui équilibre la prière commune, le travail manuel et le silence sous la devise ora et labora, « prie et travaille ». Sa mesure et son…"
+"content": "Un guide bref et pratique de la vie monastique en communauté, qui équilibre la prière commune, le travail manuel et le silence sous la devise ora et labora, « prie et travaille »."
 },
 "b7": {
-"content": "Le chef-d’œuvre de maturité de Thérèse sur la vie de prière, qui représente l’âme comme un château de cristal aux sept « demeures » que l’on traverse vers l’union à Dieu. Écrit pour ses sœurs…"
+"content": "Le chef-d’œuvre de maturité de Thérèse sur la vie de prière, qui représente l’âme comme un château de cristal aux sept « demeures » que l’on traverse vers l’union à Dieu."
 },
 "b8": {
-"content": "Un commentaire du propre poème mystique de Jean, qui décrit le passage douloureux mais purifiant par la sécheresse et l’obscurité spirituelles sur le chemin d’une union plus profonde avec Dieu.…"
+"content": "Un commentaire du propre poème mystique de Jean, qui décrit le passage douloureux mais purifiant par la sécheresse et l’obscurité spirituelles sur le chemin d’une union plus profonde avec Dieu."
 },
 "b9": {
-"content": "Écrite après le sac de Rome en 410, la vaste œuvre d’Augustin répond aux critiques païens qui imputaient le désastre au christianisme, tout en développant une vision de l’histoire comme le…"
+"content": "Écrite après le sac de Rome en 410, la vaste œuvre d’Augustin répond aux critiques païens qui imputaient le désastre au christianisme, tout en développant une vision de l’histoire comme le déploiement de deux amours : la cité terrestre, bâtie sur l’amour de soi, et la Cité de Dieu, bâtie sur l’amour de Dieu."
 },
 "b10": {
-"content": "Un traité qui recommande la consécration totale à Jésus par Marie comme chemin sûr et efficace vers la sainteté. Perdu pendant plus d’un siècle après la mort de l’auteur avant d’être redécouvert et…"
+"content": "Un traité qui recommande la consécration totale à Jésus par Marie comme chemin sûr et efficace vers la sainteté."
 },
 "b11": {
-"content": "Un court recueil de lettres et d’entretiens d’un frère convers carme qui travaillait à la cuisine de son monastère, où il décrit comment il gardait une conscience continuelle de Dieu au milieu des…"
+"content": "Un court recueil de lettres et d’entretiens d’un frère convers carme qui travaillait à la cuisine de son monastère, où il décrit comment il gardait une conscience continuelle de Dieu au milieu des tâches les plus ordinaires."
 },
 "b12": {
-"content": "Un recueil inachevé de notes pour une défense de la foi chrétienne que Pascal projetait, publié après sa mort. Ses fragments parcourent la raison, le doute et la condition humaine, dont le célèbre…"
+"content": "Un recueil inachevé de notes pour une défense de la foi chrétienne que Pascal projetait, publié après sa mort."
 },
 "b13": {
-"content": "Le journal spirituel que Faustine tint sur l’ordre de son confesseur, où elle consigne ses visions de Jésus et son message de la Miséricorde divine. Il est devenu le fondement de la dévotion mondiale…"
+"content": "Le journal spirituel que Faustine tint sur l’ordre de son confesseur, où elle consigne ses visions de Jésus et son message de la Miséricorde divine."
 },
 "b14": {
-"content": "Une défense pleine d’esprit et de paradoxes de la foi chrétienne, qui décrit le propre cheminement intellectuel de Chesterton vers le christianisme orthodoxe comme une aventure plutôt qu’une…"
+"content": "Une défense pleine d’esprit et de paradoxes de la foi chrétienne, qui décrit le propre cheminement intellectuel de Chesterton vers le christianisme orthodoxe comme une aventure plutôt qu’une retraite."
 },
 "b15": {
-"content": "L’autobiographie d’un jeune intellectuel inquiet qui se convertit au catholicisme et entra dans un monastère trappiste austère, devenant l’un des écrivains spirituels les plus influents du XXe…"
+"content": "L’autobiographie d’un jeune intellectuel inquiet qui se convertit au catholicisme et entra dans un monastère trappiste austère, devenant l’un des écrivains spirituels les plus influents du XXe siècle."
 },
 "b16": {
-"content": "Appelée aussi Enseignement des douze apôtres, la Didachè est un court manuel de vie chrétienne du Ier siècle ou du début du IIe, redécouvert en 1873. Elle décrit les « deux voies » de la vie et de la…"
+"content": "Appelée aussi Enseignement des douze apôtres, la Didachè est un court manuel de vie chrétienne du Ier siècle ou du début du IIe, redécouvert en 1873."
 },
 "b17": {
-"content": "Sept lettres écrites par l’évêque d’Antioche tandis qu’on le conduisait à Rome pour y être martyrisé. Il exhorte les Églises à rester unies autour de leurs évêques, met en garde contre ceux qui nient…"
+"content": "Sept lettres écrites par l’évêque d’Antioche tandis qu’on le conduisait à Rome pour y être martyrisé."
 },
 "b18": {
-"content": "Écrit alors qu’Athanase était encore jeune, ce traité explique pourquoi le Verbe de Dieu s’est fait homme : pour restaurer l’image de Dieu dans l’humanité et vaincre la mort de l’intérieur en mourant…"
+"content": "Écrit alors qu’Athanase était encore jeune, ce traité explique pourquoi le Verbe de Dieu s’est fait homme : pour restaurer l’image de Dieu dans l’humanité et vaincre la mort de l’intérieur en mourant et en ressuscitant."
 },
 "b19": {
-"content": "La biographie de saint Antoine d’Égypte par Athanase : l’ermite qui se retira au désert et combattit la tentation par la prière et le jeûne. Elle devint l’un des livres les plus lus du monde…"
+"content": "La biographie de saint Antoine d’Égypte par Athanase : l’ermite qui se retira au désert et combattit la tentation par la prière et le jeûne. Elle devint l’un des livres les plus lus du monde antique."
 },
 "b20": {
-"content": "Connue aussi sous le nom d’Apophthegmata Patrum, cette collection rassemble de courtes paroles et histoires des ermites et moines du désert égyptien, dont abba Antoine, abba Moïse et amma…"
+"content": "Connue aussi sous le nom d’Apophthegmata Patrum, cette collection rassemble de courtes paroles et histoires des ermites et moines du désert égyptien, dont abba Antoine, abba Moïse et amma Syncléticie."
 },
 "b21": {
-"content": "Écrit en prison alors que Boèce attendait son exécution, ce dialogue entre l’auteur et Dame Philosophie se demande comment un Dieu bon peut permettre que les bons souffrent et que les méchants…"
+"content": "Écrit en prison alors que Boèce attendait son exécution, ce dialogue entre l’auteur et Dame Philosophie se demande comment un Dieu bon peut permettre que les bons souffrent et que les méchants prospèrent."
 },
 "b22": {
-"content": "L’histoire de Bède retrace le christianisme en Bretagne depuis l’époque romaine, en passant par la mission de saint Augustin de Cantorbéry et des moines irlandais, jusqu’à son époque. Il cita…"
+"content": "L’histoire de Bède retrace le christianisme en Bretagne depuis l’époque romaine, en passant par la mission de saint Augustin de Cantorbéry et des moines irlandais, jusqu’à son époque."
 },
 "b23": {
-"content": "Un recueil de vies de saints ordonné selon les fêtes de l’année liturgique, compilé par un archevêque dominicain de Gênes. Ce fut, après la Bible, le livre le plus copié de la fin du Moyen Âge.\n\nSes…"
+"content": "Un recueil de vies de saints ordonné selon les fêtes de l’année liturgique, compilé par un archevêque dominicain de Gênes. Ce fut, après la Bible, le livre le plus copié de la fin du Moyen Âge."
 },
 "b24": {
-"content": "Un recueil très aimé de récits sur saint François d’Assise et ses premiers compagnons, dont le sermon aux oiseaux et le loup de Gubbio apprivoisé. Il date du siècle qui suivit la mort de…"
+"content": "Un recueil très aimé de récits sur saint François d’Assise et ses premiers compagnons, dont le sermon aux oiseaux et le loup de Gubbio apprivoisé. Il date du siècle qui suivit la mort de François."
 },
 "b25": {
-"content": "Le poème épique de Dante suit le voyage du poète à travers l’Enfer, le Purgatoire et le Paradis, guidé d’abord par le poète romain Virgile, puis par Béatrice. En chemin, il rencontre des saints, des…"
+"content": "Le poème épique de Dante suit le voyage du poète à travers l’Enfer, le Purgatoire et le Paradis, guidé d’abord par le poète romain Virgile, puis par Béatrice."
 },
 "b26": {
-"content": "Un guide pratique de la prière contemplative écrit par un prêtre anglais inconnu. Il enseigne que Dieu ne peut être saisi par la pensée, mais peut être atteint par l’amour, en plaçant toutes les…"
+"content": "Un guide pratique de la prière contemplative écrit par un prêtre anglais inconnu."
 },
 "b27": {
-"content": "Dicté par Catherine en extase, le Dialogue est une conversation entre l’âme et Dieu le Père. Il développe l’image du Christ comme pont entre le ciel et la terre et traite du discernement, de la…"
+"content": "Dicté par Catherine en extase, le Dialogue est une conversation entre l’âme et Dieu le Père."
 },
 "b28": {
-"content": "Julienne, une recluse vivant dans une cellule attenante à une église de Norwich, reçut seize visions en 1373 au cours d’une grave maladie. Elle passa des décennies à les méditer et écrivit une…"
+"content": "Julienne, une recluse vivant dans une cellule attenante à une église de Norwich, reçut seize visions en 1373 au cours d’une grave maladie."
 },
 "b29": {
-"content": "Ce n’est pas un livre à lire d’une traite, mais un manuel pour guider une retraite d’environ quatre semaines : les Exercices spirituels conduisent le retraitant à travers des méditations sur le…"
+"content": "Ce n’est pas un livre à lire d’une traite, mais un manuel pour guider une retraite d’environ quatre semaines : les Exercices spirituels conduisent le retraitant à travers des méditations sur le péché, la vie du Christ, sa Passion et sa Résurrection."
 },
 "b30": {
-"content": "Écrit pour les moniales de son premier couvent réformé, ce livre enseigne les fondements de la prière : l’amour mutuel, le détachement et l’humilité. La seconde moitié est un long commentaire du…"
+"content": "Écrit pour les moniales de son premier couvent réformé, ce livre enseigne les fondements de la prière : l’amour mutuel, le détachement et l’humilité."
 },
 "b31": {
-"content": "Un manuel compact d’un prêtre théatin italien sur la manière de combattre la tentation et de grandir dans la vertu. Il enseigne la défiance de soi, la confiance en Dieu, le bon usage de nos facultés…"
+"content": "Un manuel compact d’un prêtre théatin italien sur la manière de combattre la tentation et de grandir dans la vertu."
 },
 "b32": {
-"content": "L’œuvre la plus longue de François de Sales retrace la naissance, la croissance et la perfection de l’amour divin dans l’âme. Là où l’Introduction à la vie dévote est pratique et brève, le Traité est…"
+"content": "L’œuvre la plus longue de François de Sales retrace la naissance, la croissance et la perfection de l’amour divin dans l’âme."
 },
 "b33": {
-"content": "Le prêtre anglais Alban Butler passa une trentaine d’années à rassembler cette immense collection de vies de saints, rangée jour après jour au fil de l’année et fondée sur des recherches…"
+"content": "Le prêtre anglais Alban Butler passa une trentaine d’années à rassembler cette immense collection de vies de saints, rangée jour après jour au fil de l’année et fondée sur des recherches soignées."
 },
 "b34": {
-"content": "Un commentaire du Salve Regina, suivi de réflexions sur les fêtes, les douleurs et les vertus de Marie, avec des récits de son intercession. Alphonse l’écrivit pour les simples fidèles.\n\nIl a été…"
+"content": "Un commentaire du Salve Regina, suivi de réflexions sur les fêtes, les douleurs et les vertus de Marie, avec des récits de son intercession. Alphonse l’écrivit pour les simples fidèles."
 },
 "b35": {
-"content": "Composé à partir de lettres et de notes d’un directeur spirituel jésuite français du XVIIIe siècle, ce livre enseigne que la volonté de Dieu nous rejoint à chaque instant et dans chaque circonstance…"
+"content": "Composé à partir de lettres et de notes d’un directeur spirituel jésuite français du XVIIIe siècle, ce livre enseigne que la volonté de Dieu nous rejoint à chaque instant et dans chaque circonstance de la vie ordinaire."
 },
 "b36": {
-"content": "Situé en Lombardie dans les années 1620, le roman de Manzoni suit deux jeunes paysans, Renzo et Lucia, dont le mariage est empêché par un tyran local. Leur histoire se déroule à travers la famine, la…"
+"content": "Situé en Lombardie dans les années 1620, le roman de Manzoni suit deux jeunes paysans, Renzo et Lucia, dont le mariage est empêché par un tyran local."
 },
 "b37": {
-"content": "Un roman historique du premier archevêque de Westminster, situé à Rome pendant la persécution de Dioclétien. Une noble païenne, Fabiola, découvre la foi de chrétiens parmi lesquels sainte Agnès…"
+"content": "Un roman historique du premier archevêque de Westminster, situé à Rome pendant la persécution de Dioclétien."
 },
 "b38": {
-"content": "Écrite en réponse à une attaque du romancier Charles Kingsley, la « défense de sa vie » de Newman retrace l’évolution de ses opinions religieuses depuis sa jeunesse évangélique, à travers le…"
+"content": "Écrite en réponse à une attaque du romancier Charles Kingsley, la « défense de sa vie » de Newman retrace l’évolution de ses opinions religieuses depuis sa jeunesse évangélique, à travers le mouvement d’Oxford, jusqu’à son entrée dans l’Église catholique en 1845."
 },
 "b39": {
-"content": "L’encyclique de Léon XIII sur le capital et le travail, écrite en réponse à la révolution industrielle. Elle défend la propriété privée et rejette le socialisme, tout en insistant sur le juste…"
+"content": "L’encyclique de Léon XIII sur le capital et le travail, écrite en réponse à la révolution industrielle."
 },
 "b40": {
-"content": "Un recueil d’essais où Chesterton s’attaque aux grands penseurs de son temps, dont George Bernard Shaw, H. G. Wells et Rudyard Kipling, en soutenant que leurs visions du monde sont…"
+"content": "Un recueil d’essais où Chesterton s’attaque aux grands penseurs de son temps, dont George Bernard Shaw, H. G. Wells et Rudyard Kipling, en soutenant que leurs visions du monde sont incomplètes."
 },
 "b41": {
-"content": "Écrit par un fils de pasteur anglican devenu prêtre catholique, ce roman dystopique précoce imagine un gouvernement mondial séculier et un chef charismatique qui gagne l’allégeance du monde, tandis…"
+"content": "Écrit par un fils de pasteur anglican devenu prêtre catholique, ce roman dystopique précoce imagine un gouvernement mondial séculier et un chef charismatique qui gagne l’allégeance du monde, tandis qu’une Église persécutée se réduit autour du pape."
 },
 "b42": {
-"content": "L’avertissement d’un abbé trappiste français : le ministère actif sans vie intérieure de prière devient vide. Il soutient que tout travail apostolique fécond doit jaillir de l’union au Christ.\n\nSaint…"
+"content": "L’avertissement d’un abbé trappiste français : le ministère actif sans vie intérieure de prière devient vide. Il soutient que tout travail apostolique fécond doit jaillir de l’union au Christ."
 },
 "b43": {
-"content": "Le vaste récit de l’histoire humaine par Chesterton, écrit en partie en réponse à H. G. Wells, soutient que l’homme est unique parmi les créatures et que le Christ est unique parmi les figures…"
+"content": "Le vaste récit de l’histoire humaine par Chesterton, écrit en partie en réponse à H. G. Wells, soutient que l’homme est unique parmi les créatures et que le Christ est unique parmi les figures religieuses."
 },
 "b44": {
-"content": "Racontée à travers le journal d’un jeune prêtre maladif dans une paroisse rurale française, le roman dépeint ses luttes avec des paroissiens hostiles et indifférents et son propre sentiment…"
+"content": "Racontée à travers le journal d’un jeune prêtre maladif dans une paroisse rurale française, le roman dépeint ses luttes avec des paroissiens hostiles et indifférents et son propre sentiment d’échec."
 },
 "b45": {
-"content": "Situé pendant la persécution anticatholique au Mexique dans les années 1930, le roman de Greene suit un « prêtre au whisky » sans nom, profondément imparfait, qui continue d’administrer les…"
+"content": "Situé pendant la persécution anticatholique au Mexique dans les années 1930, le roman de Greene suit un « prêtre au whisky » sans nom, profondément imparfait, qui continue d’administrer les sacrements tout en fuyant un lieutenant de police résolu à extirper la religion."
 },
 "b46": {
-"content": "Charles Ryder se souvient de ses liens avec les Flyte, une famille catholique aristocratique, depuis son amitié d’Oxford avec Sebastian Flyte jusqu’au déclin de leur grande demeure. Waugh en…"
+"content": "Charles Ryder se souvient de ses liens avec les Flyte, une famille catholique aristocratique, depuis son amitié d’Oxford avec Sebastian Flyte jusqu’au déclin de leur grande demeure."
 },
 "b47": {
-"content": "Le philosophe thomiste allemand soutient que le vrai loisir n’est pas l’oisiveté, mais une attitude réceptive et contemplative face au réel, enracinée dans le culte.\n\nSans la célébration du culte…"
+"content": "Le philosophe thomiste allemand soutient que le vrai loisir n’est pas l’oisiveté, mais une attitude réceptive et contemplative face au réel, enracinée dans le culte."
 },
 "b48": {
-"content": "L’autobiographie de la journaliste et militante qui fonda avec Peter Maurin le mouvement Catholic Worker. Day raconte sa jeunesse radicale, la naissance de sa fille, sa conversion et sa vie de…"
+"content": "L’autobiographie de la journaliste et militante qui fonda avec Peter Maurin le mouvement Catholic Worker."
 },
 "b49": {
-"content": "La longue méditation de Sheen sur la vie de Jésus souligne que le Christ, à la différence de toute autre personne, est venu au monde pour mourir. Elle réfléchit aux événements de l’Évangile avec…"
+"content": "La longue méditation de Sheen sur la vie de Jésus souligne que le Christ, à la différence de toute autre personne, est venu au monde pour mourir."
 },
 "b50": {
-"content": "Le premier recueil de nouvelles d’O’Connor, situé dans le Sud des États-Unis, est connu pour son humour noir et sa violence soudaine. Ses personnages rencontrent souvent la grâce sous des formes…"
+"content": "Le premier recueil de nouvelles d’O’Connor, situé dans le Sud des États-Unis, est connu pour son humour noir et sa violence soudaine. Ses personnages rencontrent souvent la grâce sous des formes choquantes et importunes."
 },
 "b51": {
-"content": "Les seize documents de Vatican II comprennent quatre constitutions : sur la liturgie (Sacrosanctum Concilium), l’Église (Lumen Gentium), la Révélation divine (Dei Verbum) et l’Église dans le monde de…"
+"content": "Les seize documents de Vatican II comprennent quatre constitutions : sur la liturgie (Sacrosanctum Concilium), l’Église (Lumen Gentium), la Révélation divine (Dei Verbum) et l’Église dans le monde de ce temps (Gaudium et Spes)."
 },
 "b52": {
-"content": "Fondé sur des cours que le jeune théologien donna à Tübingen, ce livre parcourt le Symbole des Apôtres pour expliquer ce que signifie croire à une époque moderne sceptique.\n\nIl reste l’une des œuvres…"
+"content": "Fondé sur des cours que le jeune théologien donna à Tübingen, ce livre parcourt le Symbole des Apôtres pour expliquer ce que signifie croire à une époque moderne sceptique."
 },
 "b53": {
-"content": "Jésuite américain entré clandestinement en Union soviétique, Ciszek passa vingt-trois ans dans les prisons soviétiques et les camps de travail de Sibérie. Ce livre réfléchit aux leçons spirituelles…"
+"content": "Jésuite américain entré clandestinement en Union soviétique, Ciszek passa vingt-trois ans dans les prisons soviétiques et les camps de travail de Sibérie. Ce livre réfléchit aux leçons spirituelles de ces années."
 },
 "b54": {
-"content": "Une série de 129 catéchèses données lors des audiences générales hebdomadaires. Jean-Paul II y réfléchit au sens du corps humain, de la sexualité et du mariage à la lumière de la création, de la…"
+"content": "Une série de 129 catéchèses données lors des audiences générales hebdomadaires."
 },
 "b55": {
-"content": "Le résumé officiel de la foi et de la pratique catholiques, en quatre parties : la profession de la foi, la célébration du mystère chrétien (les sacrements), la vie dans le Christ (la morale) et la…"
+"content": "Le résumé officiel de la foi et de la pratique catholiques, en quatre parties : la profession de la foi, la célébration du mystère chrétien (les sacrements), la vie dans le Christ (la morale) et la prière chrétienne."
 },
 "b56": {
-"content": "Une encyclique sur le rapport entre la foi et la raison, qui s’ouvre en les comparant à deux ailes grâce auxquelles l’esprit humain s’élève vers la contemplation de la vérité.\n\nElle invite les…"
+"content": "Une encyclique sur le rapport entre la foi et la raison, qui s’ouvre en les comparant à deux ailes grâce auxquelles l’esprit humain s’élève vers la contemplation de la vérité."
 },
 "b57": {
-"content": "Un prêtre français contemporain explique que la vraie liberté ne réside pas dans la maîtrise des circonstances, mais dans la foi, l’espérance et la charité, qui nous permettent d’accepter ce que nous…"
+"content": "Un prêtre français contemporain explique que la vraie liberté ne réside pas dans la maîtrise des circonstances, mais dans la foi, l’espérance et la charité, qui nous permettent d’accepter ce que nous ne pouvons changer et de vivre pleinement le présent."
 },
 "b58": {
-"content": "Une étude en trois volumes de la vie de Jésus, des récits de l’enfance au Baptême et au ministère public, jusqu’à la Passion et la Résurrection. Benoît l’écrivit comme une œuvre personnelle, en…"
+"content": "Une étude en trois volumes de la vie de Jésus, des récits de l’enfance au Baptême et au ministère public, jusqu’à la Passion et la Résurrection."
 },
 "b59": {
-"content": "La première exhortation apostolique du pape François appelle à une Église missionnaire qui sort vers les périphéries, marquée par la joie de l’Évangile. Elle traite de la prédication, des pauvres et…"
+"content": "La première exhortation apostolique du pape François appelle à une Église missionnaire qui sort vers les périphéries, marquée par la joie de l’Évangile."
 },
 "b60": {
-"content": "Une encyclique « sur la sauvegarde de la maison commune », dont le nom vient du refrain du Cantique des créatures de saint François. Elle relie le soin de l’environnement au soin des pauvres et…"
+"content": "Une encyclique « sur la sauvegarde de la maison commune », dont le nom vient du refrain du Cantique des créatures de saint François."
 },
 "b61": {
-"content": "Écrit comme une méditation priante, le Proslogion cherche un argument unique qui montrerait que Dieu existe. Anselme le trouve dans l’idée de Dieu comme ce dont on ne peut rien concevoir de plus…"
+"content": "Écrit comme une méditation priante, le Proslogion cherche un argument unique qui montrerait que Dieu existe."
 },
 "b62": {
-"content": "Un court traité qui répond à deux questions : pourquoi il faut aimer Dieu, et dans quelle mesure. Bernard décrit quatre degrés de l’amour, depuis l’amour de soi pour soi-même jusqu’à l’amour de soi…"
+"content": "Un court traité qui répond à deux questions : pourquoi il faut aimer Dieu, et dans quelle mesure. Bernard décrit quatre degrés de l’amour, depuis l’amour de soi pour soi-même jusqu’à l’amour de soi uniquement pour Dieu."
 },
 "b63": {
-"content": "Écrite sur le mont Alverne, où saint François reçut les stigmates, cette courte œuvre décrit six étapes par lesquelles l’âme s’élève vers Dieu : à travers le monde créé, à travers ses propres…"
+"content": "Écrite sur le mont Alverne, où saint François reçut les stigmates, cette courte œuvre décrit six étapes par lesquelles l’âme s’élève vers Dieu : à travers le monde créé, à travers ses propres facultés, et enfin, au-delà de toute intelligence, jusqu’à l’union d’amour."
 },
 "b64": {
-"content": "Le guide de la vie contemplative d’un chanoine augustin anglais, écrit pour une recluse. Hilton décrit la réforme de l’âme, du péché jusqu’à l’image de Dieu restaurée, et met en garde contre la…"
+"content": "Le guide de la vie contemplative d’un chanoine augustin anglais, écrit pour une recluse."
 },
 "b65": {
-"content": "Le dialogue plein d’esprit de More rapporte le récit d’un voyageur sur une république insulaire sans propriété privée, pratiquant la tolérance religieuse et la vie communautaire. Il a donné à la…"
+"content": "Le dialogue plein d’esprit de More rapporte le récit d’un voyageur sur une république insulaire sans propriété privée, pratiquant la tolérance religieuse et la vie communautaire."
 },
 "b66": {
-"content": "Écrit à la Tour de Londres tandis que More attendait son exécution, ce dialogue entre un vieux Hongrois et son neveu, face à une invasion turque, réfléchit à la manière dont un chrétien doit…"
+"content": "Écrit à la Tour de Londres tandis que More attendait son exécution, ce dialogue entre un vieux Hongrois et son neveu, face à une invasion turque, réfléchit à la manière dont un chrétien doit affronter la persécution et la mort."
 },
 "b67": {
-"content": "L’autobiographie de Thérèse, écrite sur l’ordre de ses confesseurs, raconte ses tièdes premières années au couvent, sa conversion et les grâces mystiques qui suivirent. Au centre se trouve un traité…"
+"content": "L’autobiographie de Thérèse, écrite sur l’ordre de ses confesseurs, raconte ses tièdes premières années au couvent, sa conversion et les grâces mystiques qui suivirent."
 },
 "b68": {
-"content": "Compagne de la Nuit obscure, la Montée est un guide exigeant de la purification « active » des sens et de l’esprit par le détachement de tout ce qui n’est pas Dieu.\n\nSon croquis de la montagne, avec…"
+"content": "Compagne de la Nuit obscure, la Montée est un guide exigeant de la purification « active » des sens et de l’esprit par le détachement de tout ce qui n’est pas Dieu."
 },
 "b69": {
-"content": "Vers la fin de sa vie, Ignace dicta à un compagnon jésuite ce récit de sa conversion. Il couvre sa blessure à Pampelune, sa conversion pendant sa convalescence, son séjour à Manrèse et son pèlerinage…"
+"content": "Vers la fin de sa vie, Ignace dicta à un compagnon jésuite ce récit de sa conversion. Il couvre sa blessure à Pampelune, sa conversion pendant sa convalescence, son séjour à Manrèse et son pèlerinage à Jérusalem."
 },
 "b70": {
-"content": "Commandé par le concile de Trente et publié sous saint Pie V, ce catéchisme fut écrit pour que les curés s’en servent dans leur enseignement. Il traite du Credo, des sacrements, des dix commandements…"
+"content": "Commandé par le concile de Trente et publié sous saint Pie V, ce catéchisme fut écrit pour que les curés s’en servent dans leur enseignement. Il traite du Credo, des sacrements, des dix commandements et du Notre Père."
 },
 "b71": {
-"content": "Un recueil de cinquante-deux courts chapitres, ou « roses », qui expliquent l’histoire, la puissance et la méthode du Rosaire, avec des récits de ses fruits et des conseils pratiques pour bien le…"
+"content": "Un recueil de cinquante-deux courts chapitres, ou « roses », qui expliquent l’histoire, la puissance et la méthode du Rosaire, avec des récits de ses fruits et des conseils pratiques pour bien le prier."
 },
 "b72": {
-"content": "Un livre de méditations sur la mort, le jugement et l’éternité. Alphonse l’écrivit pour pousser les pécheurs à la conversion et aider les fidèles à vivre chaque jour à la lumière de l’éternité.\n\nSon…"
+"content": "Un livre de méditations sur la mort, le jugement et l’éternité. Alphonse l’écrivit pour pousser les pécheurs à la conversion et aider les fidèles à vivre chaque jour à la lumière de l’éternité."
 },
 "b73": {
-"content": "Écrit alors que Newman se demandait s’il devait devenir catholique, cet essai soutient que la doctrine chrétienne grandit au fil du temps comme une idée vivante, déployant ses implications sans…"
+"content": "Écrit alors que Newman se demandait s’il devait devenir catholique, cet essai soutient que la doctrine chrétienne grandit au fil du temps comme une idée vivante, déployant ses implications sans changer d’essence."
 },
 "b74": {
-"content": "Des conférences données par Newman comme recteur fondateur de l’Université catholique d’Irlande. Il soutient que l’université doit cultiver une « éducation libérale » de l’esprit tout entier, la…"
+"content": "Des conférences données par Newman comme recteur fondateur de l’Université catholique d’Irlande."
 },
 "b75": {
-"content": "Un long poème dramatique qui suit l’âme d’un vieillard mourant, Gérontius, de son lit de mort jusqu’au purgatoire en passant par le jugement, accompagnée de son ange gardien. Il contient l’hymne «…"
+"content": "Un long poème dramatique qui suit l’âme d’un vieillard mourant, Gérontius, de son lit de mort jusqu’au purgatoire en passant par le jugement, accompagnée de son ange gardien."
 },
 "b76": {
-"content": "Écrite par un poète qui avait vécu dans la misère et la dépendance à l’opium dans les rues de Londres, cette ode décrit une âme qui fuit Dieu, lequel la poursuit sans relâche comme un chien de…"
+"content": "Écrite par un poète qui avait vécu dans la misère et la dépendance à l’opium dans les rues de Londres, cette ode décrit une âme qui fuit Dieu, lequel la poursuit sans relâche comme un chien de chasse."
 },
 "b77": {
-"content": "Situé dans la Rome de Néron, ce roman historique suit l’amour d’un officier romain, Marcus Vinicius, pour Lygie, une jeune chrétienne, au milieu du grand incendie et de la persécution qui suivit.…"
+"content": "Situé dans la Rome de Néron, ce roman historique suit l’amour d’un officier romain, Marcus Vinicius, pour Lygie, une jeune chrétienne, au milieu du grand incendie et de la persécution qui suivit."
 },
 "b78": {
-"content": "Le premier recueil de nouvelles policières mettant en scène le père Brown, petit prêtre catholique sans prétention qui résout des crimes grâce à sa profonde connaissance de la nature humaine et du…"
+"content": "Le premier recueil de nouvelles policières mettant en scène le père Brown, petit prêtre catholique sans prétention qui résout des crimes grâce à sa profonde connaissance de la nature humaine et du péché, apprise au confessionnal."
 },
 "b79": {
-"content": "Un livre court et influent du prêtre italo-allemand Romano Guardini sur la nature du culte catholique. Guardini décrit la liturgie comme un « jeu » devant Dieu : accomplie non pour un but, mais pour…"
+"content": "Un livre court et influent du prêtre italo-allemand Romano Guardini sur la nature du culte catholique."
 },
 "b80": {
-"content": "Hopkins, prêtre jésuite anglais, écrivit des poèmes d’une originalité saisissante sur la gloire de Dieu dans la nature, comme « God’s Grandeur », « Pied Beauty » et « The Windhover ». Son ami Robert…"
+"content": "Hopkins, prêtre jésuite anglais, écrivit des poèmes d’une originalité saisissante sur la gloire de Dieu dans la nature, comme « God’s Grandeur », « Pied Beauty » et « The Windhover »."
 },
 "b81": {
-"content": "Une trilogie qui suit la vie d’une femme entêtée dans la Norvège catholique du XIVe siècle, de l’enfance à la vieillesse, à travers un mariage passionné et difficile, jusqu’à un abandon final à…"
+"content": "Une trilogie qui suit la vie d’une femme entêtée dans la Norvège catholique du XIVe siècle, de l’enfance à la vieillesse, à travers un mariage passionné et difficile, jusqu’à un abandon final à Dieu."
 },
 "b82": {
-"content": "La vivante biographie de Chesterton présente François comme un amoureux et un « troubadour » de Dieu, et tente d’expliquer aux lecteurs modernes un saint qui paraît à la fois charmant et…"
+"content": "La vivante biographie de Chesterton présente François comme un amoureux et un « troubadour » de Dieu, et tente d’expliquer aux lecteurs modernes un saint qui paraît à la fois charmant et déroutant."
 },
 "b83": {
-"content": "Une série de méditations sur la personne et la vie de Jésus-Christ, tirées de sermons que Guardini prêcha pendant plusieurs années. Elle parcourt les Évangiles avec profondeur théologique et…"
+"content": "Une série de méditations sur la personne et la vie de Jésus-Christ, tirées de sermons que Guardini prêcha pendant plusieurs années. Elle parcourt les Évangiles avec profondeur théologique et révérence."
 },
 "b84": {
-"content": "Le portrait de saint Thomas d’Aquin par Chesterton, le grand frère silencieux que ses camarades surnommaient « le bœuf muet ». Il présente la vie de Thomas et sa philosophie du bon sens et de la…"
+"content": "Le portrait de saint Thomas d’Aquin par Chesterton, le grand frère silencieux que ses camarades surnommaient « le bœuf muet ». Il présente la vie de Thomas et sa philosophie du bon sens et de la bonté de l’être créé."
 },
 "b85": {
-"content": "Un apologiste laïc et éditeur né en Australie expose les doctrines centrales de la foi, de la Trinité à l’Église, en soutenant que, pour voir la réalité telle qu’elle est, il faut la voir à la…"
+"content": "Un apologiste laïc et éditeur né en Australie expose les doctrines centrales de la foi, de la Trinité à l’Église, en soutenant que, pour voir la réalité telle qu’elle est, il faut la voir à la lumière de Dieu."
 },
 "b86": {
-"content": "L’épopée de Tolkien suit le hobbit Frodon Sacquet dans sa quête pour détruire l’Anneau unique. Tolkien, catholique fervent, la décrivit dans une lettre comme une œuvre foncièrement religieuse et…"
+"content": "L’épopée de Tolkien suit le hobbit Frodon Sacquet dans sa quête pour détruire l’Anneau unique. Tolkien, catholique fervent, la décrivit dans une lettre comme une œuvre foncièrement religieuse et catholique."
 },
 "b87": {
-"content": "Un romancier catholique japonais raconte l’histoire d’un jésuite portugais du XVIIe siècle qui se rend au Japon pendant la persécution des chrétiens. Il se débat avec le silence apparent de Dieu face…"
+"content": "Un romancier catholique japonais raconte l’histoire d’un jésuite portugais du XVIIe siècle qui se rend au Japon pendant la persécution des chrétiens."
 },
 "b88": {
-"content": "L’encyclique de Paul VI sur la vie humaine réaffirme l’enseignement de l’Église sur le mariage et la transmission de la vie, y compris son enseignement contre la contraception artificielle. Elle met…"
+"content": "L’encyclique de Paul VI sur la vie humaine réaffirme l’enseignement de l’Église sur le mariage et la transmission de la vie, y compris son enseignement contre la contraception artificielle."
 },
 "b89": {
-"content": "Écrit sous forme de réponses aux questions du journaliste italien Vittorio Messori, ce livre aborde des sujets allant de l’existence de Dieu et du problème du mal aux autres religions et au sens du…"
+"content": "Écrit sous forme de réponses aux questions du journaliste italien Vittorio Messori, ce livre aborde des sujets allant de l’existence de Dieu et du problème du mal aux autres religions et au sens du salut."
 },
 "b90": {
-"content": "La première encyclique de Benoît XVI, « Dieu est amour », réfléchit au rapport entre éros et agapè, entre amour humain et amour divin, et à l’œuvre caritative de l’Église comme expression essentielle…"
+"content": "La première encyclique de Benoît XVI, « Dieu est amour », réfléchit au rapport entre éros et agapè, entre amour humain et amour divin, et à l’œuvre caritative de l’Église comme expression essentielle de sa nature."
 },
 "b91": {
-"content": "Une encyclique sur l’espérance chrétienne, dont le titre vient de Romains 8,24 : c’est en espérance que nous avons été sauvés. Benoît réfléchit à la différence entre l’espérance née de la foi et la…"
+"content": "Une encyclique sur l’espérance chrétienne, dont le titre vient de Romains 8,24 : c’est en espérance que nous avons été sauvés."
 },
 "b92": {
-"content": "Un recueil de lettres privées de Mère Teresa, publié après sa mort. Il révéla que pendant près de cinquante ans elle avait éprouvé un douloureux sentiment de l’absence de Dieu, alors même qu’elle…"
+"content": "Un recueil de lettres privées de Mère Teresa, publié après sa mort."
 },
 "b93": {
-"content": "La quatrième et dernière encyclique du pape François, sur l’amour humain et divin du Cœur de Jésus-Christ. Elle fut publiée lors du 350e anniversaire des apparitions du Sacré-Cœur à sainte…"
+"content": "La quatrième et dernière encyclique du pape François, sur l’amour humain et divin du Cœur de Jésus-Christ. Elle fut publiée lors du 350e anniversaire des apparitions du Sacré-Cœur à sainte Marguerite-Marie Alacoque."
 },
 "b94": {
-"content": "Irénée, qui avait entendu enfant saint Polycarpe, disciple de saint Jean, écrivit cette œuvre en cinq livres pour réfuter les sectes gnostiques qui prétendaient détenir une connaissance secrète…"
+"content": "Irénée, qui avait entendu enfant saint Polycarpe, disciple de saint Jean, écrivit cette œuvre en cinq livres pour réfuter les sectes gnostiques qui prétendaient détenir une connaissance secrète cachée aux chrétiens ordinaires."
 },
 "b95": {
-"content": "Adressée à l’empereur Antonin le Pieux, l’Apologie de Justin défend les chrétiens contre les accusations d’athéisme et d’immoralité et présente la foi comme l’accomplissement de la philosophie comme…"
+"content": "Adressée à l’empereur Antonin le Pieux, l’Apologie de Justin défend les chrétiens contre les accusations d’athéisme et d’immoralité et présente la foi comme l’accomplissement de la philosophie comme des prophètes hébreux."
 },
 "b96": {
-"content": "Lorsque l’Église de Corinthe déposa ses presbytres, l’Église de Rome écrivit pour rétablir la paix. La tradition attribue la lettre à Clément, l’un des premiers évêques de Rome.\n\nElle exhorte à…"
+"content": "Lorsque l’Église de Corinthe déposa ses presbytres, l’Église de Rome écrivit pour rétablir la paix. La tradition attribue la lettre à Clément, l’un des premiers évêques de Rome."
 },
 "b97": {
-"content": "Basile écrivit ce traité pour défendre la pleine divinité du Saint-Esprit contre ceux qui niaient que l’Esprit doive être adoré avec le Père et le Fils.\n\nIl argumente à partir de l’Écriture, de la…"
+"content": "Basile écrivit ce traité pour défendre la pleine divinité du Saint-Esprit contre ceux qui niaient que l’Esprit doive être adoré avec le Père et le Fils."
 },
 "b98": {
-"content": "Écrit sous forme de dialogue entre Jean et son ami Basile, qu’il avait amené par ruse à accepter l’ordination tout en s’y dérobant lui-même, ce traité explique pourquoi Jean se jugeait indigne d’une…"
+"content": "Écrit sous forme de dialogue entre Jean et son ami Basile, qu’il avait amené par ruse à accepter l’ordination tout en s’y dérobant lui-même, ce traité explique pourquoi Jean se jugeait indigne d’une si haute charge."
 },
 "b99": {
-"content": "Connu aussi sous son titre latin, De doctrina christiana, ce manuel enseigne à comprendre et à expliquer les Écritures. Augustin y traite des signes et des choses, de la règle de la charité comme clé…"
+"content": "Connu aussi sous son titre latin, De doctrina christiana, ce manuel enseigne à comprendre et à expliquer les Écritures."
 },
 "b100": {
-"content": "Écrite peu après l’élection de Grégoire au pontificat, cette règle pour les évêques et les pasteurs explique qui doit assumer la charge des âmes, comment vivre et comment enseigner les différentes…"
+"content": "Écrite peu après l’élection de Grégoire au pontificat, cette règle pour les évêques et les pasteurs explique qui doit assumer la charge des âmes, comment vivre et comment enseigner les différentes sortes de personnes, des riches et des pauvres aux orgueilleux et aux timides."
 },
 "b101": {
-"content": "En conversation avec son diacre Pierre, Grégoire raconte l’histoire des saints hommes et des saintes femmes d’Italie, leurs miracles et leur mort. Le deuxième de ses quatre livres est la seule vie…"
+"content": "En conversation avec son diacre Pierre, Grégoire raconte l’histoire des saints hommes et des saintes femmes d’Italie, leurs miracles et leur mort."
 },
 "b102": {
-"content": "Dans ce dialogue avec son disciple Boson, Anselme se demande pourquoi Dieu devait se faire homme pour sauver le monde. Sa réponse — seul celui qui est à la fois Dieu et homme pouvait satisfaire pour…"
+"content": "Dans ce dialogue avec son disciple Boson, Anselme se demande pourquoi Dieu devait se faire homme pour sauver le monde."
 },
 "b103": {
-"content": "Scivias, abréviation de « Connais les voies du Seigneur », rapporte vingt-six visions reçues par Hildegarde et les explications qui lui furent données, sur la création, la chute, la rédemption…"
+"content": "Scivias, abréviation de « Connais les voies du Seigneur », rapporte vingt-six visions reçues par Hildegarde et les explications qui lui furent données, sur la création, la chute, la rédemption, l’Église et la fin des temps."
 },
 "b104": {
-"content": "Thomas écrivit cette œuvre, selon la tradition à la demande de saint Raymond de Peñafort, pour présenter la foi chrétienne à ceux qui n’acceptent pas l’autorité de l’Écriture, comme les penseurs…"
+"content": "Thomas écrivit cette œuvre, selon la tradition à la demande de saint Raymond de Peñafort, pour présenter la foi chrétienne à ceux qui n’acceptent pas l’autorité de l’Écriture, comme les penseurs musulmans et juifs."
 },
 "b105": {
-"content": "Commandée par l’ordre franciscain, la vie de saint François par Bonaventure fut la biographie officielle pendant des siècles. Elle retrace la conversion de François, son amour de la pauvreté, la…"
+"content": "Commandée par l’ordre franciscain, la vie de saint François par Bonaventure fut la biographie officielle pendant des siècles."
 },
 "b106": {
-"content": "Catherine était une laïque mariée de Gênes qui travailla pendant des décennies à l’hôpital de la ville. Son court traité décrit le purgatoire de l’intérieur, comme un feu de l’amour de Dieu qui…"
+"content": "Catherine était une laïque mariée de Gênes qui travailla pendant des décennies à l’hôpital de la ville. Son court traité décrit le purgatoire de l’intérieur, comme un feu de l’amour de Dieu qui purifie l’âme."
 },
 "b107": {
-"content": "Louis de Grenade fut un dominicain espagnol et l’un des grands auteurs spirituels du XVIe siècle. La Guide des pécheurs expose les raisons pour lesquelles nous devons aimer et servir Dieu, et un…"
+"content": "Louis de Grenade fut un dominicain espagnol et l’un des grands auteurs spirituels du XVIe siècle."
 },
 "b108": {
-"content": "Jean commença ce poème alors qu’il était enfermé dans une minuscule cellule à Tolède. Inspiré du Cantique des cantiques, il raconte l’épouse qui cherche son Bien-Aimé à travers monts et prairies…"
+"content": "Jean commença ce poème alors qu’il était enfermé dans une minuscule cellule à Tolède. Inspiré du Cantique des cantiques, il raconte l’épouse qui cherche son Bien-Aimé à travers monts et prairies jusqu’à s’unir à lui."
 },
 "b109": {
-"content": "En quatre courtes strophes et un commentaire, Jean décrit l’état d’union à Dieu le plus haut possible en cette vie, où l’Esprit Saint brûle dans l’âme comme une flamme douce et vive.\n\nÉcrite pour une…"
+"content": "En quatre courtes strophes et un commentaire, Jean décrit l’état d’union à Dieu le plus haut possible en cette vie, où l’Esprit Saint brûle dans l’âme comme une flamme douce et vive."
 },
 "b110": {
-"content": "Écrit pendant une retraite à la fin de la vie de Bellarmin, ce petit livre gravit quinze « degrés » du monde visible jusqu’à son Créateur, en considérant la terre, les eaux, les cieux, l’âme humaine…"
+"content": "Écrit pendant une retraite à la fin de la vie de Bellarmin, ce petit livre gravit quinze « degrés » du monde visible jusqu’à son Créateur, en considérant la terre, les eaux, les cieux, l’âme humaine et les anges."
 },
 "b111": {
-"content": "Jeune prêtre dans le Chablais savoyard, devenu calviniste, François écrivit des feuillets expliquant la foi catholique et les glissait sous les portes quand les gens refusaient d’entendre ses…"
+"content": "Jeune prêtre dans le Chablais savoyard, devenu calviniste, François écrivit des feuillets expliquant la foi catholique et les glissait sous les portes quand les gens refusaient d’entendre ses prédications."
 },
 "b112": {
-"content": "Ce petit livre propose trente et une courtes méditations, une pour chaque jour du mois, pour accompagner une visite à Jésus au Saint-Sacrement, avec des prières de communion spirituelle et des…"
+"content": "Ce petit livre propose trente et une courtes méditations, une pour chaque jour du mois, pour accompagner une visite à Jésus au Saint-Sacrement, avec des prières de communion spirituelle et des visites à la Vierge."
 },
 "b113": {
-"content": "Alphonse considérait cet ouvrage comme son plus utile. Construit autour de l’hymne de saint Paul à la charité en 1 Corinthiens 13, il montre comment chaque qualité de la charité, de la patience et la…"
+"content": "Alphonse considérait cet ouvrage comme son plus utile."
 },
 "b114": {
-"content": "L’œuvre la plus philosophique de Newman se demande comment les gens ordinaires peuvent à bon droit être certains de choses qu’ils ne peuvent strictement prouver, y compris les vérités de la…"
+"content": "L’œuvre la plus philosophique de Newman se demande comment les gens ordinaires peuvent à bon droit être certains de choses qu’ils ne peuvent strictement prouver, y compris les vérités de la religion."
 },
 "b115": {
-"content": "Commandé par les évêques des États-Unis, le Catéchisme de Baltimore enseigna la foi à des générations de catholiques américains par de courtes questions et réponses à apprendre par cœur, comme « Qui…"
+"content": "Commandé par les évêques des États-Unis, le Catéchisme de Baltimore enseigna la foi à des générations de catholiques américains par de courtes questions et réponses à apprendre par cœur, comme « Qui nous a créés ? Dieu nous a créés. »\n\nIl fut le manuel courant des écoles catholiques américaines des années 1880 aux années 1960, et beaucoup de familles s’en servent encore."
 },
 "b116": {
-"content": "L’encyclique de Léon XIII sur la philosophie chrétienne appela à restaurer la philosophie de saint Thomas d’Aquin dans les écoles et les séminaires catholiques.\n\nElle soutient que la foi et la…"
+"content": "L’encyclique de Léon XIII sur la philosophie chrétienne appela à restaurer la philosophie de saint Thomas d’Aquin dans les écoles et les séminaires catholiques."
 },
 "b117": {
-"content": "Écrite quarante ans après Rerum Novarum, au plus profond de la Grande Dépression, cette encyclique sur la restauration de l’ordre social critique à la fois le capitalisme sans frein et le…"
+"content": "Écrite quarante ans après Rerum Novarum, au plus profond de la Grande Dépression, cette encyclique sur la restauration de l’ordre social critique à la fois le capitalisme sans frein et le communisme."
 },
 "b118": {
-"content": "Publiée au milieu de la Seconde Guerre mondiale, cette encyclique enseigne que l’Église est le Corps mystique du Christ, dont le Christ est la Tête et l’Esprit Saint l’âme.\n\nElle explique comment les…"
+"content": "Publiée au milieu de la Seconde Guerre mondiale, cette encyclique enseigne que l’Église est le Corps mystique du Christ, dont le Christ est la Tête et l’Esprit Saint l’âme."
 },
 "b119": {
-"content": "Dans cette exhortation apostolique sur l’évangélisation dans le monde moderne, Paul VI déclare que l’Église existe pour évangéliser.\n\nIl met l’accent sur le témoignage de vie, l’annonce explicite de…"
+"content": "Dans cette exhortation apostolique sur l’évangélisation dans le monde moderne, Paul VI déclare que l’Église existe pour évangéliser."
 },
 "b120": {
-"content": "La première encyclique de Jean-Paul II, « Le Rédempteur de l’homme », expose la vision de tout son pontificat : le Christ révèle l’homme à lui-même, et l’homme est la route de l’Église.\n\nElle défend…"
+"content": "La première encyclique de Jean-Paul II, « Le Rédempteur de l’homme », expose la vision de tout son pontificat : le Christ révèle l’homme à lui-même, et l’homme est la route de l’Église."
 },
 "b121": {
-"content": "Dans cette lettre apostolique sur le sens chrétien de la souffrance humaine, Jean-Paul II se demande pourquoi nous souffrons et trouve la réponse dans la Croix du Christ, qui donne à la souffrance…"
+"content": "Dans cette lettre apostolique sur le sens chrétien de la souffrance humaine, Jean-Paul II se demande pourquoi nous souffrons et trouve la réponse dans la Croix du Christ, qui donne à la souffrance une valeur rédemptrice."
 },
 "b122": {
-"content": "« La splendeur de la vérité » commence avec le jeune homme riche qui demande à Jésus quel bien il doit faire, et expose à partir de là les fondements de l’enseignement moral catholique.\n\nElle…"
+"content": "« La splendeur de la vérité » commence avec le jeune homme riche qui demande à Jésus quel bien il doit faire, et expose à partir de là les fondements de l’enseignement moral catholique."
 },
 "b123": {
-"content": "« L’Évangile de la vie » défend la valeur et l’inviolabilité de toute vie humaine, de la conception à la mort naturelle, contre l’avortement, l’euthanasie et une « culture de mort » répandue.\n\nIl…"
+"content": "« L’Évangile de la vie » défend la valeur et l’inviolabilité de toute vie humaine, de la conception à la mort naturelle, contre l’avortement, l’euthanasie et une « culture de mort » répandue."
 },
 "b124": {
-"content": "Publiée après la crise financière de 2008, « L’amour dans la vérité » applique la doctrine sociale catholique à la mondialisation, à l’économie, à la technique et à l’environnement.\n\nBenoît soutient…"
+"content": "Publiée après la crise financière de 2008, « L’amour dans la vérité » applique la doctrine sociale catholique à la mondialisation, à l’économie, à la technique et à l’environnement."
 },
 "b125": {
-"content": "« La lumière de la foi » fut commencée par le pape Benoît XVI et achevée par le pape François, complétant une trilogie avec les encycliques de Benoît sur l’amour et l’espérance.\n\nElle présente la foi…"
+"content": "« La lumière de la foi » fut commencée par le pape Benoît XVI et achevée par le pape François, complétant une trilogie avec les encycliques de Benoît sur l’amour et l’espérance."
 },
 "b126": {
-"content": "Dans cette exhortation apostolique sur l’appel à la sainteté dans le monde actuel, François insiste sur le fait que la sainteté est pour tous, et non pour le seul clergé et les religieux. Il parle…"
+"content": "Dans cette exhortation apostolique sur l’appel à la sainteté dans le monde actuel, François insiste sur le fait que la sainteté est pour tous, et non pour le seul clergé et les religieux."
 },
 "b127": {
-"content": "Tirant son titre de saint François d’Assise, cette encyclique sur la fraternité et l’amitié sociale parut pendant la pandémie de COVID-19.\n\nÀ partir de la parabole du bon Samaritain, elle appelle à…"
+"content": "Tirant son titre de saint François d’Assise, cette encyclique sur la fraternité et l’amitié sociale parut pendant la pandémie de COVID-19.\n\nÀ partir de la parabole du bon Samaritain, elle appelle à un amour qui franchit toutes les frontières et aborde la migration, la polarisation, la guerre, la peine de mort et la nécessité du dialogue dans la vie publique."
 },
 "b128": {
-"content": "Un résumé concis du Catéchisme de l’Église catholique en 598 questions et réponses, préparé sous la direction du cardinal Ratzinger et publié peu après qu’il fut devenu le pape Benoît XVI.\n\nIl suit…"
+"content": "Un résumé concis du Catéchisme de l’Église catholique en 598 questions et réponses, préparé sous la direction du cardinal Ratzinger et publié peu après qu’il fut devenu le pape Benoît XVI."
 },
 "b129": {
-"content": "Le Catéchisme des jeunes de l’Église catholique fut écrit pour les jeunes et lancé aux Journées mondiales de la jeunesse de Madrid en 2011, avec une préface du pape Benoît XVI.\n\nEn 527 questions et…"
+"content": "Le Catéchisme des jeunes de l’Église catholique fut écrit pour les jeunes et lancé aux Journées mondiales de la jeunesse de Madrid en 2011, avec une préface du pape Benoît XVI."
 },
 "b130": {
-"content": "Dom Columba Marmion était un abbé bénédictin d’origine irlandaise à Maredsous, en Belgique. Ses conférences, réunies dans ce livre, présentent la vie chrétienne comme une participation à la vie du…"
+"content": "Dom Columba Marmion était un abbé bénédictin d’origine irlandaise à Maredsous, en Belgique."
 },
 "b131": {
-"content": "Antonin-Dalmace Sertillanges, dominicain français, écrivit ce guide pratique pour quiconque est appelé à une vie d’étude. S’appuyant sur saint Thomas d’Aquin, il traite le travail intellectuel comme…"
+"content": "Antonin-Dalmace Sertillanges, dominicain français, écrivit ce guide pratique pour quiconque est appelé à une vie d’étude."
 },
 "b132": {
-"content": "Le théologien allemand Karl Adam écrivit ce portrait de l’Église catholique comme Corps vivant du Christ, communauté de foi, de culte et d’amour, plutôt que comme simple institution.\n\nIl fut très lu…"
+"content": "Le théologien allemand Karl Adam écrivit ce portrait de l’Église catholique comme Corps vivant du Christ, communauté de foi, de culte et d’amour, plutôt que comme simple institution."
 },
 "b133": {
-"content": "L’écrivain franco-anglais Hilaire Belloc soutient dans cette histoire provocante que la foi catholique a créé la civilisation européenne et que l’Empire romain n’a pas été détruit, mais est passé…"
+"content": "L’écrivain franco-anglais Hilaire Belloc soutient dans cette histoire provocante que la foi catholique a créé la civilisation européenne et que l’Empire romain n’a pas été détruit, mais est passé dans l’Église."
 },
 "b134": {
-"content": "Belloc passe en revue cinq grands défis lancés à l’Église : l’arianisme, l’islam, les albigeois, la Réforme et ce qu’il appelait « l’attaque moderne », un matérialisme qui rejette toute…"
+"content": "Belloc passe en revue cinq grands défis lancés à l’Église : l’arianisme, l’islam, les albigeois, la Réforme et ce qu’il appelait « l’attaque moderne », un matérialisme qui rejette toute religion."
 },
 "b135": {
-"content": "Cette vaste œuvre d’un grand théologien dominicain de Rome (qui eut pour élève le futur pape Jean-Paul II) décrit la vie spirituelle en trois étapes : la voie purgative des commençants, la voie…"
+"content": "Cette vaste œuvre d’un grand théologien dominicain de Rome (qui eut pour élève le futur pape Jean-Paul II) décrit la vie spirituelle en trois étapes : la voie purgative des commençants, la voie illuminative des progressants et la voie unitive des parfaits."
 },
 "b136": {
-"content": "Le jésuite français Henri de Lubac puisa chez les Pères de l’Église pour montrer que la foi catholique est sociale par nature : le salut n’est pas seulement individuel, il est le rassemblement de…"
+"content": "Le jésuite français Henri de Lubac puisa chez les Pères de l’Église pour montrer que la foi catholique est sociale par nature : le salut n’est pas seulement individuel, il est le rassemblement de toute l’humanité dans l’unique Corps du Christ."
 },
 "b137": {
-"content": "Le philosophe allemand Dietrich von Hildebrand, adversaire déclaré des nazis qui fuit l’Europe pour les États-Unis, décrit les attitudes intérieures qui permettent à une personne d’être transformée…"
+"content": "Le philosophe allemand Dietrich von Hildebrand, adversaire déclaré des nazis qui fuit l’Europe pour les États-Unis, décrit les attitudes intérieures qui permettent à une personne d’être transformée par le Christ."
 },
 "b138": {
-"content": "Caryll Houselander, mystique laïque et artiste anglaise, médite sur la Vierge Marie comme un roseau vide par lequel passe la musique de Dieu.\n\nElle montre comment le vide, l’attente et la vie cachée…"
+"content": "Caryll Houselander, mystique laïque et artiste anglaise, médite sur la Vierge Marie comme un roseau vide par lequel passe la musique de Dieu."
 },
 "b139": {
-"content": "Dans l’un de ses livres les plus vendus, Fulton Sheen aborde l’angoisse et la frustration de l’homme moderne, en comparant les apports de la psychologie à la compréhension chrétienne du péché, de la…"
+"content": "Dans l’un de ses livres les plus vendus, Fulton Sheen aborde l’angoisse et la frustration de l’homme moderne, en comparant les apports de la psychologie à la compréhension chrétienne du péché, de la culpabilité et de la grâce."
 },
 "b140": {
-"content": "Le classique de Sheen sur le mariage soutient qu’il faut être trois pour un mariage durable : un mari, une femme et Dieu. Avec son esprit habituel, il explore la différence entre l’amour et la simple…"
+"content": "Le classique de Sheen sur le mariage soutient qu’il faut être trois pour un mariage durable : un mari, une femme et Dieu."
 },
 "b141": {
-"content": "Le moine trappiste Thomas Merton propose de brèves réflexions sur la prière contemplative, le vrai moi et le faux moi, et la rencontre de Dieu dans le silence.\n\nVersion revue et augmentée de ses…"
+"content": "Le moine trappiste Thomas Merton propose de brèves réflexions sur la prière contemplative, le vrai moi et le faux moi, et la rencontre de Dieu dans le silence."
 },
 "b142": {
-"content": "Écrite lorsqu’il était jeune évêque à Cracovie et nourrie d’années de conversations avec de jeunes couples, l’étude philosophique de Wojtyła sur l’amour et la sexualité repose sur la « norme…"
+"content": "Écrite lorsqu’il était jeune évêque à Cracovie et nourrie d’années de conversations avec de jeunes couples, l’étude philosophique de Wojtyła sur l’amour et la sexualité repose sur la « norme personnaliste » : une personne ne doit jamais être traitée seulement comme un moyen, mais seulement aimée."
 },
 "b143": {
-"content": "Dans ce livre bref mais exigeant, le théologien suisse Hans Urs von Balthasar soutient que la foi chrétienne est crédible moins par des preuves historiques ou des arguments philosophiques que par la…"
+"content": "Dans ce livre bref mais exigeant, le théologien suisse Hans Urs von Balthasar soutient que la foi chrétienne est crédible moins par des preuves historiques ou des arguments philosophiques que par la gloire de l’amour de Dieu qui se donne, révélé dans le Christ."
 },
 "b144": {
-"content": "Édith Stein rédigeait cette étude sur saint Jean de la Croix pour le quatrième centenaire de sa naissance lorsqu’elle fut arrêtée par la Gestapo en 1942. Elle mourut à Auschwitz quelques jours plus…"
+"content": "Édith Stein rédigeait cette étude sur saint Jean de la Croix pour le quatrième centenaire de sa naissance lorsqu’elle fut arrêtée par la Gestapo en 1942."
 },
 "b145": {
-"content": "Le fondateur de l’Opus Dei rassembla 999 courts points de méditation, écrits pour aider les gens ordinaires à chercher la sainteté dans leur travail et leur vie quotidienne.\n\nCes maximes brèves et…"
+"content": "Le fondateur de l’Opus Dei rassembla 999 courts points de méditation, écrits pour aider les gens ordinaires à chercher la sainteté dans leur travail et leur vie quotidienne."
 },
 "b146": {
-"content": "Le roman de Willa Cather suit un évêque missionnaire français, Jean Marie Latour, et son ami le père Joseph Vaillant, qui bâtissent l’Église dans l’immense territoire du Nouveau-Mexique au XIXe…"
+"content": "Le roman de Willa Cather suit un évêque missionnaire français, Jean Marie Latour, et son ami le père Joseph Vaillant, qui bâtissent l’Église dans l’immense territoire du Nouveau-Mexique au XIXe siècle."
 },
 "b147": {
-"content": "Evelyn Waugh, converti de fraîche date, écrivit cette biographie vivante du martyr jésuite élisabéthain saint Edmond Campion et en donna les bénéfices à Campion Hall, à Oxford.\n\nAvec un art de…"
+"content": "Evelyn Waugh, converti de fraîche date, écrivit cette biographie vivante du martyr jésuite élisabéthain saint Edmond Campion et en donna les bénéfices à Campion Hall, à Oxford."
 },
 "b148": {
-"content": "Situé à Londres pendant et après le Blitz, le roman de Greene est raconté par un écrivain dont la maîtresse, Sarah, met soudain fin à leur liaison. Cherchant pourquoi, il découvre qu’elle a fait une…"
+"content": "Situé à Londres pendant et après le Blitz, le roman de Greene est raconté par un écrivain dont la maîtresse, Sarah, met soudain fin à leur liaison."
 },
 "b149": {
-"content": "Binx Bolling, agent de change de La Nouvelle-Orléans qui se perd dans les films, part en « quête » de sens pendant la semaine qui précède Mardi gras.\n\nWalker Percy, converti et médecin devenu…"
+"content": "Binx Bolling, agent de change de La Nouvelle-Orléans qui se perd dans les films, part en « quête » de sens pendant la semaine qui précède Mardi gras."
 },
 "b150": {
-"content": "Le premier roman de Flannery O’Connor suit Hazel Motes, un jeune ancien combattant qui fonde l’« Église sans Christ » pour échapper au Jésus qui le hante.\n\nD’un comique noir et violent, il montre la…"
+"content": "Le premier roman de Flannery O’Connor suit Hazel Motes, un jeune ancien combattant qui fonde l’« Église sans Christ » pour échapper au Jésus qui le hante."
 },
 "b151": {
-"content": "Le père Élie Schäfer, rescapé de la Shoah devenu moine carmélite, est envoyé par le pape en mission secrète pour affronter un dirigeant politique charismatique qui pourrait être l’Antéchrist.\n\nLe…"
+"content": "Le père Élie Schäfer, rescapé de la Shoah devenu moine carmélite, est envoyé par le pape en mission secrète pour affronter un dirigeant politique charismatique qui pourrait être l’Antéchrist."
 },
 "b152": {
-"content": "Écrite en hommage au livre homonyme de Romano Guardini, l’étude du cardinal Ratzinger explore le sens du culte chrétien : ses racines dans l’Ancien Testament, son orientation vers Dieu et la place du…"
+"content": "Écrite en hommage au livre homonyme de Romano Guardini, l’étude du cardinal Ratzinger explore le sens du culte chrétien : ses racines dans l’Ancien Testament, son orientation vers Dieu et la place du temps et de l’espace sacrés, de l’art, de la musique et des gestes."
 },
 "b153": {
-"content": "Deux philosophes du Boston College présentent des arguments clairs et concis en faveur de l’existence de Dieu, de la divinité du Christ, de la Résurrection, de la vie après la mort et de la fiabilité…"
+"content": "Deux philosophes du Boston College présentent des arguments clairs et concis en faveur de l’existence de Dieu, de la divinité du Christ, de la Résurrection, de la vie après la mort et de la fiabilité de l’Écriture, et répondent aux objections courantes comme le problème du mal."
 },
 "b154": {
-"content": "Scott Hahn, ancien pasteur presbytérien devenu catholique, montre comment l’Apocalypse décrit la liturgie céleste que chaque messe rend présente sur la terre.\n\nParcourant les parties de la messe, il…"
+"content": "Scott Hahn, ancien pasteur presbytérien devenu catholique, montre comment l’Apocalypse décrit la liturgie céleste que chaque messe rend présente sur la terre."
 },
 "b155": {
-"content": "Scott et Kimberly Hahn racontent, en chapitres alternés, leur chemin du protestantisme évangélique à l’Église catholique, y compris la tension que leurs convictions imposèrent à leur couple quand…"
+"content": "Scott et Kimberly Hahn racontent, en chapitres alternés, leur chemin du protestantisme évangélique à l’Église catholique, y compris la tension que leurs convictions imposèrent à leur couple quand Scott se convertit des années avant Kimberly."
 },
 "b156": {
-"content": "Le bibliste Brant Pitre explore les espérances juives d’une nouvelle Pâque, d’une nouvelle manne et du pain de la Présence dans le Temple, et montre comment Jésus les accomplit lors de la Cène.\n\nLe…"
+"content": "Le bibliste Brant Pitre explore les espérances juives d’une nouvelle Pâque, d’une nouvelle manne et du pain de la Présence dans le Temple, et montre comment Jésus les accomplit lors de la Cène."
 },
 "b157": {
-"content": "Ce petit livre très aimé explique pourquoi la paix du cœur est essentielle à la vie spirituelle et comment nous la perdons par la peur, les scrupules et le désir de tout maîtriser.\n\nLe père Philippe…"
+"content": "Ce petit livre très aimé explique pourquoi la paix du cœur est essentielle à la vie spirituelle et comment nous la perdons par la peur, les scrupules et le désir de tout maîtriser."
 },
 "b158": {
-"content": "Cette retraite à faire soi-même prépare les lecteurs à la consécration mariale en trente-trois jours, à partir de l’enseignement de quatre grands saints marials : saint Louis-Marie Grignion de…"
+"content": "Cette retraite à faire soi-même prépare les lecteurs à la consécration mariale en trente-trois jours, à partir de l’enseignement de quatre grands saints marials : saint Louis-Marie Grignion de Montfort, saint Maximilien Kolbe, sainte Teresa de Calcutta et saint Jean-Paul II.\n\nSes courtes lectures quotidiennes l’ont rendue populaire dans les paroisses et les petits groupes."
 },
 "b159": {
-"content": "Dans ce long entretien, le cardinal guinéen Robert Sarah réfléchit au besoin de silence dans un monde drogué au bruit. Il soutient que Dieu parle dans le silence et que nous ne pouvons l’entendre que…"
+"content": "Dans ce long entretien, le cardinal guinéen Robert Sarah réfléchit au besoin de silence dans un monde drogué au bruit."
 },
 "b160": {
-"content": "Le père Walter Ciszek, jésuite américain, entra clandestinement en Union soviétique en 1940 et passa vingt-trois ans en prison, à la Loubianka et dans les camps de travail de Sibérie avant d’être…"
+"content": "Le père Walter Ciszek, jésuite américain, entra clandestinement en Union soviétique en 1940 et passa vingt-trois ans en prison, à la Loubianka et dans les camps de travail de Sibérie avant d’être libéré lors d’un échange de prisonniers."
 },
 "b161": {
-"content": "Un catholique fervent des Highlands et un athée fougueux conviennent de se battre en duel au sujet de la religion, mais la police, la presse et tout le monde moderne ne cessent de les…"
+"content": "Un catholique fervent des Highlands et un athée fougueux conviennent de se battre en duel au sujet de la religion, mais la police, la presse et tout le monde moderne ne cessent de les interrompre."
 },
 "b162": {
-"content": "Écrit quelques années après sa propre réception dans l’Église en 1922, le court livre de Chesterton décrit les étapes que traverse une personne qui s’approche de la foi catholique : d’abord la…"
+"content": "Écrit quelques années après sa propre réception dans l’Église en 1922, le court livre de Chesterton décrit les étapes que traverse une personne qui s’approche de la foi catholique : d’abord la condescendance, puis la découverte, enfin la fuite, avant la reddition."
 },
 "b163": {
-"content": "Ronald Knox, pasteur anglican devenu prêtre catholique, explique avec clarté et esprit pourquoi il croit ce qu’enseigne l’Église catholique, de l’existence de Dieu à l’autorité de l’Église.\n\nCe fut…"
+"content": "Ronald Knox, pasteur anglican devenu prêtre catholique, explique avec clarté et esprit pourquoi il croit ce qu’enseigne l’Église catholique, de l’existence de Dieu à l’autorité de l’Église."
 },
 "b164": {
-"content": "Le prêtre italo-allemand Romano Guardini analyse comment les temps modernes, confiants dans la nature, l’individu autonome et la culture, cèdent la place à quelque chose de nouveau : une ère de…"
+"content": "Le prêtre italo-allemand Romano Guardini analyse comment les temps modernes, confiants dans la nature, l’individu autonome et la culture, cèdent la place à quelque chose de nouveau : une ère de société de masse et d’immense puissance technique sans croissance correspondante de la conscience."
 },
 "b165": {
-"content": "Josefa Menéndez était une sœur coadjutrice espagnole de la Société du Sacré-Cœur, morte à trente-trois ans en 1923. Ses supérieures notèrent les messages qu’elle disait recevoir du Christ sur son…"
+"content": "Josefa Menéndez était une sœur coadjutrice espagnole de la Société du Sacré-Cœur, morte à trente-trois ans en 1923."
 },
 "b166": {
-"content": "Les lettres de Thérèse à ses sœurs, à ses cousines et à deux prêtres missionnaires qu’elle adopta comme frères spirituels montrent la petite voie en acte, dans ses propres mots et sans les retouches…"
+"content": "Les lettres de Thérèse à ses sœurs, à ses cousines et à deux prêtres missionnaires qu’elle adopta comme frères spirituels montrent la petite voie en acte, dans ses propres mots et sans les retouches de son autobiographie."
 },
 "b167": {
-"content": "L’un des livres les plus lus de l’Église primitive, le Pasteur rapporte les visions reçues par Hermas, ancien esclave à Rome, d’une femme représentant l’Église et d’un ange sous les traits d’un…"
+"content": "L’un des livres les plus lus de l’Église primitive, le Pasteur rapporte les visions reçues par Hermas, ancien esclave à Rome, d’une femme représentant l’Église et d’un ange sous les traits d’un berger."
 },
 "b168": {
-"content": "Une lettre brève et élégante d’un chrétien inconnu à un païen curieux nommé Diognète, qui explique pourquoi les chrétiens rejettent les idoles et les sacrifices juifs et pourquoi ils s’aiment les uns…"
+"content": "Une lettre brève et élégante d’un chrétien inconnu à un païen curieux nommé Diognète, qui explique pourquoi les chrétiens rejettent les idoles et les sacrifices juifs et pourquoi ils s’aiment les uns les autres."
 },
 "b169": {
-"content": "Une lettre de l’Église de Smyrne décrivant l’arrestation et la mort de son vieil évêque, saint Polycarpe, disciple de l’apôtre Jean. Pressé de maudire le Christ, il répondit qu’il le servait depuis…"
+"content": "Une lettre de l’Église de Smyrne décrivant l’arrestation et la mort de son vieil évêque, saint Polycarpe, disciple de l’apôtre Jean."
 },
 "b170": {
-"content": "Polycarpe écrivit à l’Église de Philippes, qui lui avait demandé les lettres de saint Ignace d’Antioche. Il l’encourage à la foi, à la justice et à la patience, et la met en garde contre la cupidité…"
+"content": "Polycarpe écrivit à l’Église de Philippes, qui lui avait demandé les lettres de saint Ignace d’Antioche."
 },
 "b171": {
-"content": "Justin raconte sa conversion de la philosophie au Christ et un long débat avec un maître juif nommé Tryphon, à Éphèse.\n\nIl montre à partir de l’Ancien Testament que Jésus est le Messie annoncé par…"
+"content": "Justin raconte sa conversion de la philosophie au Christ et un long débat avec un maître juif nommé Tryphon, à Éphèse."
 },
 "b172": {
-"content": "Trois livres adressés par l’évêque d’Antioche à un ami païen, exposant la foi chrétienne en un seul Créateur et défendant les Écritures contre les mythes païens.\n\nThéophile est le premier auteur…"
+"content": "Trois livres adressés par l’évêque d’Antioche à un ami païen, exposant la foi chrétienne en un seul Créateur et défendant les Écritures contre les mythes païens."
 },
 "b173": {
-"content": "Une grande partie de ce récit fut écrite par Perpétue elle-même, jeune noble et mère allaitante de Carthage, en prison, tandis qu’elle attendait le martyre avec son esclave Félicité et d’autres…"
+"content": "Une grande partie de ce récit fut écrite par Perpétue elle-même, jeune noble et mère allaitante de Carthage, en prison, tandis qu’elle attendait le martyre avec son esclave Félicité et d’autres catéchumènes."
 },
 "b174": {
-"content": "Clément, à la tête de l’école catéchétique d’Alexandrie, présente le Christ comme le divin Pédagogue qui forme ses enfants à une vie vertueuse.\n\nL’œuvre donne des conseils détaillés et souvent…"
+"content": "Clément, à la tête de l’école catéchétique d’Alexandrie, présente le Christ comme le divin Pédagogue qui forme ses enfants à une vie vertueuse."
 },
 "b175": {
-"content": "Un sermon sur le jeune homme riche de Marc 10. Clément soutient que la richesse elle-même n’est pas condamnée ; ce qui compte, c’est le détachement du cœur et l’usage généreux des biens pour…"
+"content": "Un sermon sur le jeune homme riche de Marc 10. Clément soutient que la richesse elle-même n’est pas condamnée ; ce qui compte, c’est le détachement du cœur et l’usage généreux des biens pour autrui."
 },
 "b176": {
-"content": "La première tentative de théologie chrétienne systématique, qui traite de Dieu, de la Trinité, de la création, des êtres raisonnables, du libre arbitre et de l’interprétation de l’Écriture.\n\nOrigène…"
+"content": "La première tentative de théologie chrétienne systématique, qui traite de Dieu, de la Trinité, de la création, des êtres raisonnables, du libre arbitre et de l’interprétation de l’Écriture."
 },
 "b177": {
-"content": "Une réponse point par point au Discours véritable, attaque contre le christianisme du philosophe païen Celse.\n\nOrigène répond aux accusations d’ignorance et de crédulité portées contre les chrétiens…"
+"content": "Une réponse point par point au Discours véritable, attaque contre le christianisme du philosophe païen Celse."
 },
 "b178": {
-"content": "Écrit pendant un schisme à Rome et à Carthage après la persécution de Dèce, ce traité affirme qu’il n’y a qu’une seule Église, fondée sur Pierre, et que nul ne peut s’en séparer sans quitter le…"
+"content": "Écrit pendant un schisme à Rome et à Carthage après la persécution de Dèce, ce traité affirme qu’il n’y a qu’une seule Église, fondée sur Pierre, et que nul ne peut s’en séparer sans quitter le Christ."
 },
 "b179": {
-"content": "Un beau commentaire du Notre Père, phrase par phrase, écrit pour les chrétiens de Carthage.\n\nCyprien explique que nous prions au pluriel parce que nous sommes un seul peuple, et que le « pain de ce…"
+"content": "Un beau commentaire du Notre Père, phrase par phrase, écrit pour les chrétiens de Carthage."
 },
 "b180": {
-"content": "L’écrivain africain Tertullien soutient que les hérétiques n’ont même pas le droit d’user des Écritures, car elles appartiennent à l’Église qui les a reçues des apôtres.\n\nLa vraie foi se trouve dans…"
+"content": "L’écrivain africain Tertullien soutient que les hérétiques n’ont même pas le droit d’user des Écritures, car elles appartiennent à l’Église qui les a reçues des apôtres."
 },
 "b181": {
-"content": "Le plus ancien traité conservé sur l’un des sacrements. Tertullien explique pourquoi l’eau fut choisie pour le baptême, décrit le rite avec son onction et son imposition des mains, et répond à ceux…"
+"content": "Le plus ancien traité conservé sur l’un des sacrements."
 },
 "b182": {
-"content": "Un gracieux dialogue latin situé sur la plage d’Ostie, où le chrétien Octavius répond à son ami païen Caecilius, qui vient d’envoyer un baiser à une statue de Sérapis.\n\nOctavius réfute les calomnies…"
+"content": "Un gracieux dialogue latin situé sur la plage d’Ostie, où le chrétien Octavius répond à son ami païen Caecilius, qui vient d’envoyer un baiser à une statue de Sérapis."
 },
 "b183": {
-"content": "Lactance, célèbre maître de rhétorique, écrivit ce premier résumé latin de la foi chrétienne pendant la Grande Persécution, pour montrer aux païens cultivés que le christianisme est la vraie sagesse…"
+"content": "Lactance, célèbre maître de rhétorique, écrivit ce premier résumé latin de la foi chrétienne pendant la Grande Persécution, pour montrer aux païens cultivés que le christianisme est la vraie sagesse et la vraie religion."
 },
 "b184": {
-"content": "La première histoire de l’Église, des apôtres à la victoire de Constantin. Eusèbe énumère les évêques des grandes Églises, décrit les martyrs et cite de nombreux écrits anciens qui sans lui seraient…"
+"content": "La première histoire de l’Église, des apôtres à la victoire de Constantin. Eusèbe énumère les évêques des grandes Églises, décrit les martyrs et cite de nombreux écrits anciens qui sans lui seraient perdus."
 },
 "b185": {
-"content": "La grande défense par Athanase de l’enseignement du concile de Nicée selon lequel le Fils est « consubstantiel » au Père.\n\nIl répond un à un aux textes favoris des ariens et montre que, si le Fils…"
+"content": "La grande défense par Athanase de l’enseignement du concile de Nicée selon lequel le Fils est « consubstantiel » au Père."
 },
 "b186": {
-"content": "Un prologue et vingt-trois catéchèses données dans l’église du Saint-Sépulcre à ceux qui se préparaient au baptême de Pâques et aux nouveaux baptisés.\n\nLes dix-huit premières expliquent le Credo de…"
+"content": "Un prologue et vingt-trois catéchèses données dans l’église du Saint-Sépulcre à ceux qui se préparaient au baptême de Pâques et aux nouveaux baptisés.\n\nLes dix-huit premières expliquent le Credo de Jérusalem."
 },
 "b187": {
-"content": "Cinq sermons prêchés à Constantinople, qui valurent à Grégoire le titre de « Théologien ». Il défend la divinité du Fils et du Saint-Esprit et explique comment Dieu peut être un et trois.\n\nIls furent…"
+"content": "Cinq sermons prêchés à Constantinople, qui valurent à Grégoire le titre de « Théologien ». Il défend la divinité du Fils et du Saint-Esprit et explique comment Dieu peut être un et trois."
 },
 "b188": {
-"content": "Neuf homélies de Carême sur les six jours de la création dans la Genèse, prêchées par Basile au peuple laborieux de Césarée.\n\nBasile s’émerveille de la beauté et de l’ordre de la nature, des poissons…"
+"content": "Neuf homélies de Carême sur les six jours de la création dans la Genèse, prêchées par Basile au peuple laborieux de Césarée."
 },
 "b189": {
-"content": "Un manuel pour ceux qui enseignent la foi, qui explique la Trinité, l’Incarnation, le baptême et l’Eucharistie et répond aux objections des païens et des juifs.\n\nGrégoire explique pourquoi Dieu s’est…"
+"content": "Un manuel pour ceux qui enseignent la foi, qui explique la Trinité, l’Incarnation, le baptême et l’Eucharistie et répond aux objections des païens et des juifs."
 },
 "b190": {
-"content": "Écrit pour compléter l’Hexaéméron de son frère Basile, ce traité réfléchit à la création de l’être humain à l’image de Dieu.\n\nGrégoire explore la dignité de la personne humaine comme créature «…"
+"content": "Écrit pour compléter l’Hexaéméron de son frère Basile, ce traité réfléchit à la création de l’être humain à l’image de Dieu."
 },
 "b191": {
-"content": "Grégoire rapporte une conversation avec sa sœur mourante, sainte Macrine, qu’il appelle « la Maîtresse ». Pleurant leur frère Basile, il l’interroge sur la mort, l’âme et la résurrection du…"
+"content": "Grégoire rapporte une conversation avec sa sœur mourante, sainte Macrine, qu’il appelle « la Maîtresse ». Pleurant leur frère Basile, il l’interroge sur la mort, l’âme et la résurrection du corps."
 },
 "b192": {
-"content": "Grégoire raconte d’abord l’histoire de Moïse, puis la lit comme une allégorie du voyage de l’âme vers Dieu : de la lumière du buisson ardent, à travers la nuée, jusqu’à la ténèbre du mont Sinaï où…"
+"content": "Grégoire raconte d’abord l’histoire de Moïse, puis la lit comme une allégorie du voyage de l’âme vers Dieu : de la lumière du buisson ardent, à travers la nuée, jusqu’à la ténèbre du mont Sinaï où Dieu se trouve au-delà de tout concept."
 },
 "b193": {
-"content": "Ambroise explique aux nouveaux baptisés le sens des rites qu’ils viennent de recevoir à la Vigile pascale : l’ouverture des oreilles, le baptême, l’onction et l’Eucharistie.\n\nIl enseigne clairement…"
+"content": "Ambroise explique aux nouveaux baptisés le sens des rites qu’ils viennent de recevoir à la Vigile pascale : l’ouverture des oreilles, le baptême, l’onction et l’Eucharistie."
 },
 "b194": {
-"content": "Inspirée du traité Des devoirs de Cicéron, cette œuvre fut écrite pour les prêtres de Milan, mais devint le premier manuel chrétien d’éthique.\n\nAmbroise traite de la prudence, de la justice, de la…"
+"content": "Inspirée du traité Des devoirs de Cicéron, cette œuvre fut écrite pour les prêtres de Milan, mais devint le premier manuel chrétien d’éthique."
 },
 "b195": {
-"content": "Ambroise écrivit cette œuvre pour sa sœur Marcelline, qui avait reçu le voile des vierges consacrées des mains du pape Libère.\n\nIl fait l’éloge de la virginité consacrée et propose la Vierge Marie…"
+"content": "Ambroise écrivit cette œuvre pour sa sœur Marcelline, qui avait reçu le voile des vierges consacrées des mains du pape Libère."
 },
 "b196": {
-"content": "Écrite pendant l’exil d’Hilaire en Asie Mineure pour son opposition à l’arianisme, ce fut la première grande œuvre latine sur la Trinité.\n\nHilaire défend la vraie divinité du Fils et termine par une…"
+"content": "Écrite pendant l’exil d’Hilaire en Asie Mineure pour son opposition à l’arianisme, ce fut la première grande œuvre latine sur la Trinité."
 },
 "b197": {
-"content": "Éphrem, la « Harpe de l’Esprit », écrivit ces hymnes syriaques pour la fête de la naissance du Christ. Ils s’émerveillent du paradoxe de l’Incarnation : le Créateur allaité par sa mère, l’Ancien des…"
+"content": "Éphrem, la « Harpe de l’Esprit », écrivit ces hymnes syriaques pour la fête de la naissance du Christ."
 },
 "b198": {
-"content": "Vingt-trois courts traités écrits en syriaque par un moine-évêque de l’Empire perse, hors du monde romain.\n\nAphraate écrit sur la foi, l’amour, le jeûne, la prière, l’humilité et les « fils de…"
+"content": "Vingt-trois courts traités écrits en syriaque par un moine-évêque de l’Empire perse, hors du monde romain."
 },
 "b199": {
-"content": "Quatre-vingt-dix sermons prêchés à Antioche, parmi les plus grands commentaires de Matthieu de l’Église ancienne.\n\nChrysostome, « bouche d’or », passe aisément de l’explication du texte à…"
+"content": "Quatre-vingt-dix sermons prêchés à Antioche, parmi les plus grands commentaires de Matthieu de l’Église ancienne."
 },
 "b200": {
-"content": "Lorsque des émeutes éclatèrent à Antioche et que le peuple renversa les statues de l’empereur et de sa famille, toute la ville redouta un terrible châtiment.\n\nPendant les semaines anxieuses du Carême…"
+"content": "Lorsque des émeutes éclatèrent à Antioche et que le peuple renversa les statues de l’empereur et de sa famille, toute la ville redouta un terrible châtiment."
 },
 "b201": {
-"content": "La réponse de Jérôme à Helvidius, qui prétendait que Marie avait eu d’autres enfants après Jésus.\n\nJérôme montre par l’Écriture que « premier-né » n’implique pas d’autres enfants et que les « frères…"
+"content": "La réponse de Jérôme à Helvidius, qui prétendait que Marie avait eu d’autres enfants après Jésus."
 },
 "b202": {
-"content": "Le récit bref et charmant de Jérôme sur saint Paul de Thèbes, qui fuit la persécution de Dèce et vécut seul dans le désert d’Égypte pendant quelque quatre-vingt-dix ans.\n\nIl raconte la visite de…"
+"content": "Le récit bref et charmant de Jérôme sur saint Paul de Thèbes, qui fuit la persécution de Dèce et vécut seul dans le désert d’Égypte pendant quelque quatre-vingt-dix ans."
 },
 "b203": {
-"content": "Plus de cent lettres du grand traducteur de la Bible, écrites à des amis, des papes, des moines et de nobles Romaines qu’il guidait dans l’étude de l’Écriture.\n\nElles vont de la direction spirituelle…"
+"content": "Plus de cent lettres du grand traducteur de la Bible, écrites à des amis, des papes, des moines et de nobles Romaines qu’il guidait dans l’étude de l’Écriture."
 },
 "b204": {
-"content": "Quinze livres où Augustin expose d’abord, à partir de l’Écriture, la foi de l’Église en la Trinité, puis en cherche une certaine intelligence.\n\nIl trouve des images de la Trinité dans l’âme humaine…"
+"content": "Quinze livres où Augustin expose d’abord, à partir de l’Écriture, la foi de l’Église en la Trinité, puis en cherche une certaine intelligence."
 },
 "b205": {
-"content": "Un « manuel » sur la foi, l’espérance et la charité, écrit à la demande d’un laïc nommé Laurent.\n\nSuivant le Credo pour la foi et le Notre Père pour l’espérance, Augustin donne un résumé compact de…"
+"content": "Un « manuel » sur la foi, l’espérance et la charité, écrit à la demande d’un laïc nommé Laurent."
 },
 "b206": {
-"content": "Cent vingt-quatre sermons sur l’Évangile de Jean, prêchés au peuple simple d’Hippone.\n\nAugustin médite sur le Christ, Verbe fait chair, sur les sacrements jaillis de son côté et sur l’amour qui unit…"
+"content": "Cent vingt-quatre sermons sur l’Évangile de Jean, prêchés au peuple simple d’Hippone."
 },
 "b207": {
-"content": "Dix sermons de la semaine de Pâques sur la Première Épître de Jean, la lettre de l’amour.\n\nAugustin enseigne que l’amour est la marque du vrai chrétien et de l’Église, et que l’amour de Dieu et du…"
+"content": "Dix sermons de la semaine de Pâques sur la Première Épître de Jean, la lettre de l’amour."
 },
 "b208": {
-"content": "Le commentaire d’Augustin sur les cent cinquante psaumes, dont beaucoup sont des sermons prêchés à son peuple.\n\nIl entend dans les psaumes la voix du « Christ total », tête et corps : tantôt le…"
+"content": "Le commentaire d’Augustin sur les cent cinquante psaumes, dont beaucoup sont des sermons prêchés à son peuple."
 },
 "b209": {
-"content": "Écrit peu après l’ordination sacerdotale d’Augustin, ce commentaire présente le Sermon sur la montagne comme le modèle parfait de la vie chrétienne.\n\nIl relie les Béatitudes aux sept dons du…"
+"content": "Écrit peu après l’ordination sacerdotale d’Augustin, ce commentaire présente le Sermon sur la montagne comme le modèle parfait de la vie chrétienne."
 },
 "b210": {
-"content": "Écrits à Cassiciacum peu avant son baptême, les Soliloques sont un dialogue entre Augustin et sa propre Raison sur la manière de connaître Dieu et l’âme.\n\nIls s’ouvrent par une longue et émouvante…"
+"content": "Écrits à Cassiciacum peu avant son baptême, les Soliloques sont un dialogue entre Augustin et sa propre Raison sur la manière de connaître Dieu et l’âme."
 },
 "b211": {
-"content": "Saint Paulin de Nole demanda à Augustin s’il était utile aux défunts d’être ensevelis près du tombeau d’un martyr.\n\nAugustin répond que le lieu de sépulture importe moins que les prières, les messes…"
+"content": "Saint Paulin de Nole demanda à Augustin s’il était utile aux défunts d’être ensevelis près du tombeau d’un martyr."
 },
 "b212": {
-"content": "Cassien parcourut jeune moine les déserts d’Égypte et consigna plus tard vingt-quatre entretiens avec les grands abbés qu’il y avait rencontrés, sur la prière, le discernement, la chasteté, l’amitié…"
+"content": "Cassien parcourut jeune moine les déserts d’Égypte et consigna plus tard vingt-quatre entretiens avec les grands abbés qu’il y avait rencontrés, sur la prière, le discernement, la chasteté, l’amitié et la perfection."
 },
 "b213": {
-"content": "Écrites pour les moines de Gaule, les Institutions décrivent l’habit, la prière et la vie quotidienne des moines égyptiens.\n\nLa seconde moitié traite des huit vices principaux, de la gourmandise à…"
+"content": "Écrites pour les moines de Gaule, les Institutions décrivent l’habit, la prière et la vie quotidienne des moines égyptiens."
 },
 "b214": {
-"content": "Un court guide pour distinguer la vraie doctrine catholique de l’hérésie. Vincent enseigne qu’il faut tenir ce qui a été cru partout, toujours et par tous.\n\nIl explique aussi que la doctrine se…"
+"content": "Un court guide pour distinguer la vraie doctrine catholique de l’hérésie. Vincent enseigne qu’il faut tenir ce qui a été cru partout, toujours et par tous."
 },
 "b215": {
-"content": "Quatre-vingt-seize sermons prêchés à Rome par le pape Léon pour les fêtes et les temps de l’année liturgique : Noël, l’Épiphanie, le Carême, la Passion, Pâques, la Pentecôte et la fête des saints…"
+"content": "Quatre-vingt-seize sermons prêchés à Rome par le pape Léon pour les fêtes et les temps de l’année liturgique : Noël, l’Épiphanie, le Carême, la Passion, Pâques, la Pentecôte et la fête des saints Pierre et Paul."
 },
 "b216": {
-"content": "Une lettre du pape Léon à Flavien, patriarche de Constantinople, expliquant que le Christ est une seule personne en deux natures, divine et humaine, chacune agissant en communion avec…"
+"content": "Une lettre du pape Léon à Flavien, patriarche de Constantinople, expliquant que le Christ est une seule personne en deux natures, divine et humaine, chacune agissant en communion avec l’autre."
 },
 "b217": {
-"content": "Une biographie de saint Martin de Tours écrite par un ami qui le connaissait personnellement, du vivant même de Martin.\n\nElle raconte comment le soldat Martin partagea son manteau avec un mendiant…"
+"content": "Une biographie de saint Martin de Tours écrite par un ami qui le connaissait personnellement, du vivant même de Martin."
 },
 "b218": {
-"content": "Un vaste commentaire du livre de Job, commencé sous forme d’entretiens à des moines à Constantinople lorsque Grégoire y était légat du pape.\n\nGrégoire lit Job selon les sens historique, allégorique…"
+"content": "Un vaste commentaire du livre de Job, commencé sous forme d’entretiens à des moines à Constantinople lorsque Grégoire y était légat du pape."
 },
 "b219": {
-"content": "Isidore rassembla le savoir du monde antique en vingt livres expliquant l’origine des mots et des choses : grammaire, médecine, droit, théologie, animaux, pierres, villes, navires et bien plus…"
+"content": "Isidore rassembla le savoir du monde antique en vingt livres expliquant l’origine des mots et des choses : grammaire, médecine, droit, théologie, animaux, pierres, villes, navires et bien plus encore."
 },
 "b220": {
-"content": "Écrite par l’higoumène du mont Sinaï, l’Échelle décrit la vie spirituelle en trente degrés, du renoncement au monde, par l’obéissance, la pénitence, le souvenir de la mort et l’humilité, jusqu’aux…"
+"content": "Écrite par l’higoumène du mont Sinaï, l’Échelle décrit la vie spirituelle en trente degrés, du renoncement au monde, par l’obéissance, la pénitence, le souvenir de la mort et l’humilité, jusqu’aux vertus de foi, d’espérance et de charité."
 },
 "b221": {
-"content": "Quatre séries de cent courtes sentences sur l’amour de Dieu et du prochain, écrites pour un moine nommé Elpidius.\n\nMaxime enseigne que l’amour naît du détachement et que celui qui aime Dieu ne peut…"
+"content": "Quatre séries de cent courtes sentences sur l’amour de Dieu et du prochain, écrites pour un moine nommé Elpidius."
 },
 "b222": {
-"content": "Troisième partie de la Source de la connaissance de Jean Damascène, c’est un résumé de l’enseignement des Pères grecs sur Dieu, la création, le Christ, les sacrements, Marie, les saints et les…"
+"content": "Troisième partie de la Source de la connaissance de Jean Damascène, c’est un résumé de l’enseignement des Pères grecs sur Dieu, la création, le Christ, les sacrements, Marie, les saints et les icônes."
 },
 "b223": {
-"content": "Trois traités écrits pour défendre les saintes icônes lorsque l’empereur byzantin entreprit de les détruire.\n\nJean soutient que le Dieu invisible ne peut être représenté, mais que, Dieu s’étant rendu…"
+"content": "Trois traités écrits pour défendre les saintes icônes lorsque l’empereur byzantin entreprit de les détruire."
 },
 "b224": {
-"content": "Pallade passa des années parmi les moines d’Égypte et de Palestine et écrivit ensuite ces portraits des hommes et des femmes qu’il y avait connus, dédiés à Lausus, fonctionnaire de la cour…"
+"content": "Pallade passa des années parmi les moines d’Égypte et de Palestine et écrivit ensuite ces portraits des hommes et des femmes qu’il y avait connus, dédiés à Lausus, fonctionnaire de la cour impériale."
 },
 "b225": {
-"content": "Un recueil de centaines de courts récits et de paroles rassemblés par le moine Jean Moschus au cours de ses voyages dans les monastères de Palestine, d’Égypte, de Syrie et du Sinaï.\n\nIl offre une…"
+"content": "Un recueil de centaines de courts récits et de paroles rassemblés par le moine Jean Moschus au cours de ses voyages dans les monastères de Palestine, d’Égypte, de Syrie et du Sinaï."
 },
 "b226": {
-"content": "Quatre-vingt-quinze prières, chacune intitulée « Parler avec Dieu du fond du cœur », écrites par le moine arménien Grégoire de Narek vers la fin de sa vie.\n\nLe poète y confesse son péché et implore…"
+"content": "Quatre-vingt-quinze prières, chacune intitulée « Parler avec Dieu du fond du cœur », écrites par le moine arménien Grégoire de Narek vers la fin de sa vie."
 },
 "b227": {
-"content": "Philocalie signifie « amour de la beauté ». Cette anthologie rassemble des écrits de maîtres spirituels orientaux du IVe au XVe siècle sur la vigilance, la pureté du cœur et la prière du cœur.\n\nC’est…"
+"content": "Philocalie signifie « amour de la beauté ». Cette anthologie rassemble des écrits de maîtres spirituels orientaux du IVe au XVe siècle sur la vigilance, la pureté du cœur et la prière du cœur."
 },
 "b228": {
-"content": "Un pèlerin russe errant entend à l’église le commandement de saint Paul de « prier sans cesse » et se met en route pour apprendre comment. Un père spirituel lui enseigne la prière de Jésus et lui…"
+"content": "Un pèlerin russe errant entend à l’église le commandement de saint Paul de « prier sans cesse » et se met en route pour apprendre comment. Un père spirituel lui enseigne la prière de Jésus et lui donne la Philocalie."
 },
 "b229": {
-"content": "Une lettre chrétienne ancienne, attribuée par la tradition, mais sans certitude, à saint Barnabé, qui lit l’Ancien Testament comme annonçant le Christ.\n\nElle se termine par les « deux voies », la…"
+"content": "Une lettre chrétienne ancienne, attribuée par la tradition, mais sans certitude, à saint Barnabé, qui lit l’Ancien Testament comme annonçant le Christ."
 },
 "b230": {
-"content": "L’antique liturgie eucharistique de l’Église de Jérusalem, attribuée par la tradition à saint Jacques, premier évêque de la ville.\n\nElle est encore célébrée certains jours dans quelques Églises…"
+"content": "L’antique liturgie eucharistique de l’Église de Jérusalem, attribuée par la tradition à saint Jacques, premier évêque de la ville."
 },
 "b231": {
-"content": "La liturgie eucharistique célébrée la plupart des jours de l’année dans les Églises byzantines, catholiques et orthodoxes, et qui porte le nom du grand archevêque de Constantinople.\n\nSes prières…"
+"content": "La liturgie eucharistique célébrée la plupart des jours de l’année dans les Églises byzantines, catholiques et orthodoxes, et qui porte le nom du grand archevêque de Constantinople."
 },
 "b232": {
-"content": "Un récit chrétien très aimé, où le prince indien Josaphat, tenu par son père à l’écart de toute connaissance de la souffrance, est converti par l’ermite Barlaam au moyen d’une série de paraboles.…"
+"content": "Un récit chrétien très aimé, où le prince indien Josaphat, tenu par son père à l’écart de toute connaissance de la souffrance, est converti par l’ermite Barlaam au moyen d’une série de paraboles."
 },
 "b233": {
-"content": "Trois traités écrits contre les iconoclastes, qui détruisaient les icônes dans l’Empire byzantin. Saint Jean explique pourquoi les chrétiens peuvent honorer les images : parce que le Dieu invisible…"
+"content": "Trois traités écrits contre les iconoclastes, qui détruisaient les icônes dans l’Empire byzantin."
 },
 "b234": {
 "content": "Une courte vie de dévotion de saint Columba (Colmcille), l’abbé irlandais qui fonda le monastère d’Iona et porta l’Évangile aux Pictes d’Écosse, d’après les anciens récits de ses prophéties, miracles et visions."
 },
 "b235": {
-"content": "Les lettres du grand évêque de Milan, adressées à des empereurs, des évêques et des amis. On y trouve sa fermeté face à l’empereur Théodose après le massacre de Thessalonique, sa défense des…"
+"content": "Les lettres du grand évêque de Milan, adressées à des empereurs, des évêques et des amis."
 },
 "b236": {
 "content": "Un choix de sermons et de lettres de l’archevêque « bouche d’or » de Constantinople, précédé d’une esquisse de sa vie et de son exil. Traduction anglaise de Mary H. Allies (1889)."
 },
 "b237": {
-"content": "Les œuvres du grand maître de l’école catéchétique d’Alexandrie : le Protreptique, qui invite les païens au Christ, vrai Verbe ; le Pédagogue, guide de conduite chrétienne ; et les Stromates, ou…"
+"content": "Les œuvres du grand maître de l’école catéchétique d’Alexandrie : le Protreptique, qui invite les païens au Christ, vrai Verbe ; le Pédagogue, guide de conduite chrétienne ; et les Stromates, ou Mélanges, sur la foi et la vraie connaissance."
 },
 "b238": {
 "content": "La vie que saint Bernard écrivit de son ami saint Malachie, archevêque d’Armagh, qui réforma l’Église d’Irlande et mourut dans les bras de Bernard à Clairvaux en 1148. Traduction anglaise annotée de H. J. Lawlor (1920)."
 },
 "b239": {
-"content": "Un court traité sur le détachement, le recueillement et le repos de l’esprit en Dieu seul. Il fut longtemps imprimé sous le nom de saint Albert le Grand, mais les spécialistes pensent aujourd’hui…"
+"content": "Un court traité sur le détachement, le recueillement et le repos de l’esprit en Dieu seul."
 },
 "b240": {
-"content": "Les questions de la Somme théologique sur la religion, la dévotion, la prière et les vies active et contemplative, réunies en un seul livre. Saint Thomas explique ce qu’est la prière, pourquoi nous…"
+"content": "Les questions de la Somme théologique sur la religion, la dévotion, la prière et les vies active et contemplative, réunies en un seul livre."
 },
 "b241": {
-"content": "Des lettres dictées par sainte Catherine à des papes, des princes, des soldats, des prisonniers et à sa famille spirituelle, brûlantes d’amour pour le Christ et l’Église, où elle presse le pape…"
+"content": "Des lettres dictées par sainte Catherine à des papes, des princes, des soldats, des prisonniers et à sa famille spirituelle, brûlantes d’amour pour le Christ et l’Église, où elle presse le pape Grégoire XI de revenir d’Avignon à Rome."
 },
 "b242": {
-"content": "Le défi du martyr jésuite aux savants protestants d’Angleterre, imprimé sur une presse clandestine et déposé sur les bancs de l’église universitaire d’Oxford le jour de la remise des diplômes en…"
+"content": "Le défi du martyr jésuite aux savants protestants d’Angleterre, imprimé sur une presse clandestine et déposé sur les bancs de l’église universitaire d’Oxford le jour de la remise des diplômes en 1581."
 },
 "b243": {
-"content": "Une explication simple et bienveillante de la foi catholique, écrite pour les protestants américains par l’archevêque de Baltimore. Elle traite de l’Église, de la papauté, des saints, des sacrements…"
+"content": "Une explication simple et bienveillante de la foi catholique, écrite pour les protestants américains par l’archevêque de Baltimore."
 },
 "b244": {
 "content": "De courtes méditations sur les contradictions apparentes de l’Église, à la fois humaine et divine, riche et pauvre, en paix et en guerre, qui montrent comment les paradoxes du Christ lui-même se vivent dans son Corps."
 },
 "b245": {
-"content": "Un roman historique de la persécution élisabéthaine dans le Derbyshire, où les jeunes Robin Audrey et Marjorie Manners renoncent à leur espoir de mariage pour que Robin devienne prêtre dans un pays…"
+"content": "Un roman historique de la persécution élisabéthaine dans le Derbyshire, où les jeunes Robin Audrey et Marjorie Manners renoncent à leur espoir de mariage pour que Robin devienne prêtre dans un pays où dire la messe est puni de mort."
 },
 "b246": {
 "content": "Un roman de la dissolution des monastères sous Henri VIII, qui suit deux frères, l’un au service de Thomas Cromwell, l’autre moine de Lewes, avec saint Thomas More parmi les personnages."
 },
 "b247": {
-"content": "Pendant du Maître de la terre. Là où ce roman imaginait un monde se détournant du Christ, celui-ci imagine un avenir où l’Église a regagné l’allégeance des nations, et se demande ce qu’un tel monde…"
+"content": "Pendant du Maître de la terre."
 },
 "b248": {
 "content": "Le roman de Newman sur Charles Reding, étudiant d’Oxford qui, au milieu des débats du mouvement d’Oxford, trouve lentement son chemin vers l’Église catholique au prix de grands sacrifices. Écrit peu après la propre conversion de Newman."
@@ -10093,7 +10092,7 @@ window.SANCTIFY_I18N = {
 "content": "Méditations sur la vie et les mystères de la Vierge Marie, de l’Immaculée Conception à l’Assomption, pour prier tout au long de l’année."
 },
 "b258": {
-"content": "Un récit saisissant de la Passion du Christ tiré des visions de la bienheureuse Anne-Catherine Emmerich, tel que l’a mis par écrit le poète Clemens Brentano. Il a nourri la piété de nombreux…"
+"content": "Un récit saisissant de la Passion du Christ tiré des visions de la bienheureuse Anne-Catherine Emmerich, tel que l’a mis par écrit le poète Clemens Brentano."
 },
 "b259": {
 "content": "L’histoire des apparitions de la Vierge à sainte Catherine Labouré à Paris en 1830 et de la diffusion de la Médaille miraculeuse, écrite par le prêtre lazariste qui fut son confesseur."
@@ -10123,22 +10122,22 @@ window.SANCTIFY_I18N = {
 "content": "Un livre de prières catholique classique de la fin du XVIIIe et du XIXe siècle, avec des prières quotidiennes, des dévotions pour la messe et les sacrements, des litanies et des prières pour les fêtes de l’année."
 },
 "b268": {
-"content": "Sept courts traités de dévotion imprimés pour la première fois par Henry Pepwell en 1521, avec des passages de sainte Catherine de Sienne, de Walter Hilton, de l’auteur du Nuage d’inconnaissance et…"
+"content": "Sept courts traités de dévotion imprimés pour la première fois par Henry Pepwell en 1521, avec des passages de sainte Catherine de Sienne, de Walter Hilton, de l’auteur du Nuage d’inconnaissance et de Margery Kempe."
 },
 "b269": {
 "content": "Le deuxième recueil de récits sur le prêtre détective de Chesterton, qui résout les crimes grâce à sa connaissance de la nature humaine et du péché, acquise par des années de confessionnal."
 },
 "b270": {
-"content": "Le jésuite allemand Joseph Deharbe écrivit l’un des catéchismes les plus répandus du XIXe siècle, enseigné pendant des générations en Allemagne et chez les catholiques germanophones…"
+"content": "Le jésuite allemand Joseph Deharbe écrivit l’un des catéchismes les plus répandus du XIXe siècle, enseigné pendant des générations en Allemagne et chez les catholiques germanophones d’Amérique."
 },
 "b271": {
-"content": "Le plus court des catéchismes de Baltimore, préparé pour les enfants qui se disposent à la première communion. En 33 courtes leçons de questions et réponses, il traite de Dieu et de la création, du…"
+"content": "Le plus court des catéchismes de Baltimore, préparé pour les enfants qui se disposent à la première communion."
 },
 "b272": {
-"content": "Le catéchisme de Baltimore avancé, rédigé comme un cours de deux ans pour les élèves après la confirmation. Il reprend les questions du n° 2 et en ajoute beaucoup d’autres qui les expliquent, en…"
+"content": "Le catéchisme de Baltimore avancé, rédigé comme un cours de deux ans pour les élèves après la confirmation."
 },
 "b273": {
-"content": "Écrite pour les catéchistes et les élèves plus âgés, et souvent appelée Catéchisme de Baltimore n° 4. Elle parcourt le catéchisme question par question, expliquant chaque réponse en termes simples…"
+"content": "Écrite pour les catéchistes et les élèves plus âgés, et souvent appelée Catéchisme de Baltimore n° 4. Elle parcourt le catéchisme question par question, expliquant chaque réponse en termes simples avec des exemples de la vie quotidienne."
 },
 "bib1": {
 "content": "Retrace les origines du monde, la chute de l’humanité et l’alliance de Dieu avec les patriarches Abraham, Isaac et Jacob, et s’achève avec la famille de Joseph établie en Égypte."
@@ -10360,976 +10359,976 @@ window.SANCTIFY_I18N = {
 "content": "Des visions apocalyptiques d’un combat cosmique et de la victoire finale de Dieu, qui offrent espérance et persévérance à une Église persécutée."
 },
 "h1": {
-"content": "Convoqué par l’empereur Constantin, le premier concile de Nicée fut le premier concile œcuménique de l’Église. Il fut réuni surtout pour répondre à la controverse arienne, qui mettait en doute la…"
+"content": "Convoqué par l’empereur Constantin, le premier concile de Nicée fut le premier concile œcuménique de l’Église."
 },
 "h2": {
-"content": "Saint Benoît de Nursie fonda le monastère du Mont-Cassin et écrivit une Règle de vie monastique qui équilibre la prière, le travail manuel et la vie commune sous la devise ora et labora, « prie et…"
+"content": "Saint Benoît de Nursie fonda le monastère du Mont-Cassin et écrivit une Règle de vie monastique qui équilibre la prière, le travail manuel et la vie commune sous la devise ora et labora, « prie et travaille »."
 },
 "h3": {
-"content": "Les tensions accumulées entre l’Église de langue latine, centrée sur Rome, et celle de langue grecque, centrée sur Constantinople, éclatèrent en 1054, lorsque le légat du pape Léon IX et le…"
+"content": "Les tensions accumulées entre l’Église de langue latine, centrée sur Rome, et celle de langue grecque, centrée sur Constantinople, éclatèrent en 1054, lorsque le légat du pape Léon IX et le patriarche Michel Cérulaire s’excommunièrent mutuellement."
 },
 "h4": {
-"content": "Convoqué en réponse à la Réforme protestante, le concile de Trente se réunit par intermittence pendant dix-huit ans pour préciser la doctrine catholique et réformer la discipline de l’Église. Il…"
+"content": "Convoqué en réponse à la Réforme protestante, le concile de Trente se réunit par intermittence pendant dix-huit ans pour préciser la doctrine catholique et réformer la discipline de l’Église."
 },
 "h5": {
-"content": "Convoqué par le pape Jean XXIII et clos sous Paul VI, le concile Vatican II fut réuni pour renouveler le rapport de l’Église au monde moderne. Il produisit seize documents sur la liturgie, la nature…"
+"content": "Convoqué par le pape Jean XXIII et clos sous Paul VI, le concile Vatican II fut réuni pour renouveler le rapport de l’Église au monde moderne."
 },
 "h6": {
-"content": "Cinquante jours après la Résurrection, l’Esprit Saint descendit sur les apôtres réunis avec Marie à Jérusalem. Selon le chapitre 2 des Actes, Pierre prêcha à des foules de pèlerins venus de tout le…"
+"content": "Cinquante jours après la Résurrection, l’Esprit Saint descendit sur les apôtres réunis avec Marie à Jérusalem."
 },
 "h7": {
-"content": "Quand des païens commencèrent à entrer dans l’Église, on se demanda s’ils devaient être circoncis et observer toute la Loi de Moïse. Paul et Barnabé montèrent à Jérusalem, où les apôtres et les…"
+"content": "Quand des païens commencèrent à entrer dans l’Église, on se demanda s’ils devaient être circoncis et observer toute la Loi de Moïse."
 },
 "h8": {
-"content": "Pendant une dizaine d’années, Paul parcourut des milliers de kilomètres à travers l’Asie Mineure, la Macédoine et la Grèce, fondant des communautés dans des villes comme Philippes, Thessalonique…"
+"content": "Pendant une dizaine d’années, Paul parcourut des milliers de kilomètres à travers l’Asie Mineure, la Macédoine et la Grèce, fondant des communautés dans des villes comme Philippes, Thessalonique, Corinthe et Éphèse."
 },
 "h9": {
-"content": "Après le grand incendie qui ravagea Rome en 64, l’empereur Néron accusa les chrétiens et déclencha la première persécution impériale. L’historien Tacite rapporte que des chrétiens furent déchirés par…"
+"content": "Après le grand incendie qui ravagea Rome en 64, l’empereur Néron accusa les chrétiens et déclencha la première persécution impériale."
 },
 "h10": {
-"content": "Pendant la révolte juive contre Rome, les légions de Titus assiégèrent Jérusalem et détruisirent le Second Temple en l’an 70, accomplissant la prophétie de Jésus selon laquelle il n’en resterait pas…"
+"content": "Pendant la révolte juive contre Rome, les légions de Titus assiégèrent Jérusalem et détruisirent le Second Temple en l’an 70, accomplissant la prophétie de Jésus selon laquelle il n’en resterait pas pierre sur pierre."
 },
 "h11": {
-"content": "Les 27 livres du Nouveau Testament ont été écrits entre 50 et 100 environ. Les lettres de Paul vinrent d’abord, puis les Évangiles de Marc, Matthieu et Luc, et enfin l’Évangile de Jean et…"
+"content": "Les 27 livres du Nouveau Testament ont été écrits entre 50 et 100 environ. Les lettres de Paul vinrent d’abord, puis les Évangiles de Marc, Matthieu et Luc, et enfin l’Évangile de Jean et l’Apocalypse."
 },
 "h12": {
-"content": "Pendant deux siècles et demi, le christianisme fut une religion illégale dans l’Empire romain. La persécution fut d’abord sporadique et locale, mais s’étendit à tout l’empire sous Dèce (250) et…"
+"content": "Pendant deux siècles et demi, le christianisme fut une religion illégale dans l’Empire romain."
 },
 "h13": {
-"content": "Vers 270, saint Antoine d’Égypte distribua ses biens et se retira au désert. Des milliers le suivirent, vivant en ermites ou dans des communautés organisées par saint Pacôme.\n\nLes paroles de ces…"
+"content": "Vers 270, saint Antoine d’Égypte distribua ses biens et se retira au désert. Des milliers le suivirent, vivant en ermites ou dans des communautés organisées par saint Pacôme."
 },
 "h14": {
-"content": "Après sa victoire au pont Milvius en 312, qu’il attribua au Dieu des chrétiens, l’empereur Constantin convint avec son coempereur Licinius d’accorder la tolérance religieuse dans tout l’empire.\n\nLes…"
+"content": "Après sa victoire au pont Milvius en 312, qu’il attribua au Dieu des chrétiens, l’empereur Constantin convint avec son coempereur Licinius d’accorder la tolérance religieuse dans tout l’empire."
 },
 "h15": {
-"content": "Le deuxième concile œcuménique, convoqué par l’empereur Théodose Ier, réaffirma la foi de Nicée après des décennies de controverse arienne. S’appuyant sur la théologie des Pères cappadociens, il…"
+"content": "Le deuxième concile œcuménique, convoqué par l’empereur Théodose Ier, réaffirma la foi de Nicée après des décennies de controverse arienne."
 },
 "h16": {
-"content": "À la demande du pape Damase Ier, saint Jérôme commença en 382 à réviser les Évangiles latins, puis passa des années à Bethléem à traduire l’Ancien Testament directement de l’hébreu.\n\nSa Vulgate…"
+"content": "À la demande du pape Damase Ier, saint Jérôme commença en 382 à réviser les Évangiles latins, puis passa des années à Bethléem à traduire l’Ancien Testament directement de l’hébreu."
 },
 "h17": {
-"content": "Le concile d’Éphèse (431) rejeta l’enseignement de Nestorius et affirma que Marie est Théotokos, « Mère de Dieu », car l’enfant qu’elle a mis au monde est vraiment Dieu.\n\nLe concile de Chalcédoine…"
+"content": "Le concile d’Éphèse (431) rejeta l’enseignement de Nestorius et affirma que Marie est Théotokos, « Mère de Dieu », car l’enfant qu’elle a mis au monde est vraiment Dieu."
 },
 "h18": {
-"content": "Au Ve siècle, des peuples germaniques s’installèrent dans tout l’Empire d’Occident. Rome fut mise à sac par les Wisigoths en 410, ce qui poussa Augustin à écrire La Cité de Dieu, puis par les…"
+"content": "Au Ve siècle, des peuples germaniques s’installèrent dans tout l’Empire d’Occident. Rome fut mise à sac par les Wisigoths en 410, ce qui poussa Augustin à écrire La Cité de Dieu, puis par les Vandales en 455."
 },
 "h19": {
-"content": "Clovis, roi des Francs, fut baptisé par saint Remi à Reims, probablement vers 496, encouragé par son épouse chrétienne, sainte Clotilde. À la différence de la plupart des souverains germaniques…"
+"content": "Clovis, roi des Francs, fut baptisé par saint Remi à Reims, probablement vers 496, encouragé par son épouse chrétienne, sainte Clotilde."
 },
 "h20": {
-"content": "Élu pape en 590, en pleine peste et en pleines invasions, Grégoire réorganisa la charité et l’administration de l’Église. En 597, il envoya saint Augustin de Cantorbéry et un groupe de moines chez…"
+"content": "Élu pape en 590, en pleine peste et en pleines invasions, Grégoire réorganisa la charité et l’administration de l’Église. En 597, il envoya saint Augustin de Cantorbéry et un groupe de moines chez les Anglo-Saxons."
 },
 "h21": {
-"content": "Dans le siècle qui suivit la mort de Mahomet en 632, les armées arabes conquirent la Terre sainte, la Syrie, l’Égypte, l’Afrique du Nord et la plus grande partie de l’Espagne, terres qui comptaient…"
+"content": "Dans le siècle qui suivit la mort de Mahomet en 632, les armées arabes conquirent la Terre sainte, la Syrie, l’Égypte, l’Afrique du Nord et la plus grande partie de l’Espagne, terres qui comptaient parmi les plus anciens foyers du christianisme."
 },
 "h22": {
-"content": "En 726, l’empereur byzantin Léon III lança une campagne contre les images religieuses, que certains tenaient pour de l’idolâtrie. Des icônes furent détruites et leurs défenseurs persécutés.\n\nLe IIe…"
+"content": "En 726, l’empereur byzantin Léon III lança une campagne contre les images religieuses, que certains tenaient pour de l’idolâtrie. Des icônes furent détruites et leurs défenseurs persécutés."
 },
 "h23": {
-"content": "Le jour de Noël 800, le pape Léon III couronna empereur Charlemagne, roi des Francs, dans la basilique Saint-Pierre. Cet acte fit naître un empire d’Occident allié à la papauté.\n\nCharlemagne favorisa…"
+"content": "Le jour de Noël 800, le pape Léon III couronna empereur Charlemagne, roi des Francs, dans la basilique Saint-Pierre. Cet acte fit naître un empire d’Occident allié à la papauté."
 },
 "h24": {
-"content": "Le duc Guillaume d’Aquitaine fonda l’abbaye bénédictine de Cluny, en Bourgogne, en 910, et la plaça directement sous la protection du pape, hors du contrôle des seigneurs et évêques locaux.\n\nCluny…"
+"content": "Le duc Guillaume d’Aquitaine fonda l’abbaye bénédictine de Cluny, en Bourgogne, en 910, et la plaça directement sous la protection du pape, hors du contrôle des seigneurs et évêques locaux."
 },
 "h25": {
-"content": "Le prince Vladimir de Kiev fut baptisé en 988 et fit baptiser son peuple en masse dans le Dniepr. Selon la chronique, ses envoyés à Sainte-Sophie de Constantinople racontèrent qu’ils ne savaient plus…"
+"content": "Le prince Vladimir de Kiev fut baptisé en 988 et fit baptiser son peuple en masse dans le Dniepr."
 },
 "h26": {
-"content": "Le pape Grégoire VII s’efforça de libérer l’Église de l’emprise des laïcs, de combattre le trafic des charges ecclésiastiques et d’imposer le célibat du clergé. Son affirmation que seule l’Église…"
+"content": "Le pape Grégoire VII s’efforça de libérer l’Église de l’emprise des laïcs, de combattre le trafic des charges ecclésiastiques et d’imposer le célibat du clergé."
 },
 "h27": {
-"content": "En 1095, le pape Urbain II appela les chevaliers d’Occident à secourir l’Empire byzantin et à reprendre Jérusalem. La première croisade prit la ville en 1099, au prix de terribles massacres. Les…"
+"content": "En 1095, le pape Urbain II appela les chevaliers d’Occident à secourir l’Empire byzantin et à reprendre Jérusalem. La première croisade prit la ville en 1099, au prix de terribles massacres."
 },
 "h28": {
-"content": "Les écoles cathédrales donnèrent naissance aux premières universités, à Bologne, Paris et Oxford. Des maîtres comme Anselme, Pierre Lombard, Albert le Grand, Thomas d’Aquin et Bonaventure se…"
+"content": "Les écoles cathédrales donnèrent naissance aux premières universités, à Bologne, Paris et Oxford."
 },
 "h29": {
-"content": "La fraternité de saint François d’Assise fut approuvée en 1209, et l’Ordre des Prêcheurs de saint Dominique en 1216. À la différence des moines attachés à un monastère, ces frères vivaient dans la…"
+"content": "La fraternité de saint François d’Assise fut approuvée en 1209, et l’Ordre des Prêcheurs de saint Dominique en 1216."
 },
 "h30": {
-"content": "Convoqué par le pape Innocent III, le IVe concile du Latran fut le plus grand concile du Moyen Âge. Il définit la présence réelle en employant le mot « transsubstantiation ».\n\nIl obligea aussi les…"
+"content": "Convoqué par le pape Innocent III, le IVe concile du Latran fut le plus grand concile du Moyen Âge. Il définit la présence réelle en employant le mot « transsubstantiation »."
 },
 "h31": {
-"content": "Au milieu des violences en Italie et sous la pression de la couronne de France, le pape Clément V s’installa à Avignon en 1309. Sept papes, tous français, y régnèrent pendant près de soixante-dix…"
+"content": "Au milieu des violences en Italie et sous la pression de la couronne de France, le pape Clément V s’installa à Avignon en 1309. Sept papes, tous français, y régnèrent pendant près de soixante-dix ans."
 },
 "h32": {
-"content": "Après la mort de Grégoire XI, une élection contestée produisit deux papes rivaux, l’un à Rome, l’autre à Avignon. Une tentative de résoudre la crise à Pise en 1409 aboutit à un troisième…"
+"content": "Après la mort de Grégoire XI, une élection contestée produisit deux papes rivaux, l’un à Rome, l’autre à Avignon. Une tentative de résoudre la crise à Pise en 1409 aboutit à un troisième prétendant."
 },
 "h33": {
-"content": "Alors que l’Empire byzantin était menacé par les Turcs ottomans, des évêques grecs et latins se réunirent à Ferrare et à Florence et signèrent en 1439 un décret d’union. Des accords avec les…"
+"content": "Alors que l’Empire byzantin était menacé par les Turcs ottomans, des évêques grecs et latins se réunirent à Ferrare et à Florence et signèrent en 1439 un décret d’union."
 },
 "h34": {
-"content": "Après le voyage de Colomb en 1492, des missionnaires espagnols et portugais apportèrent la foi aux Amériques. Des religieux comme Bartolomé de las Casas dénoncèrent le traitement brutal des peuples…"
+"content": "Après le voyage de Colomb en 1492, des missionnaires espagnols et portugais apportèrent la foi aux Amériques."
 },
 "h35": {
-"content": "Le 31 octobre 1517, Martin Luther, moine augustin, diffusa ses 95 thèses critiquant la vente des indulgences. Le différend devint une rupture avec Rome sur l’autorité, la justification et les…"
+"content": "Le 31 octobre 1517, Martin Luther, moine augustin, diffusa ses 95 thèses critiquant la vente des indulgences. Le différend devint une rupture avec Rome sur l’autorité, la justification et les sacrements."
 },
 "h36": {
-"content": "Lorsque le pape Clément VII refusa d’annuler le mariage d’Henri VIII avec Catherine d’Aragon, le Parlement vota en 1534 l’Acte de suprématie, qui faisait du roi le chef de l’Église en Angleterre.…"
+"content": "Lorsque le pape Clément VII refusa d’annuler le mariage d’Henri VIII avec Catherine d’Aragon, le Parlement vota en 1534 l’Acte de suprématie, qui faisait du roi le chef de l’Église en Angleterre."
 },
 "h37": {
-"content": "Le pape Paul III approuva en 1540 la Compagnie de Jésus de saint Ignace de Loyola. Les jésuites fondèrent des écoles et des universités dans toute l’Europe et envoyèrent des missionnaires comme saint…"
+"content": "Le pape Paul III approuva en 1540 la Compagnie de Jésus de saint Ignace de Loyola."
 },
 "h38": {
-"content": "Le 7 octobre 1571, la flotte de la Sainte Ligue, organisée par le pape Pie V, vainquit la marine ottomane au large de la Grèce, arrêtant l’expansion navale ottomane en Méditerranée.\n\nPie V avait…"
+"content": "Le 7 octobre 1571, la flotte de la Sainte Ligue, organisée par le pape Pie V, vainquit la marine ottomane au large de la Grèce, arrêtant l’expansion navale ottomane en Méditerranée."
 },
 "h39": {
-"content": "La Révolution confisqua les biens de l’Église, supprima les ordres religieux et exigea en 1790 des prêtres un serment à l’État. Des milliers de prêtres, de religieux et de laïcs qui refusèrent furent…"
+"content": "La Révolution confisqua les biens de l’Église, supprima les ordres religieux et exigea en 1790 des prêtres un serment à l’État."
 },
 "h40": {
-"content": "Le 8 décembre 1854, le pape Pie IX définit solennellement que la Vierge Marie a été préservée du péché originel dès le premier instant de sa conception.\n\nQuatre ans plus tard, à Lourdes, Marie…"
+"content": "Le 8 décembre 1854, le pape Pie IX définit solennellement que la Vierge Marie a été préservée du péché originel dès le premier instant de sa conception."
 },
 "h41": {
-"content": "Le pape Pie IX convoqua en 1869 le vingtième concile œcuménique. Sa constitution Dei Filius enseigna l’harmonie de la foi et de la raison, et Pastor Aeternus définit la primauté du pape et son…"
+"content": "Le pape Pie IX convoqua en 1869 le vingtième concile œcuménique."
 },
 "h42": {
-"content": "Face aux misères de la révolution industrielle, le pape Léon XIII publia Rerum Novarum, « sur la condition des ouvriers ». Il défendit la propriété privée et rejeta le socialisme, mais insista aussi…"
+"content": "Face aux misères de la révolution industrielle, le pape Léon XIII publia Rerum Novarum, « sur la condition des ouvriers »."
 },
 "h43": {
-"content": "De mai à octobre 1917, la Vierge Marie apparut six fois à trois petits bergers, Lucie dos Santos et ses cousins François et Jacinthe Marto, à Fatima, au Portugal. Elle demanda la récitation…"
+"content": "De mai à octobre 1917, la Vierge Marie apparut six fois à trois petits bergers, Lucie dos Santos et ses cousins François et Jacinthe Marto, à Fatima, au Portugal."
 },
 "h44": {
-"content": "Depuis 1870, les papes se considéraient comme prisonniers au Vatican. En 1929, le Saint-Siège et l’Italie signèrent les accords du Latran, qui reconnaissaient la Cité du Vatican comme un État…"
+"content": "Depuis 1870, les papes se considéraient comme prisonniers au Vatican. En 1929, le Saint-Siège et l’Italie signèrent les accords du Latran, qui reconnaissaient la Cité du Vatican comme un État souverain et indépendant."
 },
 "h45": {
-"content": "L’encyclique de Pie XI Mit brennender Sorge (1937), introduite clandestinement en Allemagne et lue en chaire, condamna l’idéologie nazie. Pendant la guerre, l’Église cacha de nombreux Juifs dans des…"
+"content": "L’encyclique de Pie XI Mit brennender Sorge (1937), introduite clandestinement en Allemagne et lue en chaire, condamna l’idéologie nazie."
 },
 "h46": {
-"content": "Le 1er novembre 1950, le pape Pie XII définit solennellement que la Vierge Marie, au terme de sa vie terrestre, fut élevée en corps et en âme à la gloire céleste.\n\nCe fut l’usage le plus récent de…"
+"content": "Le 1er novembre 1950, le pape Pie XII définit solennellement que la Vierge Marie, au terme de sa vie terrestre, fut élevée en corps et en âme à la gloire céleste."
 },
 "h47": {
-"content": "Karol Wojtyła, de Cracovie, fut élu en 1978, premier pape non italien depuis 455 ans. Sa première visite dans la Pologne communiste, en 1979, inspira le mouvement Solidarność, qui contribua à la…"
+"content": "Karol Wojtyła, de Cracovie, fut élu en 1978, premier pape non italien depuis 455 ans."
 },
 "h48": {
-"content": "Demandé par le Synode des évêques de 1985 et préparé sous la direction du cardinal Joseph Ratzinger, le Catéchisme fut promulgué par Jean-Paul II en 1992, et son édition latine définitive parut en…"
+"content": "Demandé par le Synode des évêques de 1985 et préparé sous la direction du cardinal Joseph Ratzinger, le Catéchisme fut promulgué par Jean-Paul II en 1992, et son édition latine définitive parut en 1997."
 },
 "h49": {
-"content": "Le cardinal Joseph Ratzinger fut élu sous le nom de Benoît XVI en 2005. En 2013, il fut le premier pape depuis près de 600 ans à renoncer. Son successeur, Jorge Mario Bergoglio, de Buenos Aires, prit…"
+"content": "Le cardinal Joseph Ratzinger fut élu sous le nom de Benoît XVI en 2005. En 2013, il fut le premier pape depuis près de 600 ans à renoncer."
 },
 "h50": {
-"content": "Selon une ancienne tradition espagnole, la Vierge Marie apparut à saint Jacques le Majeur alors qu’il était découragé par les maigres fruits de sa prédication en Espagne. Elle se serait tenue debout…"
+"content": "Selon une ancienne tradition espagnole, la Vierge Marie apparut à saint Jacques le Majeur alors qu’il était découragé par les maigres fruits de sa prédication en Espagne."
 },
 "h51": {
-"content": "Selon la tradition, la noble saxonne Richeldis de Faverches eut en 1061 une vision de la Vierge Marie à Walsingham, dans le Norfolk. On lui montra la maison de Nazareth où eut lieu l’Annonciation et…"
+"content": "Selon la tradition, la noble saxonne Richeldis de Faverches eut en 1061 une vision de la Vierge Marie à Walsingham, dans le Norfolk."
 },
 "h52": {
-"content": "La tradition carmélitaine rapporte qu’en 1251 la Vierge Marie apparut à saint Simon Stock, prieur général des carmes, à Cambridge, en Angleterre. Elle lui aurait remis le scapulaire brun en signe de…"
+"content": "La tradition carmélitaine rapporte qu’en 1251 la Vierge Marie apparut à saint Simon Stock, prieur général des carmes, à Cambridge, en Angleterre. Elle lui aurait remis le scapulaire brun en signe de sa protection."
 },
 "h53": {
-"content": "En décembre 1531, la Vierge Marie apparut quatre fois à saint Juan Diego, un Indien converti, sur la colline du Tepeyac, aux portes de Mexico. Elle lui parla dans sa langue nahuatl et demanda une…"
+"content": "En décembre 1531, la Vierge Marie apparut quatre fois à saint Juan Diego, un Indien converti, sur la colline du Tepeyac, aux portes de Mexico. Elle lui parla dans sa langue nahuatl et demanda une église."
 },
 "h54": {
-"content": "Dans les Alpes françaises, la Vierge Marie apparut à Benoîte Rencurel, une bergère pauvre et sans instruction, à partir de 1664 et, selon son récit, pendant plus de cinquante ans. Marie lui demanda…"
+"content": "Dans les Alpes françaises, la Vierge Marie apparut à Benoîte Rencurel, une bergère pauvre et sans instruction, à partir de 1664 et, selon son récit, pendant plus de cinquante ans."
 },
 "h55": {
-"content": "En 1830, sainte Catherine Labouré, novice chez les Filles de la Charité, vit plusieurs fois la Vierge Marie dans la chapelle de son couvent de la rue du Bac, à Paris. Marie lui montra le modèle d’une…"
+"content": "En 1830, sainte Catherine Labouré, novice chez les Filles de la Charité, vit plusieurs fois la Vierge Marie dans la chapelle de son couvent de la rue du Bac, à Paris."
 },
 "h56": {
-"content": "Le 19 septembre 1846, deux jeunes bergers, Maximin Giraud et Mélanie Calvat, virent une femme en larmes assise sur une pierre, haut dans les Alpes françaises. Elle parla de sa peine devant l’abandon…"
+"content": "Le 19 septembre 1846, deux jeunes bergers, Maximin Giraud et Mélanie Calvat, virent une femme en larmes assise sur une pierre, haut dans les Alpes françaises."
 },
 "h57": {
-"content": "Entre le 11 février et le 16 juillet 1858, sainte Bernadette Soubirous, âgée de quatorze ans, vit dix-huit fois une jeune dame dans la grotte de Massabielle, près de Lourdes. La dame demanda la…"
+"content": "Entre le 11 février et le 16 juillet 1858, sainte Bernadette Soubirous, âgée de quatorze ans, vit dix-huit fois une jeune dame dans la grotte de Massabielle, près de Lourdes."
 },
 "h58": {
-"content": "En octobre 1859, une jeune immigrée belge, Adèle Brise, vit une dame vêtue de blanc près de Green Bay, dans le Wisconsin. La dame lui demanda de prier pour les pécheurs et de rassembler les enfants…"
+"content": "En octobre 1859, une jeune immigrée belge, Adèle Brise, vit une dame vêtue de blanc près de Green Bay, dans le Wisconsin."
 },
 "h59": {
-"content": "Le soir du 17 janvier 1871, pendant la guerre franco-prussienne, alors que les troupes prussiennes approchaient du village de Pontmain, plusieurs enfants virent la Vierge Marie dans le ciel nocturne.…"
+"content": "Le soir du 17 janvier 1871, pendant la guerre franco-prussienne, alors que les troupes prussiennes approchaient du village de Pontmain, plusieurs enfants virent la Vierge Marie dans le ciel nocturne."
 },
 "h60": {
-"content": "Le soir pluvieux du 21 août 1879, quinze habitants de Knock, dans le comté de Mayo, virent une apparition silencieuse contre le mur pignon de leur église paroissiale. Elle montrait la Vierge Marie…"
+"content": "Le soir pluvieux du 21 août 1879, quinze habitants de Knock, dans le comté de Mayo, virent une apparition silencieuse contre le mur pignon de leur église paroissiale."
 },
 "h61": {
-"content": "Entre novembre 1932 et janvier 1933, cinq enfants de Beauraing, en Belgique, rapportèrent 33 apparitions de la Vierge Marie près du jardin d’un pensionnat de religieuses. Elle leur montra un cœur…"
+"content": "Entre novembre 1932 et janvier 1933, cinq enfants de Beauraing, en Belgique, rapportèrent 33 apparitions de la Vierge Marie près du jardin d’un pensionnat de religieuses."
 },
 "h62": {
-"content": "Quelques semaines après Beauraing, Mariette Beco, onze ans, vit huit fois une dame en blanc près de la maison familiale à Banneux, en Belgique. La dame se nomma la « Vierge des Pauvres », conduisit…"
+"content": "Quelques semaines après Beauraing, Mariette Beco, onze ans, vit huit fois une dame en blanc près de la maison familiale à Banneux, en Belgique."
 },
 "h63": {
-"content": "En 1973, sœur Agnès Katsuko Sasagawa, une religieuse sourde d’Akita, au Japon, rapporta des messages de la Vierge Marie appelant à la prière, à la pénitence et à la réparation, avec le chapelet. Une…"
+"content": "En 1973, sœur Agnès Katsuko Sasagawa, une religieuse sourde d’Akita, au Japon, rapporta des messages de la Vierge Marie appelant à la prière, à la pénitence et à la réparation, avec le chapelet."
 },
 "h64": {
-"content": "À partir de novembre 1981, plusieurs élèves d’une école de filles de Kibeho, au Rwanda, rapportèrent des apparitions de la Vierge Marie, qui se nomma « Mère du Verbe ». Elle appela à la conversion, à…"
+"content": "À partir de novembre 1981, plusieurs élèves d’une école de filles de Kibeho, au Rwanda, rapportèrent des apparitions de la Vierge Marie, qui se nomma « Mère du Verbe »."
 },
 "h65": {
-"content": "Depuis juin 1981, plusieurs voyants du village de Medjugorje, en Bosnie-Herzégovine, rapportent des messages continus de la Vierge Marie sous le titre de « Reine de la Paix ». Des millions de…"
+"content": "Depuis juin 1981, plusieurs voyants du village de Medjugorje, en Bosnie-Herzégovine, rapportent des messages continus de la Vierge Marie sous le titre de « Reine de la Paix »."
 },
 "h66": {
-"content": "Les signalements d’apparitions sont d’abord examinés par l’évêque du lieu. On en étudie la rectitude doctrinale, le caractère des voyants, les fruits spirituels durables et les éventuelles guérisons.…"
+"content": "Les signalements d’apparitions sont d’abord examinés par l’évêque du lieu. On en étudie la rectitude doctrinale, le caractère des voyants, les fruits spirituels durables et les éventuelles guérisons."
 },
 "h67": {
-"content": "Capturé enfant par des pillards et réduit en esclavage en Irlande, Patrick s’enfuit en Bretagne insulaire, puis revint comme évêque, selon la tradition en 432. Il prêcha dans toute l’île et ordonna…"
+"content": "Capturé enfant par des pillards et réduit en esclavage en Irlande, Patrick s’enfuit en Bretagne insulaire, puis revint comme évêque, selon la tradition en 432. Il prêcha dans toute l’île et ordonna des clercs."
 },
 "h68": {
-"content": "Les découvertes de Galilée au télescope appuyaient la thèse de Copernic selon laquelle la Terre tourne autour du Soleil. Après des années de controverse, l’Inquisition romaine le condamna en 1633…"
+"content": "Les découvertes de Galilée au télescope appuyaient la thèse de Copernic selon laquelle la Terre tourne autour du Soleil."
 },
 "h69": {
-"content": "Sous la pression des monarchies catholiques du Portugal, de la France et de l’Espagne, qui avaient déjà expulsé les jésuites de leurs territoires, le pape Clément XIV supprima la Compagnie de Jésus…"
+"content": "Sous la pression des monarchies catholiques du Portugal, de la France et de l’Espagne, qui avaient déjà expulsé les jésuites de leurs territoires, le pape Clément XIV supprima la Compagnie de Jésus en 1773."
 },
 "h70": {
-"content": "Un groupe de clercs anglicans d’Oxford, dont John Henry Newman, John Keble et Edward Pusey, chercha à retrouver l’héritage catholique de l’Église d’Angleterre : la succession apostolique, les…"
+"content": "Un groupe de clercs anglicans d’Oxford, dont John Henry Newman, John Keble et Edward Pusey, chercha à retrouver l’héritage catholique de l’Église d’Angleterre : la succession apostolique, les sacrements et les Pères de l’Église."
 },
 "h71": {
-"content": "Après l’interdiction du christianisme au Japon au début du XVIIe siècle, des milliers de croyants gardèrent la foi en secret pendant plus de deux siècles, sans prêtres. Ils baptisaient leurs enfants…"
+"content": "Après l’interdiction du christianisme au Japon au début du XVIIe siècle, des milliers de croyants gardèrent la foi en secret pendant plus de deux siècles, sans prêtres."
 },
 "h72": {
-"content": "Quand le gouvernement mexicain appliqua strictement les lois anticléricales, il expulsa les prêtres étrangers, ferma les églises et interdit le culte public. En réponse, des catholiques se…"
+"content": "Quand le gouvernement mexicain appliqua strictement les lois anticléricales, il expulsa les prêtres étrangers, ferma les églises et interdit le culte public."
 },
 "h73": {
-"content": "Après des années de recherche dans la philosophie et la secte manichéenne, le brillant professeur Augustin pleurait, assis dans un jardin de Milan, quand il entendit une voix d’enfant chanter : «…"
+"content": "Après des années de recherche dans la philosophie et la secte manichéenne, le brillant professeur Augustin pleurait, assis dans un jardin de Milan, quand il entendit une voix d’enfant chanter : « Prends et lis. » Il ouvrit la lettre de Paul aux Romains et lut l’appel à se revêtir du Seigneur Jésus-Christ."
 },
 "h74": {
-"content": "Des conciles régionaux d’Afrique du Nord, à Hippone en 393 et à Carthage en 397, dressèrent une liste des livres de l’Écriture qui correspond à la Bible catholique d’aujourd’hui, y compris les livres…"
+"content": "Des conciles régionaux d’Afrique du Nord, à Hippone en 393 et à Carthage en 397, dressèrent une liste des livres de l’Écriture qui correspond à la Bible catholique d’aujourd’hui, y compris les livres deutérocanoniques de l’Ancien Testament."
 },
 "h75": {
-"content": "Le IIe concile d’Orange, dans le sud de la Gaule, trancha un long débat sur le « semi-pélagianisme », l’idée que le premier pas vers Dieu vient du seul effort humain. S’appuyant sur l’enseignement de…"
+"content": "Le IIe concile d’Orange, dans le sud de la Gaule, trancha un long débat sur le « semi-pélagianisme », l’idée que le premier pas vers Dieu vient du seul effort humain."
 },
 "h76": {
-"content": "Menacé par les Lombards, le pape Étienne II franchit les Alpes pour demander l’aide de Pépin le Bref, roi des Francs. Pépin vainquit les Lombards et accorda au pape les terres conquises d’Italie…"
+"content": "Menacé par les Lombards, le pape Étienne II franchit les Alpes pour demander l’aide de Pépin le Bref, roi des Francs. Pépin vainquit les Lombards et accorda au pape les terres conquises d’Italie centrale."
 },
 "h77": {
-"content": "Cherchant une observance plus stricte de la Règle de saint Benoît, saint Robert de Molesme, saint Albéric et saint Étienne Harding fondèrent un nouveau monastère à Cîteaux, en Bourgogne. Les…"
+"content": "Cherchant une observance plus stricte de la Règle de saint Benoît, saint Robert de Molesme, saint Albéric et saint Étienne Harding fondèrent un nouveau monastère à Cîteaux, en Bourgogne."
 },
 "h78": {
-"content": "Le 29 décembre 1170, quatre chevaliers du roi Henri II assassinèrent l’archevêque Thomas Becket dans la cathédrale de Cantorbéry, après un long conflit sur la liberté de l’Église face au pouvoir…"
+"content": "Le 29 décembre 1170, quatre chevaliers du roi Henri II assassinèrent l’archevêque Thomas Becket dans la cathédrale de Cantorbéry, après un long conflit sur la liberté de l’Église face au pouvoir royal."
 },
 "h79": {
-"content": "À Noël 1223, saint François d’Assise voulut voir de ses propres yeux la pauvreté dans laquelle le Christ était né. Dans une grotte de Greccio, il installa une mangeoire avec du foin, un bœuf et un…"
+"content": "À Noël 1223, saint François d’Assise voulut voir de ses propres yeux la pauvreté dans laquelle le Christ était né. Dans une grotte de Greccio, il installa une mangeoire avec du foin, un bœuf et un âne, et la messe y fut célébrée devant les villageois rassemblés."
 },
 "h80": {
-"content": "Inspiré par les visions de sainte Julienne de Liège, qui désirait une fête en l’honneur de l’Eucharistie, le pape Urbain IV institua en 1264 pour toute l’Église la solennité du Très Saint Corps et…"
+"content": "Inspiré par les visions de sainte Julienne de Liège, qui désirait une fête en l’honneur de l’Eucharistie, le pape Urbain IV institua en 1264 pour toute l’Église la solennité du Très Saint Corps et Sang du Christ."
 },
 "h81": {
-"content": "Le pape Boniface VIII proclama le premier Jubilé, ou Année sainte, en 1300, en accordant une indulgence spéciale aux pèlerins qui visitaient les basiliques Saint-Pierre et Saint-Paul à Rome.…"
+"content": "Le pape Boniface VIII proclama le premier Jubilé, ou Année sainte, en 1300, en accordant une indulgence spéciale aux pèlerins qui visitaient les basiliques Saint-Pierre et Saint-Paul à Rome."
 },
 "h82": {
-"content": "La peste bubonique balaya l’Europe et tua peut-être entre un tiers et la moitié de la population en quelques années. Beaucoup de prêtres, de religieux et de religieuses moururent en soignant les…"
+"content": "La peste bubonique balaya l’Europe et tua peut-être entre un tiers et la moitié de la population en quelques années."
 },
 "h83": {
-"content": "Jeune paysanne qui disait être guidée par les voix de saint Michel, sainte Catherine et sainte Marguerite, Jeanne conduisit les troupes françaises à lever le siège d’Orléans en 1429 et vit Charles…"
+"content": "Jeune paysanne qui disait être guidée par les voix de saint Michel, sainte Catherine et sainte Marguerite, Jeanne conduisit les troupes françaises à lever le siège d’Orléans en 1429 et vit Charles VII sacré à Reims."
 },
 "h84": {
-"content": "Le 29 mai 1453, après un long siège, le sultan ottoman Mehmed II prit Constantinople, mettant fin à l’Empire byzantin après plus de mille ans. La grande église Sainte-Sophie fut transformée en…"
+"content": "Le 29 mai 1453, après un long siège, le sultan ottoman Mehmed II prit Constantinople, mettant fin à l’Empire byzantin après plus de mille ans. La grande église Sainte-Sophie fut transformée en mosquée."
 },
 "h85": {
-"content": "La presse de Johannes Gutenberg à Mayence produisit le premier grand livre imprimé en caractères mobiles en Europe : une Bible latine de la Vulgate en deux volumes. Environ 180 exemplaires furent…"
+"content": "La presse de Johannes Gutenberg à Mayence produisit le premier grand livre imprimé en caractères mobiles en Europe : une Bible latine de la Vulgate en deux volumes."
 },
 "h86": {
-"content": "L’un des premiers jésuites, saint François Xavier, arriva à Goa, en Inde, en 1542. Pendant la décennie suivante, il prêcha en Inde, dans la péninsule malaise et aux Moluques, et en 1549 il fut l’un…"
+"content": "L’un des premiers jésuites, saint François Xavier, arriva à Goa, en Inde, en 1542."
 },
 "h87": {
-"content": "Mettant en œuvre une décision du concile de Trente, le pape saint Pie V publia en 1570, par la bulle Quo Primum, un Missel romain révisé. Il unifia la célébration de la messe dans la plus grande…"
+"content": "Mettant en œuvre une décision du concile de Trente, le pape saint Pie V publia en 1570, par la bulle Quo Primum, un Missel romain révisé."
 },
 "h88": {
-"content": "Le calendrier julien avait dérivé de dix jours par rapport aux saisons, ce qui faussait la date de Pâques. Le pape Grégoire XIII, s’appuyant sur les travaux d’Aloysius Lilius et de l’astronome…"
+"content": "Le calendrier julien avait dérivé de dix jours par rapport aux saisons, ce qui faussait la date de Pâques."
 },
 "h89": {
-"content": "Le jésuite italien Matteo Ricci arriva à Macao en 1582 et passa près de trente ans en Chine. Il maîtrisa le chinois, s’habilla en lettré, partagea les mathématiques et l’astronomie européennes et…"
+"content": "Le jésuite italien Matteo Ricci arriva à Macao en 1582 et passa près de trente ans en Chine."
 },
 "h90": {
-"content": "À partir de 1609, des missionnaires jésuites organisèrent le peuple guarani en villages de mission autonomes, ou « réductions », dans ce qui est aujourd’hui le Paraguay, l’Argentine et le Brésil. Ces…"
+"content": "À partir de 1609, des missionnaires jésuites organisèrent le peuple guarani en villages de mission autonomes, ou « réductions », dans ce qui est aujourd’hui le Paraguay, l’Argentine et le Brésil."
 },
 "h91": {
-"content": "Le pape Grégoire XV fonda la Sacrée Congrégation pour la propagation de la foi (Propaganda Fide) afin de coordonner les missions de l’Église dans le monde entier. Elle forma un clergé local, envoya…"
+"content": "Le pape Grégoire XV fonda la Sacrée Congrégation pour la propagation de la foi (Propaganda Fide) afin de coordonner les missions de l’Église dans le monde entier."
 },
 "h92": {
-"content": "Après l’unification allemande, le chancelier Otto von Bismarck lança un « combat pour la civilisation » contre l’Église catholique. Des lois expulsèrent les jésuites, placèrent séminaires et clergé…"
+"content": "Après l’unification allemande, le chancelier Otto von Bismarck lança un « combat pour la civilisation » contre l’Église catholique."
 },
 "h93": {
-"content": "Pendant la guerre civile espagnole, des milliers de catholiques furent tués en haine de la foi. Parmi eux, 13 évêques, plus de 4 000 prêtres diocésains, plus de 2 000 religieux et près de 300…"
+"content": "Pendant la guerre civile espagnole, des milliers de catholiques furent tués en haine de la foi."
 },
 "h94": {
-"content": "En janvier 1964, le pape saint Paul VI et le patriarche œcuménique Athénagoras se rencontrèrent à Jérusalem, première rencontre entre un pape et un patriarche de Constantinople depuis plus de cinq…"
+"content": "En janvier 1964, le pape saint Paul VI et le patriarche œcuménique Athénagoras se rencontrèrent à Jérusalem, première rencontre entre un pape et un patriarche de Constantinople depuis plus de cinq siècles."
 },
 "h95": {
-"content": "Le pape saint Jean-Paul II invita les jeunes à Rome pour le dimanche des Rameaux de l’Année sainte 1984 et de l’Année internationale de la jeunesse en 1985. La première Journée mondiale de la…"
+"content": "Le pape saint Jean-Paul II invita les jeunes à Rome pour le dimanche des Rameaux de l’Année sainte 1984 et de l’Année internationale de la jeunesse en 1985."
 },
 "h96": {
-"content": "Le pape saint Jean-Paul II ouvrit la Porte sainte de Saint-Pierre la veille de Noël 1999 pour commencer le Grand Jubilé marquant les deux mille ans de la naissance du Christ. Des millions de pèlerins…"
+"content": "Le pape saint Jean-Paul II ouvrit la Porte sainte de Saint-Pierre la veille de Noël 1999 pour commencer le Grand Jubilé marquant les deux mille ans de la naissance du Christ. Des millions de pèlerins vinrent à Rome."
 },
 "h97": {
-"content": "Le dimanche de la Divine Miséricorde, 27 avril 2014, le pape François canonisa deux de ses prédécesseurs, le pape saint Jean XXIII et le pape saint Jean-Paul II, sur la place Saint-Pierre. Le pape…"
+"content": "Le dimanche de la Divine Miséricorde, 27 avril 2014, le pape François canonisa deux de ses prédécesseurs, le pape saint Jean XXIII et le pape saint Jean-Paul II, sur la place Saint-Pierre."
 },
 "h98": {
-"content": "Le 15 avril 2019, lundi de la Semaine sainte, un incendie se déclara dans la toiture de Notre-Dame de Paris. La flèche s’effondra sous les yeux de la foule qui regardait et priait, mais les pompiers…"
+"content": "Le 15 avril 2019, lundi de la Semaine sainte, un incendie se déclara dans la toiture de Notre-Dame de Paris."
 },
 "h99": {
-"content": "Le pape François ouvrit en octobre 2021 un Synode mondial des évêques sur le thème « Pour une Église synodale : communion, participation et mission ». Il commença par des consultations dans les…"
+"content": "Le pape François ouvrit en octobre 2021 un Synode mondial des évêques sur le thème « Pour une Église synodale : communion, participation et mission »."
 },
 "h100": {
-"content": "Le pape François ouvrit la Porte sainte de Saint-Pierre la veille de Noël 2024, commençant une année jubilaire sur le thème « Pèlerins d’espérance ». Des millions de pèlerins se rendirent à Rome.\n\nLe…"
+"content": "Le pape François ouvrit la Porte sainte de Saint-Pierre la veille de Noël 2024, commençant une année jubilaire sur le thème « Pèlerins d’espérance ». Des millions de pèlerins se rendirent à Rome."
 },
 "h101": {
-"content": "Après la défaite byzantine de Manzikert en 1071, les Turcs seldjoukides envahirent la plus grande partie de l’Asie Mineure, et l’empereur Alexis Ier Comnène appela l’Occident à l’aide. En novembre…"
+"content": "Après la défaite byzantine de Manzikert en 1071, les Turcs seldjoukides envahirent la plus grande partie de l’Asie Mineure, et l’empereur Alexis Ier Comnène appela l’Occident à l’aide."
 },
 "h102": {
-"content": "Les croisades firent naître une forme nouvelle de vie religieuse : des chevaliers qui prononçaient les vœux de pauvreté, de chasteté et d’obéissance. Les Hospitaliers naquirent d’un hôpital pour…"
+"content": "Les croisades firent naître une forme nouvelle de vie religieuse : des chevaliers qui prononçaient les vœux de pauvreté, de chasteté et d’obéissance."
 },
 "h103": {
-"content": "Quand le comté croisé d’Édesse tomba en 1144, le pape Eugène III appela à une nouvelle croisade, que saint Bernard de Clairvaux prêcha avec une force extraordinaire en France et en Allemagne. Le roi…"
+"content": "Quand le comté croisé d’Édesse tomba en 1144, le pape Eugène III appela à une nouvelle croisade, que saint Bernard de Clairvaux prêcha avec une force extraordinaire en France et en Allemagne."
 },
 "h104": {
-"content": "En 1187, le sultan musulman Saladin écrasa l’armée du royaume de Jérusalem aux Cornes de Hattin et prit la Ville sainte en octobre. L’Occident répondit par la troisième croisade, menée par l’empereur…"
+"content": "En 1187, le sultan musulman Saladin écrasa l’armée du royaume de Jérusalem aux Cornes de Hattin et prit la Ville sainte en octobre."
 },
 "h105": {
-"content": "La quatrième croisade n’atteignit jamais la Terre sainte. Lourdement endettés envers Venise, les croisés attaquèrent d’abord la ville catholique de Zara et furent excommuniés par le pape Innocent…"
+"content": "La quatrième croisade n’atteignit jamais la Terre sainte. Lourdement endettés envers Venise, les croisés attaquèrent d’abord la ville catholique de Zara et furent excommuniés par le pape Innocent III."
 },
 "h106": {
-"content": "Dans le sud de la France, les cathares enseignaient que le monde matériel était mauvais et rejetaient les sacrements et l’Église. Saint Dominique prêcha parmi eux dans la pauvreté, mais après…"
+"content": "Dans le sud de la France, les cathares enseignaient que le monde matériel était mauvais et rejetaient les sacrements et l’Église."
 },
 "h107": {
-"content": "Pendant la cinquième croisade, tandis que l’armée croisée assiégeait Damiette, en Égypte, saint François d’Assise traversa les lignes avec frère Illuminé pour prêcher l’Évangile au sultan…"
+"content": "Pendant la cinquième croisade, tandis que l’armée croisée assiégeait Damiette, en Égypte, saint François d’Assise traversa les lignes avec frère Illuminé pour prêcher l’Évangile au sultan al-Kamil."
 },
 "h108": {
-"content": "L’empereur Frédéric II avait fait vœu de partir en croisade, mais il tarda tant que le pape Grégoire IX l’excommunia. Il partit malgré tout, toujours excommunié, et au lieu de combattre il négocia…"
+"content": "L’empereur Frédéric II avait fait vœu de partir en croisade, mais il tarda tant que le pape Grégoire IX l’excommunia."
 },
 "h109": {
-"content": "Le roi Louis IX de France, homme d’une profonde sainteté personnelle, conduisit la septième croisade en Égypte en 1248. Après un premier succès à Damiette, son armée fut battue à Mansourah et le roi…"
+"content": "Le roi Louis IX de France, homme d’une profonde sainteté personnelle, conduisit la septième croisade en Égypte en 1248."
 },
 "h110": {
-"content": "Après près de deux siècles, la dernière grande place forte croisée, Acre, tomba en mai 1291 devant le sultan mamelouk al-Ashraf Khalil après un siège de six semaines. Templiers et Hospitaliers…"
+"content": "Après près de deux siècles, la dernière grande place forte croisée, Acre, tomba en mai 1291 devant le sultan mamelouk al-Ashraf Khalil après un siège de six semaines."
 },
 "h111": {
-"content": "Pendant près de huit siècles après la conquête musulmane de 711, les royaumes chrétiens du nord de l’Espagne progressèrent lentement vers le sud. Les papes accordèrent à cette lutte le statut de…"
+"content": "Pendant près de huit siècles après la conquête musulmane de 711, les royaumes chrétiens du nord de l’Espagne progressèrent lentement vers le sud."
 },
 "h112": {
-"content": "Le vendredi 13 octobre 1307, le roi Philippe IV le Bel, qui devait de grosses sommes aux Templiers, fit arrêter tous les Templiers de France sous l’accusation d’hérésie et de blasphème. Beaucoup…"
+"content": "Le vendredi 13 octobre 1307, le roi Philippe IV le Bel, qui devait de grosses sommes aux Templiers, fit arrêter tous les Templiers de France sous l’accusation d’hérésie et de blasphème."
 },
 "h113": {
-"content": "Au XIIIe siècle, les papes autorisèrent des croisades contre les peuples païens de la Baltique. L’ordre Teutonique conquit la Prusse et, avec l’ordre Livonien, une grande partie de l’actuelle…"
+"content": "Au XIIIe siècle, les papes autorisèrent des croisades contre les peuples païens de la Baltique."
 },
 "h114": {
-"content": "En 1565, le sultan ottoman Soliman le Magnifique envoya une grande flotte et une armée contre Malte, tenue par les chevaliers Hospitaliers sous le grand maître Jean de La Valette. Pendant près de…"
+"content": "En 1565, le sultan ottoman Soliman le Magnifique envoya une grande flotte et une armée contre Malte, tenue par les chevaliers Hospitaliers sous le grand maître Jean de La Valette."
 },
 "h115": {
-"content": "En 1683, une immense armée ottomane assiégea Vienne, capitale du Saint-Empire. Le pape bienheureux Innocent XI travailla sans relâche à unir les princes chrétiens, et le roi Jean III Sobieski de…"
+"content": "En 1683, une immense armée ottomane assiégea Vienne, capitale du Saint-Empire."
 },
 "h116": {
-"content": "Le premier dimanche de Carême du Grand Jubilé de l’an 2000, le pape saint Jean-Paul II présida dans la basilique Saint-Pierre une liturgie solennelle pour demander pardon à Dieu des péchés commis par…"
+"content": "Le premier dimanche de Carême du Grand Jubilé de l’an 2000, le pape saint Jean-Paul II présida dans la basilique Saint-Pierre une liturgie solennelle pour demander pardon à Dieu des péchés commis par des membres de l’Église au fil des siècles."
 },
 "h117": {
-"content": "Dans la Northumbrie du VIIe siècle, les chrétiens formés par des moines irlandais et ceux formés dans la tradition romaine célébraient Pâques à des dates différentes, si bien que le roi et la reine…"
+"content": "Dans la Northumbrie du VIIe siècle, les chrétiens formés par des moines irlandais et ceux formés dans la tradition romaine célébraient Pâques à des dates différentes, si bien que le roi et la reine la fêtaient parfois à des semaines d’écart."
 },
 "h118": {
-"content": "Un siècle après la mort de Mahomet, les armées omeyyades avaient conquis l’Afrique du Nord et l’Espagne et franchi les Pyrénées vers la Gaule. En octobre 732, le chef franc Charles Martel les…"
+"content": "Un siècle après la mort de Mahomet, les armées omeyyades avaient conquis l’Afrique du Nord et l’Espagne et franchi les Pyrénées vers la Gaule."
 },
 "h119": {
-"content": "En 966, le duc Mieszko Ier, souverain des Polanes, fut baptisé, faisant entrer son peuple dans l’Occident chrétien. Son mariage avec la princesse chrétienne Dobrawa de Bohême avait contribué à…"
+"content": "En 966, le duc Mieszko Ier, souverain des Polanes, fut baptisé, faisant entrer son peuple dans l’Occident chrétien. Son mariage avec la princesse chrétienne Dobrawa de Bohême avait contribué à préparer la voie."
 },
 "h120": {
-"content": "En 1595, la plupart des évêques orthodoxes de la métropole de Kiev, dans la République des Deux Nations, envoyèrent des représentants à Rome et entrèrent en pleine communion avec le pape, en gardant…"
+"content": "En 1595, la plupart des évêques orthodoxes de la métropole de Kiev, dans la République des Deux Nations, envoyèrent des représentants à Rome et entrèrent en pleine communion avec le pape, en gardant leur liturgie byzantine, leur calendrier et leur clergé marié."
 },
 "h121": {
-"content": "Le 24 avril 1646, soixante-trois prêtres orthodoxes de la région des Carpates se réunirent dans la chapelle du château d’Oujhorod et professèrent leur foi en communion avec le pape de Rome, en…"
+"content": "Le 24 avril 1646, soixante-trois prêtres orthodoxes de la région des Carpates se réunirent dans la chapelle du château d’Oujhorod et professèrent leur foi en communion avec le pape de Rome, en gardant leur rite et leurs coutumes byzantins."
 },
 "h122": {
-"content": "Le pape Jules II chargea Michel-Ange, qui se considérait comme sculpteur, de peindre la voûte de la chapelle Sixtine. Travaillant sur des échafaudages pendant quatre ans, il peignit plus de trois…"
+"content": "Le pape Jules II chargea Michel-Ange, qui se considérait comme sculpteur, de peindre la voûte de la chapelle Sixtine."
 },
 "h123": {
-"content": "Pendant la Terreur de la Révolution française, les seize carmélites déchaussées de Compiègne refusèrent d’abandonner leur vie religieuse. Condamnées comme « fanatiques », elles furent guillotinées à…"
+"content": "Pendant la Terreur de la Révolution française, les seize carmélites déchaussées de Compiègne refusèrent d’abandonner leur vie religieuse."
 },
 "h124": {
-"content": "Le pape Pie VII avait signé un concordat avec Napoléon en 1801 et assisté même à son sacre en 1804. Mais quand il refusa de se joindre au blocus de Napoléon contre la Grande-Bretagne, les troupes…"
+"content": "Le pape Pie VII avait signé un concordat avec Napoléon en 1801 et assisté même à son sacre en 1804."
 },
 "h125": {
-"content": "Le 20 septembre 1870, les troupes italiennes ouvrirent une brèche dans les murailles de Rome à la Porta Pia, et les États pontificaux, qui existaient depuis plus de mille ans, prirent fin. Le pape…"
+"content": "Le 20 septembre 1870, les troupes italiennes ouvrirent une brèche dans les murailles de Rome à la Porta Pia, et les États pontificaux, qui existaient depuis plus de mille ans, prirent fin."
 },
 "h126": {
-"content": "Pendant des siècles, les lois de l’Église étaient dispersées dans de nombreux recueils. Le pape saint Pie X entreprit de les réunir en un seul code, et le pape Benoît XV promulgua le premier Code de…"
+"content": "Pendant des siècles, les lois de l’Église étaient dispersées dans de nombreux recueils."
 },
 "s1": {
-"content": "Fils d’un riche marchand de drap d’Assise, François abandonna une vie confortable après une série de conversions, embrassa la pauvreté radicale et fonda l’ordre franciscain. Il prêcha aux pauvres…"
+"content": "Fils d’un riche marchand de drap d’Assise, François abandonna une vie confortable après une série de conversions, embrassa la pauvreté radicale et fonda l’ordre franciscain."
 },
 "s2": {
-"content": "Carmélite française morte de la tuberculose à vingt-quatre ans, Thérèse est connue pour sa « petite voie » : la conviction que la sainteté ne se trouve pas dans de grands exploits mais dans de petits…"
+"content": "Carmélite française morte de la tuberculose à vingt-quatre ans, Thérèse est connue pour sa « petite voie » : la conviction que la sainteté ne se trouve pas dans de grands exploits mais dans de petits actes d’amour accomplis avec une grande fidélité."
 },
 "s3": {
-"content": "Né en Afrique du Nord, Augustin passa sa jeunesse à poursuivre l’ambition mondaine et la philosophie manichéenne avant sa conversion spectaculaire au christianisme en 386, racontée dans ses…"
+"content": "Né en Afrique du Nord, Augustin passa sa jeunesse à poursuivre l’ambition mondaine et la philosophie manichéenne avant sa conversion spectaculaire au christianisme en 386, racontée dans ses Confessions."
 },
 "s4": {
-"content": "Frère dominicain italien et l’un des plus grands philosophes et théologiens du Moyen Âge, Thomas d’Aquin chercha à concilier la foi avec la philosophie d’Aristote, alors redécouverte. Son…"
+"content": "Frère dominicain italien et l’un des plus grands philosophes et théologiens du Moyen Âge, Thomas d’Aquin chercha à concilier la foi avec la philosophie d’Aristote, alors redécouverte."
 },
 "s5": {
-"content": "Carmélite et mystique espagnole, Thérèse réforma son ordre pour le ramener à une observance contemplative plus stricte, fondant les Carmes déchaux avec saint Jean de la Croix. Ses écrits sur la…"
+"content": "Carmélite et mystique espagnole, Thérèse réforma son ordre pour le ramener à une observance contemplative plus stricte, fondant les Carmes déchaux avec saint Jean de la Croix."
 },
 "s6": {
-"content": "Jeune paysanne de Domrémy, Jeanne crut recevoir des visions lui demandant de soutenir Charles VII et de conduire les troupes françaises pendant la guerre de Cent Ans. Elle mena l’armée à une victoire…"
+"content": "Jeune paysanne de Domrémy, Jeanne crut recevoir des visions lui demandant de soutenir Charles VII et de conduire les troupes françaises pendant la guerre de Cent Ans."
 },
 "s7": {
-"content": "Pêcheur de Galilée appelé par le Christ à être le « roc » sur lequel l’Église serait bâtie, Pierre fut le chef des douze apôtres et, selon la tradition, le premier évêque de Rome. Bien qu’il ait…"
+"content": "Pêcheur de Galilée appelé par le Christ à être le « roc » sur lequel l’Église serait bâtie, Pierre fut le chef des douze apôtres et, selon la tradition, le premier évêque de Rome."
 },
 "s8": {
-"content": "Ancien persécuteur zélé des chrétiens connu sous le nom de Saul, Paul fut transformé par la rencontre du Christ ressuscité sur le chemin de Damas. Il devint le plus grand missionnaire de l’Église…"
+"content": "Ancien persécuteur zélé des chrétiens connu sous le nom de Saul, Paul fut transformé par la rencontre du Christ ressuscité sur le chemin de Damas."
 },
 "s9": {
-"content": "Désigné dans son propre Évangile comme « le disciple que Jésus aimait », Jean fut parmi les premiers apôtres appelés et fut présent à la Transfiguration et à la Crucifixion, où le Christ lui confia…"
+"content": "Désigné dans son propre Évangile comme « le disciple que Jésus aimait », Jean fut parmi les premiers apôtres appelés et fut présent à la Transfiguration et à la Crucifixion, où le Christ lui confia sa mère, Marie."
 },
 "s10": {
-"content": "Délivrée par le Christ d’un grave tourment, Marie-Madeleine devint l’une de ses disciples les plus fidèles et fut présente à la crucifixion quand beaucoup d’autres avaient fui. Elle fut le premier…"
+"content": "Délivrée par le Christ d’un grave tourment, Marie-Madeleine devint l’une de ses disciples les plus fidèles et fut présente à la crucifixion quand beaucoup d’autres avaient fui."
 },
 "s11": {
-"content": "Époux de Marie et père nourricier de Jésus, Joseph n’apparaît dans l’Écriture que par ses actes : il obéit aux messages de l’ange en songe, protège la Sainte Famille dans la fuite en Égypte et forme…"
+"content": "Époux de Marie et père nourricier de Jésus, Joseph n’apparaît dans l’Écriture que par ses actes : il obéit aux messages de l’ange en songe, protège la Sainte Famille dans la fuite en Égypte et forme Jésus au métier de charpentier."
 },
 "s12": {
-"content": "Bien que l’Écriture ne la nomme pas, sainte Anne est honorée depuis l’Église ancienne, selon la tradition, comme la mère de la Vierge Marie et la grand-mère de Jésus. Sa dévotion se répandit…"
+"content": "Bien que l’Écriture ne la nomme pas, sainte Anne est honorée depuis l’Église ancienne, selon la tradition, comme la mère de la Vierge Marie et la grand-mère de Jésus."
 },
 "s13": {
-"content": "Né à Nursie, en Italie, Benoît se retira jeune du monde pour vivre en ermite avant de fonder le monastère du Mont-Cassin et d’écrire sa célèbre Règle, qui équilibrait la prière, le travail manuel et…"
+"content": "Né à Nursie, en Italie, Benoît se retira jeune du monde pour vivre en ermite avant de fonder le monastère du Mont-Cassin et d’écrire sa célèbre Règle, qui équilibrait la prière, le travail manuel et la vie commune sous la devise ora et labora."
 },
 "s14": {
-"content": "Capturé adolescent en Bretagne romaine et réduit en esclavage en Irlande, Patrick s’échappa au bout de six ans, mais revint plus tard comme évêque missionnaire, s’étant senti appelé dans une vision.…"
+"content": "Capturé adolescent en Bretagne romaine et réduit en esclavage en Irlande, Patrick s’échappa au bout de six ans, mais revint plus tard comme évêque missionnaire, s’étant senti appelé dans une vision."
 },
 "s15": {
-"content": "Frère franciscain né au Portugal, réputé pour sa prédication et sa profonde connaissance de l’Écriture, Antoine fut proclamé docteur de l’Église pour la clarté et la force de ses sermons. Il passa…"
+"content": "Frère franciscain né au Portugal, réputé pour sa prédication et sa profonde connaissance de l’Écriture, Antoine fut proclamé docteur de l’Église pour la clarté et la force de ses sermons."
 },
 "s16": {
-"content": "L’un des douze apôtres, Jude est traditionnellement tenu pour l’auteur de l’épître du Nouveau Testament qui porte son nom, et l’on dit qu’il prêcha l’Évangile en Mésopotamie et en Perse avant d’y…"
+"content": "L’un des douze apôtres, Jude est traditionnellement tenu pour l’auteur de l’épître du Nouveau Testament qui porte son nom, et l’on dit qu’il prêcha l’Évangile en Mésopotamie et en Perse avant d’y subir le martyre."
 },
 "s17": {
-"content": "Évêque en Asie Mineure au début du IVe siècle, Nicolas devint célèbre pour sa générosité secrète, notamment pour avoir fourni la dot de trois sœurs pauvres en jetant de l’or par leur fenêtre à la…"
+"content": "Évêque en Asie Mineure au début du IVe siècle, Nicolas devint célèbre pour sa générosité secrète, notamment pour avoir fourni la dot de trois sœurs pauvres en jetant de l’or par leur fenêtre à la faveur de la nuit afin qu’elles ne tombent pas dans la misère."
 },
 "s18": {
-"content": "Soldat de l’armée romaine, Georges subit le martyre sous l’empereur Dioclétien pour avoir refusé de renier sa foi chrétienne ; il aurait enduré de longues tortures avec un courage inébranlable avant…"
+"content": "Soldat de l’armée romaine, Georges subit le martyre sous l’empereur Dioclétien pour avoir refusé de renier sa foi chrétienne ; il aurait enduré de longues tortures avec un courage inébranlable avant d’être exécuté."
 },
 "s19": {
-"content": "Capitaine de la garde impériale romaine, Sébastien fut découvert chrétien en secret et, selon la tradition, condamné à être percé de flèches et laissé pour mort. Il survécut, fut soigné jusqu’à…"
+"content": "Capitaine de la garde impériale romaine, Sébastien fut découvert chrétien en secret et, selon la tradition, condamné à être percé de flèches et laissé pour mort."
 },
 "s20": {
-"content": "Mère de saint Augustin, Monique passa des décennies à prier pour la conversion de son fils durant les années où il s’égarait dans l’ambition mondaine et les croyances hétérodoxes. Sa patience et ses…"
+"content": "Mère de saint Augustin, Monique passa des décennies à prier pour la conversion de son fils durant les années où il s’égarait dans l’ambition mondaine et les croyances hétérodoxes."
 },
 "s21": {
-"content": "Érudit brillant et notoirement irascible, Jérôme consacra une grande partie de sa vie à traduire la Bible de l’hébreu et du grec en latin, produisant la Vulgate, qui resta le texte biblique de…"
+"content": "Érudit brillant et notoirement irascible, Jérôme consacra une grande partie de sa vie à traduire la Bible de l’hébreu et du grec en latin, produisant la Vulgate, qui resta le texte biblique de référence de l’Église pendant plus de mille ans."
 },
 "s22": {
-"content": "Gouverneur romain acclamé à l’improviste évêque de Milan par le peuple alors qu’il n’était encore qu’un catéchumène non baptisé, Ambroise devint l’un des hommes d’Église les plus influents de son…"
+"content": "Gouverneur romain acclamé à l’improviste évêque de Milan par le peuple alors qu’il n’était encore qu’un catéchumène non baptisé, Ambroise devint l’un des hommes d’Église les plus influents de son temps, instruisant Augustin et tenant tête aux empereurs sur les questions d’autorité de l’Église."
 },
 "s23": {
-"content": "Soldat espagnol blessé au combat, Ignace connut une profonde conversion pendant une longue convalescence, puis fonda la Compagnie de Jésus (les jésuites) pour servir l’Église par l’éducation, les…"
+"content": "Soldat espagnol blessé au combat, Ignace connut une profonde conversion pendant une longue convalescence, puis fonda la Compagnie de Jésus (les jésuites) pour servir l’Église par l’éducation, les missions et la direction spirituelle."
 },
 "s24": {
-"content": "Compagnon proche de saint Ignace de Loyola et l’un des premiers jésuites, François Xavier devint l’un des missionnaires chrétiens les plus itinérants de l’histoire, parcourant l’Inde, l’Asie du…"
+"content": "Compagnon proche de saint Ignace de Loyola et l’un des premiers jésuites, François Xavier devint l’un des missionnaires chrétiens les plus itinérants de l’histoire, parcourant l’Inde, l’Asie du Sud-Est et le Japon pour prêcher l’Évangile et baptisant, dit-on, des dizaines de milliers de convertis."
 },
 "s25": {
-"content": "Connu comme le curé d’Ars, du nom de la petite paroisse française qu’il servit plus de quarante ans, Jean-Marie Vianney eut de grandes difficultés dans ses études au séminaire, mais devint l’un des…"
+"content": "Connu comme le curé d’Ars, du nom de la petite paroisse française qu’il servit plus de quarante ans, Jean-Marie Vianney eut de grandes difficultés dans ses études au séminaire, mais devint l’un des confesseurs les plus recherchés de l’histoire : il passait, dit-on, jusqu’à seize heures par jour à confesser, tandis que des pèlerins venaient de toute l’Europe pour le voir."
 },
 "s26": {
-"content": "Frère capucin italien qui porta les plaies visibles des stigmates du Christ pendant une cinquantaine d’années, Padre Pio devint l’une des figures spirituelles les plus recherchées du XXe siècle…"
+"content": "Frère capucin italien qui porta les plaies visibles des stigmates du Christ pendant une cinquantaine d’années, Padre Pio devint l’une des figures spirituelles les plus recherchées du XXe siècle, attirant d’immenses foules à son couvent de San Giovanni Rotondo."
 },
 "s27": {
-"content": "Frère franciscain polonais détenu à Auschwitz, Kolbe se proposa pour mourir à la place d’un codétenu, époux et père, désigné pour mourir de faim en représailles de l’évasion d’un autre prisonnier. Il…"
+"content": "Frère franciscain polonais détenu à Auschwitz, Kolbe se proposa pour mourir à la place d’un codétenu, époux et père, désigné pour mourir de faim en représailles de l’évasion d’un autre prisonnier."
 },
 "s28": {
-"content": "Religieuse polonaise d’origine modeste et de peu d’instruction, Faustine rapporta des visions de Jésus lui demandant de répandre la dévotion à sa Miséricorde divine. Son journal spirituel, rédigé à…"
+"content": "Religieuse polonaise d’origine modeste et de peu d’instruction, Faustine rapporta des visions de Jésus lui demandant de répandre la dévotion à sa Miséricorde divine."
 },
 "s29": {
-"content": "Né Karol Wojtyła en Pologne, il survécut à l’occupation nazie et au régime communiste avant d’être élu pape en 1978, le premier pape non italien depuis plus de quatre siècles. Son pontificat de près…"
+"content": "Né Karol Wojtyła en Pologne, il survécut à l’occupation nazie et au régime communiste avant d’être élu pape en 1978, le premier pape non italien depuis plus de quatre siècles."
 },
 "s30": {
-"content": "Née Anjezë Gonxhe Bojaxhiu dans l’actuelle Macédoine du Nord, Mère Teresa enseigna pendant près de vingt ans avant de se sentir appelée à servir « les plus pauvres d’entre les pauvres » dans les rues…"
+"content": "Née Anjezë Gonxhe Bojaxhiu dans l’actuelle Macédoine du Nord, Mère Teresa enseigna pendant près de vingt ans avant de se sentir appelée à servir « les plus pauvres d’entre les pauvres » dans les rues de Calcutta."
 },
 "s31": {
-"content": "Mariée jeune à un homme violent et infidèle, Rita endura dix-huit ans de mariage jusqu’à la mort de celui-ci, puis perdit aussi ses deux fils. Elle entra alors dans un couvent augustin, où elle mena…"
+"content": "Mariée jeune à un homme violent et infidèle, Rita endura dix-huit ans de mariage jusqu’à la mort de celui-ci, puis perdit aussi ses deux fils."
 },
 "s32": {
-"content": "Pauvre et maladive, Bernadette, quatorze ans, de Lourdes en France, rapporta dix-huit apparitions d’une « belle dame » qui se présenta comme l’Immaculée Conception et lui fit découvrir une source…"
+"content": "Pauvre et maladive, Bernadette, quatorze ans, de Lourdes en France, rapporta dix-huit apparitions d’une « belle dame » qui se présenta comme l’Immaculée Conception et lui fit découvrir une source devenue célèbre pour les guérisons qu’on y rapporte."
 },
 "s33": {
-"content": "Laïque italienne et tertiaire dominicaine, Catherine vécut dès son jeune âge une profonde union mystique au Christ et devint une voix influente dans les affaires de l’Église, persuadant notamment le…"
+"content": "Laïque italienne et tertiaire dominicaine, Catherine vécut dès son jeune âge une profonde union mystique au Christ et devint une voix influente dans les affaires de l’Église, persuadant notamment le pape Grégoire XI de ramener la papauté d’Avignon à Rome."
 },
 "s34": {
-"content": "Riche veuve épiscopalienne mère de cinq enfants, Elizabeth Ann Seton se convertit au catholicisme après avoir découvert la foi en Italie, décision qui lui coûta une grande partie de son rang social…"
+"content": "Riche veuve épiscopalienne mère de cinq enfants, Elizabeth Ann Seton se convertit au catholicisme après avoir découvert la foi en Italie, décision qui lui coûta une grande partie de son rang social et du soutien de sa famille."
 },
 "s35": {
-"content": "Prêtre espagnol inquiet de l’expansion de l’hérésie dans le sud de la France, Dominique fonda l’ordre des Prêcheurs, les dominicains, voué à l’étude rigoureuse et à la prédication publique pour…"
+"content": "Prêtre espagnol inquiet de l’expansion de l’hérésie dans le sud de la France, Dominique fonda l’ordre des Prêcheurs, les dominicains, voué à l’étude rigoureuse et à la prédication publique pour défendre la doctrine catholique."
 },
 "s36": {
-"content": "Prêtre français qui avait lui-même connu l’esclavage avant son ordination, Vincent de Paul consacra sa vie à organiser une aide méthodique aux pauvres, aux malades et aux enfants abandonnés, fondant…"
+"content": "Prêtre français qui avait lui-même connu l’esclavage avant son ordination, Vincent de Paul consacra sa vie à organiser une aide méthodique aux pauvres, aux malades et aux enfants abandonnés, fondant la Congrégation de la Mission et, avec sainte Louise de Marillac, les Filles de la Charité."
 },
 "s37": {
-"content": "Née Isabel Flores de Oliva à Lima, au Pérou, Rose mena une vie d’intense pénitence et de prière tout en soutenant sa famille par la broderie et le jardinage, résistant aux pressions pour qu’elle se…"
+"content": "Née Isabel Flores de Oliva à Lima, au Pérou, Rose mena une vie d’intense pénitence et de prière tout en soutenant sa famille par la broderie et le jardinage, résistant aux pressions pour qu’elle se marie afin de consacrer sa vie au Christ."
 },
 "s38": {
-"content": "Né à Lima d’un noble espagnol et d’une femme noire affranchie, Martin subit la discrimination en raison de ses origines métissées, mais fut admis dans l’ordre dominicain, où il servit comme frère…"
+"content": "Né à Lima d’un noble espagnol et d’une femme noire affranchie, Martin subit la discrimination en raison de ses origines métissées, mais fut admis dans l’ordre dominicain, où il servit comme frère convers, soignant les malades, les pauvres et même les animaux."
 },
 "s39": {
-"content": "Née d’un père mohawk et d’une mère algonquine chrétienne dans l’actuel État de New York, Kateri survécut enfant à la variole, qui la laissa en partie aveugle et marquée de cicatrices. Elle se…"
+"content": "Née d’un père mohawk et d’une mère algonquine chrétienne dans l’actuel État de New York, Kateri survécut enfant à la variole, qui la laissa en partie aveugle et marquée de cicatrices."
 },
 "s40": {
-"content": "Appelé dans l’Écriture « l’un des premiers princes » et grand protecteur qui combat les forces du mal, Michel apparaît dans le livre de Daniel, l’épître de Jude et l’Apocalypse, où il conduit les…"
+"content": "Appelé dans l’Écriture « l’un des premiers princes » et grand protecteur qui combat les forces du mal, Michel apparaît dans le livre de Daniel, l’épître de Jude et l’Apocalypse, où il conduit les armées célestes contre le dragon."
 },
 "s41": {
-"content": "Jeune chrétienne de Syracuse, en Sicile, Lucie avait consacré sa virginité à Dieu et employa sa dot à secourir les pauvres, refusant un mariage arrangé. Dénoncée comme chrétienne pendant la…"
+"content": "Jeune chrétienne de Syracuse, en Sicile, Lucie avait consacré sa virginité à Dieu et employa sa dot à secourir les pauvres, refusant un mariage arrangé."
 },
 "s42": {
-"content": "Jeune fille de douze ou treize ans d’une famille noble romaine, Agnès subit le martyre pendant la persécution de Dioclétien pour avoir refusé le mariage afin de rester consacrée au Christ. Les récits…"
+"content": "Jeune fille de douze ou treize ans d’une famille noble romaine, Agnès subit le martyre pendant la persécution de Dioclétien pour avoir refusé le mariage afin de rester consacrée au Christ."
 },
 "s43": {
-"content": "Jeune noble romaine, Cécile est honorée par la tradition comme vierge martyre qui convertit au christianisme son époux et son beau-frère avant qu’ils ne soient tous trois mis à mort pour leur foi.…"
+"content": "Jeune noble romaine, Cécile est honorée par la tradition comme vierge martyre qui convertit au christianisme son époux et son beau-frère avant qu’ils ne soient tous trois mis à mort pour leur foi."
 },
 "s44": {
-"content": "On sait peu de chose de sûr sur la vie de Christophe au-delà d’une ancienne tradition sur son martyre, mais une légende médiévale très aimée parle d’un géant qui portait les voyageurs à travers un…"
+"content": "On sait peu de chose de sûr sur la vie de Christophe au-delà d’une ancienne tradition sur son martyre, mais une légende médiévale très aimée parle d’un géant qui portait les voyageurs à travers un fleuve dangereux et qui, un jour, porta sans le savoir l’Enfant Jésus, devenu incroyablement lourd du poids du monde."
 },
 "s45": {
-"content": "Prêtre romain (ou peut-être évêque) martyrisé sous l’empereur Claude II, Valentin n’est guère connu avec certitude que par sa mort pour la foi. Une légende médiévale plus tardive l’associa à des…"
+"content": "Prêtre romain (ou peut-être évêque) martyrisé sous l’empereur Claude II, Valentin n’est guère connu avec certitude que par sa mort pour la foi."
 },
 "s46": {
-"content": "Médecin devenu évêque de Sébaste en Arménie, Blaise fut martyrisé sous l’empereur Licinius après avoir été découvert caché dans une grotte pendant une persécution. Selon la tradition, alors qu’il…"
+"content": "Médecin devenu évêque de Sébaste en Arménie, Blaise fut martyrisé sous l’empereur Licinius après avoir été découvert caché dans une grotte pendant une persécution."
 },
 "s47": {
-"content": "Selon la tradition, Barbe était une jeune femme enfermée par son père païen dans une tour pour la tenir loin des prétendants et du monde, mais elle se convertit en secret au christianisme et fit…"
+"content": "Selon la tradition, Barbe était une jeune femme enfermée par son père païen dans une tour pour la tenir loin des prétendants et du monde, mais elle se convertit en secret au christianisme et fit percer une troisième fenêtre dans sa tour en l’honneur de la Trinité."
 },
 "s48": {
-"content": "Souvent appelé le père du monachisme, Antoine vendit ses biens dans sa jeunesse en Égypte et se retira au désert pour vivre dans la prière solitaire et la discipline ascétique, affrontant, selon la…"
+"content": "Souvent appelé le père du monachisme, Antoine vendit ses biens dans sa jeunesse en Égypte et se retira au désert pour vivre dans la prière solitaire et la discipline ascétique, affrontant, selon la tradition, de violentes tentations spirituelles et démoniaques."
 },
 "s49": {
-"content": "Pédiatre, épouse et mère italienne, Gianna découvrit une tumeur de l’utérus pendant sa quatrième grossesse et refusa les traitements qui auraient mis fin à la vie de son enfant à naître, choisissant…"
+"content": "Pédiatre, épouse et mère italienne, Gianna découvrit une tumeur de l’utérus pendant sa quatrième grossesse et refusa les traitements qui auraient mis fin à la vie de son enfant à naître, choisissant plutôt une opération qui mettait la sienne en danger."
 },
 "s50": {
-"content": "Frère convers frêle et peu instruit de la congrégation de Sainte-Croix à Montréal, le frère André fut portier pendant des décennies, orientant sans cesse les malades et les affligés vers la prière à…"
+"content": "Frère convers frêle et peu instruit de la congrégation de Sainte-Croix à Montréal, le frère André fut portier pendant des décennies, orientant sans cesse les malades et les affligés vers la prière à saint Joseph, envers qui il avait une profonde dévotion."
 },
 "s51": {
-"content": "Prêtre belge de la congrégation des Sacrés-Cœurs, Damien se porta volontaire pour servir une colonie de lépreux exilés sur l’île de Molokai, à Hawaï, où les malades étaient laissés presque sans soins…"
+"content": "Prêtre belge de la congrégation des Sacrés-Cœurs, Damien se porta volontaire pour servir une colonie de lépreux exilés sur l’île de Molokai, à Hawaï, où les malades étaient laissés presque sans soins médicaux ni soutien spirituel."
 },
 "s52": {
-"content": "Née au Soudan, Bakhita fut enlevée enfant et vendue comme esclave, subissant des années de traitements brutaux jusqu’à ce qu’une famille italienne l’emmène en Europe, où elle découvrit la foi…"
+"content": "Née au Soudan, Bakhita fut enlevée enfant et vendue comme esclave, subissant des années de traitements brutaux jusqu’à ce qu’une famille italienne l’emmène en Europe, où elle découvrit la foi catholique et, finalement, la liberté selon la loi italienne."
 },
 "s53": {
-"content": "Religieuse italienne fondatrice des Missionnaires du Sacré-Cœur, Cabrini fut envoyée par le pape Léon XIII auprès des immigrés italiens aux États-Unis plutôt que de réaliser son premier désir de…"
+"content": "Religieuse italienne fondatrice des Missionnaires du Sacré-Cœur, Cabrini fut envoyée par le pape Léon XIII auprès des immigrés italiens aux États-Unis plutôt que de réaliser son premier désir de mission en Chine."
 },
 "s54": {
-"content": "Prêtre italien qui grandit dans la pauvreté, Jean Bosco consacra sa vie à l’accueil et à l’éducation des garçons pauvres et en danger dans le Turin industriel, élaborant un « système préventif »…"
+"content": "Prêtre italien qui grandit dans la pauvreté, Jean Bosco consacra sa vie à l’accueil et à l’éducation des garçons pauvres et en danger dans le Turin industriel, élaborant un « système préventif » d’éducation fondé sur la raison, la religion et la bonté plutôt que sur la punition."
 },
 "s55": {
-"content": "Noble suédoise, épouse et mère de huit enfants, Brigitte eut des visions de la Passion du Christ après la mort de son mari, puis fonda l’ordre des brigittines, moniales et moines. Elle passa une…"
+"content": "Noble suédoise, épouse et mère de huit enfants, Brigitte eut des visions de la Passion du Christ après la mort de son mari, puis fonda l’ordre des brigittines, moniales et moines."
 },
 "s56": {
-"content": "Abbesse bénédictine allemande, Hildegarde fut aussi théologienne, compositrice, naturaliste et correspondante de papes et d’empereurs, étendue de savoir extraordinaire pour une femme du Moyen Âge…"
+"content": "Abbesse bénédictine allemande, Hildegarde fut aussi théologienne, compositrice, naturaliste et correspondante de papes et d’empereurs, étendue de savoir extraordinaire pour une femme du Moyen Âge, largement autodidacte au sein de son monastère."
 },
 "s57": {
-"content": "Surnommé « l’apôtre de Rome » et célèbre pour son humour et sa chaleur, Philippe Néri passa des décennies à ramener à la foi de jeunes Romains égarés par l’amitié, des réunions de prière informelles…"
+"content": "Surnommé « l’apôtre de Rome » et célèbre pour son humour et sa chaleur, Philippe Néri passa des décennies à ramener à la foi de jeunes Romains égarés par l’amitié, des réunions de prière informelles et des œuvres de charité plutôt que par une prédication sévère."
 },
 "s58": {
-"content": "Neveu du pape Pie IV, fait cardinal et archevêque de Milan alors qu’il n’avait pas trente ans, Charles Borromée devint l’un des artisans les plus efficaces des réformes du concile de Trente, fondant…"
+"content": "Neveu du pape Pie IV, fait cardinal et archevêque de Milan alors qu’il n’avait pas trente ans, Charles Borromée devint l’un des artisans les plus efficaces des réformes du concile de Trente, fondant des séminaires, visitant personnellement les paroisses et soignant les malades lors d’une terrible peste à Milan, au péril de sa vie."
 },
 "s59": {
-"content": "Jésuite espagnol qui exerça son ministère pendant quarante ans dans le port de Carthagène, dans l’actuelle Colombie, Pierre Claver accueillait les Africains réduits en esclavage qui arrivaient par…"
+"content": "Jésuite espagnol qui exerça son ministère pendant quarante ans dans le port de Carthagène, dans l’actuelle Colombie, Pierre Claver accueillait les Africains réduits en esclavage qui arrivaient par milliers après les conditions effroyables des navires négriers, leur offrant nourriture, soins et instruction dans la foi, et se qualifiant lui-même d’« esclave des esclaves pour toujours »."
 },
 "s60": {
-"content": "Avocat italien qui abandonna une brillante carrière juridique pour le sacerdoce, Alphonse fonda la congrégation des rédemptoristes pour prêcher des missions aux pauvres des campagnes et écrivit…"
+"content": "Avocat italien qui abandonna une brillante carrière juridique pour le sacerdoce, Alphonse fonda la congrégation des rédemptoristes pour prêcher des missions aux pauvres des campagnes et écrivit abondamment sur la théologie morale, cherchant une voie équilibrée entre la sévérité excessive et le laxisme au confessionnal."
 },
 "s61": {
-"content": "Ouvrier agricole espagnol qui travailla toute sa vie les champs près de Madrid, Isidore était connu pour se lever tôt afin d’assister à la messe avant le travail et pour sa générosité envers les…"
+"content": "Ouvrier agricole espagnol qui travailla toute sa vie les champs près de Madrid, Isidore était connu pour se lever tôt afin d’assister à la messe avant le travail et pour sa générosité envers les pauvres, partageant même les maigres provisions de sa famille."
 },
 "s62": {
-"content": "Laïque italienne qui fut servante dans la même maison de Lucques pendant près de cinquante ans, Zita était connue pour son humilité, sa générosité envers les pauvres sur ses maigres gages et sa…"
+"content": "Laïque italienne qui fut servante dans la même maison de Lucques pendant près de cinquante ans, Zita était connue pour son humilité, sa générosité envers les pauvres sur ses maigres gages et sa prière discrète et constante au milieu d’un travail quotidien exigeant."
 },
 "s63": {
-"content": "Fils de Zacharie et d’Élisabeth et parent de Jésus, Jean prêcha la conversion au désert de Judée et baptisa des foules dans le Jourdain. Il désigna Jésus comme l’Agneau de Dieu qui enlève le péché du…"
+"content": "Fils de Zacharie et d’Élisabeth et parent de Jésus, Jean prêcha la conversion au désert de Judée et baptisa des foules dans le Jourdain."
 },
 "s64": {
-"content": "Selon une tradition ancienne conservée dans le Protévangile de Jacques, du IIe siècle, Joachim était l’époux de sainte Anne et le père de la Vierge Marie. Le couple, dit-on, resta longtemps sans…"
+"content": "Selon une tradition ancienne conservée dans le Protévangile de Jacques, du IIe siècle, Joachim était l’époux de sainte Anne et le père de la Vierge Marie."
 },
 "s65": {
-"content": "L’un des sept diacres choisis par les apôtres pour servir la communauté de Jérusalem, Étienne était rempli de grâce et de puissance et prêchait avec hardiesse. Accusé de blasphème devant le…"
+"content": "L’un des sept diacres choisis par les apôtres pour servir la communauté de Jérusalem, Étienne était rempli de grâce et de puissance et prêchait avec hardiesse."
 },
 "s66": {
-"content": "Pêcheur de Bethsaïde et frère de Simon-Pierre, André fut d’abord disciple de Jean-Baptiste. Il fut parmi les premiers appelés par Jésus et conduisit son frère au Seigneur. Les chrétiens d’Orient…"
+"content": "Pêcheur de Bethsaïde et frère de Simon-Pierre, André fut d’abord disciple de Jean-Baptiste. Il fut parmi les premiers appelés par Jésus et conduisit son frère au Seigneur."
 },
 "s67": {
-"content": "Fils de Zébédée et frère de l’apôtre Jean, Jacques fut l’un des trois disciples les plus proches de Jésus, présent à la Transfiguration et au jardin de Gethsémani. Jésus surnomma les deux frères «…"
+"content": "Fils de Zébédée et frère de l’apôtre Jean, Jacques fut l’un des trois disciples les plus proches de Jésus, présent à la Transfiguration et au jardin de Gethsémani. Jésus surnomma les deux frères « fils du tonnerre »."
 },
 "s68": {
-"content": "Resté dans les mémoires comme « Thomas l’incrédule » pour avoir refusé de croire à la Résurrection avant de toucher les plaies du Christ, Thomas fit aussi l’une des plus claires professions de foi…"
+"content": "Resté dans les mémoires comme « Thomas l’incrédule » pour avoir refusé de croire à la Résurrection avant de toucher les plaies du Christ, Thomas fit aussi l’une des plus claires professions de foi des Évangiles en voyant le Seigneur ressuscité : « Mon Seigneur et mon Dieu ! »\n\nUne tradition ancienne affirme qu’il porta l’Évangile en Inde, où les chrétiens de saint Thomas du Kerala font remonter leur origine à sa prédication, et qu’il fut martyrisé près de Chennai."
 },
 "s69": {
-"content": "Barthélemy est généralement identifié à Nathanaël, que Jésus loua comme un vrai Israélite sans artifice lorsque Philippe l’amena au Seigneur. L’Écriture ne dit guère plus de lui.\n\nLa tradition…"
+"content": "Barthélemy est généralement identifié à Nathanaël, que Jésus loua comme un vrai Israélite sans artifice lorsque Philippe l’amena au Seigneur. L’Écriture ne dit guère plus de lui."
 },
 "s70": {
-"content": "Collecteur d’impôts à Capharnaüm, métier méprisé de ses compatriotes, Matthieu quitta aussitôt son bureau de taxes quand Jésus lui dit « Suis-moi », puis offrit un repas à Jésus avec d’autres…"
+"content": "Collecteur d’impôts à Capharnaüm, métier méprisé de ses compatriotes, Matthieu quitta aussitôt son bureau de taxes quand Jésus lui dit « Suis-moi », puis offrit un repas à Jésus avec d’autres publicains et pécheurs."
 },
 "s71": {
-"content": "Marc, appelé aussi Jean-Marc, accompagna Paul et Barnabé lors de leur premier voyage missionnaire, puis fut un proche compagnon de Pierre à Rome. Une tradition ancienne affirme que son Évangile, le…"
+"content": "Marc, appelé aussi Jean-Marc, accompagna Paul et Barnabé lors de leur premier voyage missionnaire, puis fut un proche compagnon de Pierre à Rome."
 },
 "s72": {
-"content": "Médecin d’origine païenne et compagnon de saint Paul, Luc écrivit l’Évangile qui porte son nom et les Actes des Apôtres. Son Évangile conserve de nombreux passages très aimés qu’on ne trouve nulle…"
+"content": "Médecin d’origine païenne et compagnon de saint Paul, Luc écrivit l’Évangile qui porte son nom et les Actes des Apôtres."
 },
 "s73": {
-"content": "Lévite de Chypre, Barnabé vendit un champ et en remit le prix aux apôtres, qui l’appelèrent Barnabé, « fils de l’encouragement ». Il se porta garant du nouveau converti Saul lorsque les chrétiens de…"
+"content": "Lévite de Chypre, Barnabé vendit un champ et en remit le prix aux apôtres, qui l’appelèrent Barnabé, « fils de l’encouragement »."
 },
 "s74": {
-"content": "Troisième évêque d’Antioche, Ignace fut arrêté et conduit à Rome pour être livré aux bêtes au Colisée. Pendant le voyage, il écrivit sept lettres à des communautés chrétiennes, qui comptent parmi les…"
+"content": "Troisième évêque d’Antioche, Ignace fut arrêté et conduit à Rome pour être livré aux bêtes au Colisée."
 },
 "s75": {
-"content": "Évêque de Smyrne et disciple de saint Jean l’apôtre, Polycarpe fut un lien vivant entre les apôtres et les générations suivantes. Saint Irénée se souvenait de l’avoir entendu raconter ses…"
+"content": "Évêque de Smyrne et disciple de saint Jean l’apôtre, Polycarpe fut un lien vivant entre les apôtres et les générations suivantes. Saint Irénée se souvenait de l’avoir entendu raconter ses conversations avec Jean."
 },
 "s76": {
-"content": "Philosophe de Samarie qui chercha dans le stoïcisme, chez Aristote et chez Platon avant de trouver dans le christianisme ce qu’il appela « la seule philosophie sûre et utile ». Il ouvrit une école à…"
+"content": "Philosophe de Samarie qui chercha dans le stoïcisme, chez Aristote et chez Platon avant de trouver dans le christianisme ce qu’il appela « la seule philosophie sûre et utile »."
 },
 "s77": {
-"content": "Né en Asie Mineure, Irénée entendit dans sa jeunesse prêcher saint Polycarpe, puis devint évêque de Lyon, en Gaule. Sa grande œuvre, Contre les hérésies, réfuta les sectes gnostiques en s’appuyant…"
+"content": "Né en Asie Mineure, Irénée entendit dans sa jeunesse prêcher saint Polycarpe, puis devint évêque de Lyon, en Gaule."
 },
 "s78": {
-"content": "Perpétue, jeune noble qui allaitait son petit garçon, et Félicité, esclave qui accoucha en prison quelques jours avant sa mort, étaient des catéchumènes arrêtées à Carthage sous l’empereur Septime…"
+"content": "Perpétue, jeune noble qui allaitait son petit garçon, et Félicité, esclave qui accoucha en prison quelques jours avant sa mort, étaient des catéchumènes arrêtées à Carthage sous l’empereur Septime Sévère."
 },
 "s79": {
-"content": "Jeune Sicilienne de noble naissance consacrée à Dieu, Agathe repoussa les avances d’un magistrat romain pendant la persécution de Dèce. Elle fut torturée, jusqu’à l’ablation des seins, et mourut en…"
+"content": "Jeune Sicilienne de noble naissance consacrée à Dieu, Agathe repoussa les avances d’un magistrat romain pendant la persécution de Dèce. Elle fut torturée, jusqu’à l’ablation des seins, et mourut en prison à Catane."
 },
 "s80": {
-"content": "L’un des sept diacres de Rome, Laurent avait la charge du trésor de l’Église et du soin des pauvres. Quand le préfet exigea les richesses de l’Église, Laurent rassembla les pauvres, les malades et…"
+"content": "L’un des sept diacres de Rome, Laurent avait la charge du trésor de l’Église et du soin des pauvres."
 },
 "s81": {
-"content": "Riche avocat et maître de rhétorique converti à l’âge mûr, Cyprien devint peu après évêque de Carthage. Il guida son Église à travers la persécution de Dèce et une peste dévastatrice, et écrivit des…"
+"content": "Riche avocat et maître de rhétorique converti à l’âge mûr, Cyprien devint peu après évêque de Carthage."
 },
 "s82": {
-"content": "Mère de l’empereur Constantin, Hélène devint chrétienne tardivement. Vers la fin de sa septième décennie, elle fit un pèlerinage en Terre sainte, où elle fonda des églises à Bethléem et sur le mont…"
+"content": "Mère de l’empereur Constantin, Hélène devint chrétienne tardivement. Vers la fin de sa septième décennie, elle fit un pèlerinage en Terre sainte, où elle fonda des églises à Bethléem et sur le mont des Oliviers."
 },
 "s83": {
-"content": "Jeune diacre, Athanase assista au concile de Nicée, et, comme évêque d’Alexandrie, passa le reste de sa vie à défendre son enseignement selon lequel le Christ est vraiment Dieu. Exilé cinq fois par…"
+"content": "Jeune diacre, Athanase assista au concile de Nicée, et, comme évêque d’Alexandrie, passa le reste de sa vie à défendre son enseignement selon lequel le Christ est vraiment Dieu."
 },
 "s84": {
-"content": "Diacre de Nisibe, en Mésopotamie, Éphrem écrivit des centaines d’hymnes et de poèmes pour enseigner la foi, ce qui lui valut le titre de « Harpe du Saint-Esprit ». Il fit chanter ses hymnes par des…"
+"content": "Diacre de Nisibe, en Mésopotamie, Éphrem écrivit des centaines d’hymnes et de poèmes pour enseigner la foi, ce qui lui valut le titre de « Harpe du Saint-Esprit »."
 },
 "s85": {
-"content": "Soldat romain originaire de Pannonie, Martin rencontra aux portes d’Amiens un mendiant transi, coupa en deux son manteau militaire avec son épée et lui en donna la moitié. Cette nuit-là, il vit en…"
+"content": "Soldat romain originaire de Pannonie, Martin rencontra aux portes d’Amiens un mendiant transi, coupa en deux son manteau militaire avec son épée et lui en donna la moitié."
 },
 "s86": {
-"content": "L’un des trois Pères cappadociens, Basile fut évêque de Césarée et un défenseur majeur de la foi de Nicée, surtout de la divinité du Saint-Esprit. Sa Règle façonna le monachisme oriental, et il fonda…"
+"content": "L’un des trois Pères cappadociens, Basile fut évêque de Césarée et un défenseur majeur de la foi de Nicée, surtout de la divinité du Saint-Esprit."
 },
 "s87": {
-"content": "Appelé en Orient « le Théologien », Grégoire fut un poète et un prédicateur qui aimait la solitude mais fut à maintes reprises entraîné dans le gouvernement de l’Église. Évêque de Constantinople, il…"
+"content": "Appelé en Orient « le Théologien », Grégoire fut un poète et un prédicateur qui aimait la solitude mais fut à maintes reprises entraîné dans le gouvernement de l’Église."
 },
 "s88": {
-"content": "Prédicateur si doué qu’on l’appela plus tard Chrysostome, « bouche d’or », Jean fut prêtre à Antioche avant de devenir archevêque de Constantinople. Ses homélies sur l’Écriture restent des…"
+"content": "Prédicateur si doué qu’on l’appela plus tard Chrysostome, « bouche d’or », Jean fut prêtre à Antioche avant de devenir archevêque de Constantinople."
 },
 "s89": {
-"content": "Patriarche d’Alexandrie, Cyrille conduisit la défense de l’unité de la personne du Christ contre Nestorius, qui niait qu’on puisse à bon droit appeler Marie Theotokos, « Mère de Dieu ». Il présida le…"
+"content": "Patriarche d’Alexandrie, Cyrille conduisit la défense de l’unité de la personne du Christ contre Nestorius, qui niait qu’on puisse à bon droit appeler Marie Theotokos, « Mère de Dieu »."
 },
 "s90": {
-"content": "Pape de 440 à 461, Léon fut l’un des papes les plus importants de l’Antiquité. Son Tome, lettre exposant la doctrine des deux natures du Christ en une seule personne, fut acclamé au concile de…"
+"content": "Pape de 440 à 461, Léon fut l’un des papes les plus importants de l’Antiquité."
 },
 "s91": {
-"content": "Consacrée à Dieu dès l’enfance, Geneviève mena à Paris une vie de prière et de jeûne. Quand l’armée d’Attila approcha en 451, elle exhorta le peuple à prier plutôt qu’à fuir, et la ville fut…"
+"content": "Consacrée à Dieu dès l’enfance, Geneviève mena à Paris une vie de prière et de jeûne. Quand l’armée d’Attila approcha en 451, elle exhorta le peuple à prier plutôt qu’à fuir, et la ville fut épargnée."
 },
 "s92": {
-"content": "L’une des trois patrons de l’Irlande avec Patrick et Columba, Brigitte fonda à Kildare un monastère double qui devint un grand centre de savoir et d’art. D’innombrables récits célèbrent sa générosité…"
+"content": "L’une des trois patrons de l’Irlande avec Patrick et Columba, Brigitte fonda à Kildare un monastère double qui devint un grand centre de savoir et d’art."
 },
 "s93": {
-"content": "Sœur jumelle de saint Benoît, Scholastique dirigeait une communauté de femmes consacrées près du Mont-Cassin. Saint Grégoire le Grand raconte que, lors de leur dernière rencontre, elle pria Benoît de…"
+"content": "Sœur jumelle de saint Benoît, Scholastique dirigeait une communauté de femmes consacrées près du Mont-Cassin."
 },
 "s94": {
-"content": "Moine irlandais de lignée royale, Columba (Colmcille) fonda des monastères dans toute l’Irlande avant de partir pour l’Écosse vers 563, peut-être en pénitence pour une querelle qui avait tourné à la…"
+"content": "Moine irlandais de lignée royale, Columba (Colmcille) fonda des monastères dans toute l’Irlande avant de partir pour l’Écosse vers 563, peut-être en pénitence pour une querelle qui avait tourné à la bataille."
 },
 "s95": {
-"content": "Préfet de Rome devenu moine, Grégoire fut élu pape en 590 au milieu de la peste et de la guerre. Il organisa le secours contre la famine, négocia avec les Lombards et, en 597, envoya saint Augustin…"
+"content": "Préfet de Rome devenu moine, Grégoire fut élu pape en 590 au milieu de la peste et de la guerre."
 },
 "s96": {
-"content": "Archevêque de Séville pendant plus de trente ans, Isidore œuvra à convertir les Wisigoths de l’arianisme et à affermir l’Église en Espagne. Ses Étymologies, encyclopédie du savoir de son temps…"
+"content": "Archevêque de Séville pendant plus de trente ans, Isidore œuvra à convertir les Wisigoths de l’arianisme et à affermir l’Église en Espagne."
 },
 "s97": {
-"content": "Selon la tradition, Dymphne était la fille d’un roi irlandais païen et d’une mère chrétienne. Après la mort de sa mère, son père, égaré par le chagrin, voulut l’épouser ; elle s’enfuit à Geel, dans…"
+"content": "Selon la tradition, Dymphne était la fille d’un roi irlandais païen et d’une mère chrétienne."
 },
 "s98": {
-"content": "Confié au monastère de Wearmouth-Jarrow à l’âge de sept ans, Bède y passa toute sa vie à étudier, enseigner et écrire. Son Histoire ecclésiastique du peuple anglais lui valut le titre de « père de…"
+"content": "Confié au monastère de Wearmouth-Jarrow à l’âge de sept ans, Bède y passa toute sa vie à étudier, enseigner et écrire. Son Histoire ecclésiastique du peuple anglais lui valut le titre de « père de l’histoire anglaise »."
 },
 "s99": {
-"content": "Moine bénédictin anglais nommé Winfrid, Boniface fut envoyé par le pape évangéliser les peuples germaniques. Selon un récit célèbre, il abattit le chêne sacré de Thor à Geismar, et comme il ne lui…"
+"content": "Moine bénédictin anglais nommé Winfrid, Boniface fut envoyé par le pape évangéliser les peuples germaniques."
 },
 "s100": {
-"content": "Frères originaires de Thessalonique, Cyrille et Méthode furent envoyés en 863 évangéliser les peuples slaves de Moravie. Ils créèrent un alphabet pour la langue slave, traduisirent l’Écriture et la…"
+"content": "Frères originaires de Thessalonique, Cyrille et Méthode furent envoyés en 863 évangéliser les peuples slaves de Moravie."
 },
 "s101": {
-"content": "Duc de Bohême, Venceslas fut élevé dans la foi chrétienne par sa grand-mère sainte Ludmila. Il gouverna avec justice et fut connu pour sa charité envers les pauvres, les veuves et les…"
+"content": "Duc de Bohême, Venceslas fut élevé dans la foi chrétienne par sa grand-mère sainte Ludmila. Il gouverna avec justice et fut connu pour sa charité envers les pauvres, les veuves et les prisonniers."
 },
 "s102": {
-"content": "Maître réputé de l’école cathédrale de Reims, Bruno quitta sa carrière et, avec six compagnons, se retira en 1084 dans les montagnes près de Grenoble. Il y fonda la Grande Chartreuse et l’ordre des…"
+"content": "Maître réputé de l’école cathédrale de Reims, Bruno quitta sa carrière et, avec six compagnons, se retira en 1084 dans les montagnes près de Grenoble."
 },
 "s103": {
-"content": "Princesse anglaise élevée en exil en Hongrie, Marguerite épousa le roi Malcolm III d’Écosse. Elle éleva huit enfants, réforma les usages de l’Église en Écosse, fonda des églises et restaura le…"
+"content": "Princesse anglaise élevée en exil en Hongrie, Marguerite épousa le roi Malcolm III d’Écosse. Elle éleva huit enfants, réforma les usages de l’Église en Écosse, fonda des églises et restaura le monastère d’Iona."
 },
 "s104": {
-"content": "Italien devenu abbé du Bec en Normandie, puis archevêque de Cantorbéry, Anselme est appelé le « père de la scolastique ». Il définissait la théologie comme « la foi qui cherche à comprendre ».\n\nSon…"
+"content": "Italien devenu abbé du Bec en Normandie, puis archevêque de Cantorbéry, Anselme est appelé le « père de la scolastique ». Il définissait la théologie comme « la foi qui cherche à comprendre »."
 },
 "s105": {
-"content": "Clerc mondain de la cour impériale, Norbert se convertit après avoir été jeté à bas de son cheval pendant un orage. Il devint prédicateur itinérant et fonda en 1120 les chanoines réguliers de…"
+"content": "Clerc mondain de la cour impériale, Norbert se convertit après avoir été jeté à bas de son cheval pendant un orage."
 },
 "s106": {
-"content": "Bernard entra au nouveau monastère de Cîteaux avec une trentaine de parents et d’amis, et fut envoyé à 25 ans fonder Clairvaux. Il devint l’homme d’Église le plus influent de son temps, conseiller…"
+"content": "Bernard entra au nouveau monastère de Cîteaux avec une trentaine de parents et d’amis, et fut envoyé à 25 ans fonder Clairvaux."
 },
 "s107": {
-"content": "Chancelier d’Angleterre et ami intime du roi Henri II, Thomas fut nommé archevêque de Cantorbéry en 1162. Au grand dépit du roi, il devint un ferme défenseur des droits de l’Église et mena une vie…"
+"content": "Chancelier d’Angleterre et ami intime du roi Henri II, Thomas fut nommé archevêque de Cantorbéry en 1162. Au grand dépit du roi, il devint un ferme défenseur des droits de l’Église et mena une vie austère."
 },
 "s108": {
-"content": "Inspirée par la prédication de saint François, Claire quitta sa noble famille à dix-huit ans pour embrasser la pauvreté. Elle fonda l’ordre des Pauvres Dames, aujourd’hui les clarisses, à…"
+"content": "Inspirée par la prédication de saint François, Claire quitta sa noble famille à dix-huit ans pour embrasser la pauvreté."
 },
 "s109": {
-"content": "Princesse hongroise mariée à Louis de Thuringe, Élisabeth usa de sa position pour servir les pauvres, distribuant du pain et bâtissant un hôpital. Une légende célèbre raconte que le pain qu’elle…"
+"content": "Princesse hongroise mariée à Louis de Thuringe, Élisabeth usa de sa position pour servir les pauvres, distribuant du pain et bâtissant un hôpital."
 },
 "s110": {
-"content": "Roi de France à partir de 1226, Louis fut connu pour sa justice, sa piété personnelle et son soin des pauvres, nourrissant souvent des mendiants à sa propre table. Il fit construire la…"
+"content": "Roi de France à partir de 1226, Louis fut connu pour sa justice, sa piété personnelle et son soin des pauvres, nourrissant souvent des mendiants à sa propre table."
 },
 "s111": {
-"content": "Théologien de l’université de Paris aux côtés de son ami Thomas d’Aquin, Bonaventure fut élu ministre général des franciscains en 1257 et guida l’ordre à travers une période difficile. Son Itinéraire…"
+"content": "Théologien de l’université de Paris aux côtés de son ami Thomas d’Aquin, Bonaventure fut élu ministre général des franciscains en 1257 et guida l’ordre à travers une période difficile."
 },
 "s112": {
-"content": "Dominicain allemand, Albert écrivit sur presque tous les domaines du savoir : théologie, philosophie, botanique, zoologie, astronomie et chimie. Il fut parmi les premiers savants médiévaux à…"
+"content": "Dominicain allemand, Albert écrivit sur presque tous les domaines du savoir : théologie, philosophie, botanique, zoologie, astronomie et chimie."
 },
 "s113": {
-"content": "Jeune homme à Forlì, Pérégrin frappa saint Philippe Benizi lors d’une émeute politique, puis se repentit et entra dans l’ordre des Servites. Il était connu pour rester debout autant que possible, par…"
+"content": "Jeune homme à Forlì, Pérégrin frappa saint Philippe Benizi lors d’une émeute politique, puis se repentit et entra dans l’ordre des Servites. Il était connu pour rester debout autant que possible, par pénitence."
 },
 "s114": {
-"content": "Noble romaine qui désirait être religieuse mais fut mariée à treize ans, Françoise servit Dieu comme épouse et mère pendant quarante ans. Elle soigna les malades pendant la peste et la famine, et…"
+"content": "Noble romaine qui désirait être religieuse mais fut mariée à treize ans, Françoise servit Dieu comme épouse et mère pendant quarante ans."
 },
 "s115": {
-"content": "Indigène mexicain converti, Juan Diego Cuauhtlatoatzin vit la Vierge Marie sur la colline de Tepeyac en décembre 1531. Elle lui demanda qu’on y construise une église, et quand l’évêque réclama un…"
+"content": "Indigène mexicain converti, Juan Diego Cuauhtlatoatzin vit la Vierge Marie sur la colline de Tepeyac en décembre 1531."
 },
 "s116": {
-"content": "Juriste, humaniste et auteur de L’Utopie, Thomas More devint lord-chancelier d’Angleterre. Il fut aussi un époux et un père dévoué qui donna à ses filles une éducation égale à celle de n’importe quel…"
+"content": "Juriste, humaniste et auteur de L’Utopie, Thomas More devint lord-chancelier d’Angleterre. Il fut aussi un époux et un père dévoué qui donna à ses filles une éducation égale à celle de n’importe quel homme."
 },
 "s117": {
-"content": "Évêque de Rochester et chancelier de l’université de Cambridge, Jean Fisher fut un savant et un prédicateur renommé. Il s’opposa à la tentative d’Henri VIII de faire annuler son mariage avec…"
+"content": "Évêque de Rochester et chancelier de l’université de Cambridge, Jean Fisher fut un savant et un prédicateur renommé."
 },
 "s118": {
-"content": "Frère carme espagnol, Jean s’associa à sainte Thérèse d’Avila dans la réforme de l’ordre du Carmel. Des adversaires de la réforme l’enfermèrent neuf mois dans une minuscule cellule à Tolède, où il…"
+"content": "Frère carme espagnol, Jean s’associa à sainte Thérèse d’Avila dans la réforme de l’ordre du Carmel."
 },
 "s119": {
-"content": "Jésuite et cardinal italien, Robert Bellarmin fut le principal théologien catholique de la Réforme catholique, connu pour ses débats clairs et charitables. Il écrivit des catéchismes utilisés pendant…"
+"content": "Jésuite et cardinal italien, Robert Bellarmin fut le principal théologien catholique de la Réforme catholique, connu pour ses débats clairs et charitables. Il écrivit des catéchismes utilisés pendant des siècles."
 },
 "s120": {
-"content": "Soldat mercenaire et joueur invétéré, Camille se convertit à 25 ans et, souffrant d’une plaie incurable à la jambe, se mit à soigner les malades dans un hôpital de Rome. Révolté par l’abandon des…"
+"content": "Soldat mercenaire et joueur invétéré, Camille se convertit à 25 ans et, souffrant d’une plaie incurable à la jambe, se mit à soigner les malades dans un hôpital de Rome."
 },
 "s121": {
-"content": "Fils aîné d’un marquis italien, Louis renonça à son héritage pour entrer chez les jésuites, surmontant la vive opposition de son père. Il était connu pour sa pureté et sa prière intense.\n\nQuand la…"
+"content": "Fils aîné d’un marquis italien, Louis renonça à son héritage pour entrer chez les jésuites, surmontant la vive opposition de son père. Il était connu pour sa pureté et sa prière intense."
 },
 "s122": {
-"content": "Juriste devenu prêtre, François de Sales ramena des milliers de personnes à la foi catholique dans le Chablais calviniste, notamment en glissant des feuillets sous les portes. Évêque de Genève, il…"
+"content": "Juriste devenu prêtre, François de Sales ramena des milliers de personnes à la foi catholique dans le Chablais calviniste, notamment en glissant des feuillets sous les portes."
 },
 "s123": {
-"content": "Baronne française veuve à 28 ans avec quatre enfants, Jeanne se plaça sous la direction spirituelle de saint François de Sales. Ensemble, ils fondèrent en 1610 l’ordre de la Visitation Sainte-Marie…"
+"content": "Baronne française veuve à 28 ans avec quatre enfants, Jeanne se plaça sous la direction spirituelle de saint François de Sales."
 },
 "s124": {
-"content": "Paul Miki, jésuite japonais et prédicateur doué, fut l’un des 26 catholiques crucifiés sur une colline de Nagasaki en 1597 sur ordre du souverain Toyotomi Hideyoshi. Le groupe comptait des prêtres…"
+"content": "Paul Miki, jésuite japonais et prédicateur doué, fut l’un des 26 catholiques crucifiés sur une colline de Nagasaki en 1597 sur ordre du souverain Toyotomi Hideyoshi."
 },
 "s125": {
-"content": "Époux et père philippin d’ascendance chinoise, Laurent était calligraphe à Manille. Faussement accusé d’un crime, il s’enfuit à bord d’un navire qui emmenait des missionnaires dominicains au Japon…"
+"content": "Époux et père philippin d’ascendance chinoise, Laurent était calligraphe à Manille."
 },
 "s126": {
-"content": "Jugé lent d’esprit et maladroit dans sa jeunesse, Joseph fut éconduit par plusieurs ordres religieux avant que les franciscains ne l’acceptent. Il réussit de justesse ses examens d’ordination…"
+"content": "Jugé lent d’esprit et maladroit dans sa jeunesse, Joseph fut éconduit par plusieurs ordres religieux avant que les franciscains ne l’acceptent."
 },
 "s127": {
-"content": "Les martyrs canadiens étaient six jésuites français et deux auxiliaires laïcs tués alors qu’ils œuvraient parmi les Hurons et les Iroquois, dans l’actuel Canada et l’État de New York. Isaac Jogues…"
+"content": "Les martyrs canadiens étaient six jésuites français et deux auxiliaires laïcs tués alors qu’ils œuvraient parmi les Hurons et les Iroquois, dans l’actuel Canada et l’État de New York."
 },
 "s128": {
-"content": "Visitandine à Paray-le-Monial, en France, Marguerite-Marie reçut entre 1673 et 1675 une série de visions du Christ. Il lui montra son Cœur, brûlant d’amour pour les hommes, et demanda une fête du…"
+"content": "Visitandine à Paray-le-Monial, en France, Marguerite-Marie reçut entre 1673 et 1675 une série de visions du Christ."
 },
 "s129": {
-"content": "Prêtre français qui prêcha des missions dans tout l’ouest de la France, Louis-Marie Grignion de Montfort était connu pour sa pauvreté, sa prédication enflammée et son amour du rosaire. Il fonda la…"
+"content": "Prêtre français qui prêcha des missions dans tout l’ouest de la France, Louis-Marie Grignion de Montfort était connu pour sa pauvreté, sa prédication enflammée et son amour du rosaire."
 },
 "s130": {
-"content": "Fils d’un pauvre tailleur du sud de l’Italie, Gérard fut refusé par les capucins à cause de sa santé fragile avant de devenir frère convers rédemptoriste. Il fut tailleur, sacristain et portier, et…"
+"content": "Fils d’un pauvre tailleur du sud de l’Italie, Gérard fut refusé par les capucins à cause de sa santé fragile avant de devenir frère convers rédemptoriste."
 },
 "s131": {
-"content": "Professeur franciscain originaire de Majorque, Junípero Serra renonça à une carrière universitaire pour servir dans les missions de la Nouvelle-Espagne. Malgré une jambe blessée de façon chronique…"
+"content": "Professeur franciscain originaire de Majorque, Junípero Serra renonça à une carrière universitaire pour servir dans les missions de la Nouvelle-Espagne."
 },
 "s132": {
-"content": "Refusé par plusieurs monastères, Benoît-Joseph Labre se sentit appelé à une vie de pèlerin. Pendant des années, il marcha vers des sanctuaires à travers l’Europe, vivant en mendiant et partageant…"
+"content": "Refusé par plusieurs monastères, Benoît-Joseph Labre se sentit appelé à une vie de pèlerin."
 },
 "s133": {
-"content": "Né en Bohême, Jean Neumann arriva à New York en 1836 et y fut ordonné. Il entra chez les rédemptoristes et servit les immigrés allemands avant de devenir évêque de Philadelphie en 1852.\n\nIl…"
+"content": "Né en Bohême, Jean Neumann arriva à New York en 1836 et y fut ordonné. Il entra chez les rédemptoristes et servit les immigrés allemands avant de devenir évêque de Philadelphie en 1852."
 },
 "s134": {
-"content": "Fille de cultivateurs entrée chez les Filles de la Charité, Catherine reçut en 1830 des visions de la Vierge Marie dans leur chapelle de la rue du Bac, à Paris. Marie lui demanda de faire frapper une…"
+"content": "Fille de cultivateurs entrée chez les Filles de la Charité, Catherine reçut en 1830 des visions de la Vierge Marie dans leur chapelle de la rue du Bac, à Paris."
 },
 "s135": {
-"content": "Le catholicisme coréen naquit dans les années 1780 parmi des lettrés laïcs qui lisaient des livres chrétiens, sans missionnaires. André Kim Tae-gon, fils de convertis, étudia à Macao et devint en…"
+"content": "Le catholicisme coréen naquit dans les années 1780 parmi des lettrés laïcs qui lisaient des livres chrétiens, sans missionnaires."
 },
 "s136": {
-"content": "Charles Lwanga était le chef des pages royaux à la cour du roi Mwanga II du Buganda (dans l’actuel Ouganda). Quand le roi se retourna contre les chrétiens, Charles baptisa en secret plusieurs des…"
+"content": "Charles Lwanga était le chef des pages royaux à la cour du roi Mwanga II du Buganda (dans l’actuel Ouganda)."
 },
 "s137": {
-"content": "Prêtre anglican et universitaire d’Oxford, Newman fut l’un des chefs du mouvement d’Oxford avant que son étude de l’Église ancienne ne le conduise au catholicisme en 1845. Il fonda l’Oratoire en…"
+"content": "Prêtre anglican et universitaire d’Oxford, Newman fut l’un des chefs du mouvement d’Oxford avant que son étude de l’Église ancienne ne le conduise au catholicisme en 1845."
 },
 "s138": {
-"content": "Louis, horloger, et Zélie, dentellière, se marièrent à Alençon en 1858. Ils eurent neuf enfants, dont quatre moururent en bas âge. Les cinq filles survivantes devinrent religieuses, parmi lesquelles…"
+"content": "Louis, horloger, et Zélie, dentellière, se marièrent à Alençon en 1858. Ils eurent neuf enfants, dont quatre moururent en bas âge."
 },
 "s139": {
-"content": "Moine maronite du Liban, Charbel vécut les 23 dernières années de sa vie en ermite, voué à la prière, au jeûne et à la célébration de la Divine Liturgie.\n\nAprès sa mort, on rapporta une lumière…"
+"content": "Moine maronite du Liban, Charbel vécut les 23 dernières années de sa vie en ermite, voué à la prière, au jeûne et à la célébration de la Divine Liturgie."
 },
 "s140": {
-"content": "Religieuse franciscaine née en Allemagne et venue de Syracuse, dans l’État de New York, Marianne Cope aida à fonder deux hôpitaux avant de répondre en 1883 à l’appel à servir les lépreux…"
+"content": "Religieuse franciscaine née en Allemagne et venue de Syracuse, dans l’État de New York, Marianne Cope aida à fonder deux hôpitaux avant de répondre en 1883 à l’appel à servir les lépreux d’Hawaï."
 },
 "s141": {
-"content": "Fils d’un pauvre facteur, Giuseppe Sarto fut curé, évêque de Mantoue et patriarche de Venise avant d’être élu pape en 1903. Sa devise était « tout restaurer dans le Christ ».\n\nIl encouragea la…"
+"content": "Fils d’un pauvre facteur, Giuseppe Sarto fut curé, évêque de Mantoue et patriarche de Venise avant d’être élu pape en 1903. Sa devise était « tout restaurer dans le Christ »."
 },
 "s142": {
-"content": "Héritière d’une fortune bancaire de Philadelphie, Katharine Drexel demanda au pape Léon XIII d’envoyer des missionnaires auprès des Amérindiens. Il lui suggéra de devenir missionnaire elle-même.\n\nEn…"
+"content": "Héritière d’une fortune bancaire de Philadelphie, Katharine Drexel demanda au pape Léon XIII d’envoyer des missionnaires auprès des Amérindiens. Il lui suggéra de devenir missionnaire elle-même."
 },
 "s143": {
-"content": "Fille de pauvres ouvriers agricoles près de Rome, Maria Goretti avait onze ans lorsqu’un voisin, Alessandro Serenelli, tenta de la violer. Elle résista et il la poignarda quatorze fois. Avant de…"
+"content": "Fille de pauvres ouvriers agricoles près de Rome, Maria Goretti avait onze ans lorsqu’un voisin, Alessandro Serenelli, tenta de la violer. Elle résista et il la poignarda quatorze fois."
 },
 "s144": {
-"content": "Orpheline italienne de santé fragile empêchée d’entrer en religion, Gemma mena à Lucques une vie cachée de prière. On dit qu’elle reçut les stigmates et eut de fréquentes extases.\n\nElle offrit ses…"
+"content": "Orpheline italienne de santé fragile empêchée d’entrer en religion, Gemma mena à Lucques une vie cachée de prière. On dit qu’elle reçut les stigmates et eut de fréquentes extases."
 },
 "s145": {
-"content": "Mary MacKillop cofonda en 1866 les Sœurs de Saint-Joseph du Sacré-Cœur pour instruire les enfants pauvres des campagnes australiennes. Ses sœurs allaient partout où vivaient des familles, y compris…"
+"content": "Mary MacKillop cofonda en 1866 les Sœurs de Saint-Joseph du Sacré-Cœur pour instruire les enfants pauvres des campagnes australiennes."
 },
 "s146": {
-"content": "Médecin, chercheur et professeur à Naples, Giuseppe Moscati soignait gratuitement les pauvres et glissait souvent de l’argent dans les ordonnances de ceux qui ne pouvaient payer leurs médicaments. Il…"
+"content": "Médecin, chercheur et professeur à Naples, Giuseppe Moscati soignait gratuitement les pauvres et glissait souvent de l’argent dans les ordonnances de ceux qui ne pouvaient payer leurs médicaments."
 },
 "s147": {
-"content": "Frère et sœur d’Aljustrel, au Portugal, François et Jacinthe, avec leur cousine Lucie, virent six fois la Vierge Marie à Fatima en 1917. Elle leur demanda de prier le rosaire et de faire pénitence…"
+"content": "Frère et sœur d’Aljustrel, au Portugal, François et Jacinthe, avec leur cousine Lucie, virent six fois la Vierge Marie à Fatima en 1917. Elle leur demanda de prier le rosaire et de faire pénitence pour les pécheurs."
 },
 "s148": {
-"content": "Née dans une famille juive de Breslau, Édith Stein devint philosophe et élève d’Edmund Husserl. Après avoir lu en une nuit l’autobiographie de sainte Thérèse d’Avila, elle devint catholique en 1922…"
+"content": "Née dans une famille juive de Breslau, Édith Stein devint philosophe et élève d’Edmund Husserl. Après avoir lu en une nuit l’autobiographie de sainte Thérèse d’Avila, elle devint catholique en 1922, puis entra au Carmel."
 },
 "s149": {
-"content": "Fils du riche propriétaire d’un journal de Turin, Pier Giorgio aimait l’alpinisme, les plaisanteries et les amis, et dépensait discrètement son argent de poche pour les pauvres. Il était engagé dans…"
+"content": "Fils du riche propriétaire d’un journal de Turin, Pier Giorgio aimait l’alpinisme, les plaisanteries et les amis, et dépensait discrètement son argent de poche pour les pauvres."
 },
 "s150": {
-"content": "Angelo Roncalli était l’un des treize enfants d’une famille paysanne près de Bergame. Diplomate du Saint-Siège en Bulgarie, en Turquie et en France, il aida des Juifs à échapper à la Shoah.\n\nÉlu pape…"
+"content": "Angelo Roncalli était l’un des treize enfants d’une famille paysanne près de Bergame. Diplomate du Saint-Siège en Bulgarie, en Turquie et en France, il aida des Juifs à échapper à la Shoah."
 },
 "s151": {
-"content": "Prêtre espagnol, Josemaría Escrivá fonda l’Opus Dei en 1928 pour répandre le message selon lequel le travail ordinaire et la vie quotidienne peuvent être un chemin de sainteté.\n\nPendant la guerre…"
+"content": "Prêtre espagnol, Josemaría Escrivá fonda l’Opus Dei en 1928 pour répandre le message selon lequel le travail ordinaire et la vie quotidienne peuvent être un chemin de sainteté."
 },
 "s152": {
-"content": "Giovanni Battista Montini servit à la Secrétairerie d’État du Vatican et fut archevêque de Milan avant son élection en 1963. Il mena le concile Vatican II à son terme et en mit en œuvre les…"
+"content": "Giovanni Battista Montini servit à la Secrétairerie d’État du Vatican et fut archevêque de Milan avant son élection en 1963. Il mena le concile Vatican II à son terme et en mit en œuvre les réformes."
 },
 "s153": {
-"content": "D’abord vu comme un conservateur prudent, Óscar Romero devint archevêque de San Salvador en 1977. L’assassinat de son ami, le jésuite Rutilio Grande, le transforma, et il se mit à dénoncer la…"
+"content": "D’abord vu comme un conservateur prudent, Óscar Romero devint archevêque de San Salvador en 1977."
 },
 "s154": {
-"content": "Adolescent italien né à Londres, Carlo Acutis aimait les jeux vidéo, le football et les ordinateurs, et il apprit seul à programmer. Il allait chaque jour à la messe et appelait l’Eucharistie « mon…"
+"content": "Adolescent italien né à Londres, Carlo Acutis aimait les jeux vidéo, le football et les ordinateurs, et il apprit seul à programmer."
 },
 "s155": {
-"content": "Gabriel, dont le nom signifie « force de Dieu », apparaît dans l’Écriture comme messager de Dieu. Il expliqua des visions au prophète Daniel, annonça à Zacharie la naissance de Jean-Baptiste et…"
+"content": "Gabriel, dont le nom signifie « force de Dieu », apparaît dans l’Écriture comme messager de Dieu."
 },
 "s156": {
-"content": "Raphaël, dont le nom signifie « Dieu guérit », apparaît dans le livre de Tobie, où il guide le jeune Tobie en voyage, l’aide à trouver une épouse et guérit la cécité de son père. Ce n’est qu’à la fin…"
+"content": "Raphaël, dont le nom signifie « Dieu guérit », apparaît dans le livre de Tobie, où il guide le jeune Tobie en voyage, l’aide à trouver une épouse et guérit la cécité de son père."
 },
 "s157": {
-"content": "Après la mort de Judas, les onze apôtres prièrent et tirèrent au sort pour choisir un remplaçant parmi ceux qui avaient suivi Jésus depuis son baptême jusqu’à son Ascension. Le sort tomba sur…"
+"content": "Après la mort de Judas, les onze apôtres prièrent et tirèrent au sort pour choisir un remplaçant parmi ceux qui avaient suivi Jésus depuis son baptême jusqu’à son Ascension."
 },
 "s158": {
-"content": "Philippe de Bethsaïde fut parmi les premiers appelés par Jésus, et il amena aussitôt son ami Nathanaël en lui disant : « Viens et vois. » Lors de la multiplication des pains et à la dernière Cène…"
+"content": "Philippe de Bethsaïde fut parmi les premiers appelés par Jésus, et il amena aussitôt son ami Nathanaël en lui disant : « Viens et vois. » Lors de la multiplication des pains et à la dernière Cène, ses questions franches suscitèrent quelques-uns des enseignements les plus importants de Jésus."
 },
 "s159": {
-"content": "Jacques, fils d’Alphée, était l’un des Douze. La tradition l’a longtemps identifié à « Jacques, le frère du Seigneur », qui dirigea l’Église de Jérusalem, prit la parole au concile de Jérusalem et…"
+"content": "Jacques, fils d’Alphée, était l’un des Douze."
 },
 "s160": {
-"content": "Simon figure dans toutes les listes des Douze, appelé « le Zélote », peut-être pour son zèle pour la Loi ou pour ses anciens liens avec un mouvement qui résistait à la domination romaine. Les…"
+"content": "Simon figure dans toutes les listes des Douze, appelé « le Zélote », peut-être pour son zèle pour la Loi ou pour ses anciens liens avec un mouvement qui résistait à la domination romaine."
 },
 "s161": {
-"content": "Fils d’un père grec et d’une mère juive, Timothée apprit la foi de sa mère Eunice et de sa grand-mère Loïs. Il devint le plus proche compagnon de saint Paul, voyagea avec lui dans ses missions et…"
+"content": "Fils d’un père grec et d’une mère juive, Timothée apprit la foi de sa mère Eunice et de sa grand-mère Loïs."
 },
 "s162": {
-"content": "Marthe de Béthanie, sœur de Marie et de Lazare, accueillit Jésus chez elle comme un ami cher. Quand elle se plaignit que sa sœur la laissait servir seule, Jésus lui rappela doucement la « seule chose…"
+"content": "Marthe de Béthanie, sœur de Marie et de Lazare, accueillit Jésus chez elle comme un ami cher. Quand elle se plaignit que sa sœur la laissait servir seule, Jésus lui rappela doucement la « seule chose » nécessaire."
 },
 "s163": {
-"content": "Clément fut l’un des premiers évêques de Rome, compté par saint Irénée comme le troisième successeur de saint Pierre. Vers l’an 96, il écrivit une lettre à l’Église de Corinthe pour mettre fin à une…"
+"content": "Clément fut l’un des premiers évêques de Rome, compté par saint Irénée comme le troisième successeur de saint Pierre."
 },
 "s164": {
-"content": "Selon la tradition, Côme et Damien étaient des frères jumeaux d’Arabie qui exerçaient la médecine en Syrie sans jamais faire payer leurs patients, et gagnèrent beaucoup de gens au Christ par leur…"
+"content": "Selon la tradition, Côme et Damien étaient des frères jumeaux d’Arabie qui exerçaient la médecine en Syrie sans jamais faire payer leurs patients, et gagnèrent beaucoup de gens au Christ par leur générosité."
 },
 "s165": {
-"content": "Selon la tradition, Catherine était une jeune noble brillante d’Alexandrie qui reprocha à l’empereur de persécuter les chrétiens. Il convoqua cinquante philosophes pour débattre avec elle, et elle…"
+"content": "Selon la tradition, Catherine était une jeune noble brillante d’Alexandrie qui reprocha à l’empereur de persécuter les chrétiens."
 },
 "s166": {
-"content": "Pancrace était un orphelin de Phrygie venu à Rome avec son oncle, où il fut baptisé. Quand commença la persécution de Dioclétien, il refusa de sacrifier aux dieux et fut décapité vers l’âge de…"
+"content": "Pancrace était un orphelin de Phrygie venu à Rome avec son oncle, où il fut baptisé. Quand commença la persécution de Dioclétien, il refusa de sacrifier aux dieux et fut décapité vers l’âge de quatorze ans."
 },
 "s167": {
-"content": "Florian était officier de l’armée romaine dans la province du Norique, dans l’actuelle Autriche. Sommé d’arrêter les chrétiens pendant la persécution de Dioclétien, il déclara au contraire sa propre…"
+"content": "Florian était officier de l’armée romaine dans la province du Norique, dans l’actuelle Autriche. Sommé d’arrêter les chrétiens pendant la persécution de Dioclétien, il déclara au contraire sa propre foi."
 },
 "s168": {
-"content": "Selon la tradition, Maurice était un chrétien égyptien qui commandait la légion thébaine, une unité romaine levée en Haute-Égypte. Stationnée dans les Alpes, la légion refusa de tuer des chrétiens…"
+"content": "Selon la tradition, Maurice était un chrétien égyptien qui commandait la légion thébaine, une unité romaine levée en Haute-Égypte."
 },
 "s169": {
-"content": "Janvier (San Gennaro) était évêque de Bénévent, dans le sud de l’Italie. Pendant la persécution de Dioclétien, il visita des chrétiens emprisonnés, fut arrêté à son tour et décapité près de…"
+"content": "Janvier (San Gennaro) était évêque de Bénévent, dans le sud de l’Italie. Pendant la persécution de Dioclétien, il visita des chrétiens emprisonnés, fut arrêté à son tour et décapité près de Pouzzoles."
 },
 "s170": {
-"content": "Apolline était une vierge consacrée âgée d’Alexandrie, tuée lors d’une émeute contre les chrétiens en 249. Son histoire est racontée dans une lettre de l’évêque du lieu, saint Denys, citée par…"
+"content": "Apolline était une vierge consacrée âgée d’Alexandrie, tuée lors d’une émeute contre les chrétiens en 249. Son histoire est racontée dans une lettre de l’évêque du lieu, saint Denys, citée par l’historien Eusèbe."
 },
 "s171": {
-"content": "Envoyé de Rome pour évangéliser la Gaule, Denis devint le premier évêque de Paris. Sa prédication gagna tant de convertis qu’il fut arrêté avec deux compagnons, Rustique et Éleuthère, et décapité sur…"
+"content": "Envoyé de Rome pour évangéliser la Gaule, Denis devint le premier évêque de Paris."
 },
 "s172": {
-"content": "Hilaire était un érudit païen marié qui vint au christianisme par la lecture de l’Écriture, puis fut choisi comme évêque de Poitiers, en Gaule. Il devint le principal défenseur occidental de la…"
+"content": "Hilaire était un érudit païen marié qui vint au christianisme par la lecture de l’Écriture, puis fut choisi comme évêque de Poitiers, en Gaule."
 },
 "s173": {
-"content": "Cyrille fut évêque de Jérusalem pendant les violentes controverses ariennes et fut exilé trois fois. On se souvient surtout de ses Catéchèses, données à ceux qui se préparaient au baptême de…"
+"content": "Cyrille fut évêque de Jérusalem pendant les violentes controverses ariennes et fut exilé trois fois. On se souvient surtout de ses Catéchèses, données à ceux qui se préparaient au baptême de Pâques."
 },
 "s174": {
-"content": "Frère cadet de saint Basile le Grand et de sainte Macrine, Grégoire était un professeur de rhétorique marié avant de devenir évêque de Nysse. Il fut l’un des trois « Pères cappadociens » qui…"
+"content": "Frère cadet de saint Basile le Grand et de sainte Macrine, Grégoire était un professeur de rhétorique marié avant de devenir évêque de Nysse."
 },
 "s175": {
-"content": "Macrine était l’aînée des dix enfants d’une remarquable famille de saints qui comptait saint Basile le Grand et saint Grégoire de Nysse. Après la mort de son fiancé, elle fit du domaine familial une…"
+"content": "Macrine était l’aînée des dix enfants d’une remarquable famille de saints qui comptait saint Basile le Grand et saint Grégoire de Nysse."
 },
 "s176": {
-"content": "Moïse était un esclave éthiopien en Égypte devenu le chef violent d’une bande de brigands. Caché de la justice parmi les moines du désert de Scété, il fut touché par leur paix et leur humilité, et…"
+"content": "Moïse était un esclave éthiopien en Égypte devenu le chef violent d’une bande de brigands."
 },
 "s177": {
-"content": "Paule était une riche noble romaine et mère de cinq enfants. Après la mort de son mari, elle se consacra à la prière et à l’étude de l’Écriture sous la conduite de saint Jérôme, apprenant si bien…"
+"content": "Paule était une riche noble romaine et mère de cinq enfants."
 },
 "s178": {
-"content": "Pierre était archevêque de Ravenne, alors capitale de l’Empire romain d’Occident. Ses sermons, courts, chaleureux et pleins d’images, lui valurent le surnom de « Chrysologue », c’est-à-dire « parole…"
+"content": "Pierre était archevêque de Ravenne, alors capitale de l’Empire romain d’Occident. Ses sermons, courts, chaleureux et pleins d’images, lui valurent le surnom de « Chrysologue », c’est-à-dire « parole d’or »."
 },
 "s179": {
-"content": "Dewi Sant, saint patron du pays de Galles, fonda à Mynyw (aujourd’hui St Davids) un monastère où ses moines menaient une vie austère de travail manuel, ne buvant que de l’eau et consacrant de longues…"
+"content": "Dewi Sant, saint patron du pays de Galles, fonda à Mynyw (aujourd’hui St Davids) un monastère où ses moines menaient une vie austère de travail manuel, ne buvant que de l’eau et consacrant de longues heures à la prière."
 },
 "s180": {
-"content": "Augustin était prieur d’un monastère à Rome quand le pape saint Grégoire le Grand l’envoya avec une quarantaine de moines porter l’Évangile aux Anglo-Saxons. Ils débarquèrent dans le Kent en 597, où…"
+"content": "Augustin était prieur d’un monastère à Rome quand le pape saint Grégoire le Grand l’envoya avec une quarantaine de moines porter l’Évangile aux Anglo-Saxons."
 },
 "s181": {
-"content": "Colomban était un moine irlandais qui quitta sa patrie vers quarante-cinq ans pour devenir « pèlerin pour le Christ » sur le continent. Il fonda les monastères d’Annegray, de Luxeuil et de Bobbio…"
+"content": "Colomban était un moine irlandais qui quitta sa patrie vers quarante-cinq ans pour devenir « pèlerin pour le Christ » sur le continent."
 },
 "s182": {
-"content": "Hilda était une princesse de Northumbrie baptisée à treize ans. Elle devint plus tard abbesse du monastère double de Whitby, où moines et moniales vivaient côte à côte et où furent formés cinq futurs…"
+"content": "Hilda était une princesse de Northumbrie baptisée à treize ans. Elle devint plus tard abbesse du monastère double de Whitby, où moines et moniales vivaient côte à côte et où furent formés cinq futurs évêques."
 },
 "s183": {
-"content": "Cuthbert était un jeune berger qui eut une vision d’anges et entra au monastère de Melrose. Il devint un missionnaire infatigable des villages isolés de Northumbrie, puis prieur de…"
+"content": "Cuthbert était un jeune berger qui eut une vision d’anges et entra au monastère de Melrose. Il devint un missionnaire infatigable des villages isolés de Northumbrie, puis prieur de Lindisfarne."
 },
 "s184": {
-"content": "Jean naquit à Damas sous la domination musulmane et fut haut fonctionnaire à la cour du calife avant de devenir moine au monastère de Mar Saba, près de Jérusalem.\n\nQuand l’empereur byzantin ordonna…"
+"content": "Jean naquit à Damas sous la domination musulmane et fut haut fonctionnaire à la cour du calife avant de devenir moine au monastère de Mar Saba, près de Jérusalem."
 },
 "s185": {
-"content": "Étienne fut le premier roi de Hongrie, couronné en l’an 1000 avec une couronne envoyée par le pape. Il œuvra à la conversion de son peuple, fonda des diocèses et des monastères et bâtit un royaume…"
+"content": "Étienne fut le premier roi de Hongrie, couronné en l’an 1000 avec une couronne envoyée par le pape."
 },
 "s186": {
-"content": "Édouard fut le dernier roi de la maison de Wessex. Après des années d’exil en Normandie, il régna sur l’Angleterre pendant vingt-quatre ans, au cours desquels il maintint le royaume largement en paix…"
+"content": "Édouard fut le dernier roi de la maison de Wessex."
 },
 "s187": {
-"content": "Orphelin et maltraité dans son enfance, Pierre fut recueilli par un frère aîné qui veilla à son instruction. Il devint un maître célèbre, puis quitta tout pour se faire moine ermite à Fonte…"
+"content": "Orphelin et maltraité dans son enfance, Pierre fut recueilli par un frère aîné qui veilla à son instruction. Il devint un maître célèbre, puis quitta tout pour se faire moine ermite à Fonte Avellana."
 },
 "s188": {
-"content": "Hedwige était une noble bavaroise mariée à douze ans au duc Henri de Silésie, dont elle eut sept enfants. Ensemble, ils fondèrent des hôpitaux et des monastères, dont un couvent cistercien à…"
+"content": "Hedwige était une noble bavaroise mariée à douze ans au duc Henri de Silésie, dont elle eut sept enfants. Ensemble, ils fondèrent des hôpitaux et des monastères, dont un couvent cistercien à Trebnitz."
 },
 "s189": {
-"content": "Ferdinand unit les royaumes de Castille et de León et fut connu comme un souverain juste, soucieux de son peuple et peu enclin à l’accabler d’impôts. Époux dévoué et père de treize enfants, il était…"
+"content": "Ferdinand unit les royaumes de Castille et de León et fut connu comme un souverain juste, soucieux de son peuple et peu enclin à l’accabler d’impôts."
 },
 "s190": {
-"content": "Raymond était un prêtre catalan et un brillant juriste qui entra chez les dominicains à l’âge mûr. À la demande du pape, il compila les Décrétales, recueil officiel du droit de l’Église utilisé…"
+"content": "Raymond était un prêtre catalan et un brillant juriste qui entra chez les dominicains à l’âge mûr."
 },
 "s191": {
-"content": "Gertrude fut confiée au monastère de Helfta, en Saxe, à cinq ans et devint une érudite douée. À vingt-cinq ans, elle vécut une profonde conversion, passant du savoir profane à l’Écriture et à l’amour…"
+"content": "Gertrude fut confiée au monastère de Helfta, en Saxe, à cinq ans et devint une érudite douée. À vingt-cinq ans, elle vécut une profonde conversion, passant du savoir profane à l’Écriture et à l’amour du Christ."
 },
 "s192": {
-"content": "Vincent était un dominicain espagnol et l’un des prédicateurs les plus célèbres du Moyen Âge. Pendant vingt ans, il parcourut l’Espagne, la France, la Suisse et l’Italie, prêchant souvent en plein…"
+"content": "Vincent était un dominicain espagnol et l’un des prédicateurs les plus célèbres du Moyen Âge."
 },
 "s193": {
-"content": "Jeune homme, Bernardin soigna des victimes de la peste à Sienne. Devenu frère franciscain, il fut le plus grand prédicateur de l’Italie du XVe siècle, attirant d’immenses foules qui remplissaient les…"
+"content": "Jeune homme, Bernardin soigna des victimes de la peste à Sienne."
 },
 "s194": {
-"content": "Juriste et gouverneur de Pérouse, Jean, après avoir été emprisonné pendant une guerre, se convertit et entra chez les franciscains sous saint Bernardin de Sienne. Il devint un prédicateur renommé et…"
+"content": "Juriste et gouverneur de Pérouse, Jean, après avoir été emprisonné pendant une guerre, se convertit et entra chez les franciscains sous saint Bernardin de Sienne."
 },
 "s195": {
-"content": "Casimir était prince de Pologne et de Lituanie, fils du roi Casimir IV. À treize ans, on l’envoya revendiquer le trône de Hongrie, mais il se retira bientôt, refusant de mener une guerre qu’il…"
+"content": "Casimir était prince de Pologne et de Lituanie, fils du roi Casimir IV. À treize ans, on l’envoya revendiquer le trône de Hongrie, mais il se retira bientôt, refusant de mener une guerre qu’il jugeait injuste."
 },
 "s196": {
-"content": "Nicolas était un paysan, soldat, juge et père de dix enfants suisse. À cinquante ans, avec le consentement de son épouse Dorothée, il quitta sa maison pour vivre en ermite dans un ravin voisin, où il…"
+"content": "Nicolas était un paysan, soldat, juge et père de dix enfants suisse."
 },
 "s197": {
-"content": "Orpheline très jeune dans le nord de l’Italie, Angèle devint tertiaire franciscaine. Voyant combien de filles grandissaient sans aucune instruction dans la foi, elle rassembla des femmes pour les…"
+"content": "Orpheline très jeune dans le nord de l’Italie, Angèle devint tertiaire franciscaine."
 },
 "s198": {
-"content": "Jean était un berger, soldat et libraire portugais qui vécut une conversion spectaculaire après avoir entendu prêcher saint Jean d’Avila à Grenade. Sa pénitence publique fut si extrême qu’on…"
+"content": "Jean était un berger, soldat et libraire portugais qui vécut une conversion spectaculaire après avoir entendu prêcher saint Jean d’Avila à Grenade."
 },
 "t1": {
 "content": "Les catholiques croient en un seul Dieu, Créateur de toutes choses, infiniment bon, omniscient, tout-puissant et éternel. Dieu n’est pas un être parmi d’autres, mais l’Être même ; il a révélé son nom à Moïse : « Je suis celui qui suis ».\n\nL’Église enseigne que Dieu peut être connu avec certitude par la lumière naturelle de la raison humaine à partir du monde créé, avant même la révélation. La révélation nous montre ensuite qui est Dieu en lui-même : un Père qui nous aime et veut nous faire partager sa vie."
