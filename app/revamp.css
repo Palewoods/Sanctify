@@ -96,6 +96,9 @@ nav.sidebar .nl-icon{color:var(--ink-soft) !important;}
 /* ---------- Home ---------- */
 .gw-top{display:grid; grid-template-columns:auto minmax(0, 1fr) clamp(150px, 16vw, 220px); align-items:center; gap:clamp(24px, 4.4vw, 70px); padding:8px 0 34px;}
 .gw-hello h1{font-size:clamp(3.2rem, 6.2vw, 5.3rem); font-weight:600; line-height:.98; margin:0 0 18px;}
+/* while the code loads: only the start of Home, on a first visit, and no footer or heading yet */
+[data-boot] :is(.site-footer, .main-head), [data-boot]:not([data-first]) .first{display:none !important;} [data-boot] .layout{min-height:100vh;}
+.first h1{min-height:1em;}
 .gw-feast{margin:0; font-size:1.2rem; line-height:1.5; text-wrap:wrap;}
 .gw-date{display:flex; flex-wrap:wrap; gap:2px 18px; margin:8px 0 0; color:var(--ink-soft);}
 .gw-season i{display:inline-block; width:11px; height:11px; margin-right:7px;}

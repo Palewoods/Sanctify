@@ -1,11 +1,10 @@
 // Sanctify service worker: lets the site open offline after a first visit.
-// Pages are fetched network-first (so updates appear right away) and fall back
-// to the cached copy when offline. Icons, fonts, and the site's own files are served from cache.
-const VERSION = 'sanctify-v49';   // bump when icons or other cached files change
+// The page opens from the cached copy at once, and a newer one is fetched behind it for the
+// next visit (the page then offers to reload). Icons, fonts, and the site's own files are served from cache.
+const VERSION = 'sanctify-v50';   // bump when icons or other cached files change
 const BIBLE = 'sanctify-bible-1';   // Bible chapters never change, so they keep their own cache across updates
 const PRECACHE = [
   './',
-  'index.html',
   '404.html',
   'favicon.svg',
   'favicon.ico',
@@ -18,14 +17,32 @@ const PRECACHE = [
 // The stylesheet, library, and code that index.html links, each with a fingerprint of its contents (tools/stamp.py)
 const APP_FILES = /(?:app\/[\w.-]+\.(?:js|css)|lang\/\w+\.js)\?v=[0-9a-f]+/g;
 
+const appFiles = page => [...new Set(page.match(APP_FILES) || [])];
+
+// Fetches the page as it is now. Its files are kept first and the page after them, so the cached page always opens whole
+async function refreshPage(){
+  const cache = await caches.open(VERSION);
+  const res = await fetch('./', { cache:'no-cache' });
+  if(!res.ok) return;
+  const page = await res.clone().text(), kept = await cache.match('./');
+  const files = appFiles(page), old = kept ? appFiles(await kept.text()) : files;
+  // the language files in use here, in their new version
+  const lang = (/lang\/' \+ ui \+ '(\.js\?v=[0-9a-f]+)/.exec(page) || [])[1];
+  if(lang) (await cache.keys()).forEach(r => { const m = /\/(lang\/\w+)\.js/.exec(r.url); if(m && !files.includes(m[1] + lang)) files.push(m[1] + lang); });
+  for(const f of files) if(!await cache.match(f)) await cache.add(f);
+  await cache.put('./', res);
+  const now = files.map(f => new URL(f, location));
+  await Promise.all((await cache.keys()).filter(r => now.some(u => sameFile(u, new URL(r.url)))).map(r => cache.delete(r)));
+  if(files.some(f => f.startsWith('app/') && !old.includes(f))) (await self.clients.matchAll()).forEach(c => c.postMessage('updated'));
+}
+
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(VERSION).then(async cache => {
     // Straight from the server, never the browser's own cache, so the page kept is the page just published
     await cache.addAll(PRECACHE.map(u => new Request(u, { cache:'reload' })));
     // So the site opens offline straight after a first visit, keep the files this version of the page uses
-    const page = await (await cache.match('index.html')).text();
-    const files = [...new Set((page.match(APP_FILES) || []).filter(f => f.startsWith('app/')))];
-    await cache.addAll(files);
+    const page = await (await cache.match('./')).text();
+    await cache.addAll(appFiles(page));
   }).then(() => self.skipWaiting()));
 });
 
@@ -63,20 +80,12 @@ self.addEventListener('fetch', event => {
   const url = new URL(req.url);
   if(url.origin === location.origin && url.pathname.startsWith('/api/')) return;   // Community posts and accounts are always live
 
-  // Pages: network first, cached copy when offline
+  // The site's page: the cached copy at once, refreshed behind it. Any other page: the network, or the site's page when offline
   if(req.mode === 'navigate'){
-    event.respondWith(
-      fetch(req, { cache:'no-cache' })   // always check the server for a newer page when online
-        .then(res => {
-          const isHome = url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
-          if(res.ok && url.origin === location.origin && isHome){
-            const copy = res.clone();
-            caches.open(VERSION).then(cache => cache.put('index.html', copy));
-          }
-          return res;
-        })
-        .catch(() => caches.match('index.html').then(hit => hit || caches.match(req)))
-    );
+    const home = [new URL('./', location).href, new URL('index.html', location).href].includes(url.origin + url.pathname);
+    const kept = caches.open(VERSION).then(cache => cache.match('./'));
+    event.respondWith(kept.then(hit => (home && hit) || fetch(req).catch(err => { if(hit) return hit; throw err; })));
+    if(home) event.waitUntil(refreshPage().catch(() => {}));
     return;
   }
 

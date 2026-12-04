@@ -22,11 +22,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Sanctify, a Catholic repository: a gold cross on dark olive">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app/style.css?v=74d3578a">
-<link rel="stylesheet" href="app/revamp.css?v=f7efbe46">
 <script>
   try{
     // A language chosen on another address (?lang=es) is remembered; Spanish or Polish loads its words before the page is built
@@ -35,7 +30,7 @@
     var ui = JSON.parse(localStorage.getItem('sanctify.lang') || '"en"');
     if(/^(es|pl|fr|pt|it|de|ru|uk)$/.test(ui) && !/\.translate\.goog$/.test(location.hostname)){
       document.documentElement.lang = ui;
-      document.write('<script src="lang/' + ui + '.js?v=48333031"><\/script>');
+      document.write('<script defer src="lang/' + ui + '.js?v=236fdd09"><\/script>');
     }
     if(JSON.parse(localStorage.getItem('sanctify.motion') || '""') === 'reduced') document.documentElement.setAttribute('data-motion', 'reduced');
     var t = localStorage.getItem('sanctify.theme');
@@ -57,11 +52,21 @@
     if(rite === 'eastern' || rite === 'latin' || rite === 'traditional') localStorage.setItem('sanctify.rite', JSON.stringify(rite));
     var saved = JSON.parse(localStorage.getItem('sanctify.rite') || '"latin"');
     if(saved === 'eastern' || saved === 'traditional') document.documentElement.setAttribute('data-rite', saved);
+    // Until the code has loaded (app.js takes these off again): data-boot keeps the footer out of the way, and
+    // data-first shows the start of Home, written out in #entryList, to someone here for the first time
+    document.documentElement.setAttribute('data-boot', '');
+    if(ui === 'en' && saved === 'latin' && /^(#\/home)?$/.test(location.hash) && !/[?&]q=/.test(location.search) && !localStorage.getItem('sanctify.recent')) document.documentElement.setAttribute('data-first', '');
   }catch(e){}
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://thumb.wikimedia.org">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app/style.css?v=4e59012e">
+<link rel="stylesheet" href="app/revamp.css?v=36c4ac0c">
 <script src="app/data.js?v=d0263a61" defer></script>
 <meta name="sanctify-games" content="app/games.js?v=42e29e6e">
-<script src="app/app.js?v=f9e96e6d" defer></script>
+<script src="app/app.js?v=6c34dfbe" defer></script>
 </head>
 <body>
 
@@ -211,7 +216,29 @@
         <p class="desc" id="sectionDesc"></p>
       </div>
     </div>
-    <div class="entry-list" id="entryList"></div>
+    <div class="entry-list" id="entryList">
+      <!-- The start of Home, for a first visit, until app.js has loaded and draws it in full (renderHome) -->
+      <div class="home first">
+        <section class="gw-top">
+          <div class="gw-hello">
+            <h1>&nbsp;</h1>
+            <p class="gw-date">&nbsp;</p>
+            <p class="gw-intro">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>
+            <div class="gw-act"><a class="btn primary" href="#/pray/rosary">Pray the Rosary</a></div>
+          </div>
+          <div class="gw-saint"><div class="saint-portrait"></div></div>
+          <div class="hx-cross"><svg class="hero-seal notranslate" viewBox="16 26 188 168" aria-hidden="true"><g class="hero-ao" text-anchor="middle"><text x="45" y="160">Α</text><text x="175" y="160">Ω</text></g><path transform="translate(26.8 26.8) scale(2.6)" fill="currentColor" fill-rule="evenodd" d="M28.5 3h7v14h-7zM12 17h40v7H12zM28.5 24h7v37h-7z"></path></svg></div>
+        </section>
+        <section class="gw-hang">
+          <a class="gw-pic" href="#/pray" data-route="pray" style="--w:152px; --h:216px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%2810581361166%29.jpg/500px-%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%2810581361166%29.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Pray</strong><span>The Rosary, prayers on illustrated cards, and the Stations of the Cross</span></a>
+          <a class="gw-pic" href="#/library/bible" data-route="library/bible" style="--w:188px; --h:256px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%B5%D0%B2%D0%B0%D0%BD%D1%92%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9B%D1%83%D0%BA%D0%B0%2C_%D0%90%D0%BD%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%B5%D0%B2%D0%B0%D0%BD%D1%92%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9B%D1%83%D0%BA%D0%B0%2C_%D0%90%D0%BD%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Read the Bible</strong><span>All 73 books, chapter by chapter, with reading plans</span></a>
+          <a class="gw-pic" href="#/saints" data-route="saints" style="--w:164px; --h:224px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B0%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D0%B3%D0%B4%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B0%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D0%B3%D0%B4%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Meet the saints</strong><span>1018 lives, with their prayers and their own words</span></a>
+          <a class="gw-pic" href="#/community" data-route="community" style="--w:206px; --h:252px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%D0%A1%D0%B2%D1%8F%D1%82%D0%B0%D1%8F_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_%2810587814903%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%B0%D1%8F_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_%2810587814903%29.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Pray together</strong><span>Prayer requests and questions in the Community</span></a>
+          <a class="gw-pic" href="#/learn" data-route="learn" style="--w:150px; --h:200px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%BF%D0%B0%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%2818441793360%29.jpg/500px-%D0%A1%D0%BF%D0%B0%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%2818441793360%29.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Learn the faith</strong><span>118 teachings, the Mass explained, and a glossary</span></a>
+          <a class="gw-pic" href="#/history" data-route="history" style="--w:168px; --h:240px"><span class="gw-frame"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%2818006821144%29.jpg/500px-%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%2818006821144%29.jpg" alt="" loading="lazy" fetchpriority="low"></span><strong>Church history</strong><span>Two thousand years, every pope, and the great icons</span></a>
+        </section>
+      </div>
+    </div>
   </main>
 </div>
 

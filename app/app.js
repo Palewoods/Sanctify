@@ -13045,6 +13045,7 @@ function saintOfTheDay(d){
   return { feast:!!ids.length, saint:ids.length ? library.find(x => x.id === ids[0]) : dailyPick(library.filter(e => e.category === 'saint'), 11, d) };
 }
 function renderHome(){
+  const early = [...entryListEl.querySelectorAll('.first img')];   // pictures index.html has already loaded on a first visit
   entryListEl.innerHTML = '';
   const d = startOfToday();
   const season = liturgicalSeason(d);
@@ -13134,6 +13135,7 @@ function renderHome(){
     ${homeQuoteHtml()}
 
     ${riteBannerHtml()}`;
+  wrap.querySelectorAll('.gw-frame img').forEach(img => { const same = early.find(x => x.src === img.src); if(same) img.replaceWith(same); });
   entryListEl.appendChild(wrap);
   wireReleaseBanner(wrap);
   const picture = wrap.querySelector('.gw-saint .saint-portrait');
@@ -14814,6 +14816,17 @@ function setUiLanguage(code){
 /* ---------- Offline support ---------- */
 if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
   window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+  // The page opens from the device; when a newer one has been fetched behind it, offer it
+  navigator.serviceWorker.addEventListener('message', ev => {
+    if(ev.data !== 'updated') return;
+    toast('Sanctify has been updated.');
+    clearTimeout(toast.timer);
+    const b = document.createElement('button');
+    b.type = 'button'; b.textContent = 'Reload';
+    b.addEventListener('click', () => location.reload());
+    document.getElementById('toast').append(b);
+    toast.timer = setTimeout(() => document.getElementById('toast').classList.remove('show'), 12000);
+  });
 }
 
 /* =========================================================
@@ -17104,6 +17117,7 @@ document.addEventListener('click', e => {
   if(to) setRite(to); else openRitePicker();
 });
 (function startRoute(){
+  document.documentElement.removeAttribute('data-boot');
   const shared = /^#read=/.test(location.hash);
   const route = shared ? 'home' : routeFromHash();
   if(route === NOT_FOUND){ showNotFound(); return; }

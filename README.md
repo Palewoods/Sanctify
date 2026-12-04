@@ -49,7 +49,7 @@ Sanctify is translated by hand into Spanish, Polish, French, Portuguese, Italian
 - `lang/`: the hand translations, one file per language.
 - `bible/`, `books/`, `catechism/`: pages for reading the Bible, books, and Catechism.
 - `functions/api/`: a Cloudflare Pages Function that serves the community forum, accounts, and badges, backed by a Cloudflare D1 database.
-- `sw.js`: the service worker that lets the site work offline, and keeps everything a reader saves with Settings → Offline. Bump its `VERSION` when an icon or a file in `data/` (outside `data/texts/`) changes; the files in `app/` and `lang/` carry fingerprints and replace their old versions by themselves.
+- `sw.js`: the service worker that opens the site from the device at once (a newer version is fetched behind it, and the page offers to reload), lets it work offline, and keeps everything a reader saves with Settings → Offline. Bump its `VERSION` when an icon or a file in `data/` (outside `data/texts/`) changes; the files in `app/` and `lang/` carry fingerprints and replace their old versions by themselves.
 - `bot/`: the daily Discord post (see [bot/README.md](bot/README.md)).
 - `tools/`: maintenance scripts.
 

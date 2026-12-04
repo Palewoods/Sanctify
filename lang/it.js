@@ -2,6 +2,8 @@
 window.SANCTIFY_I18N = {
 "lang": "it",
 "strings": {
+"Sanctify has been updated.": "Sanctify è stato aggiornato.",
+"Reload": "Ricarica",
 "Before Christ": "Prima di Cristo",
 "New here? Take a short tour": "È la tua prima visita? Fai un breve giro",
 "A soft gold sheen on titles and cards": "Un lieve riflesso dorato su titoli e schede",

@@ -1727,6 +1727,7 @@
     box-shadow:var(--shadow); transition:opacity 0.2s ease, transform 0.2s ease; border-radius:var(--radius);
   }
   .toast.show{opacity:1; transform:translate(-50%, 0);}
+  .toast button{margin-left:14px; padding:0; border:0; background:none; color:inherit; font:inherit; text-decoration:underline; text-underline-offset:3px; cursor:pointer; pointer-events:auto;}
   .back-to-top{
     position:fixed; right:20px; bottom:22px; z-index:40; width:46px; height:46px; padding:0; border-radius:50%;
     border:0; background:var(--parchment-light); color:var(--ink); cursor:pointer;

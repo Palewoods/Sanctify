@@ -2,6 +2,8 @@
 window.SANCTIFY_I18N = {
 "lang": "uk",
 "strings": {
+"Sanctify has been updated.": "Sanctify оновлено.",
+"Reload": "Перезавантажити",
 "Before Christ": "До Різдва Христового",
 "New here? Take a short tour": "Ви тут уперше? Зробіть коротку екскурсію",
 "A soft gold sheen on titles and cards": "М’який золотий полиск на заголовках і картках",
