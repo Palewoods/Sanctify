@@ -9,8 +9,7 @@
 <link rel="alternate icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#eeebe3" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0c0b0a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#31453d">
 <meta name="description" content="Prayers, the Rosary, the saints, the Bible, the Catechism, hymns, and Church history, for Roman and Eastern Catholics. Free, with no ads.">
 <link rel="canonical" href="https://sanctify.pages.dev/">
 <meta property="og:type" content="website">
@@ -26,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app/style.css?v=46b41252">
-<link rel="stylesheet" href="app/revamp.css?v=be65e1df">
+<link rel="stylesheet" href="app/style.css?v=7a8b8a7b">
+<link rel="stylesheet" href="app/revamp.css?v=5efb8904">
 <script>
   try{
     // A language chosen on another address (?lang=es) is remembered; Spanish or Polish loads its words before the page is built
@@ -43,15 +42,15 @@
     // A theme of your own: its colors were worked out when it was chosen
     var customVars = t === 'custom' ? localStorage.getItem('sanctify.customVars') : null;
     if(customVars) document.documentElement.style.cssText += ';' + customVars;
-    else if(['missal','missal-dark','light','dark','candlelight','marian','cloister','liturgical','contrast','liturgical-dark','midnight','stained-glass','ivory','manuscript','compline','cathedral','byzantine','sacred-heart','stella-maris','hermitage','ember','tenebrae','obsidian','lily','rose-window','fresco','mono','gray','mono-dark','graphite','pascha','vyshyvanka','athos','lapis','gilded','ravenna','guadalupe','porphyry','sistine','assisi','carmel','vatican','kyiv','advent','tabor','sainte-chapelle','iconostasis','noel','matins','senanque','theophany','mission','hagia-sophia','iona','carmel-dark','manuscript-dark','ivory-dark','marian-dark','cloister-dark','lily-dark','rose-window-dark','fresco-dark','pascha-dark','vyshyvanka-dark','sistine-dark','assisi-dark','vatican-dark','kyiv-dark','senanque-dark','theophany-dark','mission-dark','hagia-sophia-dark','iona-dark','lourdes','lourdes-night','fatima','cova-da-iria','tepeyac','rue-du-bac','knock','la-salette','banneux','pontmain','beauraing','rue-du-bac-dark','knock-dark','la-salette-dark','banneux-dark','contrast-dark','candlelight-light','midnight-light','stained-glass-light','compline-light','cathedral-light','byzantine-light','sacred-heart-light','stella-maris-light','hermitage-light','ember-light','tenebrae-light','obsidian-light','athos-light','lapis-light','gilded-light','ravenna-light','porphyry-light','advent-light','tabor-light','sainte-chapelle-light','iconostasis-light','noel-light','matins-light','pontmain-light','beauraing-light','laus','laus-dark','walsingham','walsingham-dark','siluva','siluva-dark','la-vang','la-vang-dark','champion','champion-dark','kibeho','kibeho-dark','akita','akita-dark','zarvanytsia','zarvanytsia-dark','sanctify-wine','cole','desert','desert-dark'].indexOf(t) < 0){
-      t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'missal-dark' : 'missal';   // the default: Missal, or Missal at Night on a dark screen
+    else if(['gallery','missal','missal-dark','light','dark','candlelight','marian','cloister','liturgical','contrast','liturgical-dark','midnight','stained-glass','ivory','manuscript','compline','cathedral','byzantine','sacred-heart','stella-maris','hermitage','ember','tenebrae','obsidian','lily','rose-window','fresco','mono','gray','mono-dark','graphite','pascha','vyshyvanka','athos','lapis','gilded','ravenna','guadalupe','porphyry','sistine','assisi','carmel','vatican','kyiv','advent','tabor','sainte-chapelle','iconostasis','noel','matins','senanque','theophany','mission','hagia-sophia','iona','carmel-dark','manuscript-dark','ivory-dark','marian-dark','cloister-dark','lily-dark','rose-window-dark','fresco-dark','pascha-dark','vyshyvanka-dark','sistine-dark','assisi-dark','vatican-dark','kyiv-dark','senanque-dark','theophany-dark','mission-dark','hagia-sophia-dark','iona-dark','lourdes','lourdes-night','fatima','cova-da-iria','tepeyac','rue-du-bac','knock','la-salette','banneux','pontmain','beauraing','rue-du-bac-dark','knock-dark','la-salette-dark','banneux-dark','contrast-dark','candlelight-light','midnight-light','stained-glass-light','compline-light','cathedral-light','byzantine-light','sacred-heart-light','stella-maris-light','hermitage-light','ember-light','tenebrae-light','obsidian-light','athos-light','lapis-light','gilded-light','ravenna-light','porphyry-light','advent-light','tabor-light','sainte-chapelle-light','iconostasis-light','noel-light','matins-light','pontmain-light','beauraing-light','laus','laus-dark','walsingham','walsingham-dark','siluva','siluva-dark','la-vang','la-vang-dark','champion','champion-dark','kibeho','kibeho-dark','akita','akita-dark','zarvanytsia','zarvanytsia-dark','sanctify-wine','cole','desert','desert-dark'].indexOf(t) < 0){
+      t = 'gallery';   // the default
     }
     document.documentElement.setAttribute('data-theme', t);
-    var isDark = customVars ? localStorage.getItem('sanctify.mode') === 'dark' : ['missal-dark','dark','candlelight','liturgical-dark','midnight','stained-glass','compline','cathedral','byzantine','sacred-heart','stella-maris','hermitage','ember','tenebrae','obsidian','mono-dark','graphite','athos','lapis','gilded','ravenna','guadalupe','porphyry','advent','tabor','sainte-chapelle','iconostasis','noel','matins','carmel-dark','manuscript-dark','ivory-dark','marian-dark','cloister-dark','lily-dark','rose-window-dark','fresco-dark','pascha-dark','vyshyvanka-dark','sistine-dark','assisi-dark','vatican-dark','kyiv-dark','senanque-dark','theophany-dark','mission-dark','hagia-sophia-dark','iona-dark','lourdes-night','cova-da-iria','pontmain','beauraing','rue-du-bac-dark','knock-dark','la-salette-dark','banneux-dark','contrast-dark','laus-dark','walsingham-dark','siluva-dark','la-vang-dark','champion-dark','kibeho-dark','akita-dark','zarvanytsia-dark','sanctify-wine','cole','desert-dark'].indexOf(t) >= 0;
+    var isDark = customVars ? localStorage.getItem('sanctify.mode') === 'dark' : ['gallery','missal-dark','dark','candlelight','liturgical-dark','midnight','stained-glass','compline','cathedral','byzantine','sacred-heart','stella-maris','hermitage','ember','tenebrae','obsidian','mono-dark','graphite','athos','lapis','gilded','ravenna','guadalupe','porphyry','advent','tabor','sainte-chapelle','iconostasis','noel','matins','carmel-dark','manuscript-dark','ivory-dark','marian-dark','cloister-dark','lily-dark','rose-window-dark','fresco-dark','pascha-dark','vyshyvanka-dark','sistine-dark','assisi-dark','vatican-dark','kyiv-dark','senanque-dark','theophany-dark','mission-dark','hagia-sophia-dark','iona-dark','lourdes-night','cova-da-iria','pontmain','beauraing','rue-du-bac-dark','knock-dark','la-salette-dark','banneux-dark','contrast-dark','laus-dark','walsingham-dark','siluva-dark','la-vang-dark','champion-dark','kibeho-dark','akita-dark','zarvanytsia-dark','sanctify-wine','cole','desert-dark'].indexOf(t) >= 0;
     if(isDark) document.documentElement.setAttribute('data-mode', 'dark');
     try{ localStorage.setItem('sanctify.mode', isDark ? 'dark' : 'light'); }catch(e){}
     if(localStorage.getItem('sanctify.glow') === '1') document.documentElement.setAttribute('data-glow', '');
-    if(localStorage.getItem('sanctify.shine') === '1' && ['missal','missal-dark','desert','desert-dark','cole','ivory','manuscript','cathedral','byzantine','sacred-heart','obsidian','athos','lapis','gilded','ravenna','guadalupe','porphyry','sistine','vatican','kyiv','advent','tabor','sainte-chapelle','iconostasis','hagia-sophia','manuscript-dark','ivory-dark','sistine-dark','vatican-dark','kyiv-dark','hagia-sophia-dark','lourdes-night','fatima','cova-da-iria','tepeyac','rue-du-bac','pontmain','beauraing','rue-du-bac-dark','cathedral-light','byzantine-light','sacred-heart-light','obsidian-light','athos-light','lapis-light','gilded-light','ravenna-light','porphyry-light','advent-light','tabor-light','sainte-chapelle-light','iconostasis-light','pontmain-light','beauraing-light','laus-dark','walsingham-dark','siluva-dark','la-vang-dark','champion','champion-dark','zarvanytsia','zarvanytsia-dark'].indexOf(t) >= 0) document.documentElement.setAttribute('data-shine', '');
+    if(localStorage.getItem('sanctify.shine') === '1' && ['gallery','missal','missal-dark','desert','desert-dark','cole','ivory','manuscript','cathedral','byzantine','sacred-heart','obsidian','athos','lapis','gilded','ravenna','guadalupe','porphyry','sistine','vatican','kyiv','advent','tabor','sainte-chapelle','iconostasis','hagia-sophia','manuscript-dark','ivory-dark','sistine-dark','vatican-dark','kyiv-dark','hagia-sophia-dark','lourdes-night','fatima','cova-da-iria','tepeyac','rue-du-bac','pontmain','beauraing','rue-du-bac-dark','cathedral-light','byzantine-light','sacred-heart-light','obsidian-light','athos-light','lapis-light','gilded-light','ravenna-light','porphyry-light','advent-light','tabor-light','sainte-chapelle-light','iconostasis-light','pontmain-light','beauraing-light','laus-dark','walsingham-dark','siluva-dark','la-vang-dark','champion','champion-dark','zarvanytsia','zarvanytsia-dark'].indexOf(t) >= 0) document.documentElement.setAttribute('data-shine', '');
     var size = JSON.parse(localStorage.getItem('sanctify.textsize') || '"md"');
     if(size === 'lg' || size === 'xl') document.documentElement.setAttribute('data-textsize', size);
     var rite = new URLSearchParams(location.search).get('rite');
@@ -62,7 +61,7 @@
 </script>
 <script src="app/data.js?v=bab39327" defer></script>
 <meta name="sanctify-games" content="app/games.js?v=42e29e6e">
-<script src="app/app.js?v=1a23d4c6" defer></script>
+<script src="app/app.js?v=a27cd3fb" defer></script>
 </head>
 <body>
 
@@ -101,7 +100,6 @@
       <button id="themeToggle" class="theme-toggle icon-btn" aria-label="Appearance" title="Appearance" aria-haspopup="menu" aria-expanded="false"></button>
     </div>
   </div>
-  <div class="running-head" id="runningHead"></div>
 </header>
 <div class="theme-menu" id="themeMenu" role="menu" aria-label="Themes" hidden></div>
 

@@ -3,8 +3,8 @@
   "short_name": "Sanctify",
   "start_url": "index.html",
   "display": "standalone",
-  "background_color": "#eeebe3",
-  "theme_color": "#eeebe3",
+  "background_color": "#31453d",
+  "theme_color": "#31453d",
   "icons": [
     {
       "src": "icon-192.png",

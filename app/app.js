@@ -3524,8 +3524,9 @@ const THEMES = [
   { key:'ember-light', mode:'light', name:'Abbey Bakehouse', desc:'Terracotta and fresh bread', swatch:['#fef9f4','#9f4316'] },
   { key:'tenebrae-light', mode:'light', name:'Ashes', desc:'Quiet gray and violet for days of penance', swatch:['#fbfafc','#5d4687'] },
   { key:'obsidian-light', mode:'light', name:'Alabaster', desc:'Bright white and gold, crisp and clean', swatch:['#ffffff','#806010'] },
-  { key:'missal', mode:'light', name:'Missal', desc:'India paper, black ink, and red rubrics (default)', swatch:['#eeebe3','#b0261c'] },
-  { key:'missal-dark', mode:'dark', name:'Missal at Night', desc:'Black leather, gilt edges, and red rubrics (default on a dark screen)', swatch:['#141210','#e0574a'] },
+  { key:'gallery', mode:'dark', name:'Gallery', desc:'Gilt frames on a green wall (default)', swatch:['#31453d','#cfae68'] },
+  { key:'missal', mode:'light', name:'Missal', desc:'India paper, black ink, and red rubrics', swatch:['#eeebe3','#b0261c'] },
+  { key:'missal-dark', mode:'dark', name:'Missal at Night', desc:'Black leather, gilt edges, and red rubrics', swatch:['#141210','#e0574a'] },
   { key:'athos-light', mode:'light', name:'Monte Cassino by Day', desc:'Olive wood and sunlit stone', swatch:['#fcfaf2','#7a5a12'] },
   { key:'lapis-light', mode:'light', name:'Lapis & Gold Leaf', desc:'Icon blue and gold on a pale ground', swatch:['#fbfcff','#24409a'] },
   { key:'gilded-light', mode:'light', name:'Gilt & Linen', desc:'Burnished gold on altar linen', swatch:['#fffcf4','#87600e'] },
@@ -3561,7 +3562,7 @@ const THEMES = [
   { key:'sanctify-wine', mode:'dark', name:'Sanctify Wine', desc:'The colors of the Sanctify emblem: white on deep wine', swatch:['#8e2b2d','#fdf6e8'] }
 ];
 const THEME_GROUPS = [
-  ['Everyday', ['missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
+  ['Everyday', ['gallery', 'missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'candlelight-light', 'candlelight', 'midnight-light', 'midnight', 'obsidian-light', 'obsidian']],
   ['Simple & clear', ['contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite']],
   ['The liturgical year', ['liturgical', 'liturgical-dark', 'advent-light', 'advent', 'noel-light', 'noel', 'theophany', 'theophany-dark', 'lily', 'lily-dark', 'pascha', 'pascha-dark', 'tabor-light', 'tabor', 'matins-light', 'matins', 'compline-light', 'compline', 'tenebrae-light', 'tenebrae']],
   ['Our Lord and Our Lady', ['sacred-heart-light', 'sacred-heart', 'marian', 'marian-dark', 'stella-maris-light', 'stella-maris', 'rose-window', 'rose-window-dark']],
@@ -3571,13 +3572,12 @@ const THEME_GROUPS = [
   ['Great paintings', ['cole']],
   ['The Christian East', ['byzantine-light', 'byzantine', 'iconostasis-light', 'iconostasis', 'hagia-sophia', 'hagia-sophia-dark', 'ravenna-light', 'ravenna', 'lapis-light', 'lapis', 'porphyry-light', 'porphyry', 'kyiv', 'kyiv-dark', 'vyshyvanka', 'vyshyvanka-dark']]
 ];
-const GOLD_THEMES = new Set(['missal', 'missal-dark', 'desert', 'desert-dark', 'cole', 'ivory', 'manuscript', 'cathedral', 'byzantine', 'sacred-heart', 'obsidian', 'athos', 'lapis', 'gilded', 'ravenna', 'guadalupe', 'porphyry', 'sistine', 'vatican', 'kyiv', 'advent', 'tabor', 'sainte-chapelle', 'iconostasis', 'hagia-sophia', 'manuscript-dark', 'ivory-dark', 'sistine-dark', 'vatican-dark', 'kyiv-dark', 'hagia-sophia-dark', 'lourdes-night', 'fatima', 'cova-da-iria', 'tepeyac', 'rue-du-bac', 'pontmain', 'beauraing', 'rue-du-bac-dark', 'cathedral-light', 'byzantine-light', 'sacred-heart-light', 'obsidian-light', 'athos-light', 'lapis-light', 'gilded-light', 'ravenna-light', 'porphyry-light', 'advent-light', 'tabor-light', 'sainte-chapelle-light', 'iconostasis-light', 'pontmain-light', 'beauraing-light', 'laus-dark', 'walsingham-dark', 'siluva-dark', 'la-vang-dark', 'champion', 'champion-dark', 'zarvanytsia', 'zarvanytsia-dark']);
+const GOLD_THEMES = new Set(['gallery', 'missal', 'missal-dark', 'desert', 'desert-dark', 'cole', 'ivory', 'manuscript', 'cathedral', 'byzantine', 'sacred-heart', 'obsidian', 'athos', 'lapis', 'gilded', 'ravenna', 'guadalupe', 'porphyry', 'sistine', 'vatican', 'kyiv', 'advent', 'tabor', 'sainte-chapelle', 'iconostasis', 'hagia-sophia', 'manuscript-dark', 'ivory-dark', 'sistine-dark', 'vatican-dark', 'kyiv-dark', 'hagia-sophia-dark', 'lourdes-night', 'fatima', 'cova-da-iria', 'tepeyac', 'rue-du-bac', 'pontmain', 'beauraing', 'rue-du-bac-dark', 'cathedral-light', 'byzantine-light', 'sacred-heart-light', 'obsidian-light', 'athos-light', 'lapis-light', 'gilded-light', 'ravenna-light', 'porphyry-light', 'advent-light', 'tabor-light', 'sainte-chapelle-light', 'iconostasis-light', 'pontmain-light', 'beauraing-light', 'laus-dark', 'walsingham-dark', 'siluva-dark', 'la-vang-dark', 'champion', 'champion-dark', 'zarvanytsia', 'zarvanytsia-dark']);
 
 const themeToggleBtn = document.getElementById('themeToggle');
 const themeMenu = document.getElementById('themeMenu');
 
-// The default theme: Missal, or Missal at Night on a device set to dark
-const defaultTheme = () => window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'missal-dark' : 'missal';
+const defaultTheme = () => 'gallery';
 function currentTheme(){
   const t = document.documentElement.getAttribute('data-theme');
   return THEMES.some(x => x.key === t) || (t === 'custom' && activeCustomTheme()) ? t : defaultTheme();
@@ -3586,7 +3586,7 @@ function currentTheme(){
 /* ---------- Your own themes ----------
    A theme of your own is a background, an accent, and a text color. Everything else (card and page shades,
    softer text, lines, the glow) is worked out from those, and light or dark follows the background. */
-const FEATURED_THEMES = ['missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
+const FEATURED_THEMES = ['gallery', 'missal', 'missal-dark', 'athos', 'athos-light', 'light', 'dark', 'sanctify-wine', 'liturgical', 'liturgical-dark', 'marian', 'midnight', 'ivory', 'byzantine', 'obsidian',
   'contrast', 'contrast-dark', 'mono', 'mono-dark', 'gray', 'graphite'];   // the simple and clear themes, together at the end
 const CUSTOM_VARS = ['--parchment', '--parchment-light', '--parchment-dark', '--ink', '--ink-soft', '--wine', '--wine-dark', '--gold', '--gold-light', '--green', '--indigo', '--purple', '--teal', '--rose', '--amber', '--ink-rgb', '--line', '--shadow', '--glow-rgb', '--tint-rgb'];
 const CUSTOM_MAX = 12;
@@ -10024,7 +10024,6 @@ function saintQuotesBlock(e){
 function homeQuoteHtml(){
   const q = quoteOfDay(0);
   return `<section class="home-quote">
-    <div class="daily-kicker">From the saints</div>
     <blockquote>${escapeHtml(q.text)}</blockquote>
     <div class="home-quote-foot">
       ${q.id ? `<button class="quote-who" data-open="${q.id}">${escapeHtml(q.saint)}</button>` : `<span class="quote-who">${escapeHtml(q.saint)}</span>`}
@@ -10796,20 +10795,7 @@ function seasonIconColor(){
     return SEASON_ICON_COLORS[name === 'white and red' ? 'red' : name.split(' ')[0]] || SEASON_ICON_COLORS.green;
   }catch(e){ return SEASON_ICON_COLORS.green; }
 }
-// The running head under the masthead, as at the top of a missal's page: the day, its celebration, and the season,
-// whose liturgical color also colors the ribbon that hangs at the left of every page
-function renderRunningHead(){
-  const el = document.getElementById('runningHead');
-  if(!el) return;
-  const d = startOfToday(), season = liturgicalSeason(d), obs = observancesFor(d).filter(o => o.type !== 'Season');
-  document.documentElement.style.setProperty('--season', season.color);
-  el.innerHTML = `<button class="rh-day" type="button" data-route="today">
-    <span class="rh-date">${escapeHtml(dayLabel(d))}</span>
-    ${obs.length ? `<span class="rh-feast">${escapeHtml(obs[0].name)}</span>` : ''}
-    <span class="rh-season"><i style="background:${season.color}" aria-hidden="true"></i>${escapeHtml(season.name)}</span></button>`;
-}
 function setSeasonFavicon(){
-  renderRunningHead();
   const css = getComputedStyle(document.documentElement);
   const v = (name, fallback) => (css.getPropertyValue(name) || '').trim() || fallback;
   const byTheme = store.get('tabIcon', 'theme') === 'theme';
@@ -12955,18 +12941,10 @@ document.addEventListener('keydown', ev => {
 });
 
 // A large picture tile on Home: one of the great icons, with what it opens written over it
-function homeTile(route, spec, title, sub, d){
-  const src = pageArt(spec).img;
-  return `<button class="hx-tile hx-in" style="--d:${d}" data-route="${route}">
-    <span class="hx-tile-img"><img src="${escapeHtml(src)}" alt="" loading="lazy" decoding="async"></span>
-    <span class="hx-tile-text"><strong>${escapeHtml(title)}</strong><span>${escapeHtml(sub)}</span></span>
-  </button>`;
-}
-function homeMore(route, spec, title, sub){
-  const im = pageArt(spec);
-  return `<button class="hx-more-card" data-route="${route}">
-    <span class="hx-more-img"><img src="${escapeHtml(im.img)}" alt="" loading="lazy" decoding="async"></span>
-    <span><strong>${escapeHtml(title)}</strong><span>${escapeHtml(sub)}</span></span>
+function homePicture(route, spec, title, sub, w, h){
+  return `<button class="gw-pic" data-route="${route}" style="--w:${w}px; --h:${h}px">
+    <span class="gw-frame"><img src="${escapeHtml(pageArt(spec).img)}" alt="" decoding="async"></span>
+    <strong>${escapeHtml(title)}</strong><span>${escapeHtml(sub)}</span>
   </button>`;
 }
 function renderHome(){
@@ -12992,88 +12970,63 @@ function renderHome(){
   const wrap = document.createElement('div');
   wrap.className = 'home';
   wrap.innerHTML = `
-    <section class="hx-hero" style="--season:${season.color}">
-      <div class="hx-text">
-        <div class="hero-date hx-in" style="--d:0">${dayLabel(d)}
-          <span class="cal-pill"><span class="dot" style="background:${season.color}"></span>${escapeHtml(season.name)}</span>${isEastern() ? '<span class="rite-pill">Eastern Catholic edition</span>' : ''}</div>
-        <h1 class="dash-greet hx-in" style="--d:1">${greeting}.</h1>
-        <p class="dash-feast hx-in" style="--d:2">${feastLine}</p>
-        ${newcomer ? '<p class="dash-intro hx-in" style="--d:3">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>' : ''}
-        <div class="hero-actions hx-in" style="--d:4">
-          <button class="btn primary pill" data-route="today">Open today</button>
-          <button class="text-link hero-link" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
-        </div>
+    <section class="gw-top">
+      <div class="gw-hello">
+        <h1>${greeting}.</h1>
+        <p class="gw-feast">${feastLine}</p>
+        <p class="gw-date"><span>${dayLabel(d)}</span> <span class="gw-season"><i style="background:${season.color}"></i>${escapeHtml(season.name)}</span></p>
+        ${newcomer ? '<p class="gw-intro">Prayers, saints, Scripture, and two thousand years of Church history, gathered in one place. Free, with no ads, and no account needed to read or pray.</p>' : ''}
+        <button class="btn primary" data-route="pray/rosary">${isEastern() ? 'Pray the Jesus Prayer' : 'Pray the ' + escapeHtml(mysteries.name)} →</button>
       </div>
-      <div class="hx-cross hx-in" style="--d:2">${heroSeal()}</div>
+      <article class="gw-saint" data-open="${saint.id}" tabindex="0">
+        <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
+        <div class="gw-label"><h2>${escapeHtml(saint.title)}</h2><p>${feastIds.length ? 'Feast of the Day' : 'Saint of the Day'}</p></div>
+      </article>
+      <div class="hx-cross">${heroSeal()}</div>
     </section>
     ${releaseBannerHtml()}
 
     <div id="homeNews"></div>
-    <section class="hx-start" aria-labelledby="hxStartHead">
-      <h2 class="hx-head" id="hxStartHead">Start here</h2>
-      <div class="hx-tiles">
-        ${homeTile('pray', PRAY_ART(), 'Pray', isEastern() ? 'The Jesus Prayer, the Akathist, and prayers for every day' : 'The Rosary, prayers on illustrated cards, and the Stations of the Cross', 5)}
-        ${homeTile('library/bible', ['s21', 'who translated the Bible'], 'Read the Bible', 'All 73 books, chapter by chapter, with reading plans', 6)}
-        ${homeTile('saints', 'ladder', 'Meet the saints', `${byCat('saint').length} lives, with their prayers and their own words`, 7)}
-        ${homeTile('community', 'trinity', 'Pray together', 'Prayer requests and questions in the Community', 8)}
-      </div>
+    <section class="gw-hang" aria-label="Start here">
+      ${homePicture('pray', PRAY_ART(), 'Pray', isEastern() ? 'The Jesus Prayer, the Akathist, and prayers for every day' : 'The Rosary, prayers on illustrated cards, and the Stations of the Cross', 152, 216)}
+      ${homePicture('library/bible', ['s21', 'who translated the Bible'], 'Read the Bible', 'All 73 books, chapter by chapter, with reading plans', 188, 256)}
+      ${homePicture('saints', 'ladder', 'Meet the saints', `${byCat('saint').length} lives, with their prayers and their own words`, 164, 224)}
+      ${homePicture('community', 'trinity', 'Pray together', 'Prayer requests and questions in the Community', 206, 252)}
+      ${homePicture('learn', HUB_ART().learn, 'Learn the faith', `${byCat('theology').length} teachings, ${isEastern() ? 'the Divine Liturgy' : 'the Mass'} explained, and a glossary`, 150, 200)}
+      ${homePicture('history', HUB_ART().history, 'Church history', 'Two thousand years, every pope, and the great icons', 168, 240)}
     </section>
 
     <section class="home-continue" id="homeContinue"></section>
 
-    <div class="home-heading hx-today-head"><h3>Today</h3><button class="text-link" data-route="today">Open today →</button></div>
-    <div class="dash-grid hx-dash">
-      <article class="feature-card feature-saint" data-open="${saint.id}" tabindex="0">
-        <div class="saint-portrait" data-sid="${saint.id}">${portraitPlaceholder(saint.title)}</div>
-        <div>
-          <div class="daily-kicker">${feastIds.length ? 'Feast of the Day' : 'Saint of the Day'}</div>
-          <h3>${escapeHtml(saint.title)}</h3>
-          <p>${escapeHtml(excerptOf(saint.content, 170))}</p>
-        </div>
-      </article>
-      <article class="feature-card feature-verse">
-        <div class="daily-kicker">Verse of the Day</div>
+    <section class="gw-today" aria-label="Today">
+      <div class="gw-verse">
         <blockquote>“${escapeHtml(verse.text)}”</blockquote>
         <cite>${escapeHtml(verse.ref)}</cite>
         <button class="text-link verse-image" type="button" data-verse-image data-text="${escapeHtml(verse.text)}" data-ref="${escapeHtml(verse.ref)}">Share as image</button>
+      </div>
+      <article class="gw-card" data-open="${prayer.id}" tabindex="0">
+        <span class="pc-art">${cardArt(card.art)}</span><h3>${escapeHtml(prayer.title)}</h3><p>Prayer of the Day</p>
       </article>
-      <article class="feature-card feature-prayer" data-open="${prayer.id}" tabindex="0" style="--accent:${card.accent}">
-        <span class="pc-art">${cardArt(card.art)}</span>
-        <div class="daily-kicker">Prayer of the Day</div>
-        <h3>${escapeHtml(prayer.title)}</h3>
-      </article>
-      ${homePrayerHtml()}
-      <article class="dash-card dash-rosary" data-route="pray/rosary" tabindex="0">
+      <div class="gw-rosary">
         ${isEastern()
-          ? `<div class="daily-kicker">Pray today</div><h3>The Jesus Prayer</h3><p>Pray slowly on the prayer rope: “Lord Jesus Christ, Son of God, have mercy on me, a sinner.”</p><span class="bento-cta">Begin →</span>`
-          : `<div class="daily-kicker">Today’s Rosary</div><h3>The ${escapeHtml(mysteries.name)}</h3><ol class="dash-mysteries">${mysteries.list.map(m => `<li>${escapeHtml(m.name)}</li>`).join('')}</ol><span class="bento-cta">Pray the Rosary →</span>`}
-      </article>
-      <article class="dash-card dash-upcoming">
-        <div class="daily-kicker">Coming up</div>
+          ? '<h3>The Jesus Prayer</h3><p>Pray slowly on the prayer rope: “Lord Jesus Christ, Son of God, have mercy on me, a sinner.”</p>'
+          : `<h3>The ${escapeHtml(mysteries.name)}</h3><ol>${mysteries.list.map(m => `<li>${escapeHtml(m.name)}</li>`).join('')}</ol>`}
+      </div>
+      ${homePrayerHtml()}
+      <div class="gw-next">
+        <h3>Coming up</h3>
         <div class="home-upcoming" id="homeUpcoming"></div>
-        <button class="text-link" data-route="calendar" style="margin-top:auto; text-align:left">Full calendar →</button>
-      </article>
-    </div>
-
-    <section class="hx-more-sec" aria-labelledby="hxMoreHead">
-      <h2 class="hx-head" id="hxMoreHead">More to explore</h2>
-      <div class="hx-more-grid">
-        ${homeMore('calendar', 'nativity', 'The calendar', isEastern() ? 'The Byzantine year of feasts and fasts' : 'Every feast and season of the year')}
-        ${homeMore('history', HUB_ART().history, 'Church history', 'Two thousand years, every pope, and the great icons')}
-        ${homeMore('learn', HUB_ART().learn, 'Learn the faith', `${byCat('theology').length} teachings, ${isEastern() ? 'the Divine Liturgy' : 'the Mass'} explained, and a glossary`)}
-        ${homeMore('saints/quotes', ['s88', 'the Golden Mouth'], 'Words of the saints', `${QUOTES.length} sayings, and advice for life`)}
+        <button class="text-link" data-route="calendar">Full calendar →</button>
       </div>
     </section>
 
     <section class="home-community">
       <div class="home-community-head">
-        <span class="tile-icon" style="--tile-color:var(--indigo)">${navIcon('community')}</span>
         <div>
-          <div class="daily-kicker">Community</div>
           <h3>Pray for one another</h3>
           <p>Share a prayer request, ask a question about the faith, or talk about a favorite saint or book.</p>
         </div>
-        <button class="btn primary pill" data-route="community">Visit the Community</button>
+        <button class="btn quiet" data-route="community">Visit the Community</button>
       </div>
       <div class="home-community-posts" id="homeCommunity"></div>
     </section>
@@ -14655,7 +14608,7 @@ const I18N_SKIP = '.notranslate, [translate="no"], script, style, textarea, code
 const TRAILING_ARROW = /\s*→\s*$/;
 function stripArrows(root){
   if(!root || root.nodeType !== 1) return;
-  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode:n => n.nodeValue.includes('→') && n.parentElement && n.parentElement.closest('button, a') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode:n => n.nodeValue.includes('→') && n.parentElement && n.parentElement.closest('button, a, .bento-cta, [data-open], [data-route]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
   const hits = [];
   let n;
   while((n = walk.nextNode())) hits.push(n);
