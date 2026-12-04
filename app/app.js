@@ -3092,27 +3092,31 @@ function loadAllPortraits(){
 
 // Traditional icons from Wikimedia Commons, shown in place of the Wikipedia picture
 const SAINT_ICONS = {
+  s786:'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%D0%95%D0%BB%D0%B8%D1%81%D0%B5%D0%B9_%2813922964524%29.jpg/500px-%D0%9F%D1%80%D0%BE%D1%80%D0%BE%D0%BA_%D0%95%D0%BB%D0%B8%D1%81%D0%B5%D0%B9_%2813922964524%29.jpg',
+  s434:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%B8%D0%BC%D0%B5%D0%BE%D0%BD_%D0%91%D0%BE%D0%B3%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%86%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9A%D1%80%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%B8%D0%BC%D0%B5%D0%BE%D0%BD_%D0%91%D0%BE%D0%B3%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%86%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9A%D1%80%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg',
+  s23:'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Loyola.JPG/500px-Loyola.JPG',
+  s610:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lydia_of_Thyatira.png/500px-Lydia_of_Thyatira.png',
   s1:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Saint-Francis-_Niccolo_di_Segna%2C_Pisa.jpg/330px-Saint-Francis-_Niccolo_di_Segna%2C_Pisa.jpg',
   s7:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Iconpeter.jpg/330px-Iconpeter.jpg',
   s8:'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Image_depicting_Apostle_Paul_on_July_1%2C_2022.jpg/330px-Image_depicting_Apostle_Paul_on_July_1%2C_2022.jpg',
-  s10:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Rila_Mon._-_Fresco_mir._icon_030_Mary_Magdalene.jpg/330px-Rila_Mon._-_Fresco_mir._icon_030_Mary_Magdalene.jpg',
+  s10:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B0%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D0%B3%D0%B4%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%A0%D0%B0%D0%B2%D0%BD%D0%BE%D0%B0%D0%BF%D0%BE%D1%81%D1%82%D0%BE%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F_%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%9C%D0%B0%D0%B3%D0%B4%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg',
   s11:'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Saint_Joseph_%2818th_Century%29.jpg/330px-Saint_Joseph_%2818th_Century%29.jpg',
   s13:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Benedict_of_Nursia.jpg/330px-Benedict_of_Nursia.jpg',
   s14:'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Icon_of_Saint_Patrick%2C_Christ_the_Saviour_Church.jpg/330px-Icon_of_Saint_Patrick%2C_Christ_the_Saviour_Church.jpg',
-  s17:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/13th-century_unknown_painters_-_Icon_of_St_Nicholas_-_WGA23492.jpg/330px-13th-century_unknown_painters_-_Icon_of_St_Nicholas_-_WGA23492.jpg',
+  s17:'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%D0%A1%D0%B2%D1%8F%D1%82%D0%B8%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A7%D1%83%D0%B4%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D1%86_3_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%B8%D0%B5%D0%BB%D1%8C_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%A7%D1%83%D0%B4%D0%BE%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D1%86_3_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg',
   s18:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Saintgeorge.jpg/330px-Saintgeorge.jpg',
-  s19:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Sebastian_by_M.Dikarev_%28Muz.ist.relig%29.jpg/330px-Sebastian_by_M.Dikarev_%28Muz.ist.relig%29.jpg',
+  s19:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%9C%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA_%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%B8%D0%B0%D0%BD_%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%9C%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%BA_%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%B8%D0%B0%D0%BD_%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg',
   s21:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Grecia%2C_icona_di_san_girolamo%2C_1500_ca.jpg/330px-Grecia%2C_icona_di_san_girolamo%2C_1500_ca.jpg',
   s22:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Greek_Icon_of_Saint_Ambrose_of_Milan_2.jpg/330px-Greek_Icon_of_Saint_Ambrose_of_Milan_2.jpg',
   s29:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Chiesa_San_Mauro_%28interior%2914.jpg/330px-Chiesa_San_Mauro_%28interior%2914.jpg',
   s30:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chiesa_SS._Pietro_e_Paolo_%28inside_view%2916.jpg/330px-Chiesa_SS._Pietro_e_Paolo_%28inside_view%2916.jpg',
   s36:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Icon_of_St_Vincent_de_Paul%2C_St_Mary%27s_Catholic_Church%2C_Northcote.jpg/330px-Icon_of_St_Vincent_de_Paul%2C_St_Mary%27s_Catholic_Church%2C_Northcote.jpg',
-  s40:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/0191Hb._Archangel_Michael%2C_2nd_half_of_the_18th_century.jpg/330px-0191Hb._Archangel_Michael%2C_2nd_half_of_the_18th_century.jpg',
+  s40:'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%D0%90%D1%80%D1%85%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B3_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%90%D1%80%D1%85%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B3_%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg',
   s44:'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B9_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80_%D0%9B%D0%B8%D0%B8%D0%BA%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_Saint_Christopher.jpg/330px-%D0%A1%D0%B2%D1%8F%D1%82%D0%BE%D0%B9_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D1%84%D0%BE%D1%80_%D0%9B%D0%B8%D0%B8%D0%BA%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_Saint_Christopher.jpg',
   s46:'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Petrozavodsk_FineArtsMuseum_Saint_Blaise_Megrgega_008_0418.jpg/330px-Petrozavodsk_FineArtsMuseum_Saint_Blaise_Megrgega_008_0418.jpg',
   s47:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Saint-Barbara-Grk-ikon.png/330px-Saint-Barbara-Grk-ikon.png',
   s48:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Anthony_the_Great_icon_%28lebanon%29.jpg/330px-Anthony_the_Great_icon_%28lebanon%29.jpg',
-  s63:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/John_the_Baptist_icon_CPK.jpg/330px-John_the_Baptist_icon_CPK.jpg',
+  s63:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9A%D1%80%D1%81%D1%82%D0%B8%D1%82%D0%B5%D1%99%2C_%D0%9A%D0%B0%D1%82%D0%B8%D1%86%D0%B0_%D0%A7%D0%B5%D1%88%D1%99%D0%B0%D1%80.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9A%D1%80%D1%81%D1%82%D0%B8%D1%82%D0%B5%D1%99%2C_%D0%9A%D0%B0%D1%82%D0%B8%D1%86%D0%B0_%D0%A7%D0%B5%D1%88%D1%99%D0%B0%D1%80.jpg',
   s65:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Icon_5_-_Saint_Stephen_%28Skopje%2C_Macedonia%29.jpg/330px-Icon_5_-_Saint_Stephen_%28Skopje%2C_Macedonia%29.jpg',
   s66:'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/St_Andrew_the_Apostle_-_Bulgarian_icon.jpg/330px-St_Andrew_the_Apostle_-_Bulgarian_icon.jpg',
   s67:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/James_the_Greater_Apostle_Hajdudorog.JPG/330px-James_the_Greater_Apostle_Hajdudorog.JPG',
@@ -3120,12 +3124,12 @@ const SAINT_ICONS = {
   s69:'https://upload.wikimedia.org/wikipedia/commons/d/d7/Saint_Apostle_Bartholomew_Icon%2C_Cretan.jpg',
   s70:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/The_Apostle_Matthew.jpg/330px-The_Apostle_Matthew.jpg',
   s71:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%B5%D0%B2%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_Icon_of_Mark_the_Evangelist.jpg/330px-%D0%98%D0%BA%D0%BE%D0%BD%D0%B0_%D0%B5%D0%B2%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D0%B0_Icon_of_Mark_the_Evangelist.jpg',
-  s72:'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Saint_Luke_the_Evangelist_-_icon.jpeg/330px-Saint_Luke_the_Evangelist_-_icon.jpeg',
+  s72:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%B5%D0%B2%D0%B0%D0%BD%D1%92%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9B%D1%83%D0%BA%D0%B0%2C_%D0%90%D0%BD%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D0%B5%D0%B2%D0%B0%D0%BD%D1%92%D0%B5%D0%BB%D0%B8%D1%81%D1%82%D0%B0_%D0%9B%D1%83%D0%BA%D0%B0%2C_%D0%90%D0%BD%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D1%87%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg',
   s73:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/St._Barnabas-Ikone_%28cropped%29.jpg/330px-St._Barnabas-Ikone_%28cropped%29.jpg',
   s74:'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Ignatius_Theophorus%2C_Ignatius_of_Antioch.jpg/330px-Ignatius_Theophorus%2C_Ignatius_of_Antioch.jpg',
   s75:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Abbatiale_Saint-Polycarpe_de_Saint-Polycarpe_%2824%29.jpg/330px-Abbatiale_Saint-Polycarpe_de_Saint-Polycarpe_%2824%29.jpg',
   s80:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Lawrence_of_Rome_by_M.Dikarev_%281897%2C_Hermitage%29.jpg/330px-Lawrence_of_Rome_by_M.Dikarev_%281897%2C_Hermitage%29.jpg',
-  s82:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/0102Hb._St._Constantine_the_Great_and_St._Helena_the_Great%2C_late_19th_-_early_20th_century.jpg/330px-0102Hb._St._Constantine_the_Great_and_St._Helena_the_Great%2C_late_19th_-_early_20th_century.jpg',
+  s82:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%2818006821144%29.jpg/500px-%D0%A1%D0%B5%D0%BC%D0%B5%D0%B9%D0%BD%D0%B0%D1%8F_%2818006821144%29.jpg',
   s83:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ikone_Athanasius_von_Alexandria.jpg/330px-Ikone_Athanasius_von_Alexandria.jpg',
   s84:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Ic%C3%B4ne_Ephrem_le_Syrien.jpg/330px-Ic%C3%B4ne_Ephrem_le_Syrien.jpg',
   s85:'https://upload.wikimedia.org/wikipedia/commons/2/24/St._Martin_of_Tours.jpg',
@@ -3175,10 +3179,10 @@ const SAINT_ICONS = {
   s400:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/The_Holy_Blessed_Princes_and_Passion-Bearers_Boris_and_Gleb._Novgorod_School_of_Icon_Painting%2C_14th_century.jpg/330px-The_Holy_Blessed_Princes_and_Passion-Bearers_Boris_and_Gleb._Novgorod_School_of_Icon_Painting%2C_14th_century.jpg',
   s403:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Blaj_Iconostasis_Sabbas.jpg/330px-Blaj_Iconostasis_Sabbas.jpg',
   s404:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Euthymius_the_Great.jpg/330px-Euthymius_the_Great.jpg',
-  s407:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Panteleimon_by_Byzantine_anonymous_%2815th_c.%2C_Pushkin_museum%29.jpg/330px-Panteleimon_by_Byzantine_anonymous_%2815th_c.%2C_Pushkin_museum%29.jpg',
+  s407:'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/%D0%92%D0%BC%D1%87.%D0%9F%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B8%D0%BC%D0%BE%D0%BD_%2818441793800%29.jpg/500px-%D0%92%D0%BC%D1%87.%D0%9F%D0%B0%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%B8%D0%BC%D0%BE%D0%BD_%2818441793800%29.jpg',
   s408:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Rila_Mon._-_Fresco_mir._icon_013_John_the_Almoner.jpg/330px-Rila_Mon._-_Fresco_mir._icon_013_John_the_Almoner.jpg',
   s430:'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Moses_Icon_Sinai_13th_century_detail.jpg/330px-Moses_Icon_Sinai_13th_century_detail.jpg',
-  s431:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/The_Prophet_Elijah.JPG/330px-The_Prophet_Elijah.JPG',
+  s431:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mati_Nina_-_Sveti_prorok_Ilija.jpg/500px-Mati_Nina_-_Sveti_prorok_Ilija.jpg',
   s432:'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Isaiah_Prophet.jpg/330px-Isaiah_Prophet.jpg',
   s433:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Prophet_and_King_David_%28Orthodox_Christian_icon%29.png/330px-Prophet_and_King_David_%28Orthodox_Christian_icon%29.png',
   s435:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/LonginusFyodorZubov.jpg/330px-LonginusFyodorZubov.jpg',
@@ -3244,7 +3248,7 @@ const SAINT_ICONS = {
   s346:'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Ikona_Epifaniy.jpg/330px-Ikona_Epifaniy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
   s350:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Fresco_of_Pope_Innocent_I_-_Basilica_of_Saint_Paul_Outside_the_Walls_%28Before_1823%29.png/330px-Fresco_of_Pope_Innocent_I_-_Basilica_of_Saint_Paul_Outside_the_Walls_%28Before_1823%29.png?utm_source=uk.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
   s402:'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Theodosius_of_the_Caves_from_Pecherskaya_%28Svenskaya%29_icon.jpg/330px-Theodosius_of_the_Caves_from_Pecherskaya_%28Svenskaya%29_icon.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
-  s406:'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%A1%D0%B2._%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%A1%D0%BE%D0%BB%D1%83%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_-_Google_Art_Project.jpg/330px-%D0%A1%D0%B2._%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%A1%D0%BE%D0%BB%D1%83%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_-_Google_Art_Project.jpg?utm_source=ru.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
+  s406:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5%2C_%D0%9C%D0%B8%D1%80%D1%98%D0%B0%D0%BD%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5%2C_%D0%9C%D0%B8%D1%80%D1%98%D0%B0%D0%BD%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B.jpg',
   s445:'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/St_Procopius_Icon_Sinai_13th_century.jpg/330px-St_Procopius_Icon_Sinai_13th_century.jpg?utm_source=el.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
   s446:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Haralambos.jpg/330px-Haralambos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail',
   s447:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Docheiariou_Monastery%2C_Saint_Mamas_Fresco%2C_16th_century.jpg/330px-Docheiariou_Monastery%2C_Saint_Mamas_Fresco%2C_16th_century.jpg?utm_source=el.wikipedia.org&utm_campaign=api&utm_content=thumbnail',
@@ -3270,9 +3274,12 @@ const SAINT_ICONS = {
 };
 const ICON_FAILED = new Set();   // icons that would not load fall back to the Wikipedia picture
 function saintIcon(id){
-  const url = SAINT_ICONS[id], parts = url.split('/');
-  const file = url.includes('/thumb/') ? parts[parts.length - 2] : parts[parts.length - 1];
-  return { src:url, page:'https://commons.wikimedia.org/wiki/File:' + file, icon:true };
+  return { src:SAINT_ICONS[id], page:commonsPage(SAINT_ICONS[id]), icon:true };
+}
+// The page that names a picture's maker and license
+function commonsPage(url){
+  const parts = url.split('/');
+  return 'https://commons.wikimedia.org/wiki/File:' + parts[parts.length - (url.includes('/thumb/') ? 2 : 1)];
 }
 
 // Resolves to the picture, null if there is none, or undefined if the lookup hasn't succeeded yet
@@ -5201,7 +5208,7 @@ async function renderCredits(){
       <div class="forum-form-actions"><button class="btn quiet" data-route="community">Visit the Community</button></div>`)}
     ${section('bible', 'var(--wine)', 'Scripture and the Catechism', `<p>Scripture quotations are from the Revised Standard Version of the Bible: Catholic Edition, copyright © 1965, 1966 the Division of Christian Education of the National Council of the Churches of Christ in the United States of America. Used by permission. All rights reserved.</p>
       <p>The Bible on the site is the Douay-Rheims, with Bishop Challoner’s notes, which is in the public domain. The Catechism of the Catholic Church is © Libreria Editrice Vaticana.</p>`)}
-    ${section('saint', 'var(--gold)', 'Images and recordings', '<p>Pictures of the saints, icons, and books, and the hymn recordings, come from Wikipedia and Wikimedia Commons. Each one is credited on the site with its author and license.</p>')}
+    ${section('saint', 'var(--gold)', 'Images and recordings', '<p>Pictures of the saints, icons, and books, and the hymn recordings, come from Wikipedia and Wikimedia Commons. Each one is credited on the site with its author and license.</p><p>The newer icons were painted by the Eleon icon workshop, the painters of the Jefimija Days and Zavičajci collections in Serbia, the Silesian School of Iconography, and others, who share them under Creative Commons licenses (CC BY and CC BY-SA): ' + Object.values(PAGE_ICONS).map(([img, cap]) => `<a href="${escapeHtml(commonsPage(img))}" target="_blank" rel="noopener">${escapeHtml(cap)}</a>`).join(', ') + '.</p>')}
     ${section('globe', 'var(--green)', 'Languages', '<p>Sanctify is translated by hand into Spanish, Polish, French, Portuguese, Italian, German, Russian, and Ukrainian, with the common prayers in the words Catholics pray in each language.</p>')}
     ${section('book', 'var(--purple)', 'Type', '<p>The headings are set in Cormorant Garamond and the text in Source Serif 4, both from Google Fonts under the SIL Open Font License.</p>')}
     <p class="credits-amdg"><em>Ad maiorem Dei gloriam.</em></p>
@@ -12147,37 +12154,48 @@ function bindYearStrip(root, y){
    with the Ascension, the church with the Entry into Jerusalem, the glossary with Christ's open Gospel at Cefalù, and
    the quiz with the Transfiguration. Each page's own drawing is wrapped so the header comes back whenever it redraws. */
 // The picture at the top of a page: a famous icon (its key), or a saint tied to what the page is for ([id, why])
-const PAGE_PICS = {   // saints chosen for pages who have no icon in SAINT_ICONS: the picture their own page shows
-  s4:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/St-thomas-aquinasFXD.jpg/330px-St-thomas-aquinasFXD.jpg',
-  s5:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg/330px-Santa_Teresa_de_Jes%C3%BAs_%28Museo_del_Prado%29.jpg',
-  s96:'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Isidor_von_Sevilla.jpeg/330px-Isidor_von_Sevilla.jpeg',
-  s98:'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/E-codices_bke-0047_001v_medium_%28cropped%29.jpg/330px-E-codices_bke-0047_001v_medium_%28cropped%29.jpg',
-  s738:'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg/330px-%D0%93%D1%80%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D0%B9_%D0%9F%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_14%D0%B2.jpg'
+// New icons for pages and feasts, painted in our own time and released by their makers: the picture and its caption
+const PAGE_ICONS = {
+  vladimir:['https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%2810581361166%29.jpg/500px-%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%2810581361166%29.jpg', 'Our Lady of Vladimir'],
+  pantocrator:['https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/%D0%A1%D0%BF%D0%B0%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%2818441793360%29.jpg/500px-%D0%A1%D0%BF%D0%B0%D1%81_%D0%92%D1%81%D0%B5%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5%D0%BB%D1%8C_%2818441793360%29.jpg', 'Christ the Almighty'],
+  trinity:['https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/%D0%A1%D0%B2%D1%8F%D1%82%D0%B0%D1%8F_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_%2810587814903%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D0%B0%D1%8F_%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_%2810587814903%29.jpg', 'The Holy Trinity'],
+  annunciation:['https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg', 'The Annunciation'],
+  presentation:['https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%B8%D0%BC%D0%B5%D0%BE%D0%BD_%D0%91%D0%BE%D0%B3%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%86%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9A%D1%80%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg/500px-%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%A1%D0%B8%D0%BC%D0%B5%D0%BE%D0%BD_%D0%91%D0%BE%D0%B3%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B0%D1%86%2C_%D0%94%D1%83%D1%88%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9A%D1%80%D1%83%D0%BF%D0%BD%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B.jpg', 'St. Simeon with the Child Jesus'],
+  transfiguration:['https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%2818443317189%29.jpg/500px-%D0%9F%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%2818443317189%29.jpg', 'The Transfiguration'],
+  dormition:['https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D0%B8%D0%B5_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%2812859957803%29.jpg/500px-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D0%B8%D0%B5_%D0%91%D0%BE%D0%B6%D0%B8%D0%B5%D0%B9_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8_%2812859957803%29.jpg', 'The Dormition of the Mother of God'],
+  thomas:['https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%D0%A3%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A4%D0%BE%D0%BC%D1%8B_%2812860298264%29.jpg/500px-%D0%A3%D0%B2%D0%B5%D1%80%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A4%D0%BE%D0%BC%D1%8B_%2812860298264%29.jpg', 'St. Thomas and the risen Christ'],
+  anastasis:['https://upload.wikimedia.org/wikipedia/commons/4/46/%D0%A4%D1%80%D0%B0%D0%B3%D0%BC%D0%B5%D0%BD%D1%82_%2810587682466%29.jpg', 'The Resurrection'],
+  edessa:['https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D0%B9_%D1%83%D0%B1%D1%80%D1%83%D1%81_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg/500px-%D0%A1%D0%B2%D1%8F%D1%82%D1%8B%D0%B9_%D1%83%D0%B1%D1%80%D1%83%D1%81_%28%D0%B8%D0%BA%D0%BE%D0%BD%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D0%B0%D1%8F_%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%95%D0%BB%D0%B5%D0%BE%D0%BD%29.jpg', 'The Image of Christ Not Made by Hands'],
+  crucifixion:['https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D0%A0%D0%B0%D1%81%D0%BF%D0%B5%D1%9B%D0%B5_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0_%D0%98%D1%81%D1%83%D1%81%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0%2C_%D0%88%D0%B0%D0%B4%D1%80%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9C%D0%B8%D1%88%D0%B8%D1%9B.jpg/500px-%D0%A0%D0%B0%D1%81%D0%BF%D0%B5%D1%9B%D0%B5_%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B0_%D0%98%D1%81%D1%83%D1%81%D0%B0_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%B0%2C_%D0%88%D0%B0%D0%B4%D1%80%D0%B0%D0%BD%D0%BA%D0%B0_%D0%9C%D0%B8%D1%88%D0%B8%D1%9B.jpg', 'The Crucifixion']
 };
-const PRAY_ART = () => isEastern() ? ['s738', 'teacher of the Jesus Prayer'] : ['s5', 'Doctor of the Church and teacher of prayer'];
 const LEARN_ART = () => ({
-  theology:['s87', 'called the Theologian'],
-  mass:isEastern() ? ['s88', 'whose Divine Liturgy is prayed each Sunday'] : 'lastsupper',
-  vocations:['s11', 'patron of the universal Church, of families, and of workers'],
-  lists:['s430', 'who received the Ten Commandments'],
+  theology:'transfiguration',
+  mass:'trinity',
+  vocations:'annunciation',
+  lists:'edessa',
   church:['s68', 'patron of architects and builders'],
-  glossary:['s96', 'who explained the words of his age in his Etymologies'],
-  quiz:['s4', 'whose Summa is written as questions and answers']
+  glossary:['s786', 'with his scroll'],
+  quiz:'thomas'
 });
 function pageArt(spec){
   if(!spec) return null;
+  if(PAGE_ICONS[spec]){
+    const [img, cap] = PAGE_ICONS[spec];
+    return { img, cap, label:cap + '. See who painted this icon', page:commonsPage(img) };
+  }
   if(typeof spec === 'string'){
     const a = FAMOUS_ICONS.find(x => x.key === spec);
     return a && FAMOUS_IMG[spec] ? { img:FAMOUS_IMG[spec].img, cap:a.title, label:'About the icon: ' + a.title, icon:spec } : null;
   }
-  const [id, why] = spec, s = library.find(x => x.id === id), img = SAINT_ICONS[id] || PAGE_PICS[id];
+  const [id, why] = spec, s = library.find(x => x.id === id), img = SAINT_ICONS[id];
   return s && img ? { img, cap:`${s.title}, ${why}`, label:`${s.title}, ${why}. Open their page`, saint:id } : null;
 }
-const pageArtButton = (art, cls, prio = '') => `<button class="hub-art${cls}" style="--d:2" ${art.icon ? `data-icon="${art.icon}"` : `data-saint="${art.saint}"`} aria-label="${escapeHtml(art.label)}">
+const pageArtData = art => art.page ? `data-page="${escapeHtml(art.page)}"` : art.icon ? `data-icon="${art.icon}"` : `data-saint="${art.saint}"`;
+const pageArtButton = (art, cls, prio = '') => `<button class="hub-art${cls}" style="--d:2" ${pageArtData(art)} aria-label="${escapeHtml(art.label)}">
       <span class="hub-art-frame"><img src="${escapeHtml(art.img)}" alt="" decoding="async"${prio}></span>
       <span class="hub-art-cap">${escapeHtml(art.cap)}</span>
     </button>`;
-function openPageArt(el){ if(el.dataset.saint) openReadModal(el.dataset.saint); else { famousOpen = el.dataset.icon; navigate('history/icons'); } }
+function openPageArt(el){ if(el.dataset.page) window.open(el.dataset.page, '_blank', 'noopener'); else if(el.dataset.saint) openReadModal(el.dataset.saint); else { famousOpen = el.dataset.icon; navigate('history/icons'); } }
 let learnHeroShown = '';
 function addLearnHero(){
   const art = pageArt(LEARN_ART()[activeCategory]);
@@ -12865,8 +12883,8 @@ const HUBS = {
 
 // The picture that opens each section page: a teacher of prayer for Pray, the patron of librarians for the Library, the patron
 // of students for Learn, the Ladder of Divine Ascent for the saints, and the historian Bede for History
-const HUB_ART = () => ({ pray:PRAY_ART(), library:['s80', 'patron of librarians'], learn:['s165', 'patron of students and scholars'],
-  saints:'ladder', history:['s98', 'who wrote the history of the English Church'] });
+const HUB_ART = () => ({ pray:'vladimir', library:['s72', 'who wrote a Gospel and the Acts of the Apostles'], learn:'pantocrator',
+  saints:['s10', 'the first witness of the Resurrection'], history:['s82', 'who found the True Cross'] });
 function renderHub(key){
   entryListEl.innerHTML = '';
   const hub = HUBS[key];
@@ -13015,10 +13033,10 @@ function homePicture(route, spec, title, sub, w, h){
   </a>`;
 }
 // The icon for a feast that is not a saint's
-const FEAST_ICONS = [[/after (Epiphany|Pentecost)/, 'pantocrator'], [/Guadalupe/, 'guadalupe'], [/Perpetual Help/, 'perpetual'], [/Divine Mercy/, 'mercy'], [/Protection/, 'pokrov'], [/Holy Image|Holy Face/, 'edessa'], [/Annunciation/, 'ustyug'],
+const FEAST_ICONS = [[/after (Epiphany|Pentecost)/, 'pantocrator'], [/Guadalupe/, 'guadalupe'], [/Perpetual Help/, 'perpetual'], [/Divine Mercy/, 'mercy'], [/Protection/, 'pokrov'], [/Holy Image|Holy Face/, 'edessa'], [/Annunciation/, 'annunciation'], [/Presentation of the Lord|Purification|Encounter of Our Lord/, 'presentation'],
   [/Assumption|Dormition/, 'dormition'], [/Transfiguration/, 'transfiguration'], [/Palm Sunday|Jerusalem/, 'entry'], [/Holy Thursday|Corpus Christi/, 'lastsupper'], [/Good Friday|Holy Friday|Passion|Precious Blood|Cross|Sacred Heart/, 'crucifixion'],
   [/Easter|Pascha|Holy Saturday|All Souls/, 'anastasis'], [/Ascension/, 'ascension'], [/Trinity|Pentecost/, 'trinity'], [/Baptism of (the|Our) Lord|Theophany/, 'baptism'], [/Christmas|Nativity of (the|Our) Lord|Epiphany|Holy Family/, 'nativity'],
-  [/Lazarus/, 'lazarus'], [/Orthodoxy/, 'triumph'], [/Archangel|Angels/, 'michael'], [/Peter/, 'peter'], [/Baptist|Forerunner/, 'johndesert'], [/Mary|Our Lady|Theotokos|Mother of God|Virgin/, 'vladimir'], [/./, 'pantocrator']];
+  [/Lazarus/, 'lazarus'], [/Orthodoxy/, 'triumph'], [/Archangel|Angels/, ['s40', 'the Archangel']], [/Peter/, 'peter'], [/Baptist|Forerunner/, ['s63', 'the Forerunner']], [/Mary|Our Lady|Theotokos|Mother of God|Virgin/, 'vladimir'], [/./, 'pantocrator']];
 
 // The day's saint: of the feast, or one chosen for the day
 function saintOfTheDay(d){
@@ -13059,16 +13077,16 @@ function renderHome(){
       </div>
       ${saintIsDay
         ? `<article class="gw-saint" data-open="${saint.id}" aria-hidden="true"><div class="saint-portrait">${portraitPlaceholder(saint.title)}</div></article>`
-        : `<button class="gw-saint" type="button"><span class="saint-portrait loaded"><img src="${escapeHtml(dayIcon.img)}" alt="" decoding="async"></span><span class="gw-caption">${escapeHtml(dayIcon.cap)}</span></button>`}
+        : `<button class="gw-saint" type="button" ${pageArtData(dayIcon)}><span class="saint-portrait loaded"><img src="${escapeHtml(dayIcon.img)}" alt="" decoding="async"></span><span class="gw-caption">${escapeHtml(dayIcon.cap)}</span></button>`}
       <div class="hx-cross">${heroSeal()}</div>
     </section>
     ${releaseBannerHtml()}
 
     <div id="homeNews"></div>
     <section class="gw-hang" aria-label="Start here">
-      ${homePicture('pray', PRAY_ART(), 'Pray', isEastern() ? 'The Jesus Prayer, the Akathist, and prayers for every day' : 'The Rosary, prayers on illustrated cards, and the Stations of the Cross', 152, 216)}
-      ${homePicture('library/bible', ['s21', 'who translated the Bible'], 'Read the Bible', 'All 73 books, chapter by chapter, with reading plans', 188, 256)}
-      ${homePicture('saints', 'ladder', 'Meet the saints', `${byCat('saint').length} lives, with their prayers and their own words`, 164, 224)}
+      ${homePicture('pray', 'vladimir', 'Pray', isEastern() ? 'The Jesus Prayer, the Akathist, and prayers for every day' : 'The Rosary, prayers on illustrated cards, and the Stations of the Cross', 152, 216)}
+      ${homePicture('library/bible', HUB_ART().library, 'Read the Bible', 'All 73 books, chapter by chapter, with reading plans', 188, 256)}
+      ${homePicture('saints', HUB_ART().saints, 'Meet the saints', `${byCat('saint').length} lives, with their prayers and their own words`, 164, 224)}
       ${homePicture('community', 'trinity', 'Pray together', 'Prayer requests and questions in the Community', 206, 252)}
       ${homePicture('learn', HUB_ART().learn, 'Learn the faith', `${byCat('theology').length} teachings, ${isEastern() ? 'the Divine Liturgy' : 'the Mass'} explained, and a glossary`, 150, 200)}
       ${homePicture('history', HUB_ART().history, 'Church history', 'Two thousand years, every pope, and the great icons', 168, 240)}
@@ -13116,7 +13134,7 @@ function renderHome(){
   wireReleaseBanner(wrap);
   const picture = wrap.querySelector('.gw-saint .saint-portrait');
   if(saintIsDay) fillPortraitFirst(picture, saint);
-  else picture.parentElement.addEventListener('click', () => { famousOpen = dayIcon.icon; navigate('history/icons'); });
+  else picture.parentElement.addEventListener('click', ev => openPageArt(ev.currentTarget));
   const tour = wrap.querySelector('[data-tour-open]');
   if(tour) tour.addEventListener('click', openTour);
 
