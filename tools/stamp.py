@@ -1,6 +1,7 @@
 """Stamps the addresses of the site's own files in index.html with a fingerprint of their contents
-(app/style.css, app/revamp.css, app/data.js, app/app.js, app/games.js, and the language files), so browsers keep each file until it
-actually changes and always fetch the new one after an update.
+(app/data.js, app/app.js, app/games.js, and the language files), so browsers keep each file until it
+actually changes and always fetch the new one after an update. The stylesheets (app/style.css, then app/revamp.css)
+are written into index.html itself, so a first visit doesn't wait for another answer from the server: edit them in app/.
 
 Run it after changing any of those files:
 
@@ -20,7 +21,11 @@ def digest(*paths):
 
 s = open(INDEX, encoding='utf-8').read()
 stamps = {}
-for name in ('app/style.css', 'app/revamp.css', 'app/data.js', 'app/app.js'):
+css = '\n'.join(open(os.path.join(ROOT, 'app', f), encoding='utf-8').read() for f in ('style.css', 'revamp.css'))
+css = re.sub(r'\n\s+', '\n', re.sub(r'/\*.*?\*/', '', css, flags=re.S)).strip()
+s, n = re.subn(r'(<style id="appCss">).*?(</style>)', lambda m: m[1] + css + m[2], s, flags=re.S)
+assert n == 1, ('styles', n)
+for name in ('app/data.js', 'app/app.js'):
     v = digest(name)
     s, n = re.subn(re.escape(name) + r'(\?v=[0-9a-f]+)?"', f'{name}?v={v}"', s)
     assert n == 1, (name, n)

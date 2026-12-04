@@ -14,7 +14,7 @@ const PRECACHE = [
   'icon-512.png',
   'site.webmanifest'
 ];
-// The stylesheet, library, and code that index.html links, each with a fingerprint of its contents (tools/stamp.py)
+// The library and code that index.html links, each with a fingerprint of its contents (tools/stamp.py)
 const APP_FILES = /(?:app\/[\w.-]+\.(?:js|css)|lang\/\w+\.js)\?v=[0-9a-f]+/g;
 
 const appFiles = page => [...new Set(page.match(APP_FILES) || [])];
@@ -24,8 +24,8 @@ async function refreshPage(){
   const cache = await caches.open(VERSION);
   const res = await fetch('./', { cache:'no-cache' });
   if(!res.ok) return;
-  const page = await res.clone().text(), kept = await cache.match('./');
-  const files = appFiles(page), old = kept ? appFiles(await kept.text()) : files;
+  const page = await res.clone().text(), kept = await cache.match('./'), old = kept ? await kept.text() : page;
+  const files = appFiles(page);
   // the language files in use here, in their new version
   const lang = (/lang\/' \+ ui \+ '(\.js\?v=[0-9a-f]+)/.exec(page) || [])[1];
   if(lang) (await cache.keys()).forEach(r => { const m = /\/(lang\/\w+)\.js/.exec(r.url); if(m && !files.includes(m[1] + lang)) files.push(m[1] + lang); });
@@ -33,7 +33,7 @@ async function refreshPage(){
   await cache.put('./', res);
   const now = files.map(f => new URL(f, location));
   await Promise.all((await cache.keys()).filter(r => now.some(u => sameFile(u, new URL(r.url)))).map(r => cache.delete(r)));
-  if(files.some(f => f.startsWith('app/') && !old.includes(f))) (await self.clients.matchAll()).forEach(c => c.postMessage('updated'));
+  if(page !== old) (await self.clients.matchAll()).forEach(c => c.postMessage('updated'));
 }
 
 self.addEventListener('install', event => {

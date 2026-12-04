@@ -44,7 +44,7 @@ Sanctify is translated by hand into Spanish, Polish, French, Portuguese, Italian
 ## How it’s built
 
 - `index.html`: the page itself, a single-page app with no build step.
-- `app/`: the site's stylesheet (`style.css`), library of prayers, saints, books, and teachings (`data.js`), and code (`app.js`). After changing any of them, or a file in `lang/`, run `python tools/stamp.py` so browsers fetch the new version.
+- `app/`: the site's stylesheets (`style.css` and `revamp.css`), library of prayers, saints, books, and teachings (`data.js`), and code (`app.js`). After changing any of them, or a file in `lang/`, run `python tools/stamp.py`, which writes the styles into `index.html` and makes browsers fetch the new version of the rest.
 - `data/`: the hymns, the Akathist, and the Little Office, plus the long texts of saints, books, and history entries (`data/texts/`, kept up to date by `python tools/slim_texts.py`).
 - `lang/`: the hand translations, one file per language.
 - `bible/`, `books/`, `catechism/`: pages for reading the Bible, books, and Catechism.
