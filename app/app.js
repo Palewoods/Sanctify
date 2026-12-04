@@ -13417,7 +13417,7 @@ document.querySelector('.skip-link').addEventListener('click', ev => {
   main.scrollIntoView();
 });
 
-// Any element with data-route navigates there
+// Any element with data-route navigates there. It also closes an open entry, in this same handler: closed in an earlier one, the entry would go back in the history after the new page opens
 document.addEventListener('click', e => {
   const el = e.target.closest('[data-route]');
   if(!el || (el.closest('.theme-menu') && !el.classList.contains('settings-menu-btn'))) return;
@@ -13519,7 +13519,6 @@ function openReadModal(id, fetched){
   const quotesEl = e.category === 'saint' ? saintQuotesBlock(e) : null;
   if(quotesEl){
     (document.getElementById('readIntercession') || bodyEl).insertAdjacentElement('afterend', quotesEl);
-    quotesEl.querySelector('[data-route]').addEventListener('click', () => readOverlay.classList.remove('open'));
   }
   if(e.notable){
     const notableEl = document.createElement('div');
@@ -13562,7 +13561,6 @@ function openReadModal(id, fetched){
   if(e.sources) bodyEl.insertAdjacentHTML('beforeend', `<p class="read-sources"><strong>Sources</strong> ${e.sources.map(([name, url]) => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(name)}</a>`).join(' ')}</p>`);
   if(e.category === 'book' && BOOK_TEXTS[e.id]){
     linkBox.innerHTML = `<button class="btn" data-route="library/books/${BOOK_TEXTS[e.id][0]}">Read it here</button>` + (e.link ? ` <a href="${escapeHtml(e.link)}" target="_blank" rel="noopener">Source ↗</a>` : '');
-    linkBox.querySelector('button').addEventListener('click', () => readOverlay.classList.remove('open'));
   }
   if(e.id === 'b55'){
     linkBox.innerHTML = `<button class="btn" data-route="library/catechism">Open the Catechism here</button> <a href="${escapeHtml(e.link)}" target="_blank" rel="noopener">vatican.va ↗</a>`;
@@ -13570,7 +13568,6 @@ function openReadModal(id, fetched){
   const bibleBook = e.category === 'bible' && BIBLE_BOOKS.find(x => x[1] === e.id);
   if(bibleBook){
     linkBox.innerHTML = `<button class="btn" data-route="library/bible/${bibleBook[0]}/1">Read ${escapeHtml(e.title)} here</button>`;
-    linkBox.querySelector('button').addEventListener('click', () => readOverlay.classList.remove('open'));
   }
   if(card){
     linkBox.innerHTML = `<button class="btn quiet" id="printCardBtn">Print this card</button>`;
