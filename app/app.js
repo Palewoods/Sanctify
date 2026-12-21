@@ -3728,7 +3728,7 @@ function applyTheme(key, save){
   if(save) setSeasonFavicon();   // at start-up the edition sets it once everything has loaded
 }
 
-// Gold shine: an optional metallic sheen on titles and cards, only on themes with gold in them
+// Gold titles: optional, only on themes with gold in them
 function glowWanted(){ try{ return localStorage.getItem('sanctify.glow') === '1'; }catch(e){ return false; } }
 function applyGlow(){
   const on = glowWanted();
@@ -3783,7 +3783,7 @@ function buildThemeMenu(){
   const more = THEME_GROUPS.map(([name, keys]) => [name, keys.filter(k => !FEATURED_THEMES.includes(k))]).filter(([, keys]) => keys.length);
   const moreCount = more.reduce((n, [, keys]) => n + keys.length, 0);
   const mine = customThemes();
-  themeMenu.innerHTML = `<div class="shine-row"><span class="shine-row-text"><span class="shine-row-name">✦ Gold shine</span><span class="shine-row-note">A soft gold sheen on titles and cards</span></span><button type="button" class="shine-switch" id="shineSwitch" role="switch" aria-checked="false" aria-label="Gold shine"></button></div>`
+  themeMenu.innerHTML = `<div class="shine-row"><span class="shine-row-text"><span class="shine-row-name">Gold titles</span><span class="shine-row-note">Titles in gold</span></span><button type="button" class="shine-switch" id="shineSwitch" role="switch" aria-checked="false" aria-label="Gold titles"></button></div>`
     + `<div class="shine-row"><span class="shine-row-text"><span class="shine-row-name">Background glow</span><span class="shine-row-note">Soft light behind pages and banners</span></span><button type="button" class="shine-switch" id="glowSwitch" role="switch" aria-checked="false" aria-label="Background glow"></button></div>`
     + `<div class="theme-menu-label theme-menu-sep">Themes</div>`
     + FEATURED_THEMES.map(k => THEMES.find(t => t.key === k)).filter(Boolean).map(themeOption).join('')
@@ -5985,7 +5985,7 @@ async function renderMemberProfile(){
   const roles = profileRoles(p);
   sectionTitleEl.textContent = p.username;
   sectionDescEl.textContent = 'Member since ' + new Date(p.createdAt).toLocaleDateString(undefined, { month:'long', year:'numeric' });
-  document.title = p.username + ' — Sanctify';
+  document.title = p.username + ' | Sanctify';
   // Laid out like a Discord profile: a banner, the picture over its edge, the badges beside it,
   // and the description and badges on their own tabs
   const tabs = [['about', 'About', ''], ['badges', 'Badges', badgeCount], ['posts', 'Posts', p.posts], ['replies', 'Replies', p.replies],
@@ -6206,7 +6206,7 @@ async function renderWikiPage(){
   }
   sectionTitleEl.textContent = page.title;
   sectionDescEl.textContent = 'Community Wiki · written by Sanctify members';
-  document.title = page.title + ' — Sanctify Wiki';
+  document.title = page.title + ' | Sanctify Wiki';
   const canEdit = u && (!page.locked || u.admin);
   entryListEl.innerHTML = `
     <article class="wiki-page">
@@ -6558,7 +6558,7 @@ async function renderThread(){
   const u = Community.user;
   sectionTitleEl.textContent = post.title;
   sectionDescEl.innerHTML = `${forumTag(post.category)} <span>Posted by <strong>${authorHtml(post.author)}</strong> · ${escapeHtml(timeAgo(post.createdAt))}</span>`;
-  document.title = post.title + ' — Sanctify';
+  document.title = post.title + ' | Sanctify';
   const prayLabel = p => `${p.prayed ? 'Praying' : 'I’m praying for this'} · ${p.prayers}`;
 
   const wrap = document.createElement('div');
@@ -6825,7 +6825,7 @@ function renderAuthForms(){
   sectionDescEl.textContent = signup
     ? 'A free account lets you post and reply in the Community. No email address is needed.'
     : 'Welcome back! Sign in to post and reply in the Community.';
-  document.title = (signup ? 'Create an Account' : 'Sign In') + ' — Sanctify';
+  document.title = (signup ? 'Create an Account' : 'Sign In') + ' | Sanctify';
   entryListEl.innerHTML = `${accountTabsHtml('account')}
     <div class="account-card">
       <div class="account-tabs" role="tablist" aria-label="Account">
@@ -6926,7 +6926,7 @@ function renderAuthForms(){
 function renderResetForm(){
   sectionTitleEl.textContent = 'Forgot Your Password?';
   sectionDescEl.textContent = 'Sanctify doesn’t keep email addresses, so a site administrator gives you a one-time reset code instead.';
-  document.title = 'Forgot Your Password? — Sanctify';
+  document.title = 'Forgot Your Password? | Sanctify';
   entryListEl.innerHTML = `${accountTabsHtml('account')}
     <div class="account-card">
       <ol class="reset-steps">
@@ -7009,7 +7009,7 @@ function renderProfile(){
   const u = Community.user;
   sectionTitleEl.textContent = u.username;
   sectionDescEl.textContent = 'Member since ' + new Date(u.createdAt).toLocaleDateString(undefined, { month:'long', year:'numeric' }) + (u.admin ? ' · Moderator' : '');
-  document.title = u.username + ' — Sanctify';
+  document.title = u.username + ' | Sanctify';
   entryListEl.innerHTML = `${accountTabsHtml('account')}
     <div class="account-page">
       ${u.muted ? `<p class="forum-locked">${escapeHtml(postingBlock(u))}</p>` : ''}
@@ -8198,7 +8198,7 @@ const MASS_PARTS = [
       why:'The small crosses ask that Christ’s word be in our minds, on our lips, and in our hearts.' },
     { name:'Homily', posture:'sit',
       what:'The priest or deacon explains the readings and applies them to our lives today.',
-      why:'The word of God is meant to be understood and lived, not only heard.' },
+      why:'The word of God is meant to be understood and lived as well as heard.' },
     { name:'Profession of Faith', posture:'stand', when:'Sundays and solemnities',
       what:'We pray the Nicene Creed (or sometimes the Apostles’ Creed). All bow at the words “and by the Holy Spirit was incarnate of the Virgin Mary, and became man.”',
       why:'Having heard God’s word, we answer with the faith of the whole Church, summarized at the Councils of Nicaea and Constantinople.' },
@@ -9153,7 +9153,7 @@ function renderBibleReader(){
     ? `In the Douay-Rheims, which follows the numbering of the Latin Vulgate, this is ${vulgatePsalm(n)}.`
     : book[3] !== book[2] ? `Called ${book[3]} in the Douay-Rheims Bible.` : 'The Douay-Rheims Bible.';
   crumbs.insertAdjacentHTML('beforeend', `<span aria-hidden="true">›</span><button data-route="library/bible/${book[0]}">${escapeHtml(book[2])}</button>`);
-  document.title = `${bibleChapterName(book, n)} — Sanctify`;
+  document.title = `${bibleChapterName(book, n)} | Sanctify`;
   store.set('bible.last', { slug:book[0], chapter:n });
   markRead('read.bible', book[0] + '/' + n);
 
@@ -9281,7 +9281,7 @@ function renderBibleBook(book, entry){
   const nextUp = got && got < book[4] ? Array.from({ length:book[4] }, (_, i) => i + 1).find(i => !isRead(i)) : 0;
   sectionTitleEl.textContent = book[2];
   sectionDescEl.textContent = book[3] !== book[2] ? `Called ${book[3]} in the Douay-Rheims Bible.` : (entry ? entry.author.replace(/,\s*/, ' · ') : '');
-  document.title = `${book[2]} — Sanctify`;
+  document.title = `${book[2]} | Sanctify`;
   entryListEl.innerHTML = `
     <div class="bb">
       ${entry ? `<p class="bb-intro">${escapeHtml(entry.content)}</p>` : ''}
@@ -9469,7 +9469,7 @@ function renderBookReader(){
   bookSection(book.slug, n).then(sec => {
     if(!still()) return;
     root.querySelector('.bk-title').textContent = sec.title;
-    document.title = `${sec.title} — ${entry.title} — Sanctify`;
+    document.title = `${sec.title} | ${entry.title} | Sanctify`;
     root.querySelector('.bk-text').innerHTML = bookBlocksHtml(sec.blocks);
   }).catch(() => {
     root.querySelector('.bk-text').innerHTML = `<p class="br-loading">This section could not be loaded. Check your connection and <button class="text-link" data-route="library/books/${book.slug}/${n}">try again</button>.</p>`;
@@ -9479,7 +9479,7 @@ function renderBookReader(){
 function renderBookContents(book, entry){
   sectionTitleEl.textContent = entry.title;
   sectionDescEl.textContent = entry.author || '';
-  document.title = `${entry.title} — Sanctify`;
+  document.title = `${entry.title} | Sanctify`;
   const at = store.get('book.at.' + book.slug, 0);
   entryListEl.innerHTML = `
     <div class="bb">
@@ -9598,7 +9598,7 @@ const CCC_SHELVES = [
 
 function renderCatechism(){
   const ref = cccRef;
-  document.title = ref ? `Catechism ${cccLabel(ref)} — Sanctify` : 'The Catechism — Sanctify';
+  document.title = ref ? `Catechism ${cccLabel(ref)} | Sanctify` : 'The Catechism | Sanctify';
   const shelves = isEastern() ? [CCC_SHELVES[1], CCC_SHELVES[0], CCC_SHELVES[2]] : CCC_SHELVES;
   entryListEl.innerHTML = `
     <section class="bible-top ccc-top">
@@ -9991,7 +9991,7 @@ function quoteOfDay(offset){
   const base = QUOTES.indexOf(dailyPick(QUOTES, 101, startOfToday()));
   return QUOTES[(base + (offset || 0)) % QUOTES.length];
 }
-function quoteText(q){ return `“${q.text}” — ${q.saint}${q.source ? ` (${q.source})` : ''}`; }
+function quoteText(q){ return `“${q.text}”\n${q.saint}${q.source ? ` (${q.source})` : ''}`; }
 async function shareQuote(q){
   if(navigator.share){
     try{ await navigator.share({ text:quoteText(q) }); return; }catch(err){ if(err && err.name === 'AbortError') return; }
@@ -11549,7 +11549,7 @@ FAMOUS_ICONS.push(
     text:'This small painted panel came from the monastery of Bawit in Upper Egypt and is one of the oldest Coptic icons. Christ stands beside Menas, abbot of the monastery, with His arm resting on the abbot’s shoulder.\n\nIt is often called the Icon of Friendship, and the Taizé community has made it known around the world: Christ walks beside us as a companion on the way.',
     look:['Christ’s arm around the abbot’s shoulder.','The large, wide-open eyes typical of Coptic painting.','Menas blessing, and Christ holding the jeweled Gospel.'] },
   { key:'mercy', kind:'christ', title:'The Divine Mercy (Vilnius)', date:'1934', place:'Divine Mercy Sanctuary, Vilnius, Lithuania', medium:'Oil on canvas',
-    text:'In 1931 St. Faustina Kowalska saw Jesus in a white garment, with a pale ray and a red ray streaming from His heart, and was asked to have the vision painted with the words “Jesus, I trust in You.” Under the direction of her confessor, Bl. Michael Sopoćko, the painter Eugeniusz Kazimirowski made this first image in Vilnius in 1934.\n\nJesus explained to her that the pale ray stands for the water that makes souls righteous, and the red ray for the blood that is the life of souls. It is not an icon in the Byzantine sense, but it has become one of the most beloved images of Christ in the Catholic world.',
+    text:'In 1931 St. Faustina Kowalska saw Jesus in a white garment, with a pale ray and a red ray streaming from His heart, and was asked to have the vision painted with the words “Jesus, I trust in You.” Under the direction of her confessor, Bl. Michael Sopoćko, the painter Eugeniusz Kazimirowski made this first image in Vilnius in 1934.\n\nJesus explained to her that the pale ray stands for the water that makes souls righteous, and the red ray for the blood that is the life of souls. Though it stands outside the Byzantine tradition of icons, it has become one of the most beloved images of Christ in the Catholic world.',
     look:['The two rays, pale and red, flowing from His heart.','His right hand raised in blessing as He walks toward us.','His gaze, lowered toward the one who prays.'] },
   { key:'guadalupe', kind:'mary', title:'Our Lady of Guadalupe', date:'1531', place:'Basilica of Our Lady of Guadalupe, Mexico City', medium:'Image on a cloak (tilma) of agave fiber',
     text:'In December 1531 the Virgin Mary appeared to St. Juan Diego on the hill of Tepeyac, near Mexico City. When he opened his cloak before the bishop, the roses he had gathered at her word fell out, and this image was found on the cloth.\n\nShe appears as a young woman of the land, clothed with the sun and standing on the moon, like the woman of the Book of Revelation. Great numbers of the native peoples were baptized in the years that followed, and her basilica is now one of the most visited shrines in the world.',
@@ -11612,7 +11612,7 @@ FAMOUS_ICONS.push(
     text:'Eastern icons often give St. John the Baptist wings, as the messenger, or angel, foretold by the prophet Malachi: “Behold, I send my messenger to prepare the way before me.” He wears a garment of camel’s hair and holds a scroll calling the world to repentance.\n\nSuch icons often show his own head in a dish at his feet, and an axe laid at the root of a tree, from his preaching that every tree that does not bear good fruit will be cut down.',
     look:['The great wings of the messenger.','The scroll with his call to repent.','The wild, rocky desert where he lived.'] },
   { key:'borisgleb', kind:'saints', title:'Sts. Boris and Gleb', date:'mid-14th century', place:'Russia', medium:'Tempera on wood',
-    text:'Boris and Gleb, sons of St. Vladimir the Great, were murdered in 1015 by their brother Sviatopolk in a struggle for the throne of Kyiv. They refused to fight back, following Christ who did not resist those who killed Him, and they were the first saints canonized by the Church of Rus.\n\nThey are honored as passion-bearers: not martyrs for refusing to deny the faith, but Christians who met an unjust death with meekness.',
+    text:'Boris and Gleb, sons of St. Vladimir the Great, were murdered in 1015 by their brother Sviatopolk in a struggle for the throne of Kyiv. They refused to fight back, following Christ who did not resist those who killed Him, and they were the first saints canonized by the Church of Rus.\n\nThey are honored as passion-bearers, the title for Christians who met an unjust death with meekness, as distinct from martyrs killed for refusing to deny the faith.',
     look:['The princely robes and fur-trimmed caps.','The swords they hold but never used.','The two brothers side by side, almost alike.'] },
   { key:'demetrios', kind:'saints', title:'St. Demetrios with the Founders of His Church', date:'7th century', place:'Basilica of St. Demetrios, Thessaloniki', medium:'Mosaic',
     text:'St. Demetrios, a martyr of the early fourth century, is the patron of Thessaloniki. In this mosaic in his great basilica he stands between a bishop and a governor of the city, who rebuilt the church after a fire in the seventh century, his arms around their shoulders like a protector.\n\nThe basilica burned again in the great fire of 1917, but this mosaic survived.',
@@ -11800,7 +11800,7 @@ function renderFamousIcons(){
           <span class="fi-date">${escapeHtml(ic.date)}</span>
         </button>`;
       }).join('')}</div>
-      <p class="fi-note">An icon is not simply a picture of a holy person but, as the Eastern Churches say, a window onto heaven: what Scripture says in words, the icon shows in color. See also <button class="text-link" data-open="t60">Holy Icons</button> in Theology.</p>`;
+      <p class="fi-note">The Eastern Churches call an icon a window onto heaven: what Scripture says in words, the icon shows in color. See also <button class="text-link" data-open="t60">Holy Icons</button> in Theology.</p>`;
     wrap.querySelectorAll('[data-kind]').forEach(b => b.addEventListener('click', () => { famousKind = b.dataset.kind; renderFamousIcons(); }));
     wrap.querySelectorAll('[data-icon]').forEach(b => b.addEventListener('click', () => { famousOpen = b.dataset.icon; renderFamousIcons(); window.scrollTo({ top:0 }); }));
   }
@@ -12373,7 +12373,7 @@ const ORDER_GROUPS = [
     { name:'Cistercians', abbr:'O.Cist.', founded:'1098', founder:'Sts. Robert of Molesme, Alberic, and Stephen Harding', text:'A group of Benedictine monks left Molesme for the wilderness of Cîteaux to live the Rule of St. Benedict more strictly, with manual labor, simplicity, and silence. The arrival of St. Bernard in 1113 made the order spread across Europe, with hundreds of abbeys within a century. Cistercians wear white habits with a black scapular.', saints:'Sts. Bernard of Clairvaux, Stephen Harding, Aelred of Rievaulx, Lutgarde' },
     { name:'Trappists', abbr:'OCSO', founded:'1664 (reform); separate order 1892', founder:'Armand-Jean de Rancé', text:'The Cistercians of the Strict Observance grew from the reform of the abbey of La Trappe in Normandy. Trappists keep a life of silence, manual labor, and long hours of prayer, and many support themselves by making cheese, bread, and beer. Thomas Merton was a Trappist monk of Gethsemani in Kentucky.', saints:'St. Rafael Arnáiz Barón, Bl. Maria Gabriella Sagheddu, the Martyrs of Atlas (Tibhirine)' },
     { name:'Order of St. Basil the Great (Basilians of St. Josaphat)', abbr:'OSBM', founded:'1617 (reorganized)', founder:'Metropolitan Joseph Velamin Rutsky and St. Josaphat Kuntsevych', text:'The monks of the Ukrainian Greek Catholic Church follow the ascetic teaching of St. Basil the Great, the father of Eastern monasticism. After the Union of Brest, their monasteries were united into one order, which became the backbone of Greek Catholic education, publishing, and missions. Many Basilians suffered in Soviet prisons.', saints:'St. Josaphat Kuntsevych, Bls. Severian Baranyk, Yakym Senkivskyi, Vitaliy Bairak, Josaphat Kotsylovsky' },
-    { name:'Studite Monks', abbr:'—', founded:'around 1900 (revived)', founder:'Metropolitan Andrey Sheptytsky', text:'The Ukrainian Studites revive the monastic tradition of St. Theodore the Studite of Constantinople, with its emphasis on common life, liturgy, and work. Metropolitan Andrey Sheptytsky refounded them, and his brother, Bl. Klymentiy Sheptytsky, was their archimandrite.', saints:'Bl. Klymentiy Sheptytsky' },
+    { name:'Studite Monks', founded:'around 1900 (revived)', founder:'Metropolitan Andrey Sheptytsky', text:'The Ukrainian Studites revive the monastic tradition of St. Theodore the Studite of Constantinople, with its emphasis on common life, liturgy, and work. Metropolitan Andrey Sheptytsky refounded them, and his brother, Bl. Klymentiy Sheptytsky, was their archimandrite.', saints:'Bl. Klymentiy Sheptytsky' },
     { name:'Lebanese Maronite Order', abbr:'OLM', founded:'1695', founder:'Three young Maronites of Aleppo', text:'The "Baladite" monks and nuns of Lebanon live a life of prayer, hard work on the land, and service to the Maronite people. Their monasteries have long been centers of faith, learning, and national life in Lebanon.', saints:'Sts. Charbel Makhlouf, Rafqa, Nimatullah Kassab Al-Hardini; Bl. Estephan Nehmé' }
   ]},
   { key:'canons', name:'Canons regular', desc:'Priests who live in community under a rule, usually the Rule of St. Augustine, while serving in churches and parishes.', list:[
@@ -12411,19 +12411,19 @@ const ORDER_GROUPS = [
   ]},
   { key:'military', name:'Military orders', desc:'Knights who took religious vows during the crusades and the Reconquista to protect pilgrims, care for the sick, and defend Christian lands. A few still exist as orders of charity; most were merged, secularized, or suppressed long ago.', list:[
     { name:'Knights Hospitaller (Order of Malta)', abbr:'SMOM', founded:'c. 1070; recognized 1113', founder:'Bl. Gerard', text:'The Order of St. John began as a hospital for pilgrims in Jerusalem and was recognized by Pope Paschal II in 1113. It became a military order that defended the crusader states, then ruled Rhodes (1310–1522) and Malta (1530–1798), where it withstood the Great Siege of 1565. Today the Sovereign Military Order of Malta is a sovereign entity under international law that runs hospitals and relief work in more than one hundred countries. Its emblem is the white eight-pointed cross.', saints:'Bl. Gerard, St. Ubaldesca, St. Hugh of Genoa' },
-    { name:'Knights Templar', abbr:'—', founded:'c. 1119; rule 1129', founder:'Hugues de Payens', text:'The Poor Fellow-Soldiers of Christ and of the Temple of Solomon began by guarding pilgrims on the roads to Jerusalem and received their rule at the Council of Troyes, with the support of St. Bernard. Wearing white mantles with a red cross, they became the most famous fighting order of the crusades and developed an early system of banking. King Philip IV of France had them arrested in 1307, and Pope Clement V suppressed the order in 1312.', saints:'—' },
+    { name:'Knights Templar', founded:'c. 1119; rule 1129', founder:'Hugues de Payens', text:'The Poor Fellow-Soldiers of Christ and of the Temple of Solomon began by guarding pilgrims on the roads to Jerusalem and received their rule at the Council of Troyes, with the support of St. Bernard. Wearing white mantles with a red cross, they became the most famous fighting order of the crusades and developed an early system of banking. King Philip IV of France had them arrested in 1307, and Pope Clement V suppressed the order in 1312.' },
     { name:'Teutonic Order', abbr:'OT', founded:'1190; military order 1198', founder:'German crusaders at the siege of Acre', text:'Founded as a field hospital, the Order of Brothers of the German House of St. Mary in Jerusalem became a military order and later ruled a monastic state in Prussia and the Baltic, until its defeat at Grunwald in 1410 and the secularization of Prussia in 1525. Since 1929 it has been a religious order of priests and sisters, based in Vienna, devoted to pastoral and charitable work. Its emblem is a black cross on white.', saints:'St. Elizabeth of Hungary (patroness)' },
-    { name:'Order of the Holy Sepulchre of Jerusalem', abbr:'OESSH', founded:'medieval origins; reorganized 1847', founder:'Knights dubbed at the tomb of Christ; reorganized by Pope Bl. Pius IX', text:'Pilgrims were knighted at the Holy Sepulchre from the Middle Ages. Pius IX reorganized the order when he restored the Latin Patriarchate of Jerusalem in 1847. Its knights and dames, led by a cardinal Grand Master, support the Church and the Christians of the Holy Land through schools, parishes, and charity. Its emblem is the red Jerusalem cross.', saints:'—' },
+    { name:'Order of the Holy Sepulchre of Jerusalem', abbr:'OESSH', founded:'medieval origins; reorganized 1847', founder:'Knights dubbed at the tomb of Christ; reorganized by Pope Bl. Pius IX', text:'Pilgrims were knighted at the Holy Sepulchre from the Middle Ages. Pius IX reorganized the order when he restored the Latin Patriarchate of Jerusalem in 1847. Its knights and dames, led by a cardinal Grand Master, support the Church and the Christians of the Holy Land through schools, parishes, and charity. Its emblem is the red Jerusalem cross.' },
     { name:'The Spanish Military Orders', abbr:'Calatrava, Santiago, Alcántara, Montesa', founded:'1158–1317', founder:'Spanish knights and monks during the Reconquista', text:'Calatrava, founded in 1158 by the Cistercian abbot St. Raymond of Fitero, was the first. The Order of Santiago, under the patronage of St. James, was approved in 1175; Alcántara followed, and Montesa was founded in 1317 with the property of the suppressed Templars in Aragon. Their knights fought at Las Navas de Tolosa in 1212.', saints:'St. Raymond of Fitero' },
-    { name:'Order of Christ', abbr:'—', founded:'1319', founder:'King Denis of Portugal and Pope John XXII', text:'When the Templars were suppressed, Portugal refounded them as the Order of Christ, inheriting their property. Prince Henry the Navigator was its governor, and the red cross of the order flew on the sails of the Portuguese ships of the age of discovery.', saints:'—' },
-    { name:'Order of Saint Lazarus', abbr:'—', founded:'12th century', founder:'Knights and brothers of the leper hospital of St. Lazarus in Jerusalem', text:'This order grew up around a hospital for lepers outside the walls of Jerusalem. Knights of other orders who caught leprosy joined it, and leper knights fought and died together at the Battle of La Forbie in 1244. In 1572 Pope Gregory XIII united its Italian branch with the Order of St. Maurice in Savoy.', saints:'—' },
-    { name:'Livonian Brothers of the Sword', abbr:'—', founded:'1202', founder:'Bishop Albert of Riga', text:'Founded to defend and spread the faith in Livonia, in today’s Latvia and Estonia, the Sword Brothers conquered much of the region. After a crushing defeat by the Lithuanians at the Battle of Saule in 1236, the survivors were absorbed into the Teutonic Order in 1237 as its Livonian branch.', saints:'—' },
-    { name:'Order of Dobrzyń', abbr:'—', founded:'c. 1216–1228', founder:'Duke Konrad of Masovia and Bishop Christian of Prussia', text:'A small Polish order founded to defend Masovia against raids by the pagan Prussians. It never grew large, and in 1235 most of its knights were merged into the Teutonic Order.', saints:'—' },
-    { name:'Order of Saint Thomas of Acre', abbr:'—', founded:'c. 1191', founder:'English crusaders at the siege of Acre', text:'Named for St. Thomas Becket, this was the only military order of English origin. It began as a community caring for the poor and burying the dead in Acre, took up arms in the 1220s, and later returned to its charitable work in London. It was dissolved by Henry VIII in 1538.', saints:'St. Thomas Becket (patron)' },
-    { name:'Order of Aviz', abbr:'—', founded:'12th century', founder:'Portuguese knights under the Cistercian rule', text:'Portugal’s own military order, which fought in the Reconquista under the Cistercian rule. In 1385 its Master was crowned King John I of Portugal, beginning the House of Aviz, the dynasty of Prince Henry the Navigator.', saints:'—' },
-    { name:'Order of Saint George of Alfama', abbr:'—', founded:'1201', founder:'King Peter II of Aragon', text:'A small Aragonese order founded to defend the coast of Catalonia. In 1400 it was united with the Order of Montesa.', saints:'St. George (patron)' },
-    { name:'Order of Saint Stephen', abbr:'—', founded:'1561', founder:'Cosimo I de’ Medici, Grand Duke of Tuscany', text:'Founded with the approval of Pope Pius IV and based at Pisa, its knights and galleys fought the Ottoman fleets and Barbary corsairs in the Mediterranean, and took part in the victory of Lepanto in 1571.', saints:'Pope St. Stephen I (patron)' },
-    { name:'Order of Saints Maurice and Lazarus', abbr:'—', founded:'1572', founder:'Pope Gregory XIII and Duke Emmanuel Philibert of Savoy', text:'Formed by uniting the Order of St. Maurice with the Italian knights of St. Lazarus, it kept up hospitals and later became the chivalric order of the House of Savoy, the kings of Italy.', saints:'St. Maurice (patron)' }
+    { name:'Order of Christ', founded:'1319', founder:'King Denis of Portugal and Pope John XXII', text:'When the Templars were suppressed, Portugal refounded them as the Order of Christ, inheriting their property. Prince Henry the Navigator was its governor, and the red cross of the order flew on the sails of the Portuguese ships of the age of discovery.' },
+    { name:'Order of Saint Lazarus', founded:'12th century', founder:'Knights and brothers of the leper hospital of St. Lazarus in Jerusalem', text:'This order grew up around a hospital for lepers outside the walls of Jerusalem. Knights of other orders who caught leprosy joined it, and leper knights fought and died together at the Battle of La Forbie in 1244. In 1572 Pope Gregory XIII united its Italian branch with the Order of St. Maurice in Savoy.' },
+    { name:'Livonian Brothers of the Sword', founded:'1202', founder:'Bishop Albert of Riga', text:'Founded to defend and spread the faith in Livonia, in today’s Latvia and Estonia, the Sword Brothers conquered much of the region. After a crushing defeat by the Lithuanians at the Battle of Saule in 1236, the survivors were absorbed into the Teutonic Order in 1237 as its Livonian branch.' },
+    { name:'Order of Dobrzyń', founded:'c. 1216–1228', founder:'Duke Konrad of Masovia and Bishop Christian of Prussia', text:'A small Polish order founded to defend Masovia against raids by the pagan Prussians. It never grew large, and in 1235 most of its knights were merged into the Teutonic Order.' },
+    { name:'Order of Saint Thomas of Acre', founded:'c. 1191', founder:'English crusaders at the siege of Acre', text:'Named for St. Thomas Becket, this was the only military order of English origin. It began as a community caring for the poor and burying the dead in Acre, took up arms in the 1220s, and later returned to its charitable work in London. It was dissolved by Henry VIII in 1538.', saints:'St. Thomas Becket (patron)' },
+    { name:'Order of Aviz', founded:'12th century', founder:'Portuguese knights under the Cistercian rule', text:'Portugal’s own military order, which fought in the Reconquista under the Cistercian rule. In 1385 its Master was crowned King John I of Portugal, beginning the House of Aviz, the dynasty of Prince Henry the Navigator.' },
+    { name:'Order of Saint George of Alfama', founded:'1201', founder:'King Peter II of Aragon', text:'A small Aragonese order founded to defend the coast of Catalonia. In 1400 it was united with the Order of Montesa.', saints:'St. George (patron)' },
+    { name:'Order of Saint Stephen', founded:'1561', founder:'Cosimo I de’ Medici, Grand Duke of Tuscany', text:'Founded with the approval of Pope Pius IV and based at Pisa, its knights and galleys fought the Ottoman fleets and Barbary corsairs in the Mediterranean, and took part in the victory of Lepanto in 1571.', saints:'Pope St. Stephen I (patron)' },
+    { name:'Order of Saints Maurice and Lazarus', founded:'1572', founder:'Pope Gregory XIII and Duke Emmanuel Philibert of Savoy', text:'Formed by uniting the Order of St. Maurice with the Italian knights of St. Lazarus, it kept up hospitals and later became the chivalric order of the House of Savoy, the kings of Italy.', saints:'St. Maurice (patron)' }
   ]}
 ];
 // Each order's coat of arms or founder, from Wikipedia: [image, file name]
@@ -12447,9 +12447,9 @@ function renderOrders(){
         <div class="ec-grid">${g.list.map(o => `
           <article class="ec-card order-card${g.key === 'military' ? ' military' : ''}">
             <div class="order-head">${ORDER_IMG[o.name] ? `<a class="order-img${/\.(svg|png|gif)$/i.test(ORDER_IMG[o.name][1]) ? ' contain' : ''}" href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(ORDER_IMG[o.name][1])}" target="_blank" rel="noopener" title="Image via Wikimedia Commons"><img src="${escapeHtml(ORDER_IMG[o.name][0])}" alt="" loading="lazy" decoding="async"></a>` : ''}<h4>${escapeHtml(o.name)}</h4></div>
-            <dl><div><dt>Initials</dt><dd>${escapeHtml(o.abbr)}</dd></div><div><dt>Founded</dt><dd>${escapeHtml(o.founded)}</dd></div><div><dt>Founder</dt><dd>${escapeHtml(o.founder)}</dd></div></dl>
+            <dl>${o.abbr ? `<div><dt>Initials</dt><dd>${escapeHtml(o.abbr)}</dd></div>` : ''}<div><dt>Founded</dt><dd>${escapeHtml(o.founded)}</dd></div><div><dt>Founder</dt><dd>${escapeHtml(o.founder)}</dd></div></dl>
             <p>${escapeHtml(o.text)}</p>
-            ${o.saints && o.saints !== '—' ? `<p class="order-saints"><strong>Saints:</strong> ${escapeHtml(o.saints)}</p>` : ''}
+            ${o.saints ? `<p class="order-saints"><strong>Saints:</strong> ${escapeHtml(o.saints)}</p>` : ''}
           </article>`).join('')}</div>
       </section>`).join('')}
     <p class="fi-note">See also <button class="text-link" data-route="history/timeline/crusades">the Crusades and the military orders</button> in Church History, and <button class="text-link" data-open="t76">Consecrated Life</button> in Theology.</p>`;
@@ -13354,7 +13354,7 @@ function applyRoute(path){
   document.querySelectorAll('.top-action').forEach(b => b.classList.toggle('active', b.dataset.route === top || (b.dataset.route === 'account' && route === 'moderate')));
   document.querySelectorAll('.navlink[data-route]').forEach(b => b.classList.toggle('active',
     b.dataset.route === route || (route.startsWith(b.dataset.route + '/') && !document.querySelector(`.navlink[data-route="${route}"]`))));
-  document.title = route === 'home' ? 'Sanctify — A Catholic Repository' : `${routeName(route)} — Sanctify`;
+  document.title = route === 'home' ? 'Sanctify | A Catholic Repository' : `${routeName(route)} | Sanctify`;
   window.scrollTo({ top:0 });
   render();
   startDropIn();
@@ -13393,7 +13393,7 @@ let readPageTitle = '';
 function setReadAddress(e){
   const hash = entryHref(e.id);
   if(!readOverlay.classList.contains('open')) readPageTitle = document.title;
-  document.title = e.title + ' — Sanctify';
+  document.title = e.title + ' | Sanctify';
   if(location.hash === hash) return;
   if(READ_HASH.test(location.hash)) history.replaceState(history.state, '', hash);   // from one entry to another
   else history.pushState({ read:1 }, '', hash);
@@ -13705,14 +13705,14 @@ function renderReadActions(e){
   bar.querySelector('[data-act="share"]').addEventListener('click', async () => {
     const url = entryLink(e.id);
     if(navigator.share){
-      try{ await navigator.share({ title:e.title + ' — Sanctify', url }); return; }catch(err){ if(err && err.name === 'AbortError') return; }
+      try{ await navigator.share({ title:e.title + ' | Sanctify', url }); return; }catch(err){ if(err && err.name === 'AbortError') return; }
     }
     toast(await copyText(url) ? 'Link copied' : 'Could not copy link');
   });
   const nov = bar.querySelector('[data-act="novena"]');
   if(nov) nov.addEventListener('click', () => {
     startNovena(e.id);
-    toast('Novena started — see My Sanctify');
+    toast('Novena started. See it in My Sanctify');
     renderReadActions(e);
   });
 }
@@ -13788,7 +13788,7 @@ async function drawShareCard(card, withImage = true){
     const lines = wrapLines(g, '“' + card.quote + '”', W - 220, 11);
     y = Math.max(y + 40, (room - lines.length * 84) / 2 + 120);
     lines.forEach(l => { g.fillText(l, W / 2, y + 60); y += 84; });
-    if(card.title){ g.font = `600 40px ${text}`; g.fillStyle = accent; g.fillText('— ' + card.title, W / 2, y + 70); y += 80; }
+    if(card.title){ g.font = `600 40px ${text}`; g.fillStyle = accent; g.fillText(card.title, W / 2, y + 70); y += 80; }
     if(card.byline){ g.font = `italic 400 30px ${text}`; g.fillStyle = soft; wrapLines(g, card.byline, W - 260, 2).forEach(l => { g.fillText(l, W / 2, y + 60); y += 40; }); }
   } else {
     // Measure first, so a card without a picture can center its text between the header and the address
@@ -14611,7 +14611,7 @@ function renderSettings(){
         <div class="settings-theme"><span class="theme-swatch" style="--sw-bg:${theme.swatch[0]}; --sw-accent:${theme.swatch[1]}"></span>
           <span><small>Current theme</small><strong>${escapeHtml(theme.name)}</strong></span>
           <button class="btn quiet" type="button" data-open-themes>Choose a theme</button></div>
-        ${gold ? switchRow('setShine', 'Gold shine', 'A metallic sheen on titles and cards, on themes with gold in them.', shineWanted(), false) : ''}
+        ${gold ? switchRow('setShine', 'Gold titles', 'Titles in gold, on themes with gold in them.', shineWanted(), false) : ''}
         ${switchRow('setGlow', 'Background glow', 'A soft light behind pages and banners.', glowWanted(), false)}
         ${switchRow('setMotion', 'Reduce motion', 'Pages appear without sliding or fading in.', motion, false)}
         ${switchRow('setTabIcon', 'Seasonal tab icon', 'The cross on the browser tab takes the color of the liturgical season. Off, it takes your theme’s colors.', store.get('tabIcon', 'theme') !== 'theme', false)}
@@ -14774,8 +14774,8 @@ function i18nTree(root){
   });
 }
 function i18nTitle(){
-  const parts = document.title.split(' — ');
-  const t = parts.map(p => i18n(p) || p).join(' — ');
+  const parts = document.title.split(' | ');
+  const t = parts.map(p => i18n(p) || p).join(' | ');
   if(t !== document.title) document.title = t;
 }
 if(I18N){
@@ -16343,7 +16343,7 @@ const LISTS = [
       ['Apostolic', 'Built on the apostles, keeping their teaching, and led by their successors, the bishops.']
     ] },
   { id:'last', name:'The Four Last Things', icon:'office', color:'indigo', kicker:'Remember your end', source:'CCC 1005–1060',
-    about:'The great realities that await every person. The saints meditated on them often, not to frighten themselves, but to live wisely.',
+    about:'The great realities that await every person. The saints meditated on them often, in order to live wisely.',
     items:[
       ['Death', 'The end of our earthly pilgrimage, and the end of the time to choose for or against God.'],
       ['Judgment', 'Each soul is judged at death (the particular judgment), and all will be judged when Christ returns in glory (the general judgment).'],

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex">
-<title>Page Not Found — Sanctify</title>
+<title>Page Not Found | Sanctify</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate icon" href="/favicon.ico" sizes="any">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -295,7 +295,7 @@
     var tr = L[lang];
     if(tr){
       document.documentElement.lang = lang;
-      document.title = tr.title + ' — Sanctify';
+      document.title = tr.title + ' | Sanctify';
       document.querySelectorAll('[data-t]').forEach(function(el){ var v = tr[el.getAttribute('data-t')]; if(v) el.textContent = v; });
       document.getElementById('q').placeholder = tr.placeholder;
     }
