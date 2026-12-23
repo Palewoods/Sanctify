@@ -1,0 +1,140 @@
+Book I: The Philosophers
+Book I: Proæmium
+Book I, Chapter 1: Thales
+Book I, Chapter 2: Pythagoras (part 1 of 2)
+Book I, Chapter 2: Pythagoras (part 2 of 2)
+Book I, Chapters 3–4: Empedocles, Heraclitus
+Book I, Chapter 5: About Anaximander
+Book I, Chapter 6: About Anaximenes
+Book I, Chapter 7: About Anaxagoras
+Book I, Chapter 8: About Archelaus
+Book I, Chapters 9–11: Parmenides, Leucippus, Democritus
+Book I, Chapters 12–13: Xenophanes, Ecphantus
+Book I, Chapters 14–15: Hippo, Socrates
+Book I, Chapter 16: About Plato (part 1 of 2)
+Book I, Chapter 16: About Plato (part 2 of 2)
+Book I, Chapter 17: About Aristotle
+Book I, Chapters 18–19: the Stoics, Epicurus
+Book I, Chapters 20–21: Academics, Brachmans among the Indians
+Book I, Chapters 22–23: the Druids among the Celts, Hesiod
+Book IV: Diviners and Magicians
+Book IV, Chapter 1: About Astrologers (part 1 of 6)
+Book IV, Chapter 1: About Astrologers (part 2 of 6)
+Book IV, Chapter 1: About Astrologers (part 3 of 6)
+Book IV, Chapter 1: About Astrologers (part 4 of 6)
+Book IV, Chapter 1: About Astrologers (part 5 of 6)
+Book IV, Chapter 1: About Astrologers (part 6 of 6)
+Book IV, Chapter 2: Of Mathematicians (part 1 of 2)
+Book IV, Chapter 2: Of Mathematicians (part 2 of 2)
+Book IV, Chapter 3: Of Divination by Metoposcopy (part 1 of 2)
+Book IV, Chapter 3: Of Divination by Metoposcopy (part 2 of 2)
+Book IV, Chapter 4: The Magicians (part 1 of 5)
+Book IV, Chapter 4: The Magicians (part 2 of 5)
+Book IV, Chapter 4: The Magicians (part 3 of 5)
+Book IV, Chapter 4: The Magicians (part 4 of 5)
+Book IV, Chapter 4: The Magicians (part 5 of 5)
+Book IV, Chapter 5: Recapitulation
+Book IV, Chapter 6: Of the Divination by Astronomy (part 1 of 3)
+Book IV, Chapter 6: Of the Divination by Astronomy (part 2 of 3)
+Book IV, Chapter 6: Of the Divination by Astronomy (part 3 of 3)
+Book IV, Chapter 7: Of the Arithmetical Art
+Book V: The Ophite Heresies
+Book V, Chapter 1: Naassenes (part 1 of 10)
+Book V, Chapter 1: Naassenes (part 2 of 10)
+Book V, Chapter 1: Naassenes (part 3 of 10)
+Book V, Chapter 1: Naassenes (part 4 of 10)
+Book V, Chapter 1: Naassenes (part 5 of 10)
+Book V, Chapter 1: Naassenes (part 6 of 10)
+Book V, Chapter 1: Naassenes (part 7 of 10)
+Book V, Chapter 1: Naassenes (part 8 of 10)
+Book V, Chapter 1: Naassenes (part 9 of 10)
+Book V, Chapter 1: Naassenes (part 10 of 10)
+Book V, Chapter 2: Peratæ (part 1 of 6)
+Book V, Chapter 2: Peratæ (part 2 of 6)
+Book V, Chapter 2: Peratæ (part 3 of 6)
+Book V, Chapter 2: Peratæ (part 4 of 6)
+Book V, Chapter 2: Peratæ (part 5 of 6)
+Book V, Chapter 2: Peratæ (part 6 of 6)
+Book V, Chapter 3: The Sethiani (part 1 of 4)
+Book V, Chapter 3: The Sethiani (part 2 of 4)
+Book V, Chapter 3: The Sethiani (part 3 of 4)
+Book V, Chapter 3: The Sethiani (part 4 of 4)
+Book V, Chapter 4: Justinus (part 1 of 4)
+Book V, Chapter 4: Justinus (part 2 of 4)
+Book V, Chapter 4: Justinus (part 3 of 4)
+Book V, Chapter 4: Justinus (part 4 of 4)
+Book VI: Simon Magus, Valentinus, and their Followers
+Book VI, Chapter 1: About Simon (part 1 of 6)
+Book VI, Chapter 1: About Simon (part 2 of 6)
+Book VI, Chapter 1: About Simon (part 3 of 6)
+Book VI, Chapter 1: About Simon (part 4 of 6)
+Book VI, Chapter 1: About Simon (part 5 of 6)
+Book VI, Chapter 1: About Simon (part 6 of 6)
+Book VI, Chapter 2: Concerning Valentinus (part 1 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 2 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 3 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 4 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 5 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 6 of 7)
+Book VI, Chapter 2: Concerning Valentinus (part 7 of 7)
+Book VI, Chapters 3–4: Secundus and Epiphanes, Ptolemy
+Book VI, Chapter 5: About Marcus (part 1 of 6)
+Book VI, Chapter 5: About Marcus (part 2 of 6)
+Book VI, Chapter 5: About Marcus (part 3 of 6)
+Book VI, Chapter 5: About Marcus (part 4 of 6)
+Book VI, Chapter 5: About Marcus (part 5 of 6)
+Book VI, Chapter 5: About Marcus (part 6 of 6)
+Book VII: Basilides, Saturnilus, and Others
+Book VII, Chapter 1: About Basilides (part 1 of 7)
+Book VII, Chapter 1: About Basilides (part 2 of 7)
+Book VII, Chapter 1: About Basilides (part 3 of 7)
+Book VII, Chapter 1: About Basilides (part 4 of 7)
+Book VII, Chapter 1: About Basilides (part 5 of 7)
+Book VII, Chapter 1: About Basilides (part 6 of 7)
+Book VII, Chapter 1: About Basilides (part 7 of 7)
+Book VII, Chapter 2: Satornilus
+Book VII, Chapter 3: Concerning Marcion (part 1 of 3)
+Book VII, Chapter 3: Concerning Marcion (part 2 of 3)
+Book VII, Chapter 3: Concerning Marcion (part 3 of 3)
+Book VII, Chapter 4: Carpocrates
+Book VII, Chapters 5–7: Cerinthus, Ebionæi, Theodotus the Byzantian
+Book VII, Chapters 8–10: Another Theodotus, Cerdo and Lucian, Apelles
+Book VIII: The Docetae, Monoimus, and Others
+Book VIII, Chapter 1: The Docetae (part 1 of 3)
+Book VIII, Chapter 1: The Docetae (part 2 of 3)
+Book VIII, Chapter 1: The Docetae (part 3 of 3)
+Book VIII, Chapter 2: Monoimus (part 1 of 2)
+Book VIII, Chapter 2: Monoimus (part 2 of 2)
+Book VIII, Chapters 3–4: Tatian, Hermogenes
+Book VIII, Chapters 5–6: About the Quartodecimans, Phrygians
+Book VIII, Chapter 7: Encratites
+Book IX: Noetus, Callistus, and Others
+Book IX, Chapter 1: About Noetus (part 1 of 3)
+Book IX, Chapter 1: About Noetus (part 2 of 3)
+Book IX, Chapter 1: About Noetus (part 3 of 3)
+Book IX, Chapter 2: About Callistus (part 1 of 3)
+Book IX, Chapter 2: About Callistus (part 2 of 3)
+Book IX, Chapter 2: About Callistus (part 3 of 3)
+Book IX, Chapter 3: Concerning Elchesaites (part 1 of 2)
+Book IX, Chapter 3: Concerning Elchesaites (part 2 of 2)
+Book IX, Chapter 4: Jews (part 1 of 5)
+Book IX, Chapter 4: Jews (part 2 of 5)
+Book IX, Chapter 4: Jews (part 3 of 5)
+Book IX, Chapter 4: Jews (part 4 of 5)
+Book IX, Chapter 4: Jews (part 5 of 5)
+Book X: Summaries, and the Word of Truth
+Book X, Chapters 1–2: Naassenes, Peratæ
+Book X, Chapter 3: The Sethiani
+Book X, Chapter 4: Simon
+Book X, Chapters 5–6: Valentinus, Basilides
+Book X, Chapter 7: Justinus
+Book X, Chapter 8: The Docetae
+Book X, Chapters 9–10: Monoimus, Tatian
+Book X, Chapters 11–12: Marcion, Apelles
+Book X, Chapters 13–16: Cerinthus and others
+Book X, Chapters 17–18: Phrygians, Noetus
+Book X, Chapters 19–20: Hermogenes, Elchasaitae
+Book X, Chapter 21: The Word of Truth (part 1 of 4)
+Book X, Chapter 21: The Word of Truth (part 2 of 4)
+Book X, Chapter 21: The Word of Truth (part 3 of 4)
+Book X, Chapter 21: The Word of Truth (part 4 of 4)
