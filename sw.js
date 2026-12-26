@@ -1,7 +1,7 @@
 // Sanctify service worker: lets the site open offline after a first visit.
 // The page opens from the cached copy at once, and a newer one is fetched behind it for the
 // next visit (the page then offers to reload). Icons, fonts, and the site's own files are served from cache.
-const VERSION = 'sanctify-v50';   // bump when icons or other cached files change
+const VERSION = 'sanctify-v51';   // bump when icons or other cached files change
 const BIBLE = 'sanctify-bible-1';   // Bible chapters never change, so they keep their own cache across updates
 const PRECACHE = [
   './',

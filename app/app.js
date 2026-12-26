@@ -10899,7 +10899,8 @@ function applyRite(){
   Object.keys(guidedState).forEach(k => { guidedState[k] = null; });
 }
 
-// The favicon is the edition's cross in the chosen theme's colors (gold on olive-black in Monte Cassino, the default).
+// The favicon is the edition's cross in a square gilt frame, like the site's pictures, in the chosen theme's colors
+// (pale gold on the green wall in Gallery, the default). favicon.svg and the PNG icons are the same drawing.
 // In Settings it can instead sit on a parchment tile in the color of today's liturgical season
 // (violet in Advent and Lent, rose on Gaudete and Laetare, black on Good Friday in the 1962 calendar,
 // blue in the Dormition Fast, and so on).
@@ -10916,11 +10917,12 @@ function setSeasonFavicon(){
   const css = getComputedStyle(document.documentElement);
   const v = (name, fallback) => (css.getPropertyValue(name) || '').trim() || fallback;
   const byTheme = store.get('tabIcon', 'theme') === 'theme';
-  const tile = byTheme ? v('--parchment-light', '#f6f0dc') : '#f6f0dc', edge = byTheme ? v('--gold', '#a6824a') : '#a6824a';
+  const tile = byTheme ? v('--parchment', '#f6f0dc') : '#f6f0dc', edge = byTheme ? v('--gold', '#a6824a') : '#a6824a';
   const color = byTheme ? v('--wine', '#7a2426') : seasonIconColor();
-  const path = crossPath();
+  // The Latin cross is drawn on a grid of 4, so its edges stay sharp on a 16-pixel tab
+  const latin = riteKey() === 'latin', path = latin ? 'M28 8h8v12h12v8H36v28h-8V28H16v-8h12z' : crossPath(), size = latin ? 1 : 0.8;
   const svg = document.querySelector('link[rel="icon"][type="image/svg+xml"]');
-  if(svg) svg.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" rx="13" fill="${tile}" stroke="${edge}" stroke-width="2.5"/><path fill="${color}" fill-rule="evenodd" transform="translate(32 32) scale(0.86) translate(-32 -32)" d="${path}"/></svg>`));
+  if(svg) svg.setAttribute('href', 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect x="2" y="2" width="60" height="60" fill="${tile}" stroke="${edge}" stroke-width="4"/><path fill="${color}" fill-rule="evenodd" transform="translate(32 32) scale(${size}) translate(-32 -32)" d="${path}"/></svg>`));
   // Browsers that ignore SVG favicons (Safari) get the same drawing as a PNG
   const png = document.querySelector('link[rel="icon"][type="image/png"]');
   if(!png || typeof Path2D === 'undefined') return;
@@ -10928,9 +10930,9 @@ function setSeasonFavicon(){
     const c = document.createElement('canvas'); c.width = c.height = 64;
     const g = c.getContext('2d');
     g.beginPath();
-    if(g.roundRect) g.roundRect(2, 2, 60, 60, 13); else g.rect(2, 2, 60, 60);
-    g.fillStyle = tile; g.fill(); g.lineWidth = 2.5; g.strokeStyle = edge; g.stroke();
-    g.translate(32, 32); g.scale(0.86, 0.86); g.translate(-32, -32);
+    g.rect(2, 2, 60, 60);
+    g.fillStyle = tile; g.fill(); g.lineWidth = 4; g.strokeStyle = edge; g.stroke();
+    g.translate(32, 32); g.scale(size, size); g.translate(-32, -32);
     g.fillStyle = color; g.fill(new Path2D(path), 'evenodd');
     png.setAttribute('href', c.toDataURL('image/png'));
   }catch(e){}
