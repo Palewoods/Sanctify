@@ -46,3 +46,7 @@ assert n == 1, ('404 games', n)
 open(page404, 'w', encoding='utf-8', newline='\n').write(p)
 open(INDEX, 'w', encoding='utf-8', newline='\n').write(s)
 print(' '.join(f'{k}={v}' for k, v in stamps.items()))
+# The daily Discord post copies some of the site's code (NEEDED in bot/core.mjs), so check that it still builds
+import subprocess
+if subprocess.run(['node', os.path.join(ROOT, 'bot', 'daily.mjs'), '--dry'], stdout=subprocess.DEVNULL).returncode:
+    sys.exit('The daily Discord post no longer builds: see the error above, and NEEDED in bot/core.mjs')

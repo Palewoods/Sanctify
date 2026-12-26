@@ -6,7 +6,7 @@ const SITE = 'https://sanctify.pages.dev';
 
 // Top-level declarations copied out of the site's code, in an order where each only uses earlier ones
 const NEEDED = [
-  'MONTH_NAMES', 'SEED_DATA', 'CALENDAR_DATA', 'SAINT_PATRONS', 'WEEKDAY_NAMES', 'CAL_TYPE_RANK', 'excerptOf',
+  'MONTH_NAMES', 'SEED_DATA', 'CALENDAR_DATA', 'SAINT_PATRONS', 'WEEKDAY_NAMES', 'CAL_TYPE_RANK', 'SENTENCE_END', 'NOT_SENTENCE_END', 'excerptOf',
   'addDays', 'sameDay', 'easterCache', 'easterDate', 'adventStart', 'baptismOfLord', 'holyFamily', 'fromEaster',
   'MOVEABLE_RULES', 'EXTRA_MOVEABLE', 'moveableCache', 'moveableFor', 'SEASON_INFO', 'liturgicalSeason',
   'SAINT_FEASTS', 'saintCore', 'observancesFor', 'dayNotes', 'DAILY_VERSES', 'dayNumber', 'seededOrder',
@@ -14,12 +14,12 @@ const NEEDED = [
 ];
 
 // The site's code puts every top-level statement at the start of a line and indents everything inside it,
-// so a statement runs until the next line that starts at the left edge (closing brackets excepted).
+// so a statement runs until the next line that starts at the left edge (brackets excepted: some data entries start there).
 function statementAt(lines, start){
   let end = start + 1;
   while(end < lines.length){
     const line = lines[end];
-    if(line === '' || /^[\s})\]]/.test(line)){ end++; continue; }
+    if(line === '' || /^[\s{})\]]/.test(line)){ end++; continue; }
     break;
   }
   while(end > start + 1 && lines[end - 1] === '') end--;
