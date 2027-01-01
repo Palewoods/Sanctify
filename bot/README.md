@@ -25,6 +25,14 @@ It runs on GitHub Actions, so there is nothing to host or keep running.
 
 After that it posts every day at 11:00 UTC (7 AM Eastern in summer, 6 AM in winter).
 
+## A second server
+
+1. In the other server, make a webhook in the channel you want (step 1 above). You need the **Manage Webhooks** permission there.
+2. Save its URL as another repository secret, named `DISCORD_WEBHOOK_URL_2`.
+3. Test it with **Run workflow**, choosing server **2**, so the first server doesn't get the message twice.
+
+Each day's message then goes to both. To stop it, delete the webhook in Discord and the secret on GitHub.
+
 ## Changing it
 
 - **Time:** edit the `cron` line in `.github/workflows/discord-daily.yml` (times are in UTC).

@@ -9,6 +9,11 @@ on:
         description: 'Only print the message (do not post)'
         type: boolean
         default: false
+      server:
+        description: 'Which server to post to'
+        type: choice
+        options: ['all', '1', '2']
+        default: 'all'
 
 jobs:
   post:
@@ -21,5 +26,7 @@ jobs:
       - name: Post today's message
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL_2: ${{ secrets.DISCORD_WEBHOOK_URL_2 }}
+          ONLY: ${{ inputs.server }}
           TZ: America/New_York
         run: node bot/daily.mjs ${{ inputs.dry_run && '--dry' || '' }}
